@@ -659,5 +659,157 @@
     "url": "https://patch.com/new-hampshire/portsmouth-nh/farley-colliers-facilitates-2-7-million-sale-local-wash-hampton"
    }
   }
- ]
+ ],
+ "economy": {
+  "area": "Rockingham and Strafford counties (the Seacoast labor market that includes Portsmouth)",
+  "asOf": "2026-11-28",
+  "tiles": [
+   {
+    "label": "Unemployment rate",
+    "value": "2.0%",
+    "sub": "September 2026, preliminary; not seasonally adjusted",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, Rockingham County-Strafford County, NH (data extracted Nov 2026)",
+     "url": "https://www.bls.gov/regions/northeast/nh_rockinghamcounty_md.htm"
+    }
+   },
+   {
+    "label": "People in the labor force",
+    "value": "265,300",
+    "sub": "September 2026; 260,000 employed",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, Rockingham County-Strafford County, NH (data extracted Nov 2026)",
+     "url": "https://www.bls.gov/regions/northeast/nh_rockinghamcounty_md.htm"
+    }
+   },
+   {
+    "label": "Jobs located here",
+    "value": "209,800",
+    "sub": "October 2026, preliminary; +0.6% from a year earlier",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, Rockingham County-Strafford County, NH (data extracted Nov 2026)",
+     "url": "https://www.bls.gov/regions/northeast/nh_rockinghamcounty_md.htm"
+    }
+   }
+  ],
+  "industries": {
+   "title": "Jobs by industry, October 2026",
+   "sub": "Thousands of jobs, with the change from October 2025 (preliminary)",
+   "source": {
+    "label": "U.S. Bureau of Labor Statistics, Rockingham County-Strafford County, NH (data extracted Nov 2026)",
+    "url": "https://www.bls.gov/regions/northeast/nh_rockinghamcounty_md.htm"
+   },
+   "rows": [
+    {
+     "label": "Trade, transportation and utilities",
+     "jobs": 45.1,
+     "chg": -1.7
+    },
+    {
+     "label": "Education and health",
+     "jobs": 33.7,
+     "chg": 3.1
+    },
+    {
+     "label": "Professional and business services",
+     "jobs": 27.6,
+     "chg": 1.1
+    },
+    {
+     "label": "Leisure and hospitality",
+     "jobs": 26.6,
+     "chg": 1.5
+    },
+    {
+     "label": "Government",
+     "jobs": 25.8,
+     "chg": -0.8
+    },
+    {
+     "label": "Manufacturing",
+     "jobs": 21.7,
+     "chg": 1.9
+    },
+    {
+     "label": "Construction, mining and logging",
+     "jobs": 10.7,
+     "chg": -0.9
+    },
+    {
+     "label": "Financial activities",
+     "jobs": 8.8,
+     "chg": 0.0
+    },
+    {
+     "label": "Other services",
+     "jobs": 7.3,
+     "chg": 4.3
+    },
+    {
+     "label": "Information",
+     "jobs": 2.5,
+     "chg": -3.8
+    }
+   ]
+  },
+  "employers": {
+   "title": "Largest employers in Portsmouth",
+   "sub": "From the state's community profile, which dates the list to about 2021; headcounts are as the profile lists them",
+   "source": {
+    "label": "NH Employment Security, Portsmouth community profile",
+    "url": "https://www.nhes.nh.gov/elmi/products/cp/profiles-htm/portsmouth.htm"
+   },
+   "rows": [
+    {
+     "name": "Portsmouth Consular Center, U.S. Department of State",
+     "what": "Passport and visa services",
+     "n": 1601
+    },
+    {
+     "name": "HCA Portsmouth Regional Hospital",
+     "what": "Health care",
+     "n": 1000
+    },
+    {
+     "name": "Liberty Mutual Insurance",
+     "what": "Insurance",
+     "n": 1000
+    },
+    {
+     "name": "Lonza Biologics",
+     "what": "Biopharmaceuticals",
+     "n": 950
+    },
+    {
+     "name": "City of Portsmouth",
+     "what": "Municipal services",
+     "n": 712
+    },
+    {
+     "name": "Bottomline Technologies",
+     "what": "Finance software",
+     "n": 450
+    },
+    {
+     "name": "Amadeus",
+     "what": "Hospitality and event software",
+     "n": 420
+    },
+    {
+     "name": "John Hancock",
+     "what": "Financial services",
+     "n": 400
+    }
+   ]
+  },
+  "notes": [
+   {
+    "text": "Half of working residents (50.9%) work in Portsmouth itself; 35.9% commute to another New Hampshire town and 13.2% out of state. The average commute is 22.8 minutes (2015-2019 Census survey).",
+    "source": {
+     "label": "NH Employment Security, Portsmouth community profile",
+     "url": "https://www.nhes.nh.gov/elmi/products/cp/profiles-htm/portsmouth.htm"
+    }
+   }
+  ]
+ }
 }

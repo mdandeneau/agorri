@@ -582,5 +582,28 @@
     "url": "https://www.hospitalityrealestate.com/properties/comfort-inn/"
    }
   }
- ]
+ ],
+ "economy": {
+  "area": "Carroll County",
+  "asOf": "2026-11-28",
+  "tiles": [
+   {
+    "label": "Unemployment rate",
+    "value": "1.7%",
+    "sub": "Carroll County, September 2026; not seasonally adjusted",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, via USAFacts (updated Nov 4, 2026)",
+     "url": "https://usafacts.org/answers/what-is-the-unemployment-rate/county/carroll-county-nh/"
+    }
+   }
+  ],
+  "industries": null,
+  "employers": null,
+  "notes": [
+   {
+    "text": "No monthly jobs-by-industry figures are published for Carroll County or the valley towns; the closest monthly series cover the whole state.",
+    "source": null
+   }
+  ]
+ }
 }

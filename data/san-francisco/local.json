@@ -20,7 +20,310 @@
   },
   "region": null,
   "regionNote": "No 2026 Bay Area regional figure from the California Association of Realtors or Redfin could be opened on Nov 4, 2026; the reports found covered 2025.",
-  "records": []
+  "records": [],
+  "byType": {
+   "title": "By home type",
+   "area": "San Francisco and San Mateo counties (the San Francisco metro division)",
+   "period": "August 2026",
+   "source": {
+    "label": "Homes.com San Francisco housing market report, Sept. 25, 2026 (CoStar data from MLS and public records)",
+    "url": "https://www.homes.com/reports/san-francisco-housing-market/"
+   },
+   "facts": [
+    {
+     "label": "Median sale price",
+     "value": "$1,560,000",
+     "sub": "+8.5% from a year earlier"
+    },
+    {
+     "label": "Homes sold",
+     "value": "809",
+     "sub": "+9.8% (737 in Aug 2025)"
+    },
+    {
+     "label": "Median days on market",
+     "value": "35",
+     "sub": "44 a year earlier"
+    },
+    {
+     "label": "Sale-to-list ratio",
+     "value": "105.9%",
+     "sub": "homes sold nearly 6% over asking"
+    },
+    {
+     "label": "Homes for sale",
+     "value": "2,090",
+     "sub": "-12% from a year earlier"
+    },
+    {
+     "label": "Months of supply",
+     "value": "2.4",
+     "sub": "3.1 a year earlier"
+    }
+   ],
+   "rows": [
+    {
+     "label": "Single-family",
+     "median": 1900000,
+     "medianYoy": 8.6,
+     "sales": 509,
+     "salesYoy": 8.1,
+     "inventory": 1138,
+     "inventoryYoy": -7.1
+    },
+    {
+     "label": "Condo",
+     "median": 1073000,
+     "medianYoy": 19.2,
+     "sales": 267,
+     "salesYoy": 13.6,
+     "inventory": 868,
+     "inventoryYoy": -17.8
+    },
+    {
+     "label": "Townhome",
+     "median": 1460000,
+     "medianYoy": 0.2,
+     "sales": 33,
+     "salesYoy": 6.5,
+     "inventory": 84,
+     "inventoryYoy": -11.6
+    }
+   ],
+   "note": "Preliminary figures covering San Francisco and San Mateo counties together. Homes.com ranked the area first of the top 40 U.S. markets for price growth, with the highest median price in the country."
+  },
+  "sales": [
+   {
+    "addr": "201 Folsom St Unit 26H",
+    "price": 1199000,
+    "date": "2026-11-18",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 851,
+    "type": "unit"
+   },
+   {
+    "addr": "309 San Fernando Way",
+    "price": 2426000,
+    "date": "2026-11-09",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2760,
+    "type": "house"
+   },
+   {
+    "addr": "1595 45th Ave",
+    "price": 2200000,
+    "date": "2026-11-06",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1671,
+    "type": "house"
+   },
+   {
+    "addr": "250 King St Unit 1112",
+    "price": 765000,
+    "date": "2026-11-06",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 900,
+    "type": "unit"
+   },
+   {
+    "addr": "832 Sutter St Unit 503",
+    "price": 565000,
+    "date": "2026-11-06",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 598,
+    "type": "unit"
+   },
+   {
+    "addr": "1423 Quesada Ave",
+    "price": 1200000,
+    "date": "2026-10-26",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1975,
+    "type": "house"
+   },
+   {
+    "addr": "4429 Kirkham St",
+    "price": 1210000,
+    "date": "2026-10-22",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 557,
+    "type": "house"
+   },
+   {
+    "addr": "2632 Fillmore St Unit 2",
+    "price": 852000,
+    "date": "2026-10-22",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 738,
+    "type": "unit"
+   },
+   {
+    "addr": "821 Folsom St Unit 515",
+    "price": 920000,
+    "date": "2026-10-16",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1105,
+    "type": "unit"
+   },
+   {
+    "addr": "330 Mangels Ave",
+    "price": 2250000,
+    "date": "2026-10-14",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1854,
+    "type": "house"
+   },
+   {
+    "addr": "1405 Greenwich St Unit 1",
+    "price": 1410000,
+    "date": "2026-10-13",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 957,
+    "type": "unit"
+   },
+   {
+    "addr": "150 Montcalm St",
+    "price": 1300000,
+    "date": "2026-10-13",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 875,
+    "type": "house"
+   },
+   {
+    "addr": "2450 31st Ave",
+    "price": 1895000,
+    "date": "2026-10-09",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1200,
+    "type": "house"
+   },
+   {
+    "addr": "80 Conkling St",
+    "price": 835000,
+    "date": "2026-10-09",
+    "baths": 1,
+    "sqft": 1308,
+    "type": "house"
+   },
+   {
+    "addr": "135 Red Rock Way Unit 203L",
+    "price": 435000,
+    "date": "2026-10-07",
+    "baths": 1,
+    "sqft": 592,
+    "type": "unit"
+   },
+   {
+    "addr": "2067 O'Farrell St",
+    "price": 2150000,
+    "date": "2026-10-02",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1431,
+    "type": "house"
+   },
+   {
+    "addr": "807 York St",
+    "price": 1400000,
+    "date": "2026-10-02",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 956,
+    "type": "house"
+   },
+   {
+    "addr": "601 Van Ness Ave Unit 18",
+    "price": 805000,
+    "date": "2026-10-02",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1022,
+    "type": "unit"
+   },
+   {
+    "addr": "1075 Texas St",
+    "price": 1750000,
+    "date": "2026-09-30",
+    "beds": 9,
+    "baths": 6,
+    "sqft": 4443,
+    "type": "house"
+   },
+   {
+    "addr": "53 Wilder St Unit 402",
+    "price": 1525000,
+    "date": "2026-09-22",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1255,
+    "type": "unit"
+   },
+   {
+    "addr": "330 Mission Bay Blvd N Unit 402",
+    "price": 1083000,
+    "date": "2026-09-21",
+    "beds": 1,
+    "baths": 1.5,
+    "sqft": 965,
+    "type": "unit"
+   },
+   {
+    "addr": "449 Frederick St",
+    "price": 2355449,
+    "date": "2026-09-17",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 2833,
+    "type": "house"
+   },
+   {
+    "addr": "44 Rockaway Ave",
+    "price": 3025000,
+    "date": "2026-09-01",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2273,
+    "type": "house"
+   },
+   {
+    "addr": "110 Channel St Unit 320",
+    "price": 1498000,
+    "date": "2026-09-01",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1183,
+    "type": "unit"
+   },
+   {
+    "addr": "4171 24th St Unit 201",
+    "price": 1150000,
+    "date": "2026-09-01",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 788,
+    "type": "unit"
+   }
+  ],
+  "salesSource": {
+   "label": "Homes.com, San Francisco recently sold",
+   "url": "https://homes.com/san-francisco-ca/sold/",
+   "count": 5573,
+   "since": "2026-09-01",
+   "note": "A sample: sales since Sept. 1 found on the first two of Homes.com's pages on Nov 28, 2026. Homes.com counts 5,573 San Francisco sales over the past year, so this is a small slice, not a complete list. Prices and details are as Homes.com lists them."
+  }
  },
  "business": {
   "note": "Openings and closures come from news coverage and City releases, not a complete list. Checked Nov 4, 2026 for the last six weeks. The SF Chronicle is paywalled and was not used.",

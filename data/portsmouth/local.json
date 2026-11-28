@@ -18,29 +18,48 @@
   },
   "seacoast": {
    "source": "Seacoast Board of Realtors, reported by Patch",
-   "url": "https://patch.com/new-hampshire/portsmouth-nh/portsmouth-posts-record-8-3-million-sale-seacoast-inventory-rises-sales",
-   "reported": "2026-10-07",
-   "period": "September 2026 and year to date",
+   "url": "https://patch.com/new-hampshire/portsmouth-nh/board-reports-modest-october-sales-gain-across-new-hampshire-seacoast",
+   "reported": "2026-11-10",
+   "period": "October 2026",
    "towns": "13 Seacoast towns: Exeter, Greenland, Hampton, Hampton Falls, New Castle, Newfields, Newington, North Hampton, Newmarket, Portsmouth, Rye, Seabrook, Stratham",
    "singleFamily": {
-    "septMedian": 799000,
-    "ytdMedian": 882000,
-    "ytdYoy": 3.8,
-    "septSalesChange": -18.1,
-    "inventory": "Highest since June 2020",
-    "note": "September sales were the lowest since April and the slowest September in two years. Year to date, two more sales than the same period of 2025."
+    "median": 791250,
+    "yoy": -8.9,
+    "ytdMedian": 875000,
+    "ytdYoy": 2.9,
+    "sales": 78,
+    "salesChange": 5.4,
+    "note": "The lowest monthly median this year since February. Inventory was the highest for October since 2019. Year-to-date sales were essentially flat (+0.6%)."
    },
    "condo": {
-    "septMedian": 645000,
-    "septSales": 54,
-    "ytdMedian": 575000,
-    "ytdYoy": -1.1,
-    "ytdSalesChange": 3.2,
-    "inventory": "Highest since April 2020",
-    "note": "September median was the high for 2026 and the highest since December 2025."
+    "median": 594500,
+    "yoy": 17.0,
+    "sales": 54,
+    "salesChange": 10.2,
+    "note": "Inventory was also the highest for October since 2019."
    }
   },
   "records": [
+   {
+    "what": "395 Little Harbor Road, 4 bedrooms, 3 baths, 2,149 sq ft on 0.95 waterfront acres",
+    "price": 5100000,
+    "note": "Sold $100,000 under list. Top Seacoast single-family sale of October.",
+    "date": "2026-10",
+    "source": {
+     "label": "Patch, Nov 10",
+     "url": "https://patch.com/new-hampshire/portsmouth-nh/board-reports-modest-october-sales-gain-across-new-hampshire-seacoast"
+    }
+   },
+   {
+    "what": "24 Porter St condo, 3 bedrooms, 2 baths, 2,850 sq ft",
+    "price": 2775000,
+    "note": "Listed at $2,830,000. Top Seacoast condo sale of October.",
+    "date": "2026-10",
+    "source": {
+     "label": "Patch, Nov 10",
+     "url": "https://patch.com/new-hampshire/portsmouth-nh/board-reports-modest-october-sales-gain-across-new-hampshire-seacoast"
+    }
+   },
    {
     "what": "58 State St, 8 bedrooms, 12 baths, 8,583 sq ft",
     "price": 8300000,
@@ -54,7 +73,523 @@
     "note": "Sold $225,000 under asking. Top condo sale of the month.",
     "date": "2026-09"
    }
-  ]
+  ],
+  "lmu": {
+   "area": "Portsmouth",
+   "type": "Single-family homes",
+   "period": "October 2026",
+   "monthLabel": "October",
+   "asOf": "2026-11-05",
+   "source": {
+    "label": "NH REALTORS Local Market Update, Portsmouth (PrimeMLS and ShowingTime)",
+    "url": "https://nhar-public.stats.showingtime.com/docs/lmu/x/Portsmouth?src=map"
+   },
+   "metrics": [
+    {
+     "k": "median",
+     "label": "Median sale price",
+     "m": [
+      900000,
+      880000
+     ],
+     "y": [
+      896000,
+      880000
+     ],
+     "fmt": "money"
+    },
+    {
+     "k": "closed",
+     "label": "Closed sales",
+     "m": [
+      11,
+      17
+     ],
+     "y": [
+      147,
+      119
+     ]
+    },
+    {
+     "k": "pending",
+     "label": "Pending sales",
+     "m": [
+      7,
+      17
+     ],
+     "y": [
+      143,
+      128
+     ]
+    },
+    {
+     "k": "new",
+     "label": "New listings",
+     "m": [
+      20,
+      18
+     ],
+     "y": [
+      206,
+      179
+     ]
+    },
+    {
+     "k": "dom",
+     "label": "Days on market until sale",
+     "m": [
+      32,
+      30
+     ],
+     "y": [
+      31,
+      42
+     ]
+    },
+    {
+     "k": "pctList",
+     "label": "Share of original list price received",
+     "m": [
+      96.0,
+      95.2
+     ],
+     "y": [
+      97.0,
+      97.3
+     ],
+     "fmt": "pct1"
+    },
+    {
+     "k": "inventory",
+     "label": "Homes for sale",
+     "m": [
+      47,
+      41
+     ]
+    },
+    {
+     "k": "supply",
+     "label": "Months of supply",
+     "m": [
+      3.3,
+      3.2
+     ],
+     "fmt": "dec1"
+    },
+    {
+     "k": "listMedian",
+     "label": "Median list price",
+     "m": [
+      1028500,
+      995000
+     ],
+     "y": [
+      969500,
+      959000
+     ],
+     "fmt": "money"
+    },
+    {
+     "k": "volume",
+     "label": "Dollar volume of closed sales",
+     "m": [
+      12032100,
+      19878000
+     ],
+     "y": [
+      174361099,
+      142827595
+     ],
+     "fmt": "money"
+    }
+   ],
+   "note": "Single-family homes only; condos are not in this report. Medians do not account for seller concessions. Small monthly counts swing a lot, so the year-to-date column is steadier."
+  },
+  "sales": [
+   {
+    "addr": "2 Truman Place",
+    "price": 859000,
+    "date": "2026-11-24",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1644,
+    "type": "house"
+   },
+   {
+    "addr": "1384 Islington St",
+    "price": 675000,
+    "date": "2026-11-20",
+    "beds": 4,
+    "baths": 1,
+    "sqft": 1296,
+    "type": "house"
+   },
+   {
+    "addr": "81 Decatur Rd",
+    "price": 495000,
+    "date": "2026-11-19",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1020,
+    "type": "house"
+   },
+   {
+    "addr": "370 F W Hartford Dr",
+    "price": 1489000,
+    "date": "2026-11-16",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3829,
+    "type": "house"
+   },
+   {
+    "addr": "74 Coakley Rd",
+    "price": 499000,
+    "date": "2026-11-13",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1628,
+    "type": "house"
+   },
+   {
+    "addr": "339 Lafayette Rd",
+    "price": 1100000,
+    "date": "2026-11-10",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 2924,
+    "type": "house"
+   },
+   {
+    "addr": "325 Marcy St",
+    "price": 995000,
+    "date": "2026-11-06",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1716,
+    "type": "house"
+   },
+   {
+    "addr": "413 Islington St",
+    "price": 830000,
+    "date": "2026-11-03",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2904,
+    "type": "house"
+   },
+   {
+    "addr": "1630 Greenland Rd",
+    "price": 555000,
+    "date": "2026-11-02",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1862,
+    "type": "house"
+   },
+   {
+    "addr": "131 Jones Ave",
+    "price": 880000,
+    "date": "2026-10-30",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1944,
+    "type": "house"
+   },
+   {
+    "addr": "2 Harding Rd",
+    "price": 680000,
+    "date": "2026-10-30",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2078,
+    "type": "house"
+   },
+   {
+    "addr": "617 Colonial Dr",
+    "price": 570000,
+    "date": "2026-10-30",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1550,
+    "type": "house"
+   },
+   {
+    "addr": "99 Foundry Place Unit 207",
+    "price": 550000,
+    "date": "2026-10-30",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 669,
+    "type": "unit"
+   },
+   {
+    "addr": "169 Lafayette Rd Unit 3",
+    "price": 510000,
+    "date": "2026-10-28",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1144,
+    "type": "unit"
+   },
+   {
+    "addr": "737 Islington St Unit 3",
+    "price": 375000,
+    "date": "2026-10-23",
+    "beds": 2,
+    "baths": 0.5,
+    "sqft": 1338,
+    "type": "unit"
+   },
+   {
+    "addr": "491 Marcy St",
+    "price": 1250000,
+    "date": "2026-10-16",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1800,
+    "type": "house"
+   },
+   {
+    "addr": "834 State St",
+    "price": 775000,
+    "date": "2026-10-16",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1141,
+    "type": "house"
+   },
+   {
+    "addr": "24 Porter St Unit 24",
+    "price": 2775000,
+    "date": "2026-10-09",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2850,
+    "type": "unit"
+   },
+   {
+    "addr": "12 Taft Rd",
+    "price": 960000,
+    "date": "2026-10-09",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2281,
+    "type": "house"
+   },
+   {
+    "addr": "28 Grapevine Run Unit 7",
+    "price": 1450000,
+    "date": "2026-10-05",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2270,
+    "type": "unit"
+   },
+   {
+    "addr": "6 Larry Ln",
+    "price": 643000,
+    "date": "2026-10-05",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1232,
+    "type": "house"
+   },
+   {
+    "addr": "268 Lafayette Rd Unit 1",
+    "price": 435000,
+    "date": "2026-10-02",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1029,
+    "type": "unit"
+   },
+   {
+    "addr": "80 Constitution Ave Unit 216",
+    "price": 419900,
+    "date": "2026-10-02",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 722,
+    "type": "unit"
+   },
+   {
+    "addr": "217 Sage Ln Unit 49",
+    "price": 1590000,
+    "date": "2026-10-01",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2435,
+    "type": "unit"
+   },
+   {
+    "addr": "51 Islington St Unit 201",
+    "price": 1112500,
+    "date": "2026-10-01",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1414,
+    "type": "unit"
+   },
+   {
+    "addr": "216 Woodbury Ave",
+    "price": 1399900,
+    "date": "2026-09-30",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 3002,
+    "type": "house"
+   },
+   {
+    "addr": "50 S School St Unit 2",
+    "price": 1075000,
+    "date": "2026-09-30",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1750,
+    "type": "unit"
+   },
+   {
+    "addr": "58 State St",
+    "price": 8300000,
+    "date": "2026-09-28",
+    "beds": 8,
+    "baths": 12,
+    "sqft": 8583,
+    "type": "house"
+   },
+   {
+    "addr": "68 South St",
+    "price": 850000,
+    "date": "2026-09-23",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1514,
+    "type": "house"
+   },
+   {
+    "addr": "118 Richards Ave",
+    "price": 2050000,
+    "date": "2026-09-17",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2549,
+    "type": "house"
+   },
+   {
+    "addr": "39 Spinnaker Way",
+    "price": 475000,
+    "date": "2026-09-17",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1108,
+    "type": "house"
+   },
+   {
+    "addr": "3370 Lafayette Rd Unit 5",
+    "price": 405000,
+    "date": "2026-09-15",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1080,
+    "type": "unit"
+   },
+   {
+    "addr": "37 Shearwater Dr Unit 1906",
+    "price": 1523753,
+    "date": "2026-09-10",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2885,
+    "type": "unit"
+   },
+   {
+    "addr": "75 Spinnaker Way",
+    "price": 515000,
+    "date": "2026-09-09",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1264,
+    "type": "house"
+   },
+   {
+    "addr": "15 Harding Rd",
+    "price": 799000,
+    "date": "2026-09-04",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2392,
+    "type": "house"
+   },
+   {
+    "addr": "55 Ocean Rd Unit 3",
+    "price": 645000,
+    "date": "2026-09-04",
+    "beds": 2,
+    "baths": 2.5,
+    "sqft": 1699,
+    "type": "unit"
+   },
+   {
+    "addr": "621 Islington St Unit B",
+    "price": 525000,
+    "date": "2026-09-04",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 911,
+    "type": "unit"
+   },
+   {
+    "addr": "20 Doris Ave",
+    "price": 760000,
+    "date": "2026-09-03",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2750,
+    "type": "house"
+   },
+   {
+    "addr": "2009 White Cedar Blvd",
+    "price": 317000,
+    "date": "2026-09-02",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 804,
+    "type": "house"
+   },
+   {
+    "addr": "25 S Mill St",
+    "price": 1640000,
+    "date": "2026-09-01",
+    "sqft": 1760,
+    "type": "house"
+   },
+   {
+    "addr": "16 Simonds Rd",
+    "price": 682500,
+    "date": "2026-09-01",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1284,
+    "type": "house"
+   },
+   {
+    "addr": "80 Constitution Ave Unit 221",
+    "price": 434900,
+    "date": "2026-09-01",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 722,
+    "type": "unit"
+   }
+  ],
+  "salesSource": {
+   "label": "Homes.com, Portsmouth recently sold",
+   "url": "https://www.homes.com/portsmouth-nh/sold",
+   "count": 381,
+   "since": "2026-09-01",
+   "note": "Sales Homes.com lists for Portsmouth since Sept. 1, gathered from the pages that could be opened on Nov 28, 2026. Homes.com counts 381 Portsmouth sales over the past year, so this is not every sale: the $5.1 million sale on Little Harbor Road in October, for example, did not appear. Prices and details are as Homes.com lists them."
+  }
  },
  "business": {
   "note": "Openings and closures come from local news coverage, not from the city. In the coverage checked for the last 90 days, one Portsmouth closure could be verified and no openings. Reports from the Portsmouth Herald are behind a paywall and were not used.",

@@ -24,6 +24,376 @@
    "domLastYear": 88,
    "overList": 13.4,
    "note": "Redfin's Conway page, the only local page with full market figures; Redfin does not say whether it covers the whole town or just Conway Village. Homes sold is August only. Redfin rates the market somewhat competitive (47 of 100) with a 97.6% sale-to-list ratio. Redfin's separate North Conway page shows only a one-month median of $646,000, up 39.0% from a year earlier, with no sales count."
+  },
+  "lmu": {
+   "area": "Carroll County",
+   "type": "Single-family homes",
+   "period": "October 2026",
+   "monthLabel": "October",
+   "asOf": "2026-11-05",
+   "source": {
+    "label": "NH REALTORS Local Market Update, Carroll County (PrimeMLS and ShowingTime)",
+    "url": "https://nhar-public.stats.showingtime.com/docs/lmu/x/CarrollCounty?src=map"
+   },
+   "metrics": [
+    {
+     "k": "median",
+     "label": "Median sale price",
+     "m": [
+      500000,
+      576750
+     ],
+     "y": [
+      510000,
+      550000
+     ],
+     "fmt": "money"
+    },
+    {
+     "k": "closed",
+     "label": "Closed sales",
+     "m": [
+      109,
+      112
+     ],
+     "y": [
+      775,
+      763
+     ]
+    },
+    {
+     "k": "pending",
+     "label": "Pending sales",
+     "m": [
+      103,
+      79
+     ],
+     "y": [
+      836,
+      797
+     ]
+    },
+    {
+     "k": "new",
+     "label": "New listings",
+     "m": [
+      108,
+      91
+     ],
+     "y": [
+      1199,
+      1169
+     ]
+    },
+    {
+     "k": "dom",
+     "label": "Days on market until sale",
+     "m": [
+      46,
+      49
+     ],
+     "y": [
+      42,
+      49
+     ]
+    },
+    {
+     "k": "pctList",
+     "label": "Share of original list price received",
+     "m": [
+      95.1,
+      93.4
+     ],
+     "y": [
+      95.2,
+      94.7
+     ],
+     "fmt": "pct1"
+    },
+    {
+     "k": "inventory",
+     "label": "Homes for sale",
+     "m": [
+      281,
+      328
+     ]
+    },
+    {
+     "k": "supply",
+     "label": "Months of supply",
+     "m": [
+      3.5,
+      4.4
+     ],
+     "fmt": "dec1"
+    },
+    {
+     "k": "listMedian",
+     "label": "Median list price",
+     "m": [
+      515000,
+      525000
+     ],
+     "y": [
+      549900,
+      579900
+     ],
+     "fmt": "money"
+    },
+    {
+     "k": "volume",
+     "label": "Dollar volume of closed sales",
+     "m": [
+      85954767,
+      101042760
+     ],
+     "y": [
+      561200428,
+      587972332
+     ],
+     "fmt": "money"
+    }
+   ],
+   "note": "Single-family homes in all of Carroll County; there is no separate report for the valley towns. Medians do not account for seller concessions."
+  },
+  "sales": [
+   {
+    "addr": "77 Northbrook Cir Unit E37, Conway",
+    "price": 330000,
+    "date": "2026-11-23",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1064,
+    "type": "unit"
+   },
+   {
+    "addr": "131 Kearsarge Rd, North Conway",
+    "price": 750000,
+    "date": "2026-11-20",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1839,
+    "type": "house"
+   },
+   {
+    "addr": "65 Garmish Rd, Conway",
+    "price": 599000,
+    "date": "2026-11-19",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2533,
+    "type": "house"
+   },
+   {
+    "addr": "331 Lamplighter Dr, Conway",
+    "price": 104000,
+    "date": "2026-11-18",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 798,
+    "type": "house"
+   },
+   {
+    "addr": "140 Mountain View Dr, Conway",
+    "price": 415000,
+    "date": "2026-11-17",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1196,
+    "type": "house"
+   },
+   {
+    "addr": "56 Northbrook Cir Unit C18, Conway",
+    "price": 379900,
+    "date": "2026-11-16",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1288,
+    "type": "unit"
+   },
+   {
+    "addr": "81 Echo Acres Rd, North Conway",
+    "price": 1089000,
+    "date": "2026-10-26",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3336,
+    "type": "house"
+   },
+   {
+    "addr": "49 Merrill Dr, North Conway",
+    "price": 574999,
+    "date": "2026-10-23",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2864,
+    "type": "house"
+   },
+   {
+    "addr": "515 Intervale Crossroad, Conway",
+    "price": 480000,
+    "date": "2026-10-23",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1576,
+    "type": "house"
+   },
+   {
+    "addr": "30 Moat Brook Dr, Conway",
+    "price": 250000,
+    "date": "2026-10-23",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1055,
+    "type": "house"
+   },
+   {
+    "addr": "83 Dinsmore Rd, Intervale",
+    "price": 535000,
+    "date": "2026-10-22",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1400,
+    "type": "house"
+   },
+   {
+    "addr": "35 Jack Frost Ln, Conway",
+    "price": 459900,
+    "date": "2026-10-15",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1877,
+    "type": "house"
+   },
+   {
+    "addr": "36 Eagle Ledge Loop, Center Conway",
+    "price": 121500,
+    "date": "2026-10-09",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1080,
+    "type": "house"
+   },
+   {
+    "addr": "243 Skimobile Rd Unit 354, Conway",
+    "price": 849000,
+    "date": "2026-10-02",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1398,
+    "type": "unit"
+   },
+   {
+    "addr": "00 Richardi Ln Unit 27, Conway",
+    "price": 75000,
+    "date": "2026-09-30",
+    "type": "land",
+    "lot": "31,798 sq ft"
+   },
+   {
+    "addr": "1881 Brownfield Rd, Center Conway",
+    "price": 949975,
+    "date": "2026-09-28",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3331,
+    "type": "house"
+   },
+   {
+    "addr": "535 Grandview Rd, Conway",
+    "price": 887500,
+    "date": "2026-09-24",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2454,
+    "type": "house"
+   },
+   {
+    "addr": "34 Charles Rd, Center Conway",
+    "price": 719000,
+    "date": "2026-09-23",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2668,
+    "type": "house"
+   },
+   {
+    "addr": "124 Old Bartlett Rd Unit 88, Conway",
+    "price": 454000,
+    "date": "2026-09-18",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1539,
+    "type": "unit"
+   },
+   {
+    "addr": "47 Fox Hill Ln, Conway",
+    "price": 95000,
+    "date": "2026-09-17",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 924,
+    "type": "house"
+   },
+   {
+    "addr": "19 Saco St Unit 48, Center Conway",
+    "price": 210000,
+    "date": "2026-09-16",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 984,
+    "type": "unit"
+   },
+   {
+    "addr": "123 Oxbow Ln, Albany",
+    "price": 940000,
+    "date": "2026-09-14",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2200,
+    "type": "house"
+   },
+   {
+    "addr": "509 Old Mill Rd, Center Conway",
+    "price": 545000,
+    "date": "2026-09-09",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1600,
+    "type": "house"
+   },
+   {
+    "addr": "31 Highlands Dr, Conway",
+    "price": 100000,
+    "date": "2026-09-04",
+    "type": "land",
+    "lot": "1.14 acres"
+   },
+   {
+    "addr": "124 Goldfinch Ln, Center Conway",
+    "price": 95000,
+    "date": "2026-09-04",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1064,
+    "type": "house"
+   },
+   {
+    "addr": "87 Loon Mountain Ln, Center Conway",
+    "price": 92000,
+    "date": "2026-09-01",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 960,
+    "type": "house"
+   }
+  ],
+  "salesSource": {
+   "label": "Homes.com, Conway recently sold",
+   "url": "https://www.homes.com/conway-nh/sold/",
+   "count": 274,
+   "since": "2026-09-01",
+   "note": "Sales Homes.com lists under Conway (including North Conway, Center Conway, Intervale and a few nearby addresses) since Sept. 1, gathered from the pages that could be opened on Nov 28, 2026. Homes.com counts about 270 sales over the past year, so this is not every sale. Fractional or timeshare-style units at 2955 White Mountain Highway that sold for under $50,000 are left out. Prices and details are as Homes.com lists them."
   }
  },
  "business": {

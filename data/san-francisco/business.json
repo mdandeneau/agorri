@@ -978,5 +978,129 @@
    "url": "https://loopnet.com/biz/california/san-francisco-county-businesses-for-sale",
    "source": "LoopNet"
   }
- ]
+ ],
+ "economy": {
+  "area": "San Francisco and San Mateo counties (the San Francisco metro division)",
+  "asOf": "2026-11-28",
+  "tiles": [
+   {
+    "label": "Unemployment rate",
+    "value": "4.0%",
+    "sub": "September 2026, preliminary; 3.3% in May",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, San Francisco-San Mateo-Redwood City (data extracted Nov 20, 2026)",
+     "url": "https://www.bls.gov/eag/eag.ca_sanfrancisco_md.htm"
+    }
+   },
+   {
+    "label": "People in the labor force",
+    "value": "912,100",
+    "sub": "September 2026, preliminary; 876,100 employed",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, San Francisco-San Mateo-Redwood City (data extracted Nov 20, 2026)",
+     "url": "https://www.bls.gov/eag/eag.ca_sanfrancisco_md.htm"
+    }
+   },
+   {
+    "label": "Jobs located here",
+    "value": "1,144,500",
+    "sub": "October 2026, preliminary; +1.2% from a year earlier",
+    "source": {
+     "label": "U.S. Bureau of Labor Statistics, San Francisco-San Mateo-Redwood City (data extracted Nov 20, 2026)",
+     "url": "https://www.bls.gov/eag/eag.ca_sanfrancisco_md.htm"
+    }
+   }
+  ],
+  "industries": {
+   "title": "Jobs by industry, October 2026",
+   "sub": "Thousands of jobs, with the change from October 2025 (preliminary)",
+   "source": {
+    "label": "U.S. Bureau of Labor Statistics, San Francisco-San Mateo-Redwood City (data extracted Nov 20, 2026)",
+    "url": "https://www.bls.gov/eag/eag.ca_sanfrancisco_md.htm"
+   },
+   "rows": [
+    {
+     "label": "Professional and business services",
+     "jobs": 277.8,
+     "chg": 0.0
+    },
+    {
+     "label": "Education and health",
+     "jobs": 172.7,
+     "chg": 4.0
+    },
+    {
+     "label": "Government",
+     "jobs": 145.5,
+     "chg": 3.3
+    },
+    {
+     "label": "Leisure and hospitality",
+     "jobs": 132.5,
+     "chg": 4.0
+    },
+    {
+     "label": "Trade, transportation and utilities",
+     "jobs": 131.2,
+     "chg": 1.7
+    },
+    {
+     "label": "Information",
+     "jobs": 103.1,
+     "chg": -2.6
+    },
+    {
+     "label": "Financial activities",
+     "jobs": 72.8,
+     "chg": -4.6
+    },
+    {
+     "label": "Construction",
+     "jobs": 40.1,
+     "chg": 0.8
+    },
+    {
+     "label": "Other services",
+     "jobs": 37.7,
+     "chg": 0.8
+    },
+    {
+     "label": "Manufacturing",
+     "jobs": 31.0,
+     "chg": 1.0
+    }
+   ]
+  },
+  "employers": null,
+  "notes": [
+   {
+    "text": "Office vacancy fell 4.5% from a year earlier in the third quarter (JLL), but office attendance barely moved (Kastle).",
+    "source": {
+     "label": "SF Controller's Office, Status of the San Francisco Economy, 2026 Q3 (Nov 5, 2026)",
+     "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf"
+    }
+   },
+   {
+    "text": "Hotel occupancy is back to pre-pandemic levels; room rates, adjusted for inflation, are still below 2019.",
+    "source": {
+     "label": "SF Controller's Office, Status of the San Francisco Economy, 2026 Q3 (Nov 5, 2026)",
+     "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf"
+    }
+   },
+   {
+    "text": "Muni Metro ridership is about 80% of 2019 weekday levels, and downtown BART exits reached post-pandemic highs.",
+    "source": {
+     "label": "SF Controller's Office, Status of the San Francisco Economy, 2026 Q3 (Nov 5, 2026)",
+     "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf"
+    }
+   },
+   {
+    "text": "Apartment asking rents fell 1.0% in October, the largest monthly drop since 2023 (ApartmentList).",
+    "source": {
+     "label": "SF Controller's Office, Status of the San Francisco Economy, 2026 Q3 (Nov 5, 2026)",
+     "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf"
+    }
+   }
+  ]
+ }
 }
