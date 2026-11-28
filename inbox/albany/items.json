@@ -1,28 +1,28 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "albany",
- "updated": "2026-11-27T17:28:39.223Z",
+ "updated": "2026-11-28T16:11:43.768Z",
  "sources": {
   "feed": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-11-27T17:28:39.223Z",
-   "ms": 907
+   "checked": "2026-11-28T16:11:43.768Z",
+   "ms": 688
   },
   "feed2": {
    "ok": true,
    "found": 0,
    "new": 0,
-   "checked": "2026-11-27T17:28:39.223Z",
-   "ms": 1037
+   "checked": "2026-11-28T16:11:43.768Z",
+   "ms": 1241
   },
   "meeting-docs": {
    "ok": true,
    "found": 29,
    "new": 0,
-   "checked": "2026-11-27T17:28:39.223Z",
-   "ms": 1550
+   "checked": "2026-11-28T16:11:43.768Z",
+   "ms": 1545
   }
  },
  "notes": [],
