@@ -77,6 +77,17 @@ for (const t of towns) {
       if (li.n < 6) problems.push(`${label}/home layout 2: only ${li.n} section blocks`);
       if (li.bad.length) problems.push(`${label}/home layout 2: ${li.bad.join(', ')}`);
     }
+    // Home layout 3 (one section per row)
+    { pageErrors.length = 0;
+      const l3 = await page.evaluate(({ isTown }) => { const keep = S.layout; S.layout = '3'; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        const n = app.querySelectorAll('.hr').length; S.layout = keep; route(); return { bad, n }; }, { isTown });
+      if (pageErrors.length) problems.push(`${label}/home layout 3: JS error: ${pageErrors.join(' | ')}`);
+      if (l3.n < 6) problems.push(`${label}/home layout 3: only ${l3.n} sections`);
+      if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
+    }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
