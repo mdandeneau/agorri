@@ -1053,6 +1053,7 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 #tabbar a{position:relative}#tabbar .navnew{position:absolute;top:2px;left:calc(50% + 6px);margin:0;height:16px;min-width:16px;font-size:10px}
 @media (max-width:560px){.tline{grid-template-columns:1fr;gap:2px}}
 .askcard{padding:14px 16px 12px}.askcard h2{font-size:15px;color:var(--muted);font-weight:600;margin:0}
+.askcard .qhead{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin-bottom:6px}.askcard .qhead h2{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--accent)}.askcard .qhead h2 svg{width:16px;height:16px}.askcard .qhead .muted{font-size:12.5px}
 .askcard .qtext{font-size:16.5px;font-weight:600;line-height:1.35;margin:4px 0 10px;color:var(--ink)}
 .qrow{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center}.qbtns{gap:6px}.qbtns .btn{min-width:78px}
 .qiss{font-size:12.5px;text-decoration:none;margin-left:auto;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.qiss:hover{text-decoration:underline}
@@ -3217,7 +3218,8 @@ function todayCard(){const L=todayLines();const d=ld(TODAY);const day=d.toLocale
  return `<section class="card todaycard"><h2>Today in ${esc(TN())}</h2>
  ${L.length?`<div class="tlines">${L.map(x=>`<div class="tline${x.warn?' warn':''}"><span class="tlk">${esc(x.k)}</span><span class="tt">${x.h?`<a href="${x.h}">${esc(x.t)}</a>`:esc(x.t)}${x.src&&x.src.url?` <a class="tsrc" href="${esc(x.src.url)}" target="_blank" rel="noopener">${esc(x.src.label||'Source')} ↗</a>`:''}</span></div>`).join('')}</div>`:`<p class="muted" style="margin-top:6px">Nothing unusual today in ${esc(TN())}.${nx?` Next up: <a href="${esc(nx.url)}" target="_blank" rel="noopener">${esc(nx.title)}</a>, ${fmtD(nx.date)}.`:''}</p>`}</section>`;}
 /* ---- Today's question ---- */
-function todaysQ(){const Q=(LX&&LX.questions&&LX.questions.questions)||[];const st=subTown();const gid=st&&(st.of||st.id);return Q.filter(q=>q.status==='approved'&&q.date<=TODAY&&(!q.town||!st||q.town===gid||q.town===govName(st))).sort((a,b)=>b.date.localeCompare(a.date))[0]||null;}
+/* Question of the day: a question dated today wins; otherwise the approved questions take turns, one a day */
+function todaysQ(){const Q=(LX&&LX.questions&&LX.questions.questions)||[];const st=subTown();const gid=st&&(st.of||st.id);const L=Q.filter(q=>q.status==='approved'&&q.date<=TODAY&&(!q.town||!st||q.town===gid||q.town===govName(st))).sort((a,b)=>b.date.localeCompare(a.date)||String(a.id).localeCompare(String(b.id)));if(!L.length)return null;if(L[0].date===TODAY)return L[0];const n=Math.floor(Date.parse(TODAY+'T12:00:00Z')/864e5);return L[n%L.length];}
 function qMine(id){S.qa=S.qa||{};return S.qa[id]||null;}
 async function qLoad(q){if(!OWNHOST||!q)return;if(QX.id===q.id&&QX.res)return;QX.id=q.id;try{const r=await fetch(`/api/question?town=${encodeURIComponent(TOWN.id)}&id=${encodeURIComponent(q.id)}`,{headers:{'x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},cache:'no-store'});if(r.ok){QX.res=await r.json();if(QX.res.mine){S.qa=S.qa||{};S.qa[q.id]=QX.res.mine;save();}if(((location.hash||'#home').slice(1)||'home')==='home'&&$('scrim').hidden&&!tkTyping())rerender();}}catch(e){}}
 async function qAnswer(q,choice){S.qa=S.qa||{};S.qa[q.id]=choice;save();rerender();if(!OWNHOST)return;try{const r=await fetch('/api/question',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,id:q.id,choice})});if(r.ok){QX.id=q.id;QX.res=await r.json();rerender();}}catch(e){}}
@@ -3392,7 +3394,8 @@ function askCard(){const q=todaysQ();
  if(!q)return tkComposer({id:'home',kinds:['idea'],kind:'idea',compact:true,showRef:false,head:`<b>Share an idea for the ${CW1()}.</b> <span class="muted">To comment on something, tap ${BUBBLE} on it.</span>`});
  const iss=D.issues.find(i=>i.id===q.issue);const mine=qMine(q.id);if(OWNHOST&&QX.id!==q.id)qLoad(q);const res=QX.id===q.id?QX.res:null;
  const box=tkComposer({id:'home',kinds:['idea'],kind:'idea',compact:true,showRef:false}).replace(/placeholder="[^"]*"/,'placeholder="Or share your own idea for the '+(ISTOWN()?'town':'city')+'"');
- return `<section class="card askcard" aria-label="Weigh in">
+ return `<section class="card askcard" aria-label="Question of the day">
+ <div class="qhead"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/><path d="M10 9.5a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4"/><path d="M12 15.5h.01"/></svg>Question of the day</h2>${mine?'':'<span class="muted">Agree or disagree to see how others answered</span>'}</div>
  <p class="qtext">${esc(q.text)}</p>
  <div class="qrow"><div class="row qbtns" role="group" aria-label="Your answer">${[['agree','Agree'],['disagree','Disagree'],['pass','Pass']].map(([k,l])=>`<button type="button" class="btn sm${mine===k?' on primary':''}" data-qans="${k}" data-qid="${esc(q.id)}" title="Answer to see what others said. Address-checked answers are counted separately for the ${CW1()}.">${l}</button>`).join('')}</div>${itemBar({t:'question',id:q.id,label:q.text,href:'#home'},{sm:true})}${iss?`<a class="muted qiss" href="#issue-${iss.id}">${esc(iss.title)} ›</a>`:''}</div>
  ${mine?(res&&res.total?qResults(res):`<p class="muted qhint">${OWNHOST?'Thanks. Results load in a moment.':'Thanks. Results are counted on agorri.com.'}</p>`):''}
