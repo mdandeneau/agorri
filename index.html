@@ -1515,6 +1515,32 @@ a.wc-t:hover{text-decoration:underline}
 .hx-indr{display:grid;grid-template-columns:136px minmax(0,1fr);gap:10px;align-items:center;font-size:12.5px;font-weight:600;color:var(--ink)}
 .hx-indr i{display:block;height:12px;border-radius:4px;background:var(--tn)}
 @media (max-width:600px){.hx-indr{grid-template-columns:110px minmax(0,1fr);font-size:11.5px}}
+
+/* ---- Issue page (simplified Nov 29, 2026) ---- */
+.is-topic{font-size:13px;font-weight:650;color:var(--accent)}
+.is-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.is-facts>div{background:var(--surface);padding:12px 16px;display:flex;flex-direction:column;gap:3px}
+.is-facts span{font-size:12px;color:var(--muted);font-weight:650}
+.is-facts b{font-size:14.5px;font-weight:600;line-height:1.35}
+.is-decs{display:flex;flex-direction:column}
+.is-dec{border-top:1px solid var(--line)}.is-decs>.is-dec:first-child{border-top:0}
+.is-dec summary{display:flex;gap:12px;align-items:center;padding:10px 26px 10px 0;cursor:pointer;list-style:none;position:relative}
+.is-dec summary::-webkit-details-marker{display:none}
+.is-dec summary::after{content:"";position:absolute;right:6px;top:50%;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+.is-dec[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.is-dt{font-weight:600;font-size:14.5px;color:var(--ink)}
+.is-dec .evt{display:flex;flex-direction:column;gap:2px;min-width:0}.is-dec .evt .muted{font-size:12.5px}
+.is-dd{padding:0 0 12px 56px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink2)}
+.is-dd p{margin:0}
+.is-rv{font-size:13px;color:var(--amber-ink)}
+.is-add{border-top:1px solid var(--line);padding-top:10px}
+.is-add>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-weight:650;font-size:14px;color:var(--accent);padding:6px 0}
+.is-add>summary::-webkit-details-marker{display:none}
+.is-add>summary::before{content:"+";font-size:18px;line-height:1}
+.is-add[open]>summary::before{content:"−"}
+.is-src h2{font-size:15px;margin:0 0 6px}
+.is-src ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px}
+@media (max-width:600px){.is-dd{padding-left:0}}
 </style>
 
 </head>
@@ -1826,22 +1852,26 @@ function ideasView(open){let list=allRequests();const f=S.ideaFilter,so=S.ideaSo
  <div class="chips">${['All',...Object.keys(STATUSES)].filter(k=>k==='All'||counts[k]).map(k=>`<button data-ifilter="${k}" class="${f===k?'on':''}">${k}${k==='All'?'':' '+counts[k]}</button>`).join('')}</div>
  <div class="list">${list.map(requestRow).join('')||'<p class="muted">No ideas at this stage.</p>'}</div>`;}
 
-function pageIssue(id){const i=D.issues.find(x=>x.id===id);if(!i)return pageIssues();const c=cnt(i.id),n=c.s+c.o,v=S.votes[i.id];const pc=issueComments(i);
+function isDec(r){const d=r.d||r;const dref={t:'decision',id:r.date+':'+String(d.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60),label:d.title};
+ return `<details class="is-dec"><summary>${dateBox(r.date)}<span class="evt"><span class="is-dt">${esc(d.title)}</span><span class="muted">${esc([r.body,d.outcome].filter(Boolean).join(' · '))}${d.needs_review?' · record unclear':''}</span></span></summary>
+ <div class="is-dd">${d.detail?`<p>${esc(d.detail)}</p>`:''}${d.dissent&&d.dissent.length?`<span class="muted">${d.outcome&&d.outcome.startsWith('failed')?'Voted yes':'Voted no'}: ${esc(d.dissent.join(', '))}</span>`:''}${d.review_note?`<span class="is-rv">${esc(d.review_note)}</span>`:''}<div class="row" style="gap:10px">${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.body||'Meeting')} minutes</a>`:''}${itemBar(dref,{sm:true})}</div></div></details>`;}
+function pageIssue(id){const i=D.issues.find(x=>x.id===id);if(!i)return pageIssues();const c=cnt(i.id),n=c.s+c.o,v=S.votes[i.id];const pc=issueComments(i);const yr=TODAY.slice(0,4);const rel=relYear(i.related,yr);const MI={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};const ty=+TODAY.slice(0,4),tm=+TODAY.slice(5,7);const pk=(p,k)=>{const m=/^(?:(\d{4})[- ])?([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})\b/.exec(p);const mo=m&&MI[m[2].toLowerCase()];if(!mo)return -1e9+k;const y=m[1]?+m[1]:(mo>tm?ty-1:ty);return (y*13+mo)*32+(+m[3]);};const pts=(i.points||[]).map((p,k)=>[p,pk(p,k)]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
  return `
- <section class="stack" style="gap:8px"><a href="#issues" class="muted" style="text-decoration:none">‹ Issues</a><span class="muted">${esc(i.topic)}</span><h1>${esc(i.title)}</h1></section>
+ <section class="stack" style="gap:6px"><a href="#issues" class="muted" style="text-decoration:none">‹ Issues</a><span class="is-topic">${esc(i.topic)}</span><h1>${esc(i.title)}</h1><p class="lead" style="max-width:68ch">${esc(i.summary)}</p></section>
  <div class="cols"><div class="main">
-  <p class="lead" style="max-width:none">${esc(i.summary)}</p>
-  <p class="muted">${esc(i.status)} ${i.next?' · Next: '+esc(i.next):''} · ${esc(GB())} decides · ${i.related.length} decisions on record since ${fmtD(D.about.records_from)} · Sources: ${i.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(', ')}</p>
-  <section class="card stack" style="gap:14px"><h2>Where do you stand?</h2><div class="row" style="gap:8px"><button class="btn yes${v==='s'?' on':''}" data-vote="s" data-tip="Support: counted as feedback from verified residents. Not a binding vote." data-id="${i.id}">${v==='s'?'Supporting':'Support'}</button><button class="btn no${v==='o'?' on':''}" data-vote="o" data-tip="Oppose: counted as feedback from verified residents. Not a binding vote." data-id="${i.id}">${v==='o'?'Opposing':'Oppose'}</button>${intBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}${cmtBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}</div>
-   <div class="stack" style="gap:6px"><div class="bar${n?'':' neutral'}" style="height:14px;border-radius:7px"><span style="width:${n?Math.round(c.s/n*100):0}%"></span></div><div class="between"><span class="num"><b style="color:var(--accent)">${c.s} support</b> · <b style="color:var(--amber-ink)">${c.o} oppose</b></span><span class="muted">${n} verified · ${voters()?(n/voters()*100).toFixed(2)+'% of '+voters().toLocaleString()+' registered voters':'registered voter count not published'}</span></div></div>
+  <div class="is-facts"><div><span>Where it stands</span><b>${esc(i.status)}</b></div>${i.next?`<div><span>What's next</span><b>${esc(i.next)}</b></div>`:''}<div><span>Who decides</span><b>${esc(GB())}</b></div></div>
+  <section class="card stack" style="gap:12px"><h2>Where do you stand?</h2><div class="row" style="gap:8px"><button class="btn yes${v==='s'?' on':''}" data-vote="s" data-tip="Support: counted as feedback from verified residents. Not a binding vote." data-id="${i.id}">${v==='s'?'Supporting':'Support'}</button><button class="btn no${v==='o'?' on':''}" data-vote="o" data-tip="Oppose: counted as feedback from verified residents. Not a binding vote." data-id="${i.id}">${v==='o'?'Opposing':'Oppose'}</button>${intBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}${cmtBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}</div>
+   ${n?`<div class="stack" style="gap:6px"><div class="bar" style="height:12px;border-radius:6px"><span style="width:${Math.round(c.s/n*100)}%"></span></div><div class="between"><span class="num"><b style="color:var(--accent)">${c.s} support</b> · <b style="color:var(--amber-ink)">${c.o} oppose</b></span><span class="muted">${n} verified resident${n===1?'':'s'}</span></div></div>`:`<p class="muted" style="font-size:14px">No verified residents have weighed in yet.</p>`}
    ${v?`<form id="rform" data-id="${i.id}" class="row" style="flex-wrap:nowrap"><label for="rin" class="sr">Reason</label><input id="rin" placeholder="Your reason, one sentence (optional)" value="${esc(S.reasons[i.id]||'')}"><button class="btn" type="submit">Save</button></form>`:''}
-   ${friendDetail(i.id)}<p class="muted">Verified residents only. ${FRIENDS?`${S.shareVotes==='friends'?'Your friends can see how you weighed in.':'Only you see how you weighed in.'} <button type="button" class="linkbtn" data-sharetoggle>${S.shareVotes==='friends'?'Make private':'Share with friends'}</button>`:'Nobody sees who tapped what.'} Feedback, not a binding vote.</p></section>
+   ${friendDetail(i.id)}<p class="muted" style="font-size:12.5px">Feedback from verified residents, not a binding vote. ${FRIENDS?`${S.shareVotes==='friends'?'Your friends can see how you weighed in.':'Only you see how you weighed in.'} <button type="button" class="linkbtn" data-sharetoggle>${S.shareVotes==='friends'?'Make private':'Share with friends'}</button>`:'Nobody sees who tapped what.'}</p></section>
+  ${pts.length?`<section class="card stack"><div class="between"><h2>What's happened</h2><span class="muted">Newest first</span></div>${moreList(pts.map(p=>`<li>${esc(p)}</li>`),3,'<ul class="pts">','</ul>','earlier updates')}</section>`:''}
+  ${i.related.length?`<section class="card stack" style="gap:10px"><div class="between"><h2>Decisions</h2><span class="muted">${i.related.length} since ${fmtD(D.about.records_from)}</span></div>
+   ${rel.length>=2?`<div class="agm-grid one" aria-label="${rel.length} decisions in ${yr}, by month">${monthHead()}<div class="agm-line"><span></span><div class="agm-row">${monthCells(rel,yr)}</div><span></span></div></div>`:''}
+   <p class="muted" style="font-size:12.5px">Tap a decision for the details.</p>${moreList(i.related.map(isDec),4,'<div class="is-decs">','</div>','decisions')}</section>`:''}
   ${tkDebate(i)}
-  ${issueTimelineOne(i)}<section class="card stack"><h2>What's happened</h2>${moreList(i.points.map(p=>`<li>${esc(p)}</li>`),4,'<ul class="pts">','</ul>','more')}<span class="srcline">${i.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</span></section>
-  ${pc.length?`<section class="card stack"><div class="stack" style="gap:2px"><h2>What residents said at ${esc(GBS())} meetings</h2><p class="muted">Public comment on this topic, as summarized from the minutes. ${pc.reduce((a,p)=>a+(p.speakers||0),0)} speakers.</p></div>${moreList(pc.map(p=>`<div class="stack" style="gap:3px"><div class="row" style="gap:8px"><b style="font-size:14px">${esc(p.topic)}</b><span class="tag">${p.speakers} speaker${p.speakers===1?'':'s'}</span><span class="muted">${fmtD(p.date)}</span></div><p style="font-size:13px;color:var(--ink2)">${esc(p.gist)}</p></div>`),3,'<div class="list">','</div>','comments')}</section>`:''}
-  <section class="stack"><div class="sec" style="padding:0"><h2>Decisions on the record</h2><span class="muted">${i.related.length} since ${fmtD(D.about.records_from)}</span></div><div class="card" style="padding-top:6px;padding-bottom:6px">${moreList(i.related.map(r=>decRow(r,true)),3,'<div class="list">','</div>','decisions')}</div></section>
+  ${pc.length?`<section class="card stack"><div class="stack" style="gap:2px"><h2>What residents said at ${esc(GBS())} meetings</h2><p class="muted">Public comment that touched this topic, summarized from the minutes.</p></div>${moreList(pc.map(p=>`<div class="stack" style="gap:3px"><div class="row" style="gap:8px"><b style="font-size:14px">${esc(p.topic)}</b><span class="tag">${p.speakers} speaker${p.speakers===1?'':'s'}</span><span class="muted">${fmtD(p.date)}</span></div><p style="font-size:13px;color:var(--ink2)">${esc(p.gist)}</p></div>`),2,'<div class="list">','</div>','comments')}</section>`:''}
+  ${i.sources.length?`<section class="is-src"><h2>Sources</h2><ul>${i.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul></section>`:''}
  </div></div>${foot()}`;}
-
 /* ================= Around town ================= */
 function pageAround(){const all=allCases();const q=S.street.trim().toLowerCase();const streets=new Map();all.forEach(c=>{const k=c.street||'Other';if(!streets.has(k))streets.set(k,[]);streets.get(k).push(c);});
  let groups=[...streets.entries()].sort((a,b)=>b[1].length-a[1].length);if(q)groups=groups.filter(([k,cs])=>k.toLowerCase().includes(q)||cs.some(c=>c.address.toLowerCase().includes(q)));
@@ -2714,8 +2744,8 @@ function pageMod(){if(!TALK.isMod){if(TALK.mode==='api'||OWNHOST)return `<sectio
  ${tkRules(false)}${foot()}`;}
 function tkDebate(i){const all=tkFor('issue',i.id);const args=s=>tkSort(all.filter(x=>x.kind==='argument'&&x.stance===s),'Top');const fo=args('for'),ag=args('against');const rest=tkSort(all.filter(x=>x.kind!=='argument'),'New');
  return `<section class="card stack" style="gap:12px" id="debate"><div class="between"><h2>The debate</h2><a class="more-l" href="#talk" data-tkgo="issue:${esc(i.id)}">All talk on this ›</a></div>
-  <div class="deb"><div class="deb-col"><h3 class="deb-for">For <span class="muted num">${fo.length}</span></h3>${fo.map(x=>tkRow(x,{noCtx:true,noTag:true})).join('')||'<p class="muted">No arguments for yet.</p>'}</div><div class="deb-col"><h3 class="deb-ag">Against <span class="muted num">${ag.length}</span></h3>${ag.map(x=>tkRow(x,{noCtx:true,noTag:true})).join('')||'<p class="muted">No arguments against yet.</p>'}</div></div>
-  ${tkComposer({id:'deb-'+i.id,kinds:['argument','comment'],ref:{t:'issue',id:i.id},showRef:false,compact:true})}
+  ${fo.length+ag.length?`<div class="deb"><div class="deb-col"><h3 class="deb-for">For <span class="muted num">${fo.length}</span></h3>${fo.map(x=>tkRow(x,{noCtx:true,noTag:true})).join('')||'<p class="muted">No arguments for yet.</p>'}</div><div class="deb-col"><h3 class="deb-ag">Against <span class="muted num">${ag.length}</span></h3>${ag.map(x=>tkRow(x,{noCtx:true,noTag:true})).join('')||'<p class="muted">No arguments against yet.</p>'}</div></div>`:'<p class="muted" style="font-size:14px">No arguments yet. Make the case for or against, in a sentence or two.</p>'}
+  <details class="is-add"${fo.length+ag.length?'':' data-empty'}><summary>Add an argument or comment</summary>${tkComposer({id:'deb-'+i.id,kinds:['argument','comment'],ref:{t:'issue',id:i.id},showRef:false,compact:true})}</details>
   ${rest.length?`<div class="stack" style="gap:0"><h3 style="margin-top:4px">Questions and comments</h3><div class="tklist">${rest.map(x=>tkRow(x,{noCtx:true})).join('')}</div></div>`:''}</section>`;}
 function tkMeeting(m){const ref={t:'meeting',id:m.date,label:(m.body||GB())+' meeting, '+fmtD(m.date)};const all=tkFor('meeting',m.date).slice().sort((a,b)=>a.at.localeCompare(b.at));
  return `<section class="card stack" style="gap:12px"><div class="between"><h2>Talk about this meeting</h2><span class="muted">${all.length||'No'} post${all.length===1?'':'s'}</span></div>${all.length?tkThreadList(all):''}${tkComposer({id:'mtg',kinds:['comment','idea'],ref,showRef:false,compact:true})}</section>`;}
