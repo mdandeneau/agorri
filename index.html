@@ -1556,6 +1556,89 @@ a.wc-t:hover{text-decoration:underline}
 .hr .hx.wide .hx-h{font-size:30px;line-height:1.1}
 @media (min-width:901px){.hr.flip .hx.wide{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.hr.flip .hx.wide .hx-g{order:0}.hr.flip .hx.wide .hx-tx{order:1}}
 @media (max-width:600px){.hr-list{gap:26px}.hr-hd h3{font-size:19px}.hr-ic{width:30px;height:30px}.hr-all{font-size:13px}.hr .hx.wide .hx-h{font-size:22px}.hr .hx.wide .hx-g{min-height:0}}
+/* Layout 4: at a glance */
+.gl-sec{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.gl-sec>.hx-hd{margin-bottom:12px}
+.gl-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.gl-hd h3{font-family:var(--l2f);font-size:21px;font-weight:800;letter-spacing:-.015em;margin:2px 0 4px;color:var(--ink)}
+.gl-hd p{margin:0;color:var(--muted);font-size:14px;line-height:1.4}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.gl-t{position:relative;display:flex;flex-direction:column;gap:6px;padding:20px 18px 16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:var(--ink);text-decoration:none;min-height:156px;overflow:hidden}
+.gl-t::before{content:'';position:absolute;left:0;top:0;right:0;height:4px;background:var(--tn)}
+.gl-t:hover{border-color:color-mix(in srgb,var(--tn) 55%,var(--line))}
+.gl-t:focus-visible{outline:3px solid var(--tn);outline-offset:2px}
+.gl-k{display:flex;align-items:flex-start;gap:7px;font-size:13.5px;font-weight:650;line-height:1.3;color:color-mix(in srgb,var(--tn) 72%,var(--ink))}
+.gl-k svg{flex:none;margin-top:1px}
+.gl-v{font-family:var(--l2f);font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums}
+.gl-s{font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gl-sp{display:block;width:100%;height:28px;color:var(--tn)}
+.gl-bars{display:flex;gap:2px;height:8px;border-radius:4px;overflow:hidden;background:color-mix(in srgb,var(--tn) 12%,transparent)}
+.gl-bars i{display:block;height:100%;background:var(--tn)}
+@media (max-width:900px){.gl-row{grid-template-columns:1fr;gap:12px;padding:18px 0}}
+@media (max-width:520px){.gl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gl-t{padding:16px 13px 13px;min-height:138px}.gl-v{font-size:27px}.gl-k,.gl-s{font-size:12.5px}}
+/* Layout 5: two weeks */
+.wk-sec{display:flex;flex-direction:column;gap:16px;margin-top:10px}
+.wk{display:flex;flex-direction:column}
+.wk-day{display:grid;grid-template-columns:68px minmax(0,1fr);gap:22px;position:relative;padding-bottom:26px}
+.wk-day::before{content:'';position:absolute;left:33px;top:66px;bottom:4px;width:2px;border-radius:2px;background:var(--line)}
+.wk-day:last-child{padding-bottom:0}.wk-day:last-child::before{display:none}
+.wk-date{width:68px;height:62px;border-radius:16px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:var(--ink)}
+.wk-date b{font-family:var(--l2f);font-size:26px;font-weight:800;letter-spacing:-.02em}
+.wk-date span{font-size:12.5px;color:var(--muted);margin-top:4px}
+.wk-day.on .wk-date{background:var(--accent);border-color:var(--accent);color:#fff}
+.wk-day.on .wk-date span{color:rgba(255,255,255,.88)}
+.wk.past .wk-date{background:transparent}
+.wk-body{min-width:0}
+.wk-body h3{font-family:var(--l2f);font-size:20px;font-weight:800;letter-spacing:-.015em;margin:6px 0 12px;color:var(--ink)}
+.wk-body h3 .muted{font-family:inherit;font-weight:500;font-size:15px;letter-spacing:0}
+.wk-its{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.wk-i{display:flex;flex-direction:column;gap:3px;padding:12px 14px 12px 16px;border:1px solid var(--line);border-left:4px solid var(--wt,var(--muted));border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;min-width:0}
+.wk-i:hover{border-color:color-mix(in srgb,var(--wt) 50%,var(--line));border-left-color:var(--wt)}
+.wk-i:focus-visible{outline:3px solid var(--wt);outline-offset:2px}
+.wk-k{font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--wt) 80%,var(--ink))}
+.wk-t{font-weight:650;font-size:15px;line-height:1.35}
+.wk-l{font-size:13.5px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.wk-open{margin-top:30px;padding:20px 22px;border-radius:20px;background:color-mix(in srgb,var(--muted) 7%,var(--surface));border:1px solid var(--line)}
+.wk-open h3{font-family:var(--l2f);font-size:19px;font-weight:800;margin:0;color:var(--ink)}
+.wk-open>p{margin:4px 0 12px;color:var(--muted);font-size:14px}
+.wk-civic{--wt:#2a78d6}.wk-vote{--wt:#2f6fd6}.wk-event{--wt:#e0861b}.wk-weather{--wt:#c2410c}.wk-biz{--wt:#c04a6b}.wk-news{--wt:#64748b}.wk-record{--wt:#64748b}.wk-sports{--wt:#e0602a}.wk-notice{--wt:#0e8c8c}.wk-road{--wt:#b7791f}
+@media (max-width:600px){.wk-day{grid-template-columns:52px minmax(0,1fr);gap:12px}.wk-date{width:52px;height:52px;border-radius:13px}.wk-date b{font-size:21px}.wk-day::before{left:25px;top:56px}.wk-its{grid-template-columns:1fr}.wk-body h3{font-size:18px;margin-top:4px}}
+/* Layout 6: take action */
+.ac-sec{display:flex;flex-direction:column;margin-top:10px}
+.ac-top{padding:30px 32px 26px;border-radius:26px;background:color-mix(in srgb,var(--accent) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));margin-bottom:8px}
+.ac-top h2{font-family:var(--l2f);font-size:36px;font-weight:800;letter-spacing:-.025em;line-height:1.1;margin:0;color:var(--ink)}
+.ac-top p{margin:8px 0 16px;color:var(--muted);font-size:16px;max-width:60ch}
+.ac-jump{display:flex;flex-wrap:wrap;gap:8px}
+.ac-jump button{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ac-jump button:hover{border-color:var(--accent);color:var(--accent)}
+.ac-s{display:grid;grid-template-columns:310px minmax(0,1fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--line);scroll-margin-top:80px}
+.ac-s:last-child{border-bottom:0}
+.ac-hd{display:flex;gap:14px;align-items:flex-start}
+.ac-ic{width:46px;height:46px;border-radius:14px;flex:none;display:grid;place-items:center;color:var(--tn);background:color-mix(in srgb,var(--tn) 13%,var(--surface))}
+.ac-e{display:inline-block;font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--tn) 80%,var(--ink));background:color-mix(in srgb,var(--tn) 12%,transparent);padding:3px 10px;border-radius:999px}
+.ac-hd h3{font-family:var(--l2f);font-size:22px;font-weight:800;letter-spacing:-.015em;line-height:1.2;margin:8px 0 6px;color:var(--ink)}
+.ac-hd p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.45}
+.ac-b{min-width:0;display:flex;flex-direction:column;gap:10px}
+.ac-b>.blk,.ac-b>section{margin:0}
+.ac-iss{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:2px 14px}
+.ac-iss .irow:first-child{border-top:0}
+.ac-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+.ac-row{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 16px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px}
+.ac-row:first-child{border-top:0}
+.ac-row:hover{background:var(--bg)}
+.ac-row>span:first-child:not(.date){min-width:0}
+.ac-row .date{flex:none}
+.ac-row .stack{flex:1}
+.ac-row .stack .muted{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.ac-row b.num{flex:none;font-size:13.5px;color:var(--muted);font-weight:600}
+.ac-more{font-weight:600;font-size:14.5px;align-self:flex-start}
+.ac-reps{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.ac-rep{display:flex;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);text-decoration:none;min-width:0}
+.ac-rep>span:last-child{display:flex;flex-direction:column;min-width:0;font-size:14px;line-height:1.3}
+.ac-rep .muted{font-size:12.5px}
+.ac-rep:hover{border-color:var(--tn)}
+@media (max-width:900px){.ac-s{grid-template-columns:1fr;gap:16px;padding:22px 0}}
+@media (max-width:600px){.ac-top{padding:22px 18px 18px;border-radius:20px}.ac-top h2{font-size:28px}.ac-reps{grid-template-columns:1fr 1fr}}
 </style>
 
 </head>
@@ -1605,7 +1688,7 @@ a.wc-t:hover{text-decoration:underline}
     <a class="tb-brand" href="#home" aria-label="Agorri home" data-tip="Agorri home"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" class="mark" width="28" height="28" aria-hidden="true"><path d="M16 2.5C8.5 2.5 2.5 7.9 2.5 14.6c0 3.6 1.7 6.8 4.5 9L5.6 29.2l6.4-3.2c1.3.4 2.6.6 4 .6 7.5 0 13.5-5.4 13.5-12S23.5 2.5 16 2.5z" fill="currentColor"/><path d="M16 8.2l7.4 4H8.6z" fill="#fff"/><rect x="10.2" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="14.9" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="19.6" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="8.6" y="20.2" width="14.8" height="2" rx=".5" fill="#fff"/></svg></a>
     <button class="townbtn" id="townbtn" aria-haspopup="dialog" aria-label="Change town" data-tip="Change town or city."><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="townname">Portsmouth, NH</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
     <form class="ask" id="gask" role="search"><span class="tipicon" data-tip="Ask anything about the town. Answers come only from the public record, each with its source."><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><input id="gaskq" placeholder="Ask anything about Portsmouth" autocomplete="off" aria-label="Ask anything about Portsmouth"></form>
-    <select class="lyt" id="lytsel" aria-label="Home layout" data-tip="Home layouts: switch between saved versions of the Home page. Your choice is kept in this browser."><option value="1">Layout 1</option><option value="2">Layout 2</option></select>
+    <select class="lyt" id="lytsel" aria-label="Home layout" data-tip="Home layouts: switch between saved versions of the Home page. Your choice is kept in this browser."><option value="1">Layout 1</option><option value="2">Layout 2</option><option value="3">Layout 3</option><option value="4">Layout 4</option><option value="5">Layout 5</option><option value="6">Layout 6</option></select>
     <button class="tbicon" id="bell" aria-label="Your notifications" data-tip="Notifications: replies and support on your posts, new comments on things you follow, and when something you weighed in on comes up at a meeting. Only you see them."><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="fbcount" id="bellcount" hidden></span></button>
     <button class="who" id="who"></button>
   </div>
@@ -2085,7 +2168,7 @@ function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#h
  else html=pageHomeL();
  currentArea={home:'Home',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote'}[active]||'Home';
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
- $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list'));
+ $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
  const L=[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
  const SL=[['home','Home'],['local','Local'],['housing','Housing'],['business','Business'],['parks','Parks & public works'],['schools','Schools'],['sports','Sports'],['issues','Issues'],['talk','Talk'],['safety','Safety'],['election','Vote']];
  const REC=[['budget','Budget and taxes'],['officials',ISTOWN()?'Town officials':'City officials'],['beyond','County, state, federal'],['record','Meeting record'],['around','Around town'],['town','Voters']];
@@ -3567,11 +3650,11 @@ document.addEventListener('change',e=>{const w=e.target.closest('[data-trward]')
 /* ---- Saved Home layouts (picker in the top bar, kept in this browser). Layout 1 is the Home as it was (pageHome3).
    Layout 2 keeps everything above "What X is talking about" and replaces the rest with a block for each section of the
    site: a graphic drawn from that section's own data and a live headline. Add a layout here to put it in the picker. ---- */
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'}];
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
@@ -3669,6 +3752,90 @@ function hxRecord(){const M=(D.council_meetings||[]).slice(0,5).reverse();if(!M.
 function hxIdeas(){const R=allRequests();const n=R.length;const top=R.slice().sort((a,b)=>reqVotes(b)-reqVotes(a))[0];
  const g=HX_ART.ideas+(top?`<span class="hx-badge wide">${esc(top.title)}</span>`:'');
  return {tone:'ideas',k:'Community Feedback',href:'#ideas',h:`Ideas for ${TN()}`,s:n?`${n} idea${n===1?'':'s'} so far. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`:`Post one. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`,go:'Add an idea',g};}
+/* ===== Layout 4: At a glance (numbers first), Layout 5: This week (time first), Layout 6: Take action (participation first) ===== */
+function lyHi(){const hr=new Date().getHours();return hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';}
+const lyDays=d=>Math.round((ld(d)-ld(TODAY))/864e5);
+/* --- Layout 4 --- */
+function glSpark(v){if(!v||v.length<2)return '';const mx=Math.max(...v),mn=Math.min(...v),r=(mx-mn)||1;const X=i=>(i/(v.length-1)*100).toFixed(1),Y=x=>(30-(x-mn)/r*26-2).toFixed(1);return `<svg class="gl-sp" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="${v.map((x,i)=>X(i)+','+Y(x)).join(' ')}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`;}
+function glBars(p){if(!p||!p.length)return '';return `<span class="gl-bars" aria-hidden="true">${p.map((x,i)=>`<i style="width:${x.toFixed(1)}%;opacity:${[1,.72,.5,.34][i]||.25}"></i>`).join('')}</span>`;}
+function glanceTiles(){const T=[];const add=o=>{if(o&&o.v!=null&&o.v!=='')T.push(o);};const tr=(f)=>{try{f();}catch(e){}};
+ tr(()=>{const nm=D.next_council_meeting;if(nm&&nm.date&&nm.date>=TODAY){const d=lyDays(nm.date);add({tone:'issues',k:'Next '+GB()+' meeting',v:d===0?'Today':d===1?'Tomorrow':'In '+d+' days',s:fmtD(nm.date)+((nm.items||[]).length?', '+nm.items.length+' agenda item'+(nm.items.length===1?'':'s')+' known so far':''),href:'#issues'});}});
+ tr(()=>{const I=D.issues||[];if(I.length){const top=(voteRank()[0]||{}).i||I[0];add({tone:'issues',k:'Issues being decided',v:I.length,s:'Top: '+top.title,href:'#issues'});}});
+ tr(()=>{const yr=TODAY.slice(0,4);const ms=(D.council_meetings||[]).filter(m=>(m.date||'').slice(0,4)===yr);const nd=ms.reduce((a,m)=>a+(m.decisions||[]).length,0);if(nd)add({tone:'record',k:'Decisions in '+yr,v:nd.toLocaleString(),s:'Across '+ms.length+' '+GBS()+' meeting'+(ms.length===1?'':'s')+', each on the record',href:'#record'});});
+ tr(()=>{const ev=upcomingEvents().filter(worksTownOk).filter(e=>e.date<=addDays(TODAY,6));if(ev.length)add({tone:'local',k:'Events in the next 7 days',v:ev.length,s:'Next: '+ev[0].title,href:'#events'});});
+ tr(()=>{const B=baInfo();if(B)add({tone:'budget',k:(ISTOWN()?'Town':'City')+' budget, '+B.yr.replace(/^FY/,'FY '),v:bgtMoney(B.tot),s:B.top[0].name+' is the biggest share, at '+Math.round(B.top[0].pct)+'%',bars:B.top.slice(0,4).map(x=>x.pct),href:'#budget'});});
+ tr(()=>{const rt=RATE();if(rt){const hv=homeVal();add({tone:'budget',k:'Property tax rate',v:'$'+rt.toFixed(2),s:'Per $1,000 of value: about $'+Math.round(hv/1000*rt).toLocaleString()+' a year on a '+money(hv)+' home',href:'#budget'});}});
+ tr(()=>{const sh=schoolShare();if(sh)add({tone:'budget',k:'Schools\' share of the tax bill',v:Math.round(sh.pct)+'%',s:sh.dollars?'About $'+sh.dollars.toLocaleString()+' a year on a '+money(homeVal())+' home':'Of every property tax dollar',href:'#schools'});});
+ tr(()=>{const LH=LX&&LX.housing;const LM=LH&&LH.lmu;const mm=LM&&(LM.metrics||[]).find(m=>m.k==='median');const P=HTOWN();
+  if(mm){const y=+((mm.m[1]-mm.m[0])/mm.m[0]*100).toFixed(1);add({tone:'housing',k:'Median home price',v:bgtMoney(mm.m[1]),s:pct(y)+' in a year ('+LM.type.toLowerCase()+', '+LM.period+')',href:'#housing'});}
+  else if(P&&P.median)add({tone:'housing',k:'Median home price',v:bgtMoney(P.median),s:(P.yoy!=null?pct(P.yoy)+' in a year':'')+(P.period?' ('+P.period+')':''),href:'#housing'});
+  const ns=((LH&&LH.sales)||[]).length;if(ns)add({tone:'housing',k:'Recent home sales listed',v:ns,s:'Since '+fmtD(LH.salesSource.since)+', with prices and details',href:'#housing'});});
+ tr(()=>{const E=LX&&LX.biz&&LX.biz.economy;const un=E&&(E.tiles||[]).find(t=>/unemployment/i.test(t.label));if(un)add({tone:'business',k:'Unemployment rate',v:un.value,s:un.sub,href:'#business'});const jb=E&&(E.tiles||[]).find(t=>/^jobs/i.test(t.label));if(jb)add({tone:'business',k:'Jobs in the area',v:jb.value,s:jb.sub,href:'#business'});});
+ tr(()=>{const SF=LX&&LX.safety;const c=SF&&SF.trends&&(SF.trends.charts||[])[0];const s0=c&&c.series&&c.series[0];const P=s0&&(s0.points||[]).filter(p=>p[1]!=null&&p[1]!=='');if(P&&P.length>1){const a=+P[P.length-2][1],b=+P[P.length-1][1];const ch=a?+((b-a)/a*100).toFixed(1):null;add({tone:'safety',k:c.title.replace(/ by year$/i,''),v:(Math.round(b*10)/10).toLocaleString(),s:(c.unit?c.unit.replace(/^per /,'Per ')+' residents in ':'In ')+bnLab(P[P.length-1][0])+(ch!=null?', '+pct(ch)+' from '+bnLab(P[P.length-2][0]):''),spark:P.map(p=>+p[1]),href:'#safety'});}});
+ tr(()=>{const ds=districtsHere();const n=ds.reduce((a,d)=>a+((d.schools||[]).length),0);if(n)add({tone:'schools',k:'Public schools',v:n,s:ds.length>1?'In '+ds.length+' districts':(ds[0].name||''),href:'#schools'});});
+ tr(()=>{const P=LX&&LX.parks;const f=P?(P.facilities||[]).filter(worksTownOk).length:0;if(f)add({tone:'parks',k:'Parks and places to play',v:f,s:'With programs, sign-ups and projects',href:'#parks'});});
+ tr(()=>{const e=LX&&LX.election;if(e&&e.date){const d=lyDays(e.date);if(d>=0)add({tone:'vote',k:'Next election',v:d===0?'Today':d===1?'Tomorrow':'In '+d+' days',s:fmtD(e.date),href:'#election'});}});
+ tr(()=>{const t=D.town&&D.town.turnout2025;if(t&&t.pct)add({tone:'vote',k:'Turnout, Nov 2025 local election',v:t.pct.toFixed(1)+'%',s:t.ballots.toLocaleString()+' ballots from '+t.registered.toLocaleString()+' registered voters',href:'#town'});});
+ tr(()=>{const R=allRequests();const top=R.slice().sort((a,b)=>reqVotes(b)-reqVotes(a))[0];if(R.length)add({tone:'ideas',k:'Ideas from residents',v:R.length,s:top?'Most supported: '+top.title:'Post the first one',href:'#ideas'});});
+ return T;}
+const GL_G=[['gov','Government','What is being decided',['issues','record']],['voice','Your voice','Ideas from residents, and who votes',['ideas','vote']],['money','Money','The budget and your tax bill',['budget']],['econ','Homes and jobs','The housing market and the local economy',['housing','business']],['life','Community','Events, safety, schools and parks',['local','safety','schools','parks']]];
+function glTile(t){return `<a class="gl-t hx-${t.tone}" href="${t.href}"><span class="gl-k">${hxI(t.tone,14)}<span>${esc(t.k)}</span></span><b class="gl-v num">${esc(String(t.v))}</b>${t.spark?glSpark(t.spark):''}${t.bars?glBars(t.bars):''}<span class="gl-s">${esc(t.s||'')}</span></a>`;}
+function glanceBlock(){const T=glanceTiles();if(!T.length)return '';
+ const rows=GL_G.map(([id,h,sub,tones])=>{const ts=T.filter(t=>tones.includes(t.tone));return ts.length?`<section class="gl-row" aria-label="${esc(h)}"><div class="gl-hd"><h3>${esc(h)}</h3><p>${esc(sub)}</p></div><div class="gl-grid">${ts.map(glTile).join('')}</div></section>`:'';}).join('');
+ return `<section class="blk gl-sec"><div class="hx-hd"><h2>${esc(TN())} at a glance</h2><p>The numbers behind every part of Agorri. Tap any one to dig in.</p></div>${rows}</section>`;}
+function pageHomeGlance(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${glanceBlock()}${comingStrip()}${askCard()}${yourStuff()}${foot()}`;}
+/* --- Layout 5 --- */
+const WK_K={civic:'Meeting',vote:'Vote',event:'Event',weather:'Weather',biz:'Business',news:'News',record:'Decided',sports:'Game',notice:'Notice'};
+const WK_R={weather:0,vote:1,civic:2,notice:3,road:3,event:4,sports:5,biz:6};
+const wkWords=t=>new Set(String(t||'').toLowerCase().match(/[a-z]{5,}/g)||[]);
+function wkDup(a,b){if(a.date!==b.date)return false;const A=wkWords(a.t),B=wkWords(b.t);if(!A.size||!B.size)return String(a.t).toLowerCase()===String(b.t).toLowerCase();let n=0;A.forEach(w=>{if(B.has(w))n++;});return n>=2&&n>=0.4*Math.min(A.size,B.size);}
+function noticeWhen(n){if(!n||!n.date)return null;if(n.date>=TODAY)return n.date;if(n.until&&n.until>=TODAY)return {open:n.until};return null;}
+function weekItems(){const end=addDays(TODAY,13),out=[],open=[];const push=o=>{if(o&&o.t&&!out.some(x=>wkDup(x,o)))out.push(o);};
+ try{const nm=D.next_council_meeting;if(nm&&nm.date>=TODAY&&nm.date<=end){const its=(nm.items||[]).map(x=>x.item);push({date:nm.date,tone:'civic',k:'Meeting',t:GB()+' meets',line:its.length?'On the agenda: '+its.slice(0,3).join('; ')+(its.length>3?'; and '+(its.length-3)+' more':''):'',href:'#issues'});}}catch(e){}
+ try{const e=LX&&LX.election;if(e&&e.date>=TODAY&&e.date<=end)push({date:e.date,tone:'vote',k:'Vote',t:'Election Day',line:e.hours||'',href:'#election'});}catch(e){}
+ try{(WX.alerts||[]).slice(0,2).forEach(a=>push({date:TODAY,tone:'weather',k:'Weather alert',t:a.event,line:a.headline||'',href:a.url,ext:true}));}catch(e){}
+ try{((LX&&LX.notices)||[]).filter(worksTownOk).forEach(n=>{const w=noticeWhen(n);if(!w)return;const o={tone:hcTone(n.kind),k:n.kind==='Road work'?'Roads':(n.kind||'Notice'),t:n.title,line:(n.source&&n.source.label)||'',href:(n.source&&n.source.url)||'#local',ext:!!(n.source&&n.source.url)};
+  if(typeof w==='string'){if(w<=end)push({...o,date:w});}else if(w.open<=end&&/meeting|hearing|session|forum|workshop/i.test(n.title))push({...o,date:w.open});else open.push({...o,date:TODAY,until:w.open});});}catch(e){}
+ try{upcomingEvents().filter(worksTownOk).filter(e=>e.date<=end).forEach(e=>push({date:e.date,tone:/^(civic|meeting|hearing)$/i.test(e.kind||'')?'civic':/^sports?$/i.test(e.kind||'')?'sports':'event',k:/^sports?$/i.test(e.kind||'')?'Game':(e.kind||'Event'),t:e.title,line:[e.time,e.venue].filter(Boolean).join(' · '),href:e.url||'#events',ext:!!e.url}));}catch(e){}
+ try{D.council_meetings.forEach(m=>(m.coming_up||[]).forEach(c=>{if(c.date&&c.date>=TODAY&&c.date<=end&&!(D.next_council_meeting&&c.date===D.next_council_meeting.date))push({date:c.date,tone:'civic',k:/meeting|hearing/i.test(c.item)?'Meeting':'Coming up',t:c.item,line:'From the '+GB()+' minutes',href:'#record'});}));}catch(e){}
+ try{const SP=LX&&LX.sports;if(SP)(SP.schools||[]).filter(spTownOk).forEach(sc=>(sc.teams||[]).forEach(t=>(t.next||[]).filter(g=>g.date>=TODAY&&g.date<=end).forEach(g=>push({date:g.date,tone:'sports',k:'Game',t:String(sc.name||'').replace(/\s+(High|Middle)( School)?$/i,'')+' '+t.sport+(g.home===false?' at ':' vs ')+(g.opponent||''),line:[g.time,g.venue].filter(Boolean).join(' · '),href:'#sports'}))));}catch(e){}
+ try{hcItems(150,8).filter(x=>x.tone==='biz').forEach(x=>{const d=x.when||x.date;if(d>=TODAY&&d<=end)push({date:d,tone:'biz',k:x.k,t:x.t,line:x.line,href:x.href,ext:x.ext});});}catch(e){}
+ out.sort((a,b)=>a.date.localeCompare(b.date)||((WK_R[a.tone]??4)-(WK_R[b.tone]??4)));
+ out.open=open.sort((a,b)=>a.until.localeCompare(b.until));return out;}
+function recentItems(){const start=addDays(TODAY,-14),out=[];
+ (D.council_meetings||[]).forEach((m,k)=>{if(m.date>=start&&m.date<=TODAY){const n=(m.decisions||[]).length;out.push({date:m.date,tone:'record',k:'Decided',t:(m.body||GB())+': '+(m.headline||n+' decisions'),line:n+' decision'+(n===1?'':'s')+' in the minutes',href:'#meeting-'+k});}});
+ ((LX&&LX.paper&&LX.paper.headlines)||[]).filter(h=>h.date&&h.date>=addDays(TODAY,-7)&&h.date<=TODAY).slice(0,6).forEach(h=>out.push({date:h.date,tone:'news',k:'News',t:h.title,line:(LX.paper.name||'Local paper'),href:h.url,ext:true}));
+ ((LX&&LX.notices)||[]).filter(n=>worksTownOk(n)&&n.date>=addDays(TODAY,-7)&&n.date<TODAY).slice(0,6).forEach(n=>out.push({date:n.date,tone:'notice',k:n.kind||'Notice',t:n.title,line:(n.source&&n.source.label)||'',href:(n.source&&n.source.url)||'#local',ext:!!(n.source&&n.source.url)}));
+ return out.sort((a,b)=>b.date.localeCompare(a.date));}
+function tlDay(d,items,past){const dt=ld(d);const dd=lyDays(d);const lab=dd===0?'Today':dd===1?'Tomorrow':dd===-1?'Yesterday':dt.toLocaleDateString('en-US',{weekday:'long'});
+ return `<div class="wk-day${dd===0?' on':''}"><div class="wk-date"><b class="num">${dt.getDate()}</b><span>${esc(dt.toLocaleDateString('en-US',{month:'short'}))}</span></div><div class="wk-body"><h3>${esc(lab)}${Math.abs(dd)<=1?`<span class="muted"> ${esc(dt.toLocaleDateString('en-US',{weekday:'long'}))}</span>`:''}</h3>
+ ${items.length?'<div class="wk-its">'+items.map(x=>`<a class="wk-i wk-${esc(x.tone||'event')}" href="${esc(x.href||'#home')}"${x.ext?' target="_blank" rel="noopener"':''}><span class="wk-k">${esc(x.k||WK_K[x.tone]||'Event')}</span><span class="wk-t">${esc(x.t)}</span>${x.line?`<span class="wk-l">${esc(x.line)}</span>`:''}</a>`).join('')+'</div>':'<p class="muted" style="font-size:14px;margin:0">Nothing listed yet.</p>'}</div></div>`;}
+function weekBlock(){const W=weekItems(),R=recentItems();const O=W.open||[];const by={};W.forEach(x=>{(by[x.date]=by[x.date]||[]).push(x);});if(!by[TODAY])by[TODAY]=[];const days=Object.keys(by).sort();const rb={};R.forEach(x=>{(rb[x.date]=rb[x.date]||[]).push(x);});const rdays=Object.keys(rb).sort().reverse();
+ return `<section class="blk wk-sec"><div class="hx-hd"><h2>The next two weeks in ${esc(TN())}</h2><p>Meetings, events, games, deadlines and notices, day by day.</p></div><div class="wk">${days.map(d=>tlDay(d,by[d])).join('')}</div>${O.length?`<div class="wk-open"><h3>Still open</h3><p>Deadlines and notices that run past today.</p><div class="wk-its">${O.map(x=>`<a class="wk-i wk-${esc(x.tone||'notice')}" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="wk-k">${esc(x.k)}, until ${esc(fmtD(x.until).replace(/, \d{4}$/,''))}</span><span class="wk-t">${esc(x.t)}</span></a>`).join('')}</div></div>`:''}</section>
+ ${rdays.length?`<section class="blk wk-sec"><div class="hx-hd"><h2>The last two weeks</h2><p>What was decided, reported and announced.</p></div><div class="wk past">${rdays.map(d=>tlDay(d,rb[d],true)).join('')}</div></section>`:''}`;}
+function pageHomeWeek(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${featuredBlock()}${weekBlock()}${askCard()}${yourStuff()}${foot()}`;}
+/* --- Layout 6 --- */
+function acStep(id,tone,effort,title,sub,body){return `<section class="ac-s hx-${tone}" id="${id}"><div class="ac-hd"><span class="ac-ic">${hxI(tone,18)}</span><div><span class="ac-e">${esc(effort)}</span><h3>${esc(title)}</h3>${sub?`<p>${sub}</p>`:''}</div></div><div class="ac-b">${body}</div></section>`;}
+function actionBlock(){const I=D.issues||[];const rank=(()=>{try{return voteRank().map(r=>r.i);}catch(e){return I;}})();const top=rank.slice(0,3);const R=allRequests().slice().sort((a,b)=>reqVotes(b)-reqVotes(a)).slice(0,3);
+ const nm=D.next_council_meeting;const mt=[];if(nm&&nm.date&&nm.date>=TODAY)mt.push({date:nm.date,t:GB()+' meeting',line:(nm.items||[]).slice(0,2).map(x=>x.item).join('; '),href:'#issues'});
+ upcomingEvents().filter(worksTownOk).filter(e=>/^(civic|meeting|hearing)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,30)).forEach(e=>mt.push({date:e.date,t:e.title,line:[e.time,e.venue].filter(Boolean).join(' · '),href:e.url||'#events',ext:!!e.url}));
+ ((LX&&LX.notices)||[]).filter(worksTownOk).filter(n=>/meeting|hearing|session|forum|workshop/i.test(n.title)&&/hearing|meeting|roads|water|planning|zoning|council|board/i.test(n.kind||'')).forEach(n=>{const w=noticeWhen(n);const d=typeof w==='string'?w:w&&w.open;if(d&&d<=addDays(TODAY,30)&&!mt.some(m=>wkDup({date:m.date,t:m.t},{date:d,t:n.title})))mt.push({date:d,t:n.title,line:(n.source&&n.source.label)||'',href:(n.source&&n.source.url)||'#local',ext:!!(n.source&&n.source.url)});});
+ mt.sort((a,b)=>a.date.localeCompare(b.date));mt.splice(5);
+ const C=(D.officials&&D.officials.council)||[];const e=LX&&LX.election;const ed=e&&e.date?lyDays(e.date):null;const tv=D.town&&D.town.turnout2025;const nv=D.town&&D.town.registeredVoters;
+ const steps=[];
+ steps.push(acStep('ac-weigh','issues','10 seconds','Weigh in on what is being decided','Support or oppose. Your answers stay private unless you choose to share them with friends.',
+  `${top.length?`<div class="ac-iss">${top.map(issueRow).join('')}</div><a class="ac-more" href="#issues">All ${I.length} issues ›</a>`:'<p class="muted">No open issues right now.</p>'}`));
+ const qq=(()=>{try{return todaysQ();}catch(e){return null;}})();if(qq)steps.push(acStep('ac-q','talk','10 seconds','Answer the question of the day','See how other residents answered once you weigh in.',askCard()));
+ steps.push(acStep('ac-idea','ideas','2 minutes','Propose an idea or ask a question',`At ${Number(REQ_T).toLocaleString()} verified supporters, the ${esc(CW1())} has 30 days to answer an idea.`,
+  `${R.length?`<div class="ac-list">${R.map(r=>`<a class="ac-row" href="#ideas"><span>${esc(r.title)}</span>${reqVotes(r)?`<b class="num">${reqVotes(r)} supporter${reqVotes(r)===1?'':'s'}</b>`:'<b class="num">Support it ›</b>'}</a>`).join('')}</div>`:''}<div class="row" style="gap:8px;margin-top:8px"><a class="btn primary" href="#ideas">Add an idea</a><a class="btn" href="#talk">Ask a question</a></div>`));
+ steps.push(acStep('ac-show','local','An evening','Show up and speak at a public meeting','Most meetings start with time for public comment.',
+  mt.length?`<div class="ac-list">${mt.map(m=>`<a class="ac-row" href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}>${dateBox(m.date)}<span class="stack" style="gap:2px;min-width:0"><b>${esc(m.t)}</b>${m.line?`<span class="muted">${esc(m.line)}</span>`:''}</span></a>`).join('')}</div>`:'<p class="muted">No public meetings are listed for the next month yet. <a href="#record">See past meetings ›</a></p>'));
+ if(C.length)steps.push(acStep('ac-reps','officials','5 minutes','Write to the people who decide',`${C.length} ${esc((D.town&&D.town.members)||'members')} vote on what comes before the ${esc(GB())}.`,
+  `<div class="ac-reps">${C.slice(0,9).map(o=>`<a class="ac-rep" href="#officials">${av(ini(o.name),'#9b4fb8',36)}<span><b>${esc(o.name)}</b><span class="muted">${esc(o.role||'')}</span></span></a>`).join('')}</div><a class="ac-more" href="#officials">Votes, attendance and how to reach them ›</a>`));
+ steps.push(acStep('ac-vote','vote',ed!=null&&ed>=0?(ed===0?'Today':'In '+ed+' days'):'Every election','Vote',tv&&tv.pct?`${tv.pct.toFixed(1)}% of registered voters turned out for the November 2025 local election.`:'',
+  `<div class="row" style="gap:14px;align-items:baseline;flex-wrap:wrap">${e&&e.date?`<span><b>${ed>=0?'Next election':'Last election'}:</b> ${esc(fmtD(e.date))}</span>`:''}${nv?`<span class="muted">${nv.toLocaleString()} registered voters</span>`:''}</div><a class="ac-more" href="#election">${ed!=null&&ed>=0?'Your ballot and where to vote':'Results and every candidate'} ›</a>`));
+ return `<section class="blk ac-sec"><div class="ac-top"><h2>Have a say in ${esc(TN())}</h2><p>Ways to make your voice count, from a ten-second tap to showing up in person.</p><div class="ac-jump">${[['ac-weigh','Weigh in'],['ac-q','Today\'s question'],['ac-idea','Propose an idea'],['ac-show','Show up'],...(C.length?[['ac-reps','Write your reps']]:[]),['ac-vote','Vote']].filter(([k])=>k!=='ac-q'||qq).map(([k,l])=>`<button type="button" data-jump="${k}">${esc(l)}</button>`).join('')}</div></div>${steps.join('')}</section>`;}
+function pageHomeAct(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${featuredBlock()}${actionBlock()}${yourStuff()}${foot()}`;}
 function pageHome3(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `

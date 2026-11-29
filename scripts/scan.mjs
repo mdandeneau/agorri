@@ -88,6 +88,18 @@ for (const t of towns) {
       if (l3.n < 6) problems.push(`${label}/home layout 3: only ${l3.n} sections`);
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
+    // Home layouts 4 (at a glance), 5 (two weeks) and 6 (take action)
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps']]) {
+      pageErrors.length = 0;
+      const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        const n = app.querySelectorAll(sel).length; S.layout = keep; route(); return { bad, n }; }, { isTown, lid, sel });
+      if (pageErrors.length) problems.push(`${label}/home layout ${lid}: JS error: ${pageErrors.join(' | ')}`);
+      if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
+      if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
+    }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
