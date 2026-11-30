@@ -1617,6 +1617,7 @@ a.wc-t:hover{text-decoration:underline}
 .ac-ic{width:46px;height:46px;border-radius:14px;flex:none;display:grid;place-items:center;color:var(--tn);background:color-mix(in srgb,var(--tn) 13%,var(--surface))}
 .ac-e{display:inline-block;font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--tn) 80%,var(--ink));background:color-mix(in srgb,var(--tn) 12%,transparent);padding:3px 10px;border-radius:999px}
 .ac-hd h3{font-family:var(--l2f);font-size:22px;font-weight:800;letter-spacing:-.015em;line-height:1.2;margin:8px 0 6px;color:var(--ink)}
+.ac-hd h3:first-child{margin-top:8px}
 .ac-hd p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.45}
 .ac-b{min-width:0;display:flex;flex-direction:column;gap:10px}
 .ac-b>.blk,.ac-b>section{margin:0}
@@ -3815,7 +3816,7 @@ function weekBlock(){const W=weekItems(),R=recentItems();const O=W.open||[];cons
  ${rdays.length?`<section class="blk wk-sec"><div class="hx-hd"><h2>The last two weeks</h2><p>What was decided, reported and announced.</p></div><div class="wk past">${rdays.map(d=>tlDay(d,rb[d],true)).join('')}</div></section>`:''}`;}
 function pageHomeWeek(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${featuredBlock()}${weekBlock()}${askCard()}${yourStuff()}${foot()}`;}
 /* --- Layout 6 --- */
-function acStep(id,tone,effort,title,sub,body){return `<section class="ac-s hx-${tone}" id="${id}"><div class="ac-hd"><span class="ac-ic">${hxI(tone,18)}</span><div><span class="ac-e">${esc(effort)}</span><h3>${esc(title)}</h3>${sub?`<p>${sub}</p>`:''}</div></div><div class="ac-b">${body}</div></section>`;}
+function acStep(id,tone,effort,title,sub,body){return `<section class="ac-s hx-${tone}" id="${id}"><div class="ac-hd"><span class="ac-ic">${hxI(tone,18)}</span><div>${effort?`<span class="ac-e">${esc(effort)}</span>`:''}<h3>${esc(title)}</h3>${sub?`<p>${sub}</p>`:''}</div></div><div class="ac-b">${body}</div></section>`;}
 function actionBlock(){const I=D.issues||[];const rank=(()=>{try{return voteRank().map(r=>r.i);}catch(e){return I;}})();const top=rank.slice(0,3);const R=allRequests().slice().sort((a,b)=>reqVotes(b)-reqVotes(a)).slice(0,3);
  const nm=D.next_council_meeting;const mt=[];if(nm&&nm.date&&nm.date>=TODAY)mt.push({date:nm.date,t:GB()+' meeting',line:(nm.items||[]).slice(0,2).map(x=>x.item).join('; '),href:'#issues'});
  upcomingEvents().filter(worksTownOk).filter(e=>/^(civic|meeting|hearing)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,30)).forEach(e=>mt.push({date:e.date,t:e.title,line:[e.time,e.venue].filter(Boolean).join(' · '),href:e.url||'#events',ext:!!e.url}));
@@ -3823,9 +3824,9 @@ function actionBlock(){const I=D.issues||[];const rank=(()=>{try{return voteRank
  mt.sort((a,b)=>a.date.localeCompare(b.date));mt.splice(5);
  const C=(D.officials&&D.officials.council)||[];const e=LX&&LX.election;const ed=e&&e.date?lyDays(e.date):null;const tv=D.town&&D.town.turnout2025;const nv=D.town&&D.town.registeredVoters;
  const steps=[];
- steps.push(acStep('ac-weigh','issues','10 seconds','Weigh in on what is being decided','Support or oppose. Your answers stay private unless you choose to share them with friends.',
+ steps.push(acStep('ac-weigh','issues','','Weigh in on what is being decided','Support or oppose. Your answers stay private unless you choose to share them with friends.',
   `${top.length?`<div class="ac-iss">${top.map(issueRow).join('')}</div><a class="ac-more" href="#issues">All ${I.length} issues ›</a>`:'<p class="muted">No open issues right now.</p>'}`));
- const qq=(()=>{try{return todaysQ();}catch(e){return null;}})();if(qq)steps.push(acStep('ac-q','talk','10 seconds','Answer the question of the day','See how other residents answered once you weigh in.',askCard()));
+ const qq=(()=>{try{return todaysQ();}catch(e){return null;}})();if(qq)steps.push(acStep('ac-q','talk','','Answer the question of the day','See how other residents answered once you weigh in.',askCard()));
  steps.push(acStep('ac-idea','ideas','2 minutes','Propose an idea or ask a question',`At ${Number(REQ_T).toLocaleString()} verified supporters, the ${esc(CW1())} has 30 days to answer an idea.`,
   `${R.length?`<div class="ac-list">${R.map(r=>`<a class="ac-row" href="#ideas"><span>${esc(r.title)}</span>${reqVotes(r)?`<b class="num">${reqVotes(r)} supporter${reqVotes(r)===1?'':'s'}</b>`:'<b class="num">Support it ›</b>'}</a>`).join('')}</div>`:''}<div class="row" style="gap:8px;margin-top:8px"><a class="btn primary" href="#ideas">Add an idea</a><a class="btn" href="#talk">Ask a question</a></div>`));
  steps.push(acStep('ac-show','local','An evening','Show up and speak at a public meeting','Most meetings start with time for public comment.',
@@ -3834,7 +3835,7 @@ function actionBlock(){const I=D.issues||[];const rank=(()=>{try{return voteRank
   `<div class="ac-reps">${C.slice(0,9).map(o=>`<a class="ac-rep" href="#officials">${av(ini(o.name),'#9b4fb8',36)}<span><b>${esc(o.name)}</b><span class="muted">${esc(o.role||'')}</span></span></a>`).join('')}</div><a class="ac-more" href="#officials">Votes, attendance and how to reach them ›</a>`));
  steps.push(acStep('ac-vote','vote',ed!=null&&ed>=0?(ed===0?'Today':'In '+ed+' days'):'Every election','Vote',tv&&tv.pct?`${tv.pct.toFixed(1)}% of registered voters turned out for the November 2025 local election.`:'',
   `<div class="row" style="gap:14px;align-items:baseline;flex-wrap:wrap">${e&&e.date?`<span><b>${ed>=0?'Next election':'Last election'}:</b> ${esc(fmtD(e.date))}</span>`:''}${nv?`<span class="muted">${nv.toLocaleString()} registered voters</span>`:''}</div><a class="ac-more" href="#election">${ed!=null&&ed>=0?'Your ballot and where to vote':'Results and every candidate'} ›</a>`));
- return `<section class="blk ac-sec"><div class="ac-top"><h2>Have a say in ${esc(TN())}</h2><p>Ways to make your voice count, from a ten-second tap to showing up in person.</p><div class="ac-jump">${[['ac-weigh','Weigh in'],['ac-q','Today\'s question'],['ac-idea','Propose an idea'],['ac-show','Show up'],...(C.length?[['ac-reps','Write your reps']]:[]),['ac-vote','Vote']].filter(([k])=>k!=='ac-q'||qq).map(([k,l])=>`<button type="button" data-jump="${k}">${esc(l)}</button>`).join('')}</div></div>${steps.join('')}</section>`;}
+ return `<section class="blk ac-sec"><div class="ac-top"><h2>Have a say in ${esc(TN())}</h2><p>Ways to make your voice count, from a quick tap to showing up in person.</p><div class="ac-jump">${[['ac-weigh','Weigh in'],['ac-q','Today\'s question'],['ac-idea','Propose an idea'],['ac-show','Show up'],...(C.length?[['ac-reps','Write your reps']]:[]),['ac-vote','Vote']].filter(([k])=>k!=='ac-q'||qq).map(([k,l])=>`<button type="button" data-jump="${k}">${esc(l)}</button>`).join('')}</div></div>${steps.join('')}</section>`;}
 function pageHomeAct(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${featuredBlock()}${actionBlock()}${yourStuff()}${foot()}`;}
 function pageHome3(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
