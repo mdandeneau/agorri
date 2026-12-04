@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-12-04",
  "note": "Buy and sell around Portsmouth and the surrounding Seacoast (the Greater Portsmouth towns plus Kittery and York across the river), built only from sources that allow it: town surplus sales from each town's own site, auction houses' own schedules, library and school sales, and eBay's public Browse API filtered to local pickup. Craigslist, Facebook Marketplace and OfferUp publish no feed and forbid automated copying, so they appear here only as links the resident opens. `sales` lists title, date, town and link only, the way the paper's headlines are handled; descriptions and photos stay on the listing site. `surplus` and `sales` are filled by the daily refresh from the sources under `watch` and from every Greater Portsmouth town's inbox; each item carries a `town` and links to where it came from.",
  "zip": "03801",
  "radius": 30,
@@ -14,27 +14,6 @@
   }
  ],
  "sales": [
-  {
-   "title": "The Brunson Family Collection",
-   "kind": "Estate sale",
-   "date": "2026-11-15",
-   "time": "10 am",
-   "town": "Portsmouth",
-   "where": "Bray & Co Auctions",
-   "url": "https://www.estatesales.net/NH/Portsmouth/03801/5132877",
-   "source": "EstateSales.net"
-  },
-  {
-   "title": "The Chester Bearce Collection: farm, landscaping and property maintenance equipment",
-   "kind": "Auction",
-   "date": "2026-11-17",
-   "time": "2 pm",
-   "town": "Newton",
-   "where": "4 Merrimac Road",
-   "url": "https://paulmcinnis.com/auctions/upcoming-auctions/26pm-21/",
-   "source": "Paul McInnis LLC",
-   "note": "Catalog posted"
-  },
   {
    "title": "Former country store, 219 Main Street",
    "kind": "Real estate auction",
@@ -170,5 +149,5 @@
   "York"
  ],
  "nearby": false,
- "sales_as_of": "2026-11-27"
+ "sales_as_of": "2026-12-04"
 }
