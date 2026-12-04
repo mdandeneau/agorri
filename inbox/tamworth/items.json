@@ -1,25 +1,16 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "tamworth",
- "updated": "2026-12-03T09:04:09.859Z",
+ "updated": "2026-12-04T15:58:18.286Z",
  "sources": {
   "agenda-center": {
-   "ok": true,
-   "found": 150,
-   "new": 0,
-   "checked": "2026-12-03T09:04:09.859Z",
-   "ms": 10596
+   "ok": false,
+   "error": "https://www.tamworthnh.gov/AgendaCenter: The operation was aborted due to timeout; curl: Command failed: curl -sSL --max-time 60 -A AgorriBot/1.0 (+https://agorri.com; nonpartisan civic information; contact marcdandeneau@gmail.com) -o /home/runner/work/_temp/agorri-b35bed48-89a1-4b84-a13d-763420fb4e",
+   "checked": "2026-12-04T15:58:18.286Z",
+   "lastOk": "2026-12-03T09:04:09.859Z"
   }
  },
- "notes": [
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-325 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-322 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-323 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-315 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-312 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-324 (scanned image?)",
-  "no text in https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-305 (scanned image?)"
- ],
+ "notes": [],
  "items": [
   {
    "key": "agenda-center:66d6dae08100",

@@ -1,21 +1,19 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "hampton",
- "updated": "2026-12-03T09:04:09.859Z",
+ "updated": "2026-12-04T15:58:18.286Z",
  "sources": {
   "town-feeds": {
-   "ok": true,
-   "found": 21,
-   "new": 1,
-   "checked": "2026-12-03T09:04:09.859Z",
-   "ms": 10854
+   "ok": false,
+   "error": "https://www.hamptonnh.gov/rss.aspx: fetch failed; curl: Command failed: curl -sSL --max-time 60 -A AgorriBot/1.0 (+https://agorri.com; nonpartisan civic information; contact marcdandeneau@gmail.com) -o /home/runner/work/_temp/agorri-279382d6-9340-4890-bc1f-33de34779e32 -w %{http_code} %{content_type",
+   "checked": "2026-12-04T15:58:18.286Z",
+   "lastOk": "2026-12-03T09:04:09.859Z"
   },
   "agenda-center": {
-   "ok": true,
-   "found": 150,
-   "new": 0,
-   "checked": "2026-12-03T09:04:09.859Z",
-   "ms": 2357
+   "ok": false,
+   "error": "https://www.hamptonnh.gov/AgendaCenter: The operation was aborted due to timeout; curl: Command failed: curl -sSL --max-time 60 -A AgorriBot/1.0 (+https://agorri.com; nonpartisan civic information; contact marcdandeneau@gmail.com) -o /home/runner/work/_temp/agorri-0c3e121e-c5cb-438c-a6a9-b16b11ae169",
+   "checked": "2026-12-04T15:58:18.286Z",
+   "lastOk": "2026-12-03T09:04:09.859Z"
   }
  },
  "notes": [],

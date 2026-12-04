@@ -1,25 +1,89 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "newmarket",
- "updated": "2026-12-03T09:04:09.859Z",
+ "updated": "2026-12-04T15:58:18.286Z",
  "sources": {
   "civicclerk": {
    "ok": true,
-   "found": 15,
-   "new": 0,
-   "checked": "2026-12-03T09:04:09.859Z",
-   "ms": 1316
+   "found": 20,
+   "new": 5,
+   "checked": "2026-12-04T15:58:18.286Z",
+   "ms": 4696
   },
   "town-feeds": {
-   "ok": true,
-   "found": 15,
-   "new": 1,
-   "checked": "2026-12-03T09:04:09.859Z",
-   "ms": 8111
+   "ok": false,
+   "error": "https://www.newmarketnh.gov/rss.aspx: The operation was aborted due to timeout; curl: Command failed: curl -sSL --max-time 60 -A AgorriBot/1.0 (+https://agorri.com; nonpartisan civic information; contact marcdandeneau@gmail.com) -o /home/runner/work/_temp/agorri-304563b0-80bc-4cd3-9808-241c14b5e61c ",
+   "checked": "2026-12-04T15:58:18.286Z",
+   "lastOk": "2026-12-03T09:04:09.859Z"
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "civicclerk:11e7a759ce13",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Zoning Board: Zoning Board of Adjustment 12/14/2026",
+   "url": "https://newmarketnh.portal.civicclerk.com/event/3498/overview",
+   "date": "2026-12-14",
+   "body": "Zoning Board",
+   "meeting": true,
+   "files": 0,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "key": "civicclerk:de69ffa2d5be",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Arts, Culture, & Tourism Commission: Arts, Culture & Tourism Subcommittee 11/30/2026",
+   "url": "https://newmarketnh.portal.civicclerk.com/event/3496/overview",
+   "date": "2026-11-30",
+   "body": "Arts, Culture, & Tourism Commission",
+   "meeting": true,
+   "files": 2,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "key": "civicclerk:382a34fbe991",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Arts, Culture, & Tourism Commission 2026-11-30: Arts, Culture & Tourism Commission Subcommittee 11/30/2026",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7908,plainText=false)",
+   "date": "2026-11-30",
+   "body": "Arts, Culture, & Tourism Commission",
+   "doc": "agenda",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "text": "inbox/newmarket/docs/cc-7908.txt"
+  },
+  {
+   "key": "civicclerk:0e73a190d03a",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Arts, Culture, & Tourism Commission 2026-11-30: Arts, Culture & Tourism Commission Subcommittee 11/30/2026",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7907,plainText=false)",
+   "date": "2026-11-30",
+   "body": "Arts, Culture, & Tourism Commission",
+   "doc": "minutes",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "text": "inbox/newmarket/docs/cc-7907.txt"
+  },
+  {
+   "key": "civicclerk:55486eec33ea",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Town Council 2026-11-18: November 18, 2026",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7910,plainText=false)",
+   "date": "2026-11-18",
+   "body": "Town Council",
+   "doc": "minutes",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "text": "inbox/newmarket/docs/cc-7910.txt"
+  },
   {
    "key": "town-feeds:67ae2833e07e",
    "source": "town-feeds",
@@ -43,7 +107,7 @@
    "meeting": true,
    "files": 1,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:2d309c8e917c",
@@ -55,7 +119,7 @@
    "body": "Budget Committee",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7889.txt"
   },
   {
@@ -69,7 +133,7 @@
    "meeting": true,
    "files": 1,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:e62697026088",
@@ -81,7 +145,7 @@
    "body": "Arts, Culture, & Tourism Commission",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7888.txt"
   },
   {
@@ -130,7 +194,7 @@
    "body": "Budget Committee",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7897.txt"
   },
   {
@@ -143,7 +207,7 @@
    "body": "Budget Committee",
    "doc": "minutes",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7891.txt"
   },
   {
@@ -181,7 +245,7 @@
    "meeting": true,
    "files": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:5d0f8df3905d",
@@ -193,7 +257,7 @@
    "body": "Town Council",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7885.txt"
   },
   {
@@ -207,7 +271,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "town-feeds:1d74af8a5ed9",
@@ -282,7 +346,7 @@
    "meeting": true,
    "files": 0,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:30ad325495c3",
@@ -294,7 +358,7 @@
    "body": "Town Council",
    "doc": "agenda",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-04",
    "text": "inbox/newmarket/docs/cc-7881.txt"
   },
   {
@@ -308,7 +372,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "town-feeds:87550b7eb9b7",
@@ -397,7 +461,7 @@
    "meeting": true,
    "files": 2,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:b0b7085df0d9",
@@ -448,7 +512,7 @@
    "meeting": true,
    "files": 2,
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "town-feeds:8fb7f67c4163",
@@ -602,9 +666,9 @@
    "date": "2026-11-18",
    "body": "Town Council",
    "meeting": true,
-   "files": 2,
+   "files": 3,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "key": "civicclerk:9fc6f6680afa",
