@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-24",
+ "as_of": "2026-12-04",
  "note": "Items on this page come from City and County of San Francisco departments' own releases and pages and from local news outlets. Each item links to its source. Nothing here is a live feed yet; see the Sources card.",
  "housing": {
   "san-francisco": {
@@ -378,6 +378,53 @@
    }
   },
   {
+   "date": "2026-12-25",
+   "kind": "Holiday",
+   "title": "Christmas and New Year's Day: no meter or street sweeping enforcement; Muni on weekend schedule",
+   "detail": "Meters, street sweeping and other SFMTA parking programs are not enforced Dec 25 and Jan 1. Muni runs a weekend schedule both days, and the Metro subway opens at 8 am.",
+   "source": {
+    "label": "SFMTA holiday enforcement schedule",
+    "url": "https://www.sfmta.com/getting-around/drive-park/holiday-enforcement-schedule"
+   },
+   "until": "2027-01-01"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "Road closure",
+   "title": "Grant Avenue and Maiden Lane closed for Winter Walk SF, Dec 4 to 30",
+   "detail": "Grant Avenue between Post and Geary and Maiden Lane are closed from 6 am Dec 4 to 6 pm Dec 30 for Winter Walk SF, which runs Dec 9 to 27. Powell Street in North Beach closes for Natale from 10 am Friday to 7 pm Sunday, Dec 4 to 6 (39 Coit affected).",
+   "source": {
+    "label": "SFMTA weekly advisory, Dec 3",
+    "url": "https://www.sfmta.com/press-releases/sfmta-transit-and-traffic-advisory-week-thursday-december-3-through-wednesday-december-9-2026"
+   },
+   "until": "2026-12-30",
+   "strip": "Winter Walk",
+   "stripLine": "Grant Ave closed Dec 4 to 30"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "Election",
+   "title": "Nov 3 election results certified",
+   "detail": "The Department of Elections certified the local results on Dec 1: 353,189 of 535,608 registered voters took part, nearly 66%.",
+   "source": {
+    "label": "SF Department of Elections",
+    "url": "https://www.sf.gov/news-the-department-of-elections-certifies-the-local-results-of-the-november-3-2026-consolidated-general-election/"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "Transportation",
+   "title": "Muni Metro subway: buses replace trains 9:30 pm to midnight, Dec 14 to 17",
+   "detail": "Weatherization work in the Market Street subway for storm season. The J, K, L, M, N and S lines are affected; the T line and Owl service are not.",
+   "source": {
+    "label": "SFMTA travel update",
+    "url": "https://www.sfmta.com/travel-updates/fix-it-market-street-subway-weatherization-december-1417-2026"
+   },
+   "until": "2026-12-17",
+   "strip": "Subway work",
+   "stripLine": "Evening buses replace trains Dec 14 to 17"
+  },
+  {
    "date": "2026-11-26",
    "kind": "Holiday",
    "title": "Thanksgiving, Thursday, Nov 26: meters and street sweeping not enforced; trash on the regular schedule",
@@ -412,6 +459,29 @@
    "until": "2026-11-27",
    "strip": "Libraries closed",
    "stripLine": "Thanksgiving and Friday; early close Wednesday"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "Transportation",
+   "title": "New Muni fares start Monday, Jan 4, 2027",
+   "detail": "Adult single ride $3.00; senior, disabled and Clipper START $1.50; adult 1-day pass $6.00; M monthly pass $90; A monthly pass $108; cable car single ride $12.",
+   "source": {
+    "label": "SFMTA notice",
+    "url": "https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027"
+   },
+   "until": "2027-01-04",
+   "strip": "Muni fares rise",
+   "stripLine": "New fares start Monday, Jan 4"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "Housing",
+   "title": "Mayor signs legislation increasing relocation payments for displaced renters",
+   "detail": "The Mayor signed legislation that increases relocation payments to renters who are displaced.",
+   "source": {
+    "label": "Office of the Mayor, Nov 24",
+    "url": "https://www.sf.gov/fil/news-mayor-lurie-signs-legislation-increasing-relocation-payments-for-displaced-renters/"
+   }
   },
   {
    "date": "2026-11-23",
@@ -566,39 +636,6 @@
    "stripLine": "New results daily about 4 pm",
    "until": "2026-11-13",
    "oneLiner": "Election results update about 4 pm daily through Nov 13; certification due by Dec 3"
-  },
-  {
-   "date": "2026-10-29",
-   "kind": "Housing",
-   "title": "Mayor signs legislation on renter protections against unwarranted evictions and hidden rental fees",
-   "detail": "Listed in the Office of the Mayor's news on Oct 29. Agorri has not yet read the full release; see the link for what the law does and when it takes effect.",
-   "source": {
-    "label": "Office of the Mayor, Oct 29",
-    "url": "https://www.sf.gov/es/news-mayor-lurie-signs-legislation-protecting-renters-from-unwarranted-evictions-hidden-rental-fees/"
-   },
-   "needs_review": true,
-   "review_note": "Title translated from the Spanish-language listing; release body not read."
-  },
-  {
-   "date": "2026-10-29",
-   "kind": "Transit",
-   "title": "Geary Boulevard sewer and water work moves some 38 Geary and 38R stops (through 2027)",
-   "detail": "SFPUC is replacing sewer and water lines on Geary Boulevard between 32nd Avenue and Stanyan Street. Some 38 Geary and 38R Geary Rapid stops are temporarily relocated nearby; look for orange signs at affected stops.",
-   "source": {
-    "label": "SFMTA weekly advisory, Oct 29",
-    "url": "https://www.sfmta.com/press-releases/sfmta-transit-and-traffic-advisory-week-thursday-october-29-through-wednesday-november-4-2026"
-   },
-   "oneLiner": "Some 38 Geary stops are moved for sewer and water work between 32nd Ave and Stanyan"
-  },
-  {
-   "date": "2026-10-29",
-   "kind": "Roads",
-   "title": "Potrero Yard rebuild: trenching and sidewalk work on Hampshire, Bryant, 17th and Mariposa streets",
-   "detail": "SFMTA is replacing the bus yard at 2500 Mariposa Street (through 2030). Daytime work 7 am to 8 pm weekdays, with some overnight work 11 pm to 4 am. Expect lane shifts and temporary parking restrictions around Mariposa, Bryant, 17th and Hampshire streets.",
-   "source": {
-    "label": "SFMTA weekly advisory, Oct 29",
-    "url": "https://www.sfmta.com/press-releases/sfmta-transit-and-traffic-advisory-week-thursday-october-29-through-wednesday-november-4-2026"
-   }
   }
  ],
  "election": {
@@ -980,382 +1017,8 @@
    "status": "used (business)"
   }
  ],
- "events_as_of": "2026-11-24",
+ "events_as_of": "2026-12-04",
  "events": [
-  {
-   "date": "2026-11-24",
-   "time": "5:00 pm to 8:00 pm",
-   "title": "Noe Valley Night Market",
-   "venue": "Noe Valley Town Square",
-   "town": "San Francisco",
-   "kind": "Market",
-   "url": "https://sf.funcheap.com/sfs-noe-valley-night-market-2026-7/",
-   "source": "Funcheap SF",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "From the Funcheap SF listing, not the organizer. Confirm with the organizer."
-  },
-  {
-   "date": "2026-11-25",
-   "time": "9:00 am",
-   "title": "Sugar castle display at the Westin St. Francis",
-   "venue": "The Westin St. Francis, Union Square",
-   "town": "San Francisco",
-   "kind": "Holiday",
-   "url": "https://sf.funcheap.com/incredible-sugar-castle-westin-st-francis-sf/",
-   "source": "Funcheap SF",
-   "price": "Free"
-  },
-  {
-   "date": "2026-11-26",
-   "time": null,
-   "title": "Indigenous Peoples' Thanksgiving Sunrise Gathering",
-   "venue": "Alcatraz Island",
-   "town": "San Francisco",
-   "kind": "Community",
-   "url": "https://sf.funcheap.com/indigenous-peoples-sunrise-ceremony-alcatraz/",
-   "source": "Funcheap SF",
-   "price": "Free; boat ticket $12 for adults",
-   "note": "Starts at sunrise; boarding time is on the listing.",
-   "needs_review": true,
-   "review_note": "From the Funcheap SF listing, not the organizer. Exact time not listed. Confirm with the organizer."
-  },
-  {
-   "date": "2026-11-26",
-   "time": "11:30 am",
-   "title": "High school football city championship (Turkey Day game)",
-   "venue": "Site to be announced",
-   "town": "San Francisco",
-   "kind": "Sports",
-   "url": "https://www.cifsf.org/high-school-playoffs-fall/",
-   "source": "CIF San Francisco Section"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "8:00 am",
-   "title": "San Francisco Turkey Trot (24th annual Thanksgiving run and walk)",
-   "venue": "Golden Gate Park",
-   "town": "San Francisco",
-   "kind": "Community",
-   "url": "https://www.active.com/san-francisco-ca/running/distance-running-races/san-francisco-turkey-trot-24th-annual-thanksgiving-run-and-walk-2026",
-   "source": "SF Turkey Trot",
-   "note": "Kids Gobbler Chase (100 meters) at 8 am; 5-mile Turkey Trail Trot run and 3-mile Pilgrim Promenade walk at 8:40 am. Registration required.",
-   "needs_review": true,
-   "review_note": "From the race's Active.com registration listing; the organizer's site (sfturkeytrot.wixsite.com/sftt) would not open. Fees and exact start spot not listed."
-  },
-  {
-   "date": "2026-11-26",
-   "time": "8:00 am to 2:00 pm",
-   "title": "Community Thanksgiving Day outreach in the Tenderloin (volunteers)",
-   "venue": "144 Taylor Street",
-   "town": "San Francisco",
-   "kind": "Volunteer",
-   "url": "https://www.idealist.org/es/oportunidad-voluntariado/6beb9c009c524ed180da63faf0311456-large-community-thanksgiving-day-outreach-1126-san-francisco-city-impact-san-francisco",
-   "source": "San Francisco City Impact",
-   "price": "Free",
-   "note": "Volunteers prepare and deliver meals, serve sit-down meals and host a kids' party. Sign up ahead.",
-   "needs_review": true,
-   "review_note": "From the Idealist listing; the organizer's own page could not be opened."
-  },
-  {
-   "date": "2026-11-26",
-   "time": "9:30 am",
-   "title": "High school girls flag football city championship",
-   "venue": "Site to be announced",
-   "town": "San Francisco",
-   "kind": "Sports",
-   "url": "https://www.cifsf.org/high-school-playoffs-fall/",
-   "source": "CIF San Francisco Section"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "4:30 pm to 8:00 pm",
-   "title": "Ghirardelli Square tree lighting",
-   "venue": "Ghirardelli Square",
-   "town": "San Francisco",
-   "kind": "Holiday",
-   "url": "https://sf.funcheap.com/ghirardelli-squares-holiday-lighting-ceremony/",
-   "source": "Funcheap SF",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "From the Funcheap SF listing, not the organizer. Confirm with the organizer."
-  },
-  {
-   "date": "2026-11-28",
-   "time": null,
-   "title": "Journey",
-   "venue": "Chase Center",
-   "town": "San Francisco",
-   "kind": "Music",
-   "url": "https://songkick.com/concerts/43293873-journey-at-chase-center",
-   "source": "Songkick",
-   "needs_review": true,
-   "review_note": "From Songkick's Chase Center listing (also on Secret San Francisco's concert calendar); Chase Center's own calendar did not load. Confirm the time with Chase Center."
-  },
-  {
-   "date": "2026-11-28",
-   "time": "10:00 am to 4:00 pm",
-   "title": "Mobile Rec pop-up at Sunset Rec Center",
-   "venue": "Sunset Recreation Center, 2201 Lawton Street",
-   "town": "San Francisco",
-   "kind": "Family",
-   "url": "https://sfrecpark.org/Calendar.aspx?EID=10850&month=11&year=2026&day=4&calType=0",
-   "source": "Recreation and Park Department",
-   "price": "Free"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "4:30 pm to 7:00 pm",
-   "title": "Yerba Buena Gardens holiday tree lighting, carousel lighting and free ice skating",
-   "venue": "Yerba Buena Gardens, Mission St. and 3rd St.",
-   "town": "San Francisco",
-   "kind": "Holiday",
-   "url": "https://sf.funcheap.com/3rd-annual-holiday-tree-lighting-carousel-lighting-free-ice-skating-yerba-buena-gardens/",
-   "source": "Funcheap SF",
-   "price": "Free",
-   "note": "RSVP on Eventbrite."
-  },
-  {
-   "date": "2026-11-29",
-   "time": null,
-   "title": "Dweezil Zappa",
-   "venue": "Castro Theatre",
-   "town": "San Francisco",
-   "kind": "Music",
-   "url": "https://songkick.com/concerts/43251490-dweezil-zappa-at-castro-theatre",
-   "source": "Songkick",
-   "needs_review": true,
-   "review_note": "From Songkick's Castro Theatre calendar, not the theater. Confirm with the Castro Theatre."
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "Free first Tuesday at the de Young",
-   "venue": "de Young Museum, Golden Gate Park",
-   "town": "San Francisco",
-   "kind": "Museum",
-   "url": "https://sf.funcheap.com/event-series/free-admission-day-de-young-museum/",
-   "source": "Funcheap SF",
-   "price": "Free (permanent galleries)",
-   "needs_review": true,
-   "review_note": "From Funcheap SF's free museum days guide, not the museum. Confirm with the museum."
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "Free first Tuesday at the Legion of Honor",
-   "venue": "Legion of Honor",
-   "town": "San Francisco",
-   "kind": "Museum",
-   "url": "https://sf.funcheap.com/event-series/free-admission-day-legion-honor/",
-   "source": "Funcheap SF",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "From Funcheap SF's free museum days guide, not the museum. Confirm with the museum."
-  },
-  {
-   "date": "2026-12-01",
-   "time": "1:00 pm",
-   "title": "SFMTA Board of Directors meeting",
-   "venue": "City Hall, 1 Dr. Carlton B. Goodlett Place",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://www.sfmta.com/calendar/board-directors-meeting-december-1-2026",
-   "source": "SFMTA",
-   "price": "Free"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2:00 pm",
-   "title": "Board of Supervisors meeting",
-   "venue": "City Hall, 1 Dr. Carlton B. Goodlett Place",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://www.sf.gov/regularly-scheduled-board-of-supervisors-meetings",
-   "source": "Board of Supervisors",
-   "price": "Free",
-   "note": "Live on SFGovTV Channel 26."
-  },
-  {
-   "date": "2026-12-01",
-   "time": "6:30 pm",
-   "title": "Board of Education regular meeting",
-   "venue": "555 Franklin Street",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas",
-   "source": "SFUSD Board of Education",
-   "price": "Free",
-   "note": "Closed session at 5 pm; public session at 6:30 pm. Final agenda posted Nov 25.",
-   "needs_review": true,
-   "review_note": "The calendar says the meeting is in person and lists 555 Franklin Street for childcare; it does not name the meeting room."
-  },
-  {
-   "date": "2026-12-01",
-   "time": "6:30 pm to 8:30 pm",
-   "title": "PROSAC (Park, Recreation and Open Space Advisory Committee) meeting",
-   "venue": "Location on the agenda",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfrecpark.org/calendar.aspx?view=week&year=2026&month=11&day=30&CID=0",
-   "source": "Recreation and Park Department",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "Rec and Park's calendar week view gives no location or agenda link yet."
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "Pink Martini with the SF Symphony",
-   "venue": "Davies Symphony Hall, 201 Van Ness Ave.",
-   "town": "San Francisco",
-   "kind": "Music",
-   "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Pink-Martini",
-   "source": "San Francisco Symphony",
-   "note": "Part of the Symphony's holiday series. Time on the concert page."
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "The Carpenters Songbook at Christmas",
-   "venue": "Orpheum Theatre",
-   "town": "San Francisco",
-   "kind": "Music",
-   "url": "https://us.atgtickets.com/events/carpenters-songbook/orpheum-theatre/",
-   "source": "BroadwaySF (ATG)"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "Zoning variance hearing",
-   "venue": "City Hall, 1 Dr. Carlton B. Goodlett Place, Room 408",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfplanning.org/event/zoning-variance-hearing-96",
-   "source": "Planning Department",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "Start time not confirmed; the hearing page could not be opened."
-  },
-  {
-   "date": "2026-12-02",
-   "time": "12:30 pm",
-   "title": "Historic Preservation Commission hearing",
-   "venue": "City Hall, 1 Dr. Carlton B. Goodlett Place, Commission Chambers, Room 400",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfplanning.org/event/historic-preservation-commission-165",
-   "source": "Planning Department",
-   "price": "Free",
-   "note": "Regular start time; check the agenda."
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2:00 pm",
-   "title": "Recreation and Park Commission Capital Committee",
-   "venue": "Location on the agenda",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfrecpark.org/calendar.aspx?view=week&year=2026&month=11&day=30&CID=0",
-   "source": "Recreation and Park Department",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "Rec and Park's calendar week view gives no location or agenda link yet."
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "Sandra Bernhard",
-   "venue": "Castro Theatre",
-   "town": "San Francisco",
-   "kind": "Comedy",
-   "url": "https://songkick.com/concerts/43213198-sandra-bernhard-at-castro-theatre",
-   "source": "Songkick",
-   "needs_review": true,
-   "review_note": "From Songkick's Castro Theatre calendar, not the theater. Confirm with the Castro Theatre."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "12:00 pm",
-   "title": "Planning Commission hearing",
-   "venue": "City Hall, 1 Dr. Carlton B. Goodlett Place, Commission Chambers, Room 400",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfplanning.org/event/planning-commission-311",
-   "source": "Planning Department",
-   "price": "Free"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "2:00 pm",
-   "title": "Recreation and Park Commission Operations Committee",
-   "venue": "Location on the agenda",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://sfrecpark.org/calendar.aspx?view=week&year=2026&month=11&day=30&CID=0",
-   "source": "Recreation and Park Department",
-   "price": "Free",
-   "needs_review": true,
-   "review_note": "Rec and Park's calendar week view gives no location or agenda link yet."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "4:00 pm to 8:00 pm",
-   "title": "Mobile Rec at the tree lighting",
-   "venue": "Location not yet posted",
-   "town": "San Francisco",
-   "kind": "Holiday",
-   "url": "https://sfrecpark.org/calendar.aspx?view=week&year=2026&month=11&day=30&CID=0",
-   "source": "Recreation and Park Department",
-   "price": "Free",
-   "note": "Rec and Park's Mobile Rec pop-up is scheduled at a holiday tree lighting.",
-   "needs_review": true,
-   "review_note": "The calendar names no location. Rec and Park's 2023 Annual Holiday Tree Lighting (Uncle John's Tree, McLaren Lodge, Golden Gate Park) ran 4 to 8 pm on a Thursday; confirm the 2026 details."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "5:30 pm",
-   "title": "SFMTA Citizens' Advisory Council meeting",
-   "venue": "SFMTA headquarters, 1 South Van Ness Avenue",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://www.sfmta.com/calendar/citizens-advisory-council-cac-regular-meeting-december-3-2026",
-   "source": "SFMTA",
-   "price": "Free"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "6:00 pm to 10:00 pm",
-   "title": "NightLife: Naughty or Nice",
-   "venue": "California Academy of Sciences, 55 Music Concourse Drive, Golden Gate Park",
-   "town": "San Francisco",
-   "kind": "Museum",
-   "url": "https://www.calacademy.org/nightlife/nightlife-naughty-or-nice",
-   "source": "California Academy of Sciences",
-   "price": "$26 (21+, photo ID required)",
-   "note": "Holiday-themed adults-only night, the last NightLife of the year."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "9:00 am",
-   "title": "ISCOTT meeting 1628 (Interdepartmental Staff Council on Traffic and Transportation)",
-   "venue": "Online",
-   "town": "San Francisco",
-   "kind": "Civic",
-   "url": "https://www.sfmta.com/calendar/iscott-meeting-1628",
-   "source": "SFMTA",
-   "price": "Free"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:00 am",
-   "title": "Joint hearing: Planning Commission and Recreation and Park Commission",
-   "venue": "Commission Chambers, Room 400, City Hall",
-   "town": "San Francisco",
-   "kind": "Meeting",
-   "url": "https://sfplanning.org/event/joint-hearing-planning-commission-and-rec-park",
-   "source": "SF Planning"
-  },
   {
    "date": "2026-12-04",
    "time": null,
@@ -1456,6 +1119,17 @@
    "url": "https://www.sfballet.org/productions/nutcracker/",
    "source": "SF Ballet",
    "note": "SF Ballet reports the Dec 20 evening show is cancelled; check its program updates."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "6:00 pm to 9:00 pm",
+   "title": "Performance: PEN 2 POWER",
+   "venue": "Main Library",
+   "town": "San Francisco",
+   "kind": "Library",
+   "url": "https://sfpl.org/events/2026/12/04/performance-pen-2-power",
+   "source": "SF Public Library",
+   "price": "Free"
   },
   {
    "date": "2026-12-05",
@@ -1647,6 +1321,17 @@
    "note": "Open session begins 3:15 pm (closed session at 2 pm)."
   },
   {
+   "date": "2026-12-08",
+   "time": "6:00 pm",
+   "title": "Transportation Authority Board",
+   "venue": "Legislative Chamber, City Hall",
+   "town": "San Francisco",
+   "kind": "Meeting",
+   "url": "https://www.sf.gov/transportation-authority-board-060926/",
+   "source": "SF.gov",
+   "price": "Free"
+  },
+  {
    "date": "2026-12-09",
    "time": null,
    "title": "The Outsiders",
@@ -1698,6 +1383,17 @@
    "kind": "Civic",
    "url": "https://sfplanning.org/event/planning-commission-310",
    "source": "Planning Department",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00 am",
+   "title": "Joint hearing: Planning Commission and Recreation and Park Commission",
+   "venue": "Commission Chambers, Room 400, City Hall",
+   "town": "San Francisco",
+   "kind": "Meeting",
+   "url": "https://sfplanning.org/event/joint-hearing-planning-commission-and-rec-park",
+   "source": "SF Planning",
    "price": "Free"
   },
   {
@@ -2070,6 +1766,90 @@
    "note": "Timed tickets required."
   },
   {
+   "date": "2026-12-19",
+   "time": "12:00 pm to 3:00 pm",
+   "title": "Ocean Avenue Winter Wonderland",
+   "venue": "Unity Plaza",
+   "town": "San Francisco",
+   "kind": "Holiday",
+   "url": "https://sf.funcheap.com/san-francisco-ocean-avenue-winter-wonderland-2026/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:00 pm to 5:00 pm",
+   "title": "Made + Found artist and makers holiday market",
+   "venue": "KOHO Creative Hub",
+   "town": "San Francisco",
+   "kind": "Market",
+   "url": "https://sf.funcheap.com/artist-makers-holiday-market-sf/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "2:00 pm",
+   "title": "\"Elf\" Live in Concert with the SF Symphony (Dec 18 to 20)",
+   "venue": "Davies Symphony Hall",
+   "town": "San Francisco",
+   "kind": "Music",
+   "url": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20-2/",
+   "source": "Funcheap SF",
+   "price": "From $54.50"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "5:00 pm to 7:00 pm",
+   "title": "35th Annual Candlelight Christmas Concert",
+   "venue": "Mission Dolores Basilica",
+   "town": "San Francisco",
+   "kind": "Music",
+   "url": "https://sf.funcheap.com/35th-annual-candlelight-christmas-concert-mission-dolores-basilica/",
+   "source": "Funcheap SF",
+   "price": "$23"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "1:00 pm to 5:00 pm",
+   "title": "Golden Gate Park Sunday roller disco",
+   "venue": "Skatin' Place, Golden Gate Park",
+   "town": "San Francisco",
+   "kind": "Free",
+   "url": "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-309/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Holidays with the Tommy Dorsey Orchestra",
+   "venue": "Davies Symphony Hall",
+   "town": "San Francisco",
+   "kind": "Music",
+   "url": "http://www.sfsymphony.org/About-SFS/Press-Room/Press-Kits/Holidays-2026",
+   "source": "SF Symphony"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "7:30 pm",
+   "title": "Holly Jolly Pops with the SF Symphony",
+   "venue": "Davies Symphony Hall",
+   "town": "San Francisco",
+   "kind": "Music",
+   "url": "http://www.sfsymphony.org/About-SFS/Press-Room/Press-Kits/Holidays-2026",
+   "source": "SF Symphony"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:00 am and 4:00 pm",
+   "title": "Nutcracker, San Francisco Ballet",
+   "venue": "War Memorial Opera House",
+   "town": "San Francisco",
+   "kind": "Theater",
+   "url": "https://www.sfballet.org/productions/nutcracker/",
+   "source": "SF Ballet"
+  },
+  {
    "date": "2026-12-27",
    "time": "11:00 am",
    "title": "Sensory-friendly Nutcracker, San Francisco Ballet",
@@ -2078,6 +1858,125 @@
    "kind": "Theater",
    "url": "https://www.sfballet.org/community/sensory-friendly-adaptive-programs/sensory-friendly-nutcracker/",
    "source": "SF Ballet"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "Midnight",
+   "title": "New Year's Eve fireworks",
+   "venue": "The Embarcadero (best viewing between Mission and Folsom)",
+   "town": "San Francisco",
+   "kind": "Holiday",
+   "url": "https://sf.funcheap.com/san-francisco-new-years-eve-fireworks/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "6:00 pm to 10:00 pm",
+   "title": "Union Square holiday tree on New Year's Eve",
+   "venue": "Union Square Park",
+   "town": "San Francisco",
+   "kind": "Holiday",
+   "url": "https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzles-for-nye/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "12:30 pm",
+   "title": "Historic Preservation Commission hearing",
+   "venue": "Commission Chambers, Room 400, City Hall",
+   "town": "San Francisco",
+   "kind": "Meeting",
+   "url": "https://sfplanning.org/event/historic-preservation-commission-163",
+   "source": "SF Planning",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "11:00 am",
+   "title": "Free first Wednesday at the GLBT History Museum",
+   "venue": "GLBT Historical Society Museum",
+   "town": "San Francisco",
+   "kind": "Free",
+   "url": "https://sf.funcheap.com/sfs-glbt-history-museum-free-first-wednesday-50/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "11:00 am",
+   "title": "Free admission day at Yerba Buena Center for the Arts",
+   "venue": "YBCA",
+   "town": "San Francisco",
+   "kind": "Free",
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-169/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "12:00 pm",
+   "title": "Planning Commission hearing",
+   "venue": "Commission Chambers, Room 400, City Hall",
+   "town": "San Francisco",
+   "kind": "Meeting",
+   "url": "https://sfplanning.org/event/planning-commission-327",
+   "source": "SF Planning",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "7:30 am to 6:00 pm",
+   "title": "San Francisco Botanical Garden free day",
+   "venue": "SF Botanical Garden, Golden Gate Park",
+   "town": "San Francisco",
+   "kind": "Free",
+   "url": "https://sf.funcheap.com/san-francisco-botanical-gardens-free-day-2nd-tuesdays-67/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "6:00 pm to 8:00 pm",
+   "title": "Geary Community Advisory Committee meeting",
+   "town": "San Francisco",
+   "kind": "Meeting",
+   "url": "https://www.sfmta.com/calendar/geary-community-advisory-committee-meeting-january-13-2027",
+   "source": "SFMTA",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "10:00 am",
+   "title": "Sundays at the Beach: tai chi on the Great Highway",
+   "venue": "The Great Highway",
+   "town": "San Francisco",
+   "kind": "Free",
+   "url": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-42/",
+   "source": "Funcheap SF",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "7:00 pm to 9:00 pm",
+   "title": "\"Lift Every Voice\" free MLK Day gospel and blues concert",
+   "venue": "Castro Theatre",
+   "town": "San Francisco",
+   "kind": "Music",
+   "url": "https://sf.funcheap.com/lift-voice-free-mlk-day-gospelblues-concert-sfs-castro-theatre-2027/",
+   "source": "Funcheap SF",
+   "price": "Free (RSVP)"
+  },
+  {
+   "date": "2027-01-18",
+   "title": "Last day of the Union Square holiday ice rink",
+   "venue": "Union Square Park",
+   "town": "San Francisco",
+   "kind": "Holiday",
+   "url": "https://sf.funcheap.com/final-day-to-ice-skate-at-union-squares-holiday-ice-rink/",
+   "source": "Funcheap SF",
+   "price": "$22"
   }
  ],
  "eventsNote": "Events from the City (Board of Supervisors and commissions, Public Library, Recreation and Park), arts and music venues, museums, theaters and the Funcheap SF listings, checked Nov 4. Listings from aggregators are marked for review; confirm with the organizer.",
@@ -2180,7 +2079,7 @@
   }
  ],
  "safety": {
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-04",
   "note": "Compiled from SFPD and San Francisco Fire Department pages, Fire Commission minutes and City pages. Items list SFPD press releases by title, date and neighborhood only; no names of people involved.",
   "alerts": {
    "name": "AlertSF: text your ZIP code to 888-777",
@@ -2454,6 +2353,17 @@
    ],
    "statsNote": "From DataSF, queried Nov 4, 2026. Incident reports are counted by incident date and can rise as late reports are filed, so the latest weeks may grow.",
    "recent": [
+    {
+     "date": "2026-11-30",
+     "kind": "Arrest",
+     "title": "SFPD assists Arcata Police Department arresting multiple subjects, resulting in seizure of stolen firearms",
+     "detail": "SFPD press release #26-146. Agorri lists the release by its title only; open the link for details.",
+     "area": "Ashbury Street",
+     "source": {
+      "label": "SFPD news, Nov 30",
+      "url": "https://www.sanfranciscopolice.org/news/sfpd-assists-arcata-police-department-arresting-multiple"
+     }
+    },
     {
      "date": "2026-11-20",
      "kind": "Arrest",
@@ -5439,48 +5349,48 @@
  "paper": {
   "name": "Mission Local",
   "url": "https://missionlocal.org/",
-  "asOf": "2026-11-24",
-  "note": "Newest Mission Local news stories as of Nov 24. Opinion columns, analysis pieces, comics and newsletters were skipped.",
+  "asOf": "2026-12-04",
+  "note": "Newest Mission Local news stories as of Dec 4. Opinion columns, analysis pieces, roundups and photo posts were skipped.",
   "headlines": [
+   {
+    "title": "Under oath, leader of troubled S.F. housing complex says “I don’t recall.”",
+    "url": "https://missionlocal.org/2026/12/thomas-paine-western-addition-housing-hearing/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Immigration enforcement is watching the S.F. jail",
+    "url": "https://missionlocal.org/2026/12/ice-arrests-outside-san-francisco-county-jail/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Rachel Peterson tapped to lead San Francisco PUC",
+    "url": "https://missionlocal.org/2026/12/san-francisco-public-utlities-commission-water-sewer-power-lurie-appointment/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Attempts to pare back S.F. real-estate tax cut rejected",
+    "url": "https://missionlocal.org/2026/12/san-francisco-housing-transfer-tax-development-fees/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "S.F. to close first long-term housing program since push to fix homeless housing",
+    "url": "https://missionlocal.org/2026/12/sf-permanent-supportive-housing-aarti-hotel/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "California awards $50 million tax break to Thiel-linked surveillance and military firm Anduril",
+    "url": "https://missionlocal.org/2026/12/peter-thiel-palmer-luckey-anduril-tax-break/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Sycamore bar shut indefinitely after S.F. police car crashes into it",
+    "url": "https://missionlocal.org/2026/11/sycamore-shut-indefinitely-after-police-car-crashes-into-it/",
+    "date": "2026-11-27"
+   },
    {
     "title": "S.F. to suspend parking enforcement for 3 days due to storms",
     "url": "https://missionlocal.org/2026/11/san-francisco-ticketing-suspended-sfmta-storms-floods/",
     "date": "2026-11-22"
-   },
-   {
-    "title": "Meet the Mission District’s volunteer tree-keepers",
-    "url": "https://missionlocal.org/2026/11/meet-the-missions-volunteer-tree-keepers/",
-    "date": "2026-11-22"
-   },
-   {
-    "title": "Honk if you’re for sanctuary: The Excelsior seniors protesting Trump and ICE",
-    "url": "https://missionlocal.org/2026/11/seniors-civic-activism-excelsior/",
-    "date": "2026-11-21"
-   },
-   {
-    "title": "S.F. shelter workers likely to be tried on charges of hiding suspect",
-    "url": "https://missionlocal.org/2026/11/san-francisco-shelter-workers-preliminary-hearing/",
-    "date": "2026-11-20"
-   },
-   {
-    "title": "Person dies after going onto the tracks at 24th Street BART Plaza",
-    "url": "https://missionlocal.org/2026/11/person-dies-after-going-onto-the-tracks-at-24th-street-bart-plaza/",
-    "date": "2026-11-20"
-   },
-   {
-    "title": "Feds to remove ICE vehicles parked in city-owned San Francisco garage",
-    "url": "https://missionlocal.org/2026/11/feds-remove-ice-vehicles-san-francisco-garage/",
-    "date": "2026-11-20"
-   },
-   {
-    "title": "New S.F. pilot program makes fentanyl treatment easier to start. Will patients stick with it?",
-    "url": "https://missionlocal.org/2026/11/new-sf-pilot-program-is-making-fentanyl-treatment-easier-to-start/",
-    "date": "2026-11-20"
-   },
-   {
-    "title": "‘It’s just a disheveled craziness’: Mission restaurants get a taste of Super El Niño",
-    "url": "https://missionlocal.org/2026/11/san-francisco-a-disheveled-craziness-mission-restaurants-get-a-taste-of-super-el-nino/",
-    "date": "2026-11-19"
    }
   ]
  }

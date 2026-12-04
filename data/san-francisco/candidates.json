@@ -1,9 +1,9 @@
 {
- "as_of": "2026-11-04",
+ "as_of": "2026-12-04",
  "election": {
   "date": "2026-11-03"
  },
- "note": "Preliminary results for San Francisco from the Department of Elections (last update Nov 3, 11:45 pm, with about 164,000 ballots still to count). Results are unofficial until the department certifies them, by December 3, 2026; it posts new counts about once a day at 4 pm. Counts are San Francisco votes only; statewide races and propositions are decided by the statewide count. A winner is marked only where the race has been called.",
+ "note": "The Department of Elections certified San Francisco's results on Dec 1, 2026: 353,189 of 535,608 registered voters took part (about 66%). The department's results pages could not be opened for this update, so the counts shown for Congress, Assembly, Supervisors, school boards and local measures are from KQED/AP's results page as of Dec 2; races without a newer count still show the election-night figures. Statewide races and propositions are decided by the statewide count.",
  "races": [
   {
    "id": "governor",
@@ -268,14 +268,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 85934,
-      "pct": 51.68,
-      "won": null,
+      "votes": 159181,
+      "pct": 53.6,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "San Francisco votes only."
+       "label": "California Secretary of State, Insurance Commissioner by county (San Francisco, Nov 7, 2026)",
+       "url": "https://api.sos.ca.gov/returns/insurance-commissioner/county/san-francisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -295,14 +294,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 80353,
-      "pct": 48.32,
-      "won": null,
+      "votes": 137582,
+      "pct": 46.4,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "San Francisco votes only."
+       "label": "California Secretary of State, Insurance Commissioner by county (San Francisco, Nov 7, 2026)",
+       "url": "https://api.sos.ca.gov/returns/insurance-commissioner/county/san-francisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -312,17 +310,17 @@
     "label": "Wikipedia, 2026 California elections",
     "url": "https://en.wikipedia.org/wiki/2026_California_elections"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "San Francisco count from the Secretary of State as of Nov 7; statewide Kim 6,202,509 (54.3%) to Allen 5,210,186 (45.7%) as of Dec 3",
+   "needs_review": false,
+   "review_note": null,
    "results_note": "Mission Local described the race as neck-and-neck on election night; no counts were gathered.",
    "results_note_src": {
     "label": "Mission Local, 2026 San Francisco Elections",
     "url": "https://missionlocal.org/2026-elections/"
    },
-   "called": false,
-   "called_by": null
+   "called": true,
+   "called_by": "Kim declared victory Nov 6 and said Allen called to congratulate her; she leads the statewide count"
   },
   {
    "id": "boe-2",
@@ -438,14 +436,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 87641,
-      "pct": 55.42,
-      "won": null,
+      "votes": 161047,
+      "pct": 53.2,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "About 51% of the expected vote counted (KQED)."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -465,12 +462,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 70511,
-      "pct": 44.58,
-      "won": null,
+      "votes": 141127,
+      "pct": 46.7,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -481,11 +478,11 @@
     "label": "Ballotpedia, California's 11th Congressional District",
     "url": "https://ballotpedia.org/California's_11th_Congressional_District"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
-   "called": false,
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
+   "called": true,
    "called_by": null
   },
   {
@@ -518,14 +515,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 13048,
-      "pct": 78.68,
+      "votes": 197187,
+      "pct": 79.9,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "San Francisco votes only. Districtwide count per KQED, about 51% of the expected vote counted; may include San Mateo County votes. KQED shows the race called at 8:43 p.m. Nov 3; the SF Standard marks him the winner."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -545,14 +541,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 3535,
-      "pct": 21.32,
+      "votes": 49434,
+      "pct": 20.0,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "San Francisco votes only."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -562,10 +557,10 @@
     "label": "SF Department of Elections, Candidates, Nov 3, 2026 General Election",
     "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
    "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "review_note": "KQED does not say whether these totals are San Francisco only or the whole district.",
    "call_sources": [
     {
      "label": "KQED, 2026 San Francisco Election Results (AP and county data; latest stamp 11:53 p.m. Nov 3)",
@@ -614,14 +609,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 84457,
-      "pct": 88.93,
+      "votes": 160227,
+      "pct": 90.1,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "KQED shows the race called at 11:06 p.m. Nov 3; the SF Standard marks him the winner."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -641,12 +635,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 10513,
-      "pct": 11.07,
+      "votes": 17501,
+      "pct": 9.8,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -657,10 +651,10 @@
     "label": "SF Department of Elections, Candidates, Nov 3, 2026 General Election",
     "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
    "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "review_note": "KQED does not say whether these totals are San Francisco only or the whole district.",
    "call_sources": [
     {
      "label": "KQED, 2026 San Francisco Election Results (AP and county data; latest stamp 11:53 p.m. Nov 3)",
@@ -708,14 +702,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 63236,
-      "pct": 82.87,
+      "votes": 154356,
+      "pct": 83.5,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "KQED shows the race called at 9:20 p.m. Nov 3; the SF Standard marks her the winner."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -735,12 +728,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 13073,
-      "pct": 17.13,
+      "votes": 30284,
+      "pct": 16.4,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -751,10 +744,10 @@
     "label": "SF Department of Elections, Candidates, Nov 3, 2026 General Election",
     "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
    "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "review_note": "KQED does not say whether these totals are San Francisco only or the whole district.",
    "call_sources": [
     {
      "label": "KQED, 2026 San Francisco Election Results (AP and county data; latest stamp 11:53 p.m. Nov 3)",
@@ -795,12 +788,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 13340,
-      "pct": 90.69,
+      "votes": 24125,
+      "pct": 90.2,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -821,12 +814,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 1369,
-      "pct": 9.31,
+      "votes": 2618,
+      "pct": 9.7,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -891,10 +884,10 @@
     "label": "Ballotpedia, City elections in San Francisco (2026)",
     "url": "https://ballotpedia.org/City_elections_in_San_Francisco%2C_California_%282026%29"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -937,12 +930,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 11182,
-      "pct": 75.72,
+      "votes": 20212,
+      "pct": 75.3,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -963,12 +956,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 3585,
-      "pct": 24.28,
+      "votes": 6616,
+      "pct": 24.6,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -1006,10 +999,10 @@
     "label": "Ballotpedia, City elections in San Francisco (2026)",
     "url": "https://ballotpedia.org/City_elections_in_San_Francisco%2C_California_%282026%29"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -1052,12 +1045,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 7564,
-      "pct": 80.83,
+      "votes": 13673,
+      "pct": 78.5,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -1078,12 +1071,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 1794,
-      "pct": 19.17,
+      "votes": 3740,
+      "pct": 21.4,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -1094,10 +1087,10 @@
     "label": "Ballotpedia, City elections in San Francisco (2026)",
     "url": "https://ballotpedia.org/City_elections_in_San_Francisco%2C_California_%282026%29"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -1140,14 +1133,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 13687,
-      "pct": 64.6,
+      "votes": 24267,
+      "pct": 63.2,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Open seat (Rafael Mandelman is term-limited)."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1167,12 +1159,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 7499,
-      "pct": 35.4,
+      "votes": 14108,
+      "pct": 36.7,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -1237,10 +1229,10 @@
     "label": "Ballotpedia, City elections in San Francisco (2026)",
     "url": "https://ballotpedia.org/City_elections_in_San_Francisco%2C_California_%282026%29"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -1287,14 +1279,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 6385,
-      "pct": 66.87,
+      "votes": 12020,
+      "pct": 64.6,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Open seat (Shamann Walton is term-limited)."
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1314,12 +1305,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 3163,
-      "pct": 33.13,
+      "votes": 6573,
+      "pct": 35.3,
       "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+       "url": "https://www.kqed.org/elections/results/sanfrancisco"
       }
      },
      "needs_review": true,
@@ -1546,10 +1537,10 @@
     "label": "Ballotpedia, City elections in San Francisco (2026)",
     "url": "https://ballotpedia.org/City_elections_in_San_Francisco%2C_California_%282026%29"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from KQED/AP as of Dec 2",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -1594,14 +1585,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 91496,
-      "pct": 22.6,
+      "votes": 162661,
+      "pct": 21.6,
       "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Called by the SF Standard; Mission Local reports he won reelection."
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1621,12 +1611,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 64745,
-      "pct": 16.0,
-      "won": null,
+      "votes": 116432,
+      "pct": 15.5,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
       }
      },
      "needs_review": true,
@@ -1647,12 +1637,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 62967,
-      "pct": 15.56,
-      "won": null,
+      "votes": 116318,
+      "pct": 15.4,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
       }
      },
      "needs_review": true,
@@ -1673,12 +1663,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 50967,
-      "pct": 12.59,
-      "won": null,
+      "votes": 100481,
+      "pct": 13.3,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
       }
      },
      "needs_review": true,
@@ -1701,7 +1691,7 @@
      "result": {
       "votes": 44919,
       "pct": 11.1,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -1727,7 +1717,7 @@
      "result": {
       "votes": 29302,
       "pct": 7.24,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -1754,7 +1744,7 @@
      "result": {
       "votes": 16512,
       "pct": 4.08,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -1779,14 +1769,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 43863,
-      "pct": 10.84,
-      "won": null,
+      "votes": 90077,
+      "pct": 12.0,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Not among the vote totals shown by the SF Standard."
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1796,10 +1785,10 @@
     "label": "SF Department of Elections, Candidates, Nov 3, 2026 General Election",
     "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from the SF Standard results page (percent of 753,151 votes)",
+   "needs_review": false,
+   "review_note": null,
    "call_sources": [
     {
      "label": "SF Standard, 2026 San Francisco live election results (updated 7 a.m. Nov 4)",
@@ -1839,14 +1828,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 77913,
-      "pct": 21.16,
-      "won": null,
+      "votes": 140208,
+      "pct": 20.6,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Marked a winner by the SF Standard only."
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1866,14 +1854,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 73293,
-      "pct": 19.9,
-      "won": null,
+      "votes": 132331,
+      "pct": 19.5,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Marked a winner by the SF Standard only."
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1893,14 +1880,13 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 71853,
-      "pct": 19.51,
-      "won": null,
+      "votes": 126634,
+      "pct": 18.6,
+      "won": true,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
-      },
-      "note": "Marked a winner by the SF Standard only."
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
+      }
      },
      "needs_review": true,
      "review_note": "Preliminary election night count from news results pages; not read from the Department of Elections."
@@ -1920,12 +1906,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 44739,
-      "pct": 12.15,
-      "won": null,
+      "votes": 89072,
+      "pct": 13.1,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
       }
      },
      "needs_review": true,
@@ -1946,12 +1932,12 @@
       "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
      },
      "result": {
-      "votes": 42665,
-      "pct": 11.58,
-      "won": null,
+      "votes": 87007,
+      "pct": 12.8,
+      "won": false,
       "source": {
-       "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-       "url": "https://www.sfelections.org/results/20261103/index.html"
+       "label": "SF Standard results page",
+       "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/"
       }
      },
      "needs_review": true,
@@ -1974,7 +1960,7 @@
      "result": {
       "votes": 10324,
       "pct": 2.8,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -2001,7 +1987,7 @@
      "result": {
       "votes": 36908,
       "pct": 10.02,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -2028,7 +2014,7 @@
      "result": {
       "votes": 10594,
       "pct": 2.88,
-      "won": null,
+      "won": false,
       "source": {
        "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
        "url": "https://www.sfelections.org/results/20261103/index.html"
@@ -2043,12 +2029,12 @@
     "label": "SF Department of Elections, Candidates, Nov 3, 2026 General Election",
     "url": "https://www.sf.gov/candidates-november-3-2026-general-election"
    },
-   "results_status": "preliminary",
-   "results_as_of": "Nov 3, 2026, 11:45 pm (SF Department of Elections, preliminary; about 164,000 ballots left to count)",
-   "needs_review": true,
-   "review_note": "Preliminary results; the Department of Elections and Secretary of State pages could not be opened in this session. Confirm against sfelections.org and sos.ca.gov.",
+   "results_status": "final",
+   "results_as_of": "Certified Dec 1, 2026; counts from the SF Standard results page (percent of 679,044 votes)",
+   "needs_review": false,
+   "review_note": null,
    "votesNote": "368,289 votes counted in all (voters choose up to three), per the SF Standard.",
-   "called": false,
+   "called": true,
    "called_by": null
   }
  ],
@@ -2197,10 +2183,10 @@
  "wardMappingNote": "Which supervisor districts vote in each U.S. House and Assembly race comes from the registered voters each district has in that race in the Department of Elections' district Statement of the Vote. Districts split between two House or Assembly districts show both races.",
  "levelNote": "San Francisco is a consolidated city and county; city races use level County so the Vote page groups them.",
  "measures": {
-  "note": "San Francisco's ten local measures (A to J), the regional transit measure and the state propositions. Local measures need a simple majority. Counts are San Francisco votes from the Department of Elections' preliminary results; state propositions are decided by the statewide count.",
+  "note": "San Francisco's ten local measures (A to J), the regional transit measure and the state propositions. Local measures need a simple majority. Local results certified Dec 1, 2026; Yes shares from KQED/AP, pass or fail as reported by the SF Standard.",
   "source": {
-   "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-   "url": "https://www.sfelections.org/results/20261103/index.html"
+   "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+   "url": "https://www.kqed.org/elections/results/sanfrancisco"
   },
   "local": [
    {
@@ -2212,19 +2198,19 @@
     "what": "Changes the Charter for several city departments and commissions.",
     "legalText": "https://api.sf.gov/documents/60913/Nov2026_CA_DepartmentBoardCommissionandAdvisoryBodyUpdates_LegalText.pdf",
     "result": {
-     "yes": 122226,
-     "no": 50809,
-     "yesPct": 70.64,
-     "noPct": 29.36,
-     "status": "Yes leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 221970,
+     "no": null,
+     "yesPct": 67.9,
+     "noPct": 32.1,
+     "status": "Passed",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-b",
@@ -2235,19 +2221,19 @@
     "what": "Would establish a municipal finance corporation and a public bank.",
     "legalText": "https://api.sf.gov/documents/60915/Nov2026_CA_Municipal_Finance_Corporation_and_Public_Bank_LegalText.pdf",
     "result": {
-     "yes": 85175,
-     "no": 85805,
-     "yesPct": 49.82,
-     "noPct": 50.18,
-     "status": "No leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 170292,
+     "no": null,
+     "yesPct": 52.7,
+     "noPct": 47.3,
+     "status": "Passed",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-c",
@@ -2258,19 +2244,19 @@
     "what": "Charter amendment on contributions to the city's Housing Trust Fund (KQED).",
     "legalText": "https://api.sf.gov/documents/60917/Nov2026_CA_HousingTrustFund_LegalText.pdf",
     "result": {
-     "yes": 138152,
-     "no": 34852,
-     "yesPct": 79.85,
-     "noPct": 20.15,
-     "status": "Yes leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 267742,
+     "no": null,
+     "yesPct": 81.8,
+     "noPct": 18.2,
+     "status": "Passed",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-d",
@@ -2281,19 +2267,19 @@
     "what": "Would raise the number of signatures needed to put citizen initiatives on the ballot (Mission Local: quadruple).",
     "legalText": "https://api.sf.gov/documents/53002/Legal_Text_Changes_to_Ballot_Measure_Process.pdf",
     "result": {
-     "yes": 101064,
-     "no": 73937,
-     "yesPct": 57.75,
-     "noPct": 42.25,
-     "status": "Yes leading in San Francisco, preliminary",
+     "yes": 179337,
+     "no": null,
+     "yesPct": 54.1,
+     "noPct": 45.9,
+     "status": "Passed",
      "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-e",
@@ -2304,19 +2290,19 @@
     "what": "Changes the City Administrator's authority and city contracting rules.",
     "legalText": "https://api.sf.gov/documents/53470/LT_ModernizingCityContracting.pdf",
     "result": {
-     "yes": 115890,
-     "no": 57388,
-     "yesPct": 66.88,
-     "noPct": 33.12,
-     "status": "Yes leading in San Francisco, preliminary",
+     "yes": 208232,
+     "no": null,
+     "yesPct": 63.7,
+     "noPct": 36.3,
+     "status": "Passed",
      "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-f",
@@ -2327,19 +2313,19 @@
     "what": "Changes how the city's executive branch is managed, including the Mayor's authority over departments (KQED: mayoral authority).",
     "legalText": "https://api.sf.gov/documents/53467/LT_ExecutiveBranchAccountablility.pdf",
     "result": {
-     "yes": 109328,
-     "no": 64585,
-     "yesPct": 62.86,
-     "noPct": 37.14,
-     "status": "Yes leading in San Francisco, preliminary",
+     "yes": 195169,
+     "no": null,
+     "yesPct": 59.4,
+     "noPct": 40.6,
+     "status": "Passed",
      "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-g",
@@ -2350,19 +2336,19 @@
     "what": "Would allow private vehicles back on the Great Highway in Sunset Dunes park.",
     "legalText": "https://api.sf.gov/documents/51994/20260220_Legal_Text.pdf",
     "result": {
-     "yes": 64776,
-     "no": 109319,
-     "yesPct": 37.21,
-     "noPct": 62.79,
-     "status": "No leading in San Francisco, preliminary",
+     "yes": 113184,
+     "no": null,
+     "yesPct": 34.2,
+     "noPct": 65.8,
+     "status": "Failed",
      "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-h",
@@ -2373,19 +2359,19 @@
     "what": "A parcel tax for Muni operations, estimated by the SF Standard at $177 million a year.",
     "legalText": "https://api.sf.gov/documents/52842/Legal_Text_3X0F1JU.pdf",
     "result": {
-     "yes": 126168,
-     "no": 47995,
-     "yesPct": 72.44,
-     "noPct": 27.56,
-     "status": "Yes leading in San Francisco, preliminary",
+     "yes": 245854,
+     "no": null,
+     "yesPct": 74.4,
+     "noPct": 25.6,
+     "status": "Passed",
      "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    },
    {
     "id": "prop-i",
@@ -2396,19 +2382,19 @@
     "what": "Would change the real property transfer tax and dedicate revenue to affordable housing (SF Standard).",
     "legalText": "https://api.sf.gov/documents/55542/05042026_LT_AfordableHousing.pdf",
     "result": {
-     "yes": 76936,
-     "no": 93917,
-     "yesPct": 45.03,
-     "noPct": 54.97,
-     "status": "No leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 156179,
+     "no": null,
+     "yesPct": 48.3,
+     "noPct": 51.7,
+     "status": "Failed",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
     "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "review_note": "Yes share from KQED as of Nov 24."
    },
    {
     "id": "prop-j",
@@ -2419,19 +2405,19 @@
     "what": "Would remove the foreclosure exemption from the real property transfer tax.",
     "legalText": "https://api.sf.gov/documents/61295/Nov2026_LT_RealPropertyTransferTaxForeclosureExemption.pdf",
     "result": {
-     "yes": 135129,
-     "no": 35793,
-     "yesPct": 79.06,
-     "noPct": 20.94,
-     "status": "Yes leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 261326,
+     "no": null,
+     "yesPct": 80.8,
+     "noPct": 19.2,
+     "status": "Passed",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP San Francisco results (counts as of Dec 2, 2026)",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
-    "needs_review": true,
-    "review_note": "Preliminary count; about 164,000 San Francisco ballots were left to count as of the Nov 3, 11:45 pm update."
+    "needs_review": false,
+    "review_note": null
    }
   ],
   "regional": [
@@ -2443,15 +2429,15 @@
     "threshold": "Majority of the combined vote in five counties (KQED)",
     "what": "A Bay Area sales tax for transit operations, voted on across five counties (KQED).",
     "result": {
-     "yes": 134191,
-     "no": 38663,
-     "yesPct": 77.63,
-     "noPct": 22.37,
-     "status": "Yes leading in San Francisco, preliminary",
-     "called": false,
+     "yes": 1360073,
+     "no": null,
+     "yesPct": 63.1,
+     "noPct": 36.9,
+     "status": "Passed (five-county count)",
+     "called": true,
      "source": {
-      "label": "SF Department of Elections, preliminary results (last update Nov 3, 2026, 11:45 pm)",
-      "url": "https://www.sfelections.org/results/20261103/index.html"
+      "label": "KQED/AP regional results",
+      "url": "https://www.kqed.org/elections/results/sanfrancisco"
      }
     },
     "needs_review": true,

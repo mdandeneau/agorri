@@ -1,21 +1,21 @@
 {
  "about": {
   "town": "San Francisco, CA",
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-04",
   "records_from": "2026-06-30",
   "documents_used": 33,
   "note": "Plain-English summaries written by AI from official City and County of San Francisco documents: Board of Supervisors minutes and agendas, Police Commission and SFMTA Board minutes, Planning, Historic Preservation and SFMTA Board agendas, committee pages and budget documents. Every meeting carries its source URL. Election items on Nov 3 results are preliminary and marked needs_review. Items with needs_review=true are where the record is incomplete, secondary-sourced or ambiguous."
  },
  "next_council_meeting": {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "items": [
    {
-    "item": "No full Board meeting on Nov 24 (Thanksgiving week). The Dec 1 agenda was not posted as of Nov 24; packets are usually posted the Friday before.",
-    "from": "2026 regular meeting schedule"
+    "item": "The Dec 8 agenda was not readable when this was updated. Ordinances that passed first reading on Dec 1 normally come back for final votes a week later.",
+    "from": "Dec 1 agenda"
    },
    {
-    "item": "Final reading of the tourist hotel private right of action (File 241212), the Ethics Commission campaign disclaimer website (File 260987), the Airport license plate reader policy (File 261035) and Port resilience projects (File 261087), all passed on first reading Nov 17",
-    "from": "Nov 17 minutes"
+    "item": "Dec 15: last meeting of the year, with the Mayor's monthly appearance. Winter recess Dec 16 to Jan 7.",
+    "from": "2026 regular meeting schedule"
    }
   ],
   "source": "https://www.sf.gov/regularly-scheduled-board-of-supervisors-meetings"
@@ -25,10 +25,11 @@
    "id": "ballot2026",
    "title": "The November 3 ballot measures",
    "topic": "Government & elections",
-   "status": "Counting. Preliminary results only",
+   "status": "Certified Dec 1: measures A to F, H and J passed; G and I failed",
    "next": "The Department of Elections certifies final local results by December 3, 2026.",
    "summary": "San Francisco voters decided ten local measures (Props A to J) and a regional transit measure (RTM) on Nov 3. Six are charter amendments, including three placed by Mayor Lurie on how City departments, contracting and the ballot process work. Results are preliminary and will change as ballots are counted.",
    "points": [
+    "Dec 1: the Department of Elections certified the results; about 66% of registered voters took part.",
     "Charter amendments: A (changes affecting various City departments and commissions), B (a Municipal Finance Corporation and public bank), C (contributions to the Housing Fund), D (changes to the ballot measure process), E (City Administrator's authority and City contracting), F (executive branch management).",
     "Ordinances: G (allowing private vehicles on the Great Highway in Sunset Dunes Park), H (a parcel tax to fund Muni operations), I (changes to the real property transfer tax), J (removing the foreclosure exemption from the transfer tax).",
     "Regional: RTM, the Regional Transit Measure. On Sep 29 the Board consolidated that special election with Nov 3 (adopted unanimously).",
@@ -78,6 +79,10 @@
     {
      "label": "July 28 Board minutes",
      "url": "https://media.api.sf.gov/documents/bag072826_minutes.pdf"
+    },
+    {
+     "label": "Department of Elections certifies results",
+     "url": "https://www.sf.gov/news-the-department-of-elections-certifies-the-local-results-of-the-november-3-2026-consolidated-general-election/"
     }
    ],
    "scope": "all",
@@ -289,10 +294,11 @@
    "id": "muni",
    "title": "Muni and regional transit funding",
    "topic": "Parking & transportation",
-   "status": "On the Nov 3 ballot (Prop H and RTM). Preliminary results only",
+   "status": "Prop H parcel tax and the regional RTM measure both passed",
    "next": "Final results certified by December 3, 2026.",
    "summary": "Two measures on the Nov 3 ballot would raise money for transit: Prop H, a parcel tax to fund Muni operations, and RTM, a regional transit measure. The adopted City budget gives the Municipal Transportation Agency $1,605,818,178 in FY2026-27, including $662,210,000 in General Fund support.",
    "points": [
+    "Prop H passed with 74.4% yes (KQED/AP); the five-county RTM measure passed with 63.1%. New Muni fares start Jan 4, 2027.",
     "Prop H: \"Parcel Tax to Fund Public Muni Operations\" (ordinance). Mayor Lurie wrote the proponent argument.",
     "RTM: the Regional Transit Measure. The Board consolidated the Public Transit Revenue Measure District special election with Nov 3 on Sep 29 (unanimous).",
     "Mission Local headline (preliminary): \"Measures to rescue BART, Muni from financial ruin winning with unexpected ease.\"",
@@ -588,10 +594,11 @@
    "id": "datacenters",
    "title": "Moratorium on new data centers",
    "topic": "Housing & zoning",
-   "status": "Passed first reading 11-0 on Oct 6",
+   "status": "Moratorium extended to September 2027; Mayor signed Nov 23",
    "next": "Final vote not yet in the record opened for this update.",
    "summary": "Supervisor Walton's urgency ordinance would pause new data centers citywide for 45 days while the City studies rules for them. As an urgency measure it needs 9 of 11 votes; it received 11 on first reading.",
    "points": [
+    "Nov 23: the SF Standard reports Mayor Lurie signed the extension the Board passed unanimously on Nov 17, keeping new data centers on hold until September 2027.",
     "Nov 17: an urgency ordinance extending the data center moratorium by 10 months and 15 days passed on first reading 11-0 (from a summary of the draft minutes; check before relying on it).",
     "Oct 6: IMMEDIATELY PASSED ON FIRST READING, Ayes: 11. Co-sponsors: Chan, Fielder, Chen.",
     "The Oct 20 agenda listed 18 public letters about the moratorium (File 261021)."
@@ -610,6 +617,10 @@
     {
      "label": "Oct 20 Board agenda",
      "url": "https://media.api.sf.gov/documents/bag102026_agenda.pdf"
+    },
+    {
+     "label": "SF Standard, Nov 24, 2026",
+     "url": "https://sfstandard.com/2026/11/24/san-francisco-blocks-new-data-centers/"
     }
    ],
    "scope": "council",
@@ -1821,6 +1832,49 @@
   }
  ],
  "council_meetings": [
+  {
+   "body": "Board of Supervisors",
+   "date": "2026-12-01",
+   "minutes_url": "https://media.api.sf.gov/documents/bag120126_agenda.pdf",
+   "minutes_status": "agenda only",
+   "ocr": false,
+   "source_note": "Built from the posted agenda; the minutes were not available when this was updated, so outcomes are not shown.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "Agenda only: final votes were scheduled on the tourist hotel private right of action, the Ethics Commission campaign disclaimer website, the Airport license plate reader policy and Port resilience projects, plus a $17.3 million Homekey+ grant for 835 Turk Street.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "Final readings",
+     "detail": "Files 241212 (tourist hotel private right of action under the Healthy Buildings Ordinance), 260987 (Ethics Commission website in campaign disclaimers), 261035 (Airport surveillance technology policy) and 261087 (Port resilience projects exempt from the Fiscal Feasibility Ordinance).",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "First readings",
+     "detail": "Seven lawsuit settlements, software procurement rules (261053), a Sober Spaces Program and Fund (261101), unpermitted backyard structures (260963), evictions due to nuisance (261104) and Sunnydale HOPE SF streets (261150).",
+     "topic": "Housing & zoning"
+    },
+    {
+     "title": "Housing and homelessness",
+     "detail": "A Homekey+ grant of up to $17.3 million for 835 Turk Street (261212), a loan of up to $15.85 million for SafeHouse at 101 Gough Street (261157), and contracts with Episcopal Community Services (up to $22.7 million) and Abode Services (up to $29.1 million).",
+     "topic": "Health & human services"
+    },
+    {
+     "title": "Airport leases",
+     "detail": "Including a Signature Flight Support fixed-base operator lease with a $42.5 million minimum annual guarantee (261166).",
+     "topic": "Downtown & business"
+    },
+    {
+     "title": "Other resolutions",
+     "detail": "A $2.74 million FEMA grant for the FIFA World Cup (261178), an emergency declaration for 25 Van Ness fire remediation (261215), and a resolution urging SFPD and the Police Commission to adopt sexual assault response recommendations (261268).",
+     "topic": "Public safety"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
   {
    "body": "Board of Supervisors",
    "date": "2026-11-17",
