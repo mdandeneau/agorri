@@ -1,17 +1,78 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "greenland",
- "updated": "2026-12-04T15:58:18.286Z",
+ "updated": "2026-12-05T16:23:20.489Z",
  "sources": {
   "agenda-center": {
-   "ok": false,
-   "error": "https://www.greenland.nh.gov/AgendaCenter: The operation was aborted due to timeout; curl: Command failed: curl -sSL --max-time 60 -A AgorriBot/1.0 (+https://agorri.com; nonpartisan civic information; contact marcdandeneau@gmail.com) -o /home/runner/work/_temp/agorri-3b3ce38f-a711-44b6-93dc-735bc0a5",
-   "checked": "2026-12-04T15:58:18.286Z",
-   "lastOk": "2026-12-03T09:04:09.859Z"
+   "ok": true,
+   "found": 131,
+   "new": 5,
+   "checked": "2026-12-05T16:23:20.489Z",
+   "ms": 7603
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "agenda-center:94db9b67681f",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Agenda: Conservation Commission",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12092026-152",
+   "date": "2026-12-09",
+   "doc": "agenda",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "text": "inbox/greenland/docs/94db9b67681f.txt"
+  },
+  {
+   "key": "agenda-center:29f7093cd2a8",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Agenda: Budget Committee - School Budget Review",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12052026-150",
+   "date": "2026-12-05",
+   "doc": "agenda",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "text": "inbox/greenland/docs/29f7093cd2a8.txt"
+  },
+  {
+   "key": "agenda-center:ac92af03cc7e",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Minutes: Agenda: _11302026-148",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_11302026-148",
+   "date": "2026-11-30",
+   "doc": "minutes",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "text": "inbox/greenland/docs/ac92af03cc7e.txt"
+  },
+  {
+   "key": "agenda-center:783c1f0a8a4f",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Agenda: Budget Committee - Town Budget Review",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_11142026-151",
+   "date": "2026-11-14",
+   "doc": "agenda",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "text": "inbox/greenland/docs/783c1f0a8a4f.txt"
+  },
+  {
+   "key": "agenda-center:39e3364ac28a",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Minutes: Budget Committee - Town Budget Review",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_11142026-151",
+   "date": "2026-11-14",
+   "doc": "minutes",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "text": "inbox/greenland/docs/39e3364ac28a.txt"
+  },
   {
    "key": "agenda-center:592f68cdb156",
    "source": "agenda-center",
@@ -21,7 +82,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/592f68cdb156.txt"
   },
   {
@@ -33,7 +94,7 @@
    "date": "2026-11-30",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/64cd4b4aa7f3.txt"
   },
   {
@@ -45,7 +106,7 @@
    "date": "2026-11-19",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/c87b306c6e3a.txt"
   },
   {
@@ -57,7 +118,7 @@
    "date": "2026-11-16",
    "doc": "minutes",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/dc5c8cf81f26.txt"
   },
   {
@@ -69,7 +130,7 @@
    "date": "2026-11-11",
    "doc": "minutes",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/11faf1360f12.txt"
   },
   {
@@ -81,7 +142,7 @@
    "date": "2026-11-19",
    "doc": "agenda",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/523c436a877a.txt"
   },
   {
@@ -93,7 +154,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/b6e4eef9fd15.txt"
   },
   {
@@ -105,7 +166,7 @@
    "date": "2026-11-05",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/86999f98df57.txt"
   },
   {
@@ -117,7 +178,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/7ed53de2c55c.txt"
   },
   {
@@ -129,7 +190,7 @@
    "date": "2026-11-11",
    "doc": "agenda",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/68f0d97d5b9e.txt"
   },
   {
@@ -141,7 +202,7 @@
    "date": "2026-11-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/21fc236b8012.txt"
   },
   {
@@ -153,7 +214,7 @@
    "date": "2026-11-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/4f0d7ef018af.txt"
   },
   {
@@ -165,7 +226,7 @@
    "date": "2026-10-20",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/35e90ceb5eb4.txt"
   },
   {
@@ -177,7 +238,7 @@
    "date": "2026-10-20",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/0e797267b62b.txt"
   },
   {
@@ -189,7 +250,7 @@
    "date": "2026-10-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/8ce3b75642da.txt"
   },
   {
@@ -201,7 +262,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/c132fb8e90d7.txt"
   },
   {
@@ -213,7 +274,7 @@
    "date": "2026-10-15",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/81e22bbcb36c.txt"
   },
   {
@@ -225,7 +286,7 @@
    "date": "2026-10-15",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/531c5291951e.txt"
   },
   {
@@ -237,7 +298,7 @@
    "date": "2026-10-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/99a7427dd730.txt"
   },
   {
@@ -249,7 +310,7 @@
    "date": "2026-10-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/96d9ce070c8d.txt"
   },
   {
@@ -261,7 +322,7 @@
    "date": "2026-10-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/89c6503b5a20.txt"
   },
   {
@@ -273,7 +334,7 @@
    "date": "2026-10-05",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/bda7ec9db2b9.txt"
   },
   {
@@ -285,7 +346,7 @@
    "date": "2026-10-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/817c74acbf0e.txt"
   },
   {
@@ -297,7 +358,7 @@
    "date": "2026-10-01",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/e717abd71e0b.txt"
   },
   {
@@ -309,7 +370,7 @@
    "date": "2026-09-21",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/da88baa76f7f.txt"
   },
   {
@@ -321,7 +382,7 @@
    "date": "2026-09-21",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/a95509fd770b.txt"
   },
   {
@@ -333,7 +394,7 @@
    "date": "2026-09-17",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/24561f100f89.txt"
   },
   {
@@ -345,7 +406,7 @@
    "date": "2026-09-17",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/fa14d7196236.txt"
   },
   {
@@ -357,7 +418,7 @@
    "date": "2026-09-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/e1fec78292db.txt"
   },
   {
@@ -369,7 +430,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/55f4b2f7d0d4.txt"
   },
   {
@@ -381,7 +442,7 @@
    "date": "2026-09-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/c110f8e8ecc9.txt"
   },
   {
@@ -393,7 +454,7 @@
    "date": "2026-09-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/d4198b85bc44.txt"
   },
   {
@@ -405,7 +466,7 @@
    "date": "2026-09-03",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/b6847d11a148.txt"
   },
   {
@@ -417,7 +478,7 @@
    "date": "2026-09-03",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-05",
    "text": "inbox/greenland/docs/84db8ec95ad7.txt"
   },
   {
@@ -429,7 +490,7 @@
    "date": "2026-08-24",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:88fddad187a6",
@@ -440,7 +501,7 @@
    "date": "2026-08-24",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:fc2e45820f93",
@@ -451,7 +512,7 @@
    "date": "2026-08-20",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:05609bb435f4",
@@ -462,7 +523,7 @@
    "date": "2026-08-20",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:9ea6384192ad",
@@ -473,7 +534,7 @@
    "date": "2026-08-12",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:8374ce30d4ee",
@@ -484,7 +545,7 @@
    "date": "2026-08-12",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:75dc6495ad1e",
@@ -495,7 +556,7 @@
    "date": "2026-08-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:1449737f580f",
@@ -506,7 +567,7 @@
    "date": "2026-08-10",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-05"
   },
   {
    "key": "agenda-center:f2c0dec6d7f4",
