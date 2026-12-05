@@ -1,0 +1,317 @@
+{
+ "as_of": "2026-12-05",
+ "area": "Portsmouth",
+ "note": "What everyday costs are in Portsmouth and which way they are moving, from the agencies and utilities that publish them. Each figure carries its own date and source. Heating fuel prices are New Hampshire averages because no agency publishes a Portsmouth price.",
+ "tiles": [
+  {
+   "value": "$5.35",
+   "label": "Heating oil, a gallon",
+   "note": "New Hampshire residential average, week of Nov. 30, 2026. Down 21.0 cents from the week before and up $1.69 from a year earlier. No agency publishes a town-level price.",
+   "as_of": "2026-11-30",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "$1.69 on a year ago"
+   }
+  },
+  {
+   "value": "14.949¢",
+   "label": "Community Power, per kWh",
+   "note": "Portsmouth Community Power's default supply rate (Granite Basic) from Aug. 1, 2026 through Jan. 31, 2027. Eversource's default supply rate for the same months is 14.009 cents.",
+   "as_of": "2026-07-06",
+   "source": {
+    "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+    "url": "https://www.portsmouthnh.gov/node/727391"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "0.94¢ above Eversource"
+   }
+  },
+  {
+   "value": "$12.05",
+   "label": "Estimated tax rate, FY27",
+   "note": "Per $1,000 of assessed value, from the adopted budget. The state sets the final rate each fall. Last year the city announced it on Dec. 18.",
+   "as_of": "2026-06-08",
+   "source": {
+    "label": "City of Portsmouth, FY27 adopted budget",
+    "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "54¢ on FY26"
+   }
+  },
+  {
+   "value": "$129.13",
+   "label": "Water and sewer, a month",
+   "note": "A typical home using 5 units a month (about 3,740 gallons) under the rates that took effect July 1, 2026.",
+   "as_of": "2026-06-23",
+   "source": {
+    "label": "City of Portsmouth, FY27 Rate and Fee Update",
+    "url": "https://www.portsmouthnh.gov/node/727321"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "$6.78 a month"
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "heat",
+   "title": "Heat",
+   "note": "New Hampshire residential averages. The agency collects them weekly from October through March.",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "rows": [
+    {
+     "id": "heating-oil",
+     "label": "Heating oil",
+     "value": "$5.353",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 21.0 cents in a week. Up $1.687 from a year earlier.",
+     "note": "Filling a 250-gallon tank at this price costs about $1,338, about $422 more than a year ago (calculated from the average).",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    },
+    {
+     "id": "propane",
+     "label": "Propane",
+     "value": "$3.857",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 4.0 cents in a week. Up 37.3 cents from a year earlier.",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electricity",
+   "note": "Supply rates only. Delivery charges are set separately and are the same whichever supplier a home uses.",
+   "rows": [
+    {
+     "id": "pcp",
+     "label": "Portsmouth Community Power, Granite Basic",
+     "value": "14.949",
+     "unit": "cents per kWh",
+     "period": "Aug. 1, 2026 to Jan. 31, 2027",
+     "change": "Includes a 0.668-cent reserve adder.",
+     "note": "The default for Portsmouth homes that have not chosen another supplier.",
+     "as_of": "2026-07-06",
+     "source": {
+      "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+      "url": "https://www.portsmouthnh.gov/node/727391"
+     }
+    },
+    {
+     "id": "eversource",
+     "label": "Eversource default service",
+     "value": "14.009",
+     "unit": "cents per kWh",
+     "period": "Aug. 1, 2026 to Jan. 31, 2027",
+     "change": "Up from 11.303 cents in the six months before.",
+     "note": "The city estimates a home using 650 kWh a month would pay $6.11 a month less on this rate than on Granite Basic.",
+     "as_of": "2026-07-06",
+     "source": {
+      "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+      "url": "https://www.portsmouthnh.gov/node/727391"
+     },
+     "source2": {
+      "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
+      "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Housing",
+   "note": "Sale prices, recent sales and the full market report are on the Housing page.",
+   "link": {
+    "href": "#housing",
+    "label": "Housing"
+   },
+   "rows": [
+    {
+     "id": "median-sale",
+     "label": "Median single-family sale price",
+     "value": "$880,000",
+     "unit": "",
+     "period": "October 2026",
+     "change": "$900,000 a year earlier.",
+     "as_of": "2026-11-05",
+     "source": {
+      "label": "NH REALTORS Local Market Update, Portsmouth (PrimeMLS and ShowingTime)",
+      "url": "https://nhar-public.stats.showingtime.com/docs/lmu/x/Portsmouth?src=map"
+     }
+    },
+    {
+     "id": "rent-nh",
+     "label": "Median rent, New Hampshire",
+     "value": "$2,011",
+     "unit": "a month",
+     "period": "2026",
+     "change": "Rent growth slowed to 2% by mid-2026, from 8% in 2021.",
+     "note": "Statewide figure from New Hampshire Housing's yearly report. No local figure was in the sources opened.",
+     "as_of": "2026-09-28",
+     "source": {
+      "label": "Valley News, on New Hampshire Housing's yearly report (Sept. 28, 2026)",
+      "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bills",
+   "title": "Taxes and city bills",
+   "note": "How the tax rate is built and where the money goes is on Budget and taxes.",
+   "link": {
+    "href": "#budget",
+    "label": "Budget and taxes"
+   },
+   "rows": [
+    {
+     "id": "tax-rate",
+     "label": "Property tax rate, FY27 estimate",
+     "value": "$12.05",
+     "unit": "per $1,000 of assessed value",
+     "period": "Fiscal year 2027",
+     "change": "Up 54 cents (4.67%) from $11.51 in FY26.",
+     "note": "An estimate from the adopted budget. The NH Department of Revenue Administration sets the final rate each fall.",
+     "as_of": "2026-06-08",
+     "source": {
+      "label": "City of Portsmouth, FY27 adopted budget",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+     }
+    },
+    {
+     "id": "tax-median",
+     "label": "Tax on the median single-family home",
+     "value": "$9,365",
+     "unit": "a year",
+     "period": "At the FY27 estimate",
+     "change": "About $420 more than at the FY26 rate.",
+     "note": "Calculated: the $777,200 median single-family value the city cites, times the estimated rate.",
+     "as_of": "2026-06-08",
+     "source": {
+      "label": "City of Portsmouth, FY27 adopted budget",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+     }
+    },
+    {
+     "id": "water-sewer",
+     "label": "Water and sewer, typical home",
+     "value": "$129.13",
+     "unit": "a month",
+     "period": "Rates effective July 1, 2026",
+     "change": "Up $6.78 a month from FY26.",
+     "note": "For 5 units a month (1 unit is 100 cubic feet, or 748 gallons). Includes an $18.98 fixed monthly charge.",
+     "as_of": "2026-06-23",
+     "source": {
+      "label": "City of Portsmouth, FY27 Rate and Fee Update",
+      "url": "https://www.portsmouthnh.gov/node/727321"
+     }
+    }
+   ]
+  }
+ ],
+ "coming": [
+  {
+   "when": "Not yet announced",
+   "title": "Final FY27 tax rate and first-half tax bills",
+   "text": "The state sets the final rate each fall. Last year the city announced the rate on Dec. 18 and made first-half bills available Dec. 24, due Jan. 29.",
+   "source": {
+    "label": "City of Portsmouth, FY26 tax rate announcement (Dec. 18, 2025)",
+    "url": "https://www.portsmouthnh.gov/node/726107"
+   },
+   "source2": {
+    "label": "City of Portsmouth, Tax Collector",
+    "url": "https://www.portsmouthnh.gov/tax-collector"
+   }
+  },
+  {
+   "date": "2027-02-01",
+   "title": "New electricity supply rates start",
+   "text": "Both the Community Power and Eversource default supply rates run through Jan. 31, 2027. New rates for the following six months take effect Feb. 1.",
+   "source": {
+    "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+    "url": "https://www.portsmouthnh.gov/node/727391"
+   }
+  }
+ ],
+ "notYet": [
+  {
+   "label": "Gasoline",
+   "text": "AAA publishes a daily New Hampshire average. The copy that could be opened on Dec. 5 was out of date, so no price is shown yet.",
+   "source": {
+    "label": "AAA gas prices, New Hampshire",
+    "url": "https://gasprices.aaa.com/?state=NH"
+   }
+  },
+  {
+   "label": "Rent in Portsmouth",
+   "text": "Only a statewide median was in the sources opened."
+  },
+  {
+   "label": "Groceries and child care",
+   "text": "No source is set up yet."
+  }
+ ],
+ "watch": [
+  {
+   "id": "eia-heating",
+   "what": "Heating oil and propane",
+   "cadence": "Weekly, October through March (Wednesdays)",
+   "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+  },
+  {
+   "id": "pcp-rates",
+   "what": "Community Power and Eversource supply rates",
+   "cadence": "Twice a year: rates change Feb. 1 and Aug. 1",
+   "url": "https://www.portsmouthnh.gov/city/portsmouth-community-power"
+  },
+  {
+   "id": "tax-rate",
+   "what": "Final tax rate and bill dates",
+   "cadence": "Each fall",
+   "url": "https://www.portsmouthnh.gov/tax-collector"
+  },
+  {
+   "id": "water-sewer",
+   "what": "Water and sewer rates",
+   "cadence": "Yearly, with the budget (July 1)",
+   "url": "https://www.portsmouthnh.gov/node/727321"
+  },
+  {
+   "id": "aaa-gas",
+   "what": "Gasoline",
+   "cadence": "Weekly",
+   "url": "https://gasprices.aaa.com/?state=NH"
+  },
+  {
+   "id": "nh-housing-rent",
+   "what": "Rent",
+   "cadence": "Yearly (New Hampshire Housing report)",
+   "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+  }
+ ]
+}

@@ -66,7 +66,7 @@ for (const t of units) {
   const QS = opt('questions');
   if (QS) { const ids = new Set(); (QS.questions || []).forEach((q, i) => { if (!q.id || !q.date || !q.text || !q.status) errs.push(`${id}: questions[${i}] needs id, date, text and status`); if (ids.has(q.id)) errs.push(`${id}: question id ${q.id} is used twice`); ids.add(q.id); if (!['draft', 'approved', 'retired'].includes(q.status)) errs.push(`${id}: question ${q.id} status must be draft, approved or retired`); if (q.issue && P && !(q.town && id.includes(':') && !id.endsWith(':' + q.town)) && !(P.issues || []).some(x => x.id === q.issue)) errs.push(`${id}: question ${q.id} links to unknown issue ${q.issue}`); if (q.text && q.text.length > 220) warns.push(`${id}: question ${q.id} is long; keep it to one sentence`); });
     if (!(QS.questions || []).some(q => q.status === 'approved' && q.date <= today)) warns.push(`${id}: no approved question for today`); }
-  const SP = opt('sports'), MK = opt('market'), SC = opt('schools'), FA = opt('faith'), FT = opt('featured');
+  const SP = opt('sports'), MK = opt('market'), SC = opt('schools'), FA = opt('faith'), FT = opt('featured'), CS = opt('costs');
   // ---- consistency: every section of a live town refreshed together, and shapes the page relies on ----
   if (!t.paused) {
     const fresh = (what, d, max) => { if (!d) { stale(`${id}: ${what} has no as_of`); return; } const n = daysAgo(d); if (n > max) stale(`${id}: ${what} is ${n} days old (limit ${max})`); };
@@ -78,6 +78,7 @@ for (const t of units) {
     if (B) fresh('beyond', B.as_of, 30);
     if (CD && CD.election && CD.election.date >= today) fresh('candidates', CD.as_of, 7);
     if (FT) fresh('featured', FT.as_of, 3);
+    if (CS) fresh('costs', CS.as_of, 7); if (BZ && BZ.jobs) fresh('jobs', BZ.jobs.as_of, 7);
   }
   if (SP) {
     // a team whose source stopped updating is left honest: recordAsOf stays old, needs_review says why, and it is exempt from the same-date rule
@@ -99,9 +100,18 @@ for (const t of units) {
     (BZ.changedHands || []).forEach((x, i) => { if (!x.name || !x.date || !x.source || !x.source.url) errs.push(`${id}: business.changedHands[${i}] needs name, date and source.url`); });
     [...(BZ.openings || []), ...(BZ.closures || [])].forEach((x, i) => { if (x.date && !/^\d{4}-\d{2}(-\d{2})?$/.test(x.date)) errs.push(`${id}: business opening/closing "${x.name}" date must be YYYY-MM-DD or YYYY-MM`); });
   }
+  if (CS) {
+    (CS.tiles || []).forEach((x, i) => { if (!x.value || !x.label || !x.source || !x.source.url) errs.push(`${id}: costs.tiles[${i}] needs value, label and source.url`); if (String(x.value).length > 16) errs.push(`${id}: costs.tiles[${i}] value "${x.value}" is too long for a tile`); });
+    (CS.groups || []).forEach(g => (g.rows || []).forEach((r, i) => { if (!r.label || !r.value || !r.source || !r.source.url) errs.push(`${id}: costs ${g.title || g.id} row ${i} needs label, value and source.url`); if (!/^\d{4}-\d{2}-\d{2}$/.test(r.as_of || '')) errs.push(`${id}: costs ${g.title || g.id} row "${r.label}" needs as_of (YYYY-MM-DD)`); }));
+    (CS.coming || []).forEach((n, i) => { if (!n.title || !(n.date || n.when) || !n.source || !n.source.url) errs.push(`${id}: costs.coming[${i}] needs title, date or when, and source.url`); if (n.date && n.date < today) warns.push(`${id}: costs.coming "${n.title}" is past; update or remove it`); });
+  }
+  if (BZ && BZ.jobs) {
+    (BZ.jobs.employers || []).forEach((e, i) => { if (!e.name || !e.url || !e.source || !e.source.url) errs.push(`${id}: business.jobs.employers[${i}] needs name, url and source.url`); });
+    (BZ.jobs.postings || []).forEach((p, i) => { if (!p.id || !p.title || !p.employer || !p.url || !p.source || !p.source.url) errs.push(`${id}: business.jobs.postings[${i}] needs id, title, employer, url and source.url`); if (p.seen && daysAgo(p.seen) > 21) warns.push(`${id}: job posting "${p.title}" was last seen ${daysAgo(p.seen)} days ago; confirm it is still open`); });
+  }
   // a Town (or a region of towns) should not call itself a city in its own notes and labels
-  if (t.kind === 'Town' || t.subtowns) { const ntxt = JSON.stringify([L && L.note, BZ && BZ.note, PK && PK.note, MK && MK.note, SP && SP.note, SC && SC.note]); if (/\bthe city\b|City Hall|city's/i.test(ntxt)) warns.push(`${id}: a data note says "city" for a town; say town`); }
-  const txt = JSON.stringify([P, L, B, PK, BZ, CD, QS, SP, MK, SC, FA, FT]);
+  if (t.kind === 'Town' || t.subtowns) { const ntxt = JSON.stringify([L && L.note, BZ && BZ.note, PK && PK.note, MK && MK.note, SP && SP.note, SC && SC.note, CS && CS.note, BZ && BZ.jobs && BZ.jobs.note]); if (/\bthe city\b|City Hall|city's/i.test(ntxt)) warns.push(`${id}: a data note says "city" for a town; say town`); }
+  const txt = JSON.stringify([P, L, B, PK, BZ, CD, QS, SP, MK, SC, FA, FT, CS]);
   if (txt.includes('—')) errs.push(`${id}: em dash found in data (house style: none)`);
 }
 warns.forEach(w => console.log('WARN ' + w));
