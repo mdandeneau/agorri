@@ -59,6 +59,18 @@ Official sources for the live feed: [{id, who, platform, type rss|atom|bluesky, 
 ## business.json: economy (Business page, "The local economy"; Layout 2 Business block)
 {area, asOf, tiles [{label, value (display string), sub, source {label, url}}], industries {title, sub, source, rows [{label, jobs (thousands), chg (12-month % change)}]} or null, employers {title, sub (say how old the list is), source, rows [{name, what, n}]} or null, notes [{text, source}]}. Use the BLS area pages (labor force, jobs by supersector) where they exist; say "preliminary" where BLS does.
 
+## business.json: jobs (Business page, "Jobs")
+{as_of, note, employers [{id, name, kind, open (number the employer's page shows, or null when it cannot be read), as_of, url (where residents see the openings), breakdown [{label, n}], note, source {label, url}}], postings [{id, title, employer, hours, pay (as printed, or null), town, url, more (job description link), seen (the last day the posting was on the employer's page), note, source}], links [{name, what, url}]}. Public employers' own hiring pages only. Titles, hours, pay and links as printed; no descriptions. Drop a posting when it leaves the employer's page.
+
+## costs.json (Cost of living page)
+{as_of, area, note, tiles [], groups [], coming [], notYet [], watch []}.
+- `tiles`: the By the numbers row, same shape as business.json stats (`value` at most 16 characters, `label`, `note`, `as_of`, `source`, `icon`, `delta`).
+- `groups`: [{id, title, note, link {href, label} to the page with more, source (when every row shares one; shown once under the group), rows [{id, label, value (display string), unit, period, change (plain sentence naming what it is compared with), note, as_of (YYYY-MM-DD, the date of the figure), source {label, url}, source2}]}].
+- `coming`: [{date (YYYY-MM-DD) or when (words, when no date is announced), title, text, source}], what changes next. Remove items once they pass.
+- `notYet`: [{label, text, source}], costs residents would expect that have no figure yet, and why.
+- `watch`: [{id, what, cadence, url}], the pages the weekly refresh re-reads.
+- Statewide figures say so in the label or note; never present a statewide figure as the town's. Any figure Agorri computed says "Calculated" and from what.
+
 ## business.json: stats (Business page, "By the numbers")
 Each stat: `value`, `label`, `note`, `as_of`, `source` {label, url}, plus optional visual fields. Every number in these fields must come from the stat's own source.
 - `icon`: money, parking, people, building, store, jobs, chart, loan, ship, event, news or map.
