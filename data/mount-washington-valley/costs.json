@@ -1,0 +1,411 @@
+{
+ "as_of": "2026-12-06",
+ "area": "Mount Washington Valley",
+ "note": "What everyday costs are in the valley and which way they are moving, from the agencies and utilities that publish them. Each figure carries its own date and source. Heating fuel prices are New Hampshire averages because no agency publishes a town-level price.",
+ "tiles": [
+  {
+   "value": "$5.35",
+   "label": "Heating oil, a gallon",
+   "note": "New Hampshire residential average, week of Nov. 30, 2026. Down 21.0 cents from the week before and up $1.69 from a year earlier. No agency publishes a town-level price.",
+   "as_of": "2026-11-30",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "$1.69 on a year ago"
+   }
+  },
+  {
+   "value": "$3.86",
+   "label": "Propane, a gallon",
+   "note": "New Hampshire residential average, week of Nov. 30, 2026. Down 4.0 cents from the week before and up 37.3 cents from a year earlier.",
+   "as_of": "2026-11-30",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "37¢ on a year ago"
+   }
+  },
+  {
+   "value": "$3.64",
+   "label": "Gasoline, a gallon",
+   "note": "Regular, New Hampshire average on Dec. 4, 2026. Down 11 cents in a week and 51 cents in a month.",
+   "as_of": "2026-12-04",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "down",
+    "text": "11¢ in a week"
+   }
+  },
+  {
+   "value": "$5.76",
+   "label": "Diesel, a gallon",
+   "note": "New Hampshire average on Dec. 4, 2026.",
+   "as_of": "2026-12-04",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "icon": "money"
+  },
+  {
+   "value": "14.009¢",
+   "label": "Eversource supply, per kWh",
+   "note": "Eversource's default supply rate from Aug. 1, 2026 through Jan. 31, 2027, for homes on Eversource default service. It was 11.303 cents in the six months before.",
+   "as_of": "2026-07-06",
+   "source": {
+    "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
+    "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "from 11.303¢"
+   }
+  },
+  {
+   "value": "$576,750",
+   "label": "Median home price, Carroll County",
+   "note": "Single-family homes, October 2026. It was $500,000 a year earlier.",
+   "as_of": "2026-11-05",
+   "source": {
+    "label": "NH REALTORS Local Market Update, Carroll County (PrimeMLS and ShowingTime)",
+    "url": "https://nhar-public.stats.showingtime.com/docs/lmu/x/CarrollCounty?src=map"
+   },
+   "icon": "money"
+  }
+ ],
+ "groups": [
+  {
+   "id": "heat",
+   "title": "Heat",
+   "note": "New Hampshire residential averages. The agency collects them weekly from October through March.",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "rows": [
+    {
+     "id": "heating-oil",
+     "label": "Heating oil",
+     "value": "$5.353",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 21.0 cents in a week. Up $1.687 from a year earlier.",
+     "note": "Filling a 250-gallon tank at this price costs about $1,338, about $422 more than a year ago (calculated from the average).",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    },
+    {
+     "id": "propane",
+     "label": "Propane",
+     "value": "$3.857",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 4.0 cents in a week. Up 37.3 cents from a year earlier.",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electricity",
+   "note": "Supply rate only. Delivery charges are set separately.",
+   "rows": [
+    {
+     "id": "eversource",
+     "label": "Eversource default service",
+     "value": "14.009",
+     "unit": "cents per kWh",
+     "period": "Aug. 1, 2026 to Jan. 31, 2027",
+     "change": "Up from 11.303 cents in the six months before.",
+     "note": "For homes on Eversource default service. Homes served by another utility pay that utility's rate.",
+     "as_of": "2026-07-06",
+     "source": {
+      "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
+      "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasoline and diesel",
+   "note": "AAA daily averages for New Hampshire. The only metro figures published are for Portsmouth-Rochester and Manchester. Prices at individual stations vary.",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "rows": [
+    {
+     "id": "gas-nh",
+     "label": "Regular gasoline, New Hampshire",
+     "value": "$3.64",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "Down 2 cents in a day, 11 cents in a week and 51 cents in a month.",
+     "note": "14 cents above the national average of $3.50.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
+     }
+    },
+    {
+     "id": "diesel-nh",
+     "label": "Diesel, New Hampshire",
+     "value": "$5.76",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Housing",
+   "note": "Sale prices, recent sales and the full market report are on the Housing page.",
+   "link": {
+    "href": "#housing",
+    "label": "Housing"
+   },
+   "rows": [
+    {
+     "id": "median-sale",
+     "label": "Median single-family sale price, Carroll County",
+     "value": "$576,750",
+     "unit": "",
+     "period": "October 2026",
+     "change": "$500,000 a year earlier.",
+     "as_of": "2026-11-05",
+     "source": {
+      "label": "NH REALTORS Local Market Update, Carroll County (PrimeMLS and ShowingTime)",
+      "url": "https://nhar-public.stats.showingtime.com/docs/lmu/x/CarrollCounty?src=map"
+     }
+    },
+    {
+     "id": "rent-nh",
+     "label": "Median rent, New Hampshire",
+     "value": "$2,011",
+     "unit": "a month",
+     "period": "2026",
+     "change": "Rent growth slowed to 2% by mid-2026, from 8% in 2021.",
+     "note": "Statewide figure from New Hampshire Housing's yearly report. No local figure was in the sources opened.",
+     "as_of": "2026-09-28",
+     "source": {
+      "label": "Valley News, on New Hampshire Housing's yearly report (Sept. 28, 2026)",
+      "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bills",
+   "title": "Property tax rates by town",
+   "note": "Total rate for the 2025 tax year: town, local school, state education and county. Precincts add their own rate on top. The 2026 rates had not been published in the sources opened. Each town's budget is on Budget and taxes.",
+   "link": {
+    "href": "#budget",
+    "label": "Budget and taxes"
+   },
+   "source": {
+    "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+    "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+   },
+   "rows": [
+    {
+     "id": "tax-conway",
+     "label": "Conway",
+     "value": "$11.54",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-bartlett",
+     "label": "Bartlett",
+     "value": "$6.02",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-tamworth",
+     "label": "Tamworth",
+     "value": "$14.78",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-madison",
+     "label": "Madison",
+     "value": "$8.98",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-freedom",
+     "label": "Freedom",
+     "value": "$7.39",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-jackson",
+     "label": "Jackson",
+     "value": "$8.61",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-albany",
+     "label": "Albany",
+     "value": "$6.99",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-eaton",
+     "label": "Eaton",
+     "value": "$14.74",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    },
+    {
+     "id": "tax-harts-location",
+     "label": "Hart's Location",
+     "value": "$2.62",
+     "unit": "per $1,000 of assessed value",
+     "period": "2025 tax year",
+     "as_of": "2026-01-23",
+     "source": {
+      "label": "NH Department of Revenue Administration, 2025 Municipal Tax Rates (completed as of January 23, 2026), copy posted by the Town of Acworth",
+      "url": "https://www.acworthnh.net/_files/ugd/a327e9_a3f47ac2d74a46b7bb7c6b1467f85e8c.pdf"
+     }
+    }
+   ]
+  }
+ ],
+ "coming": [
+  {
+   "date": "2027-02-01",
+   "title": "New Eversource supply rate starts",
+   "text": "The current default supply rate runs through Jan. 31, 2027. The rate for the following six months takes effect Feb. 1.",
+   "source": {
+    "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
+    "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+   }
+  }
+ ],
+ "notYet": [
+  {
+   "label": "Other electric utilities",
+   "text": "Which utility serves each valley town, and rates other than Eversource's, are not shown yet."
+  },
+  {
+   "label": "2026 tax rates",
+   "text": "Not yet published in the sources opened."
+  },
+  {
+   "label": "Water and sewer",
+   "text": "Precinct and town water rates are not shown yet."
+  },
+  {
+   "label": "Rent in the valley",
+   "text": "Only a statewide median was in the sources opened."
+  }
+ ],
+ "watch": [
+  {
+   "id": "eia-heating",
+   "what": "Heating oil and propane",
+   "cadence": "Weekly, October through March (Wednesdays)",
+   "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+  },
+  {
+   "id": "eversource-rate",
+   "what": "Eversource default supply rate",
+   "cadence": "Twice a year: rates change Feb. 1 and Aug. 1",
+   "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+  },
+  {
+   "id": "aaa-gas",
+   "what": "Gasoline and diesel",
+   "cadence": "Weekly (AAA publishes daily)",
+   "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+  },
+  {
+   "id": "nh-housing-rent",
+   "what": "Rent",
+   "cadence": "Yearly (New Hampshire Housing report)",
+   "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+  }
+ ]
+}

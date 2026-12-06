@@ -811,5 +811,86 @@
     }
    }
   ]
+ },
+ "jobs": {
+  "as_of": "2026-12-05",
+  "note": "Openings at public employers, read from each employer's own hiring page. Private employers are not listed yet.",
+  "employers": [
+   {
+    "id": "schools",
+    "name": "Portsmouth School Department",
+    "kind": "Schools",
+    "open": 65,
+    "as_of": "2026-12-05",
+    "url": "https://www.applitrack.com/portsmouth/onlineapp/default.aspx?all=1",
+    "breakdown": [
+     {
+      "label": "Paraeducators",
+      "n": 13
+     },
+     {
+      "label": "Tutors and student support",
+      "n": 9
+     },
+     {
+      "label": "Athletics and activities",
+      "n": 8
+     },
+     {
+      "label": "Long-term substitutes",
+      "n": 8
+     },
+     {
+      "label": "Interns",
+      "n": 6
+     },
+     {
+      "label": "Elementary teachers",
+      "n": 4
+     },
+     {
+      "label": "Food services",
+      "n": 2
+     },
+     {
+      "label": "Maintenance and custodial",
+      "n": 2
+     }
+    ],
+    "note": "The count includes 9 volunteer listings. By school: New Franklin 13, Dondero 12, Portsmouth Middle 11, Portsmouth High 10, Little Harbour 5, districtwide 12.",
+    "source": {
+     "label": "Portsmouth School Department, online applications",
+     "url": "https://www.applitrack.com/portsmouth/onlineapp/"
+    }
+   },
+   {
+    "id": "city",
+    "name": "City of Portsmouth",
+    "kind": "City",
+    "open": null,
+    "as_of": "2026-12-05",
+    "url": "https://cop.criterionhcm.com/jobs/481/1/",
+    "note": "The city posts every open competitive position through Human Resources. Its listings load inside the city's hiring system, so they are not counted here yet.",
+    "source": {
+     "label": "City of Portsmouth Human Resources, Work with us",
+     "url": "https://www.portsmouthnh.gov/hr/work"
+    }
+   },
+   {
+    "id": "police",
+    "name": "Portsmouth Police Department",
+    "kind": "Police",
+    "open": null,
+    "as_of": "2026-12-05",
+    "url": "https://www.portsmouthnh.gov/police/employment-opportunities",
+    "note": "Lists five categories: entry-level officer, lateral transfer officer, part-time auxiliary officer, public safety dispatcher and civilian positions. Applications go through PoliceApp.",
+    "source": {
+     "label": "Portsmouth Police Department, Employment Opportunities",
+     "url": "https://www.portsmouthnh.gov/police/employment-opportunities"
+    }
+   }
+  ],
+  "postings": [],
+  "links": []
  }
 }

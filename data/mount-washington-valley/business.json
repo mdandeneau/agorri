@@ -605,5 +605,112 @@
     "source": null
    }
   ]
+ },
+ "jobs": {
+  "as_of": "2026-12-05",
+  "note": "Openings at public employers, read from each employer's own hiring page. Private employers are not listed yet.",
+  "employers": [
+   {
+    "id": "conway",
+    "name": "Town of Conway",
+    "kind": "Town",
+    "open": 2,
+    "as_of": "2026-12-05",
+    "url": "https://conwaynh.gov/pages/employment",
+    "note": "The town accepts applications only for positions that are open.",
+    "source": {
+     "label": "Town of Conway, Employment",
+     "url": "https://conwaynh.gov/pages/employment"
+    }
+   },
+   {
+    "id": "conway-police",
+    "name": "Conway Police Department",
+    "kind": "Police",
+    "open": 3,
+    "as_of": "2026-11-30",
+    "url": "https://www.conwaypdnh.gov/information/employment",
+    "note": "One patrol officer and two dispatchers, as the department listed them on Nov. 30. Applications go through PoliceApp.",
+    "source": {
+     "label": "Conway Police Department, Employment",
+     "url": "https://www.conwaypdnh.gov/information/employment"
+    }
+   },
+   {
+    "id": "sau9",
+    "name": "School Administrative Unit 9 (Conway School District)",
+    "kind": "Schools",
+    "open": null,
+    "as_of": "2026-12-05",
+    "url": "https://sau9.schoolspring.com/",
+    "note": "School openings are posted on SchoolSpring, which could not be read from here, so they are not counted yet.",
+    "source": {
+     "label": "SAU 9 on SchoolSpring",
+     "url": "https://sau9.schoolspring.com/"
+    }
+   }
+  ],
+  "postings": [
+   {
+    "id": "conway-collections-clerk",
+    "title": "Collections Clerk",
+    "employer": "Town of Conway",
+    "hours": null,
+    "pay": null,
+    "town": "Conway",
+    "url": "https://conwaynh.gov/uploads/ad170959-proof.pdf",
+    "more": "https://conwaynh.gov/uploads/full-time-clerk-job-description-10.22.26.pdf",
+    "seen": "2026-12-05",
+    "source": {
+     "label": "Town of Conway, Employment",
+     "url": "https://conwaynh.gov/pages/employment"
+    }
+   },
+   {
+    "id": "conway-highway-truck-driver",
+    "title": "Highway Truck Driver",
+    "employer": "Town of Conway",
+    "hours": null,
+    "pay": "$22 to $24 an hour",
+    "town": "Conway",
+    "url": "https://conwaynh.gov/uploads/truck-driver-job-posting-5-6-25.pdf",
+    "more": "https://conwaynh.gov/uploads/job-desc-highway-truck-driver-5-6-25-1-.pdf",
+    "seen": "2026-12-05",
+    "note": "Pay as printed on the posting, which says the town provides training for a commercial license.",
+    "source": {
+     "label": "Town of Conway, Employment",
+     "url": "https://conwaynh.gov/pages/employment"
+    }
+   },
+   {
+    "id": "conway-pd-patrol-officer",
+    "title": "Patrol Officer",
+    "employer": "Conway Police Department",
+    "hours": "Full time",
+    "pay": null,
+    "town": "Conway",
+    "url": "https://www.conwaypdnh.gov/information/employment",
+    "seen": "2026-11-30",
+    "source": {
+     "label": "Conway Police Department, Employment",
+     "url": "https://www.conwaypdnh.gov/information/employment"
+    }
+   },
+   {
+    "id": "conway-pd-dispatcher",
+    "title": "Dispatcher (2 positions)",
+    "employer": "Conway Police Department",
+    "hours": "Full time",
+    "pay": null,
+    "town": "Conway",
+    "url": "https://www.conwaypdnh.gov/information/employment",
+    "seen": "2026-11-30",
+    "source": {
+     "label": "Conway Police Department, Employment",
+     "url": "https://www.conwaypdnh.gov/information/employment"
+    }
+   }
+  ],
+  "links": []
  }
 }
