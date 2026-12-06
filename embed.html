@@ -16,6 +16,8 @@
   It only reads the same public files the site reads. It sets no cookies, stores nothing, and does not count views.
 -->
 <style>
+/* The frame that holds this page is given the same 14px corner radius by the copied code (see emCode in index.html),
+   so the corners stay round on any host page, light or dark. */
 :root{--surface:#FFFFFF;--line:#E4E6EB;--ink:#050505;--ink2:#3B4452;--muted:#65676B;--accent:#1B74E4;--soft:#F0F2F5}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--surface:#242526;--line:#3E4042;--ink:#E4E6EB;--ink2:#C9CCD1;--muted:#B0B3B8;--accent:#4599FF;--soft:#3A3B3C}}
 :root[data-theme="dark"]{color-scheme:dark;--surface:#242526;--line:#3E4042;--ink:#E4E6EB;--ink2:#C9CCD1;--muted:#B0B3B8;--accent:#4599FF;--soft:#3A3B3C}
@@ -105,9 +107,11 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius
     const mine = x => { if (!gov || !x.town) return true; const tw = String(x.town); return tw.includes(gov.name) || tw.includes(st.name) || /valley|all towns/i.test(tw); };
     const N = ((L && L.notices) || []).filter(x => x && x.title && x.date && x.source && /^https?:/.test(x.source.url || '') && mine(x));
     const end = x => String(x.until || x.date);
-    // what is still ahead comes first, soonest first; then the most recent ones that have passed
-    rows = N.filter(x => end(x) >= TODAY).sort((a, b) => a.date.localeCompare(b.date)).concat(N.filter(x => end(x) < TODAY).sort((a, b) => b.date.localeCompare(a.date)))
-      .map(x => ({ title: x.title, date: x.date, meta: [x.kind || 'Notice', x.source.label || ''].filter(Boolean).join(' · '), href: x.source.url }));
+    // "date" is when a notice starts or was posted and "until" is its last day, so the last day decides the order:
+    // what is still ahead comes first, soonest first; then the ones that have passed, most recent first.
+    // No date is printed beside a notice: its title already says when, and the source line often carries the posting date.
+    rows = N.filter(x => end(x) >= TODAY).sort((a, b) => end(a).localeCompare(end(b))).concat(N.filter(x => end(x) < TODAY).sort((a, b) => end(b).localeCompare(end(a))))
+      .map(x => ({ title: x.title, meta: [x.kind || 'Notice', x.source.label || ''].filter(Boolean).join(' · '), href: x.source.url }));
   }
   else if (show === 'viewed') {
     const v = await get('/api/views?town=' + encodeURIComponent(T.id) + (gov ? '&place=' + encodeURIComponent(gov.id) : '') + '&days=7&limit=30');
