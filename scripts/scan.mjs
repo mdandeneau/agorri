@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
 const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -88,8 +88,8 @@ for (const t of towns) {
       if (l3.n < 6) problems.push(`${label}/home layout 3: only ${l3.n} sections`);
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
-    // Home layouts 4 (at a glance), 5 (two weeks) and 6 (take action)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps']]) {
+    // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action) and 7 (records first)
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);

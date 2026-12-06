@@ -1603,6 +1603,54 @@ a.wc-t:hover{text-decoration:underline}
 .wk-open>p{margin:4px 0 12px;color:var(--muted);font-size:14px}
 .wk-civic{--wt:#2a78d6}.wk-vote{--wt:#2f6fd6}.wk-event{--wt:#e0861b}.wk-weather{--wt:#c2410c}.wk-biz{--wt:#c04a6b}.wk-news{--wt:#64748b}.wk-record{--wt:#64748b}.wk-sports{--wt:#e0602a}.wk-notice{--wt:#0e8c8c}.wk-road{--wt:#b7791f}
 @media (max-width:600px){.wk-day{grid-template-columns:52px minmax(0,1fr);gap:12px}.wk-date{width:52px;height:52px;border-radius:13px}.wk-date b{font-size:21px}.wk-day::before{left:25px;top:56px}.wk-its{grid-template-columns:1fr}.wk-body h3{font-size:18px;margin-top:4px}}
+/* Layout 7: records first */
+.r7-pro{margin-top:10px;padding:26px 28px;border-radius:26px;background:var(--surface);border:1px solid var(--line);gap:18px}
+.r7-pro-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.r7-half{display:flex;flex-direction:column;gap:10px;min-width:0}
+.r7-half+.r7-half{border-left:1px solid var(--line);padding-left:28px}
+.r7-eye{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;letter-spacing:-.01em;color:var(--ink);margin:0}
+.r7-ic{display:inline-flex;flex:none;width:36px;height:36px;border-radius:11px;align-items:center;justify-content:center;background:color-mix(in srgb,var(--tn) 14%,transparent);color:var(--tn)}
+.r7-stats{display:flex;flex-direction:column}
+.r7-st{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.35}
+.r7-st:first-child{border-top:0}
+.r7-st b{font-size:20px;flex:none;min-width:86px}
+.r7-st span{min-width:0}
+.r7-st small{display:block;color:var(--muted);font-size:13px}
+a.r7-st:hover span{text-decoration:underline}
+.r7-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+.r7-bar>span{margin-right:auto;font-size:14px;color:var(--muted)}
+.r7-sec{margin-top:28px}
+.r7-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
+.r7-chip{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);font:inherit;font-size:13.5px;font-weight:650;cursor:pointer}
+.r7-chip.on{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.r7-note{font-size:13px;color:var(--muted);margin:0 0 10px}
+.r7-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.r7-c{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);min-width:0}
+.r7-ck{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px}
+.r7-kind{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--tn)}
+.r7-ct{font-size:15.5px;font-weight:700;line-height:1.3;color:var(--ink);text-decoration:none}
+.r7-ct:hover{text-decoration:underline}
+.r7-cs{font-size:13.5px;line-height:1.4;color:var(--ink2);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.r7-ca{display:flex;align-items:center;gap:4px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.r7-sh{display:inline-flex;align-items:center;gap:6px;min-height:36px;margin-left:auto;padding:0 10px;border:0;border-radius:8px;background:transparent;color:var(--ink2);font:inherit;font-size:13px;font-weight:650;cursor:pointer}
+.r7-sh:hover{background:var(--soft);color:var(--ink)}
+.r7-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.r7-way{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.r7-way h3{margin:0 0 4px;font-size:16px}
+.r7-way p{margin:0 0 12px;font-size:14px;line-height:1.45;color:var(--ink2)}
+.r7-empty{padding:18px;border-radius:16px;border:1px dashed var(--line);color:var(--ink2);font-size:14px;line-height:1.45}
+@media (max-width:1180px){.r7-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.r7-pro{padding:20px 18px;border-radius:20px}.r7-pro-g{grid-template-columns:1fr;gap:20px}.r7-half+.r7-half{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}.r7-two{grid-template-columns:1fr}}
+@media (max-width:640px){.r7-grid{grid-template-columns:1fr}.r7-bar .btn{flex:1 1 140px;min-height:44px}.r7-chip{min-height:40px}.r7-sh{min-height:44px}.r7-tools .seg{margin-left:0!important;width:100%}.r7-tools .seg button{flex:1;justify-content:center;min-height:40px;padding:0 6px}.r7-way .btn{min-height:44px}}
+/* first paint, before the records arrive: a skeleton instead of a line of text */
+.sk{display:flex;flex-direction:column;gap:12px;margin-top:14px;max-width:760px}
+.sk i,.sk b{display:block;border-radius:12px;background:linear-gradient(90deg,var(--soft) 25%,color-mix(in srgb,var(--soft) 55%,var(--surface)) 37%,var(--soft) 63%);background-size:400% 100%;animation:skm 1.4s ease infinite}
+.sk-r{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sk i{height:96px}
+.sk b{height:14px}.sk b.w8{width:80%}.sk b.w6{width:60%}
+@keyframes skm{0%{background-position:100% 50%}100%{background-position:0 50%}}
+@media (prefers-reduced-motion: reduce){.sk i,.sk b{animation:none}}
+@media (max-width:640px){.sk-r{grid-template-columns:1fr}.sk i{height:64px}}
 /* Layout 6: take action */
 .ac-sec{display:flex;flex-direction:column;margin-top:10px}
 .ac-top{padding:30px 32px 26px;border-radius:26px;background:color-mix(in srgb,var(--accent) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));margin-bottom:8px}
@@ -1694,7 +1742,7 @@ a.wc-t:hover{text-decoration:underline}
     <button class="who" id="who"></button>
   </div>
 </header>
-<main class="wrap" id="app"><div class="stack" style="gap:6px"><h1>Agorri</h1><p class="lead">Government you can see. A voice they can count.</p><p class="muted">Loading records…</p></div></main>
+<main class="wrap" id="app"><div class="stack" style="gap:6px"><h1>Agorri</h1><p class="lead">Government you can see. A voice they can count.</p><div class="sk" aria-hidden="true"><div class="sk-r"><i></i><i></i><i></i></div><b></b><b class="w8"></b><b class="w6"></b></div><p class="sr" role="status">Loading the latest records</p></div></main>
 <nav class="tabbar" id="tabbar"></nav>
 <button class="sitefb" id="sitefb" aria-haspopup="dialog" data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span>Site feedback</span></button>
 <button class="fbbtn" id="ideasbtn" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>Community Feedback<span class="fbcount" id="ideascount"></span></button>
@@ -2131,6 +2179,7 @@ function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#h
  else
  if(h.startsWith('issue-')){html=pageIssue(h.slice(6));active='issues';}
  else if(h.startsWith('official-')){html=pageOfficial(h.slice(9));active='lookup';}
+ else if(h.startsWith('decision-')){const x=h.slice(9);const k=(D.council_meetings||[]).findIndex(m=>m.date===x.slice(0,10)&&(m.decisions||[]).some(d=>d&&r7Slug(d.title)===x.slice(11)));html=pageMeeting(k);active='lookup';}
  else if(h.startsWith('meeting-')){html=pageMeeting(+h.slice(8));active='lookup';}
  else if(h.startsWith('bmeeting-')){html=pageBoardMeeting(+h.slice(9));active='lookup';}
  else if(h==='issues'){html=pageIssues();active='issues';}
@@ -3675,11 +3724,11 @@ document.addEventListener('change',e=>{const w=e.target.closest('[data-trward]')
 /* ---- Saved Home layouts (picker in the top bar, kept in this browser). Layout 1 is the Home as it was (pageHome3).
    Layout 2 keeps everything above "What X is talking about" and replaces the rest with a block for each section of the
    site: a graphic drawn from that section's own data and a live headline. Add a layout here to put it in the picker. ---- */
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'}];
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
@@ -3777,6 +3826,64 @@ function hxRecord(){const M=(D.council_meetings||[]).slice(0,5).reverse();if(!M.
 function hxIdeas(){const R=allRequests();const n=R.length;const top=R.slice().sort((a,b)=>reqVotes(b)-reqVotes(a))[0];
  const g=HX_ART.ideas+(top?`<span class="hx-badge wide">${esc(top.title)}</span>`:'');
  return {tone:'ideas',k:'Community Feedback',href:'#ideas',h:`Ideas for ${TN()}`,s:n?`${n} idea${n===1?'':'s'} so far. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`:`Post one. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`,go:'Add an idea',g};}
+/* ===== Layout 7: Records first. The tagline's two promises shown with the town's own records. Every record can be saved
+   (star), commented on or shared by link; filters by kind and date; the two feedback routes explained side by side. ===== */
+var R7F='Decisions',R7D=30,R7N=0;const r7Page=()=>(typeof innerWidth==='number'&&innerWidth<=640)?5:9;
+const r7Slug=t=>String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60);
+const R7_SH='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>';
+const R7_IC={bulb:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',site:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',eye:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',tally:'<path d="M5 4v16M10 4v16M15 4v16M3 16 21 8"/>'};
+const r7Ic=k=>`<span class="r7-ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">${R7_IC[k]}</svg></span>`;
+function r7ShareBtn(o,cls,label){return `<button type="button" class="${cls}" data-r7share="${esc(JSON.stringify(o))}">${R7_SH}<span>${esc(label||'Share')}</span></button>`;}
+function r7Items(){const out=[];
+ try{(D.council_meetings||[]).forEach(m=>(m.decisions||[]).forEach(d=>{if(!d||!d.title||!m.date)return;const id=m.date+':'+r7Slug(d.title);const oc=d.outcome?d.outcome.charAt(0).toUpperCase()+d.outcome.slice(1):'';out.push({g:'Decisions',kind:'Decision',tone:'record',title:d.title,sub:[oc,(m.body||GB())+' meeting'].filter(Boolean).join(' · '),date:m.date,href:'#decision-'+id,ref:{t:'decision',id,label:d.title,href:'#decision-'+id}});}));}catch(e){}
+ try{((LX&&LX.notices)||[]).filter(worksTownOk).forEach(n=>{if(!n||!n.title||!n.date||!n.source||!n.source.url)return;out.push({g:'Notices',kind:n.kind||'Notice',tone:'local',title:n.title,sub:n.detail||n.source.label||'',date:n.date,href:n.source.url,ext:true,ref:{t:'notice',id:n.source.url,label:n.title,url:n.source.url}});});}catch(e){}
+ return out;}
+function r7Issues(){let I=(D&&D.issues)||[];try{const r=voteRank().map(x=>x.i);if(r.length)I=r;}catch(e){}return I.map(i=>({g:'Being decided',kind:'Being decided',tone:'issues',title:i.title,sub:typeof i.next==='string'&&i.next?'Next: '+i.next:(typeof i.status==='string'?i.status:''),date:null,href:'#issue-'+i.id,ref:{t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id}}));}
+function r7Card(x){return `<article class="r7-c hx-${x.tone}"><div class="r7-ck"><span class="r7-kind">${hxI(x.tone,14)}<span>${esc(x.kind)}</span></span>${x.date?`<span class="muted">${esc(fmtD(x.date))}</span>`:''}</div><a class="r7-ct" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}>${esc(x.title)}</a>${x.sub?`<p class="r7-cs">${esc(x.sub)}</p>`:''}<div class="r7-ca">${intBtn(x.ref,{sm:true})}${cmtBtn(x.ref,{sm:true})}${r7ShareBtn({title:x.title,href:x.href},'r7-sh','Share')}</div></article>`;}
+function r7Promise(){const T=(()=>{try{return glanceTiles();}catch(e){return [];}})();const see=T.filter(t=>t.tone==='record'||t.tone==='issues').slice(0,3);
+ const R=(()=>{try{return allRequests();}catch(e){return [];}})();const sup=R.reduce((a,r)=>a+(reqVotes(r)||0),0);
+ const st=t=>`<a class="r7-st" href="${esc(t.href)}"><b class="num">${esc(String(t.v))}</b><span>${esc(t.k)}${t.s?`<small>${esc(t.s)}</small>`:''}</span></a>`;
+ const voice=[{v:R.length.toLocaleString(),k:R.length===1?'Idea from a resident':'Ideas from residents',s:R.length?'Open to support from anyone':'Post the first one',href:'#ideas'}];
+ if(sup)voice.push({v:sup.toLocaleString(),k:sup===1?'Supporter counted':'Supporters counted',s:'Across every idea posted so far',href:'#ideas'});
+ voice.push({v:Number(REQ_T).toLocaleString(),k:'Verified supporters to reach the '+CW1(),s:'The '+CW1()+' then has 30 days to answer',href:'#ideas'});
+ return `<section class="blk r7-pro" aria-label="What Agorri is for"><div class="r7-pro-g">
+  <div class="r7-half hx-record"><h2 class="r7-eye">${r7Ic('eye')}Government you can see</h2><div class="r7-stats">${see.length?see.map(st).join(''):`<a class="r7-st" href="#record"><span>Every meeting and decision, on the record</span></a>`}</div><div class="row" style="gap:8px;flex-wrap:wrap"><button type="button" class="btn" data-jump="r7-records">See the latest records</button></div></div>
+  <div class="r7-half hx-ideas"><h2 class="r7-eye">${r7Ic('tally')}A voice they can count</h2><div class="r7-stats">${voice.map(st).join('')}</div><div class="row" style="gap:8px;flex-wrap:wrap"><button type="button" class="btn primary" data-r7ideas>Add your voice</button></div></div>
+ </div><div class="r7-bar"><span>Know someone in ${esc(TN())} who would want to see this?</span>${r7ShareBtn({title:'Agorri: '+TN(),text:'Government you can see. A voice they can count.',href:'#home'},'btn','Share this page')}<button type="button" class="btn" data-r7copy="#home">Copy link</button></div></section>`;}
+function r7Records(){const all=r7Items().filter(x=>x.date<=TODAY&&(R7F==='All'||x.g===R7F));const iss=R7F==='Being decided';
+ const within=d=>{const from=addDays(TODAY,-d);return all.filter(x=>x.date>=from);};
+ const eff=iss?R7D:([R7D,90,365,3650].filter(d=>d>=R7D).find(d=>within(d).length)||R7D);
+ const rows=iss?r7Issues():within(eff).sort((a,b)=>b.date.localeCompare(a.date));const shown=rows.slice(0,R7N||r7Page());
+ const span=d=>d>=3650?'everything on record':d===365?'the last year':'the last '+d+' days';
+ return `<section class="blk r7-sec" id="r7-records"><div class="hx-hd"><h2>The latest records in ${esc(TN())}</h2><p>What was decided and what was posted, newest first. Star a record to save it, or share it with a neighbor.</p></div>
+  <div class="r7-tools"><span role="group" aria-label="Kind of record" style="display:contents">${['Decisions','Notices','Being decided','All'].map(c=>`<button type="button" class="r7-chip${R7F===c?' on':''}" data-r7f="${c}" aria-pressed="${R7F===c?'true':'false'}">${c}</button>`).join('')}</span>${iss?'':`<span class="seg" role="group" aria-label="How far back" style="margin-left:auto">${[[7,'7 days'],[30,'30 days'],[90,'90 days'],[365,'1 year']].map(([d,l])=>`<button type="button" class="${R7D===d?'on':''}" data-r7d="${d}" aria-pressed="${R7D===d?'true':'false'}">${l}</button>`).join('')}</span>`}</div>
+  ${!iss&&eff!==R7D&&shown.length?`<p class="r7-note">Nothing in ${span(R7D)}, so this shows ${span(eff)}.</p>`:''}
+  ${shown.length?`<div class="r7-grid">${shown.map(r7Card).join('')}</div>`:`<div class="r7-empty">${iss?'Nothing is listed as being decided right now.':'No records of this kind yet.'}</div>`}
+  <div class="row" style="gap:10px;margin-top:12px;flex-wrap:wrap">${rows.length>shown.length?`<button type="button" class="btn" data-r7more>Show ${Math.min(r7Page(),rows.length-shown.length)} more</button>`:''}<a class="btn" href="${iss?'#issues':'#record'}">${iss?'Every issue':'Every meeting and decision'} ›</a></div></section>`;}
+function r7Saved(){const y=yourStuff();return `<section class="blk r7-sec" id="r7-saved"><div class="hx-hd"><h2>Your saved records</h2><p>Kept in this browser. No account needed.</p></div>${y||`<div class="r7-empty">Nothing saved yet. Tap the star on any record and it is kept here, along with anything new on it since your last visit.</div>`}</section>`;}
+function r7Backed(){const R=(()=>{try{return allRequests().slice().sort((a,b)=>reqVotes(b)-reqVotes(a)).slice(0,3);}catch(e){return [];}})();
+ return `<section class="blk r7-sec" id="r7-backed"><div class="hx-hd"><h2>What residents are backing</h2><p>Ideas in order of the supporters counted so far.</p></div>${R.length?`<div class="ac-list">${R.map(r=>`<a class="ac-row" href="#ideas"><span>${esc(r.title)}</span>${reqVotes(r)?`<b class="num">${reqVotes(r)} supporter${reqVotes(r)===1?'':'s'}</b>`:'<b class="num">Support it ›</b>'}</a>`).join('')}</div>`:`<div class="r7-empty">No ideas yet. <a href="#ideas">Post the first one</a>.</div>`}</section>`;}
+function r7Voice(){return `<section class="blk r7-sec" id="r7-voice"><div class="hx-hd"><h2>Two ways to speak up</h2><p>One goes to ${esc(TN())}. The other goes to the people who build this site.</p></div><div class="r7-two">
+  <div class="r7-way hx-ideas">${r7Ic('bulb')}<div><h3>Community feedback</h3><p>An idea or a question for ${esc(TN())}. Neighbors can support it, and at ${Number(REQ_T).toLocaleString()} verified supporters the ${esc(CW1())} has 30 days to answer.</p><button type="button" class="btn primary" data-r7ideas>Share an idea</button></div></div>
+  <div class="r7-way hx-record">${r7Ic('site')}<div><h3>Site feedback</h3><p>Something wrong, missing or confusing on Agorri itself. It goes to the people who build the site, not to ${esc(TN())}.</p><button type="button" class="btn" data-sitefb>Give site feedback</button></div></div>
+ </div><div class="r7-way hx-local" style="margin-top:14px">${r7Ic('mail')}<div><h3>Get the latest ${esc(TN())} records in your inbox</h3><p>The Sunday digest: what changed and what is coming up, once a week. Easy to forward.</p>${S.digest?`<p style="margin:0"><b>Subscribed.</b> <span class="muted">Next: ${nextSunday()}.</span></p>`:`<button type="button" class="btn" data-r7digest>Sign up</button>`}</div></div></section>`;}
+function pageHomeRecords(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${r7Promise()}${r7Records()}${comingStrip()}${r7Saved()}${r7Backed()}${r7Voice()}${foot()}`;}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-r7f],[data-r7d],[data-r7more],[data-r7share],[data-r7copy],[data-r7ideas],[data-r7digest]');if(!t)return;
+ const url=h=>/^https?:/.test(h||'')?h:location.origin+location.pathname+(h||location.hash||'#home');
+ if(t.dataset.r7f!==undefined){R7F=t.dataset.r7f;R7N=0;rerender();return;}
+ if(t.dataset.r7d!==undefined){R7D=+t.dataset.r7d||30;R7N=0;rerender();return;}
+ if(t.dataset.r7more!==undefined){R7N=(R7N||r7Page())+r7Page();rerender();return;}
+ if(t.dataset.r7share!==undefined){let o={};try{o=JSON.parse(t.dataset.r7share);}catch(err){}const u=url(o.href);if(navigator.share){navigator.share({title:o.title||'Agorri',text:o.text||o.title||'',url:u}).catch(()=>{});}else copyText(u,'Link copied. Paste it anywhere.');return;}
+ if(t.dataset.r7copy!==undefined){copyText(url(t.dataset.r7copy),'Link copied. Paste it anywhere.');return;}
+ if(t.dataset.r7ideas!==undefined){openIdeasPanel();return;}
+ if(t.dataset.r7digest!==undefined){const f=document.getElementById('dform');if(f){f.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});const i=document.getElementById('demail');if(i)setTimeout(()=>i.focus({preventScroll:true}),350);}return;}
+});
+/* the picker shows each layout's one-line description while it is open */
+function lytLong(on){const el=document.getElementById('lytsel');if(!el)return;if(on){if(!el.style.width&&el.offsetWidth)el.style.width=el.offsetWidth+'px';}else el.style.width='';Array.from(el.options).forEach(o=>{const l=LAYOUTS.find(x=>x.id===o.value);if(l)o.textContent=on?l.name+': '+l.note:l.name;});}
+document.addEventListener('pointerdown',e=>{if(e.target&&e.target.id==='lytsel')lytLong(true);});
+document.addEventListener('focusin',e=>{if(e.target&&e.target.id==='lytsel')lytLong(true);});
+document.addEventListener('focusout',e=>{if(e.target&&e.target.id==='lytsel')lytLong(false);});
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='lytsel')lytLong(false);});
 /* ===== Layout 4: At a glance (numbers first), Layout 5: This week (time first), Layout 6: Take action (participation first) ===== */
 function lyHi(){const hr=new Date().getHours();return hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';}
 const lyDays=d=>Math.round((ld(d)-ld(TODAY))/864e5);
