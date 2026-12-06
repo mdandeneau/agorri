@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "area": "Mount Washington Valley",
  "note": "What everyday costs are in the valley and which way they are moving, from the agencies and utilities that publish them. Each figure carries its own date and source. Heating fuel prices are New Hampshire averages because no agency publishes a town-level price.",
  "tiles": [
@@ -32,6 +32,32 @@
     "dir": "up",
     "text": "37¢ on a year ago"
    }
+  },
+  {
+   "value": "$3.64",
+   "label": "Gasoline, a gallon",
+   "note": "Regular, New Hampshire average on Dec. 4, 2026. Down 11 cents in a week and 51 cents in a month.",
+   "as_of": "2026-12-04",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "down",
+    "text": "11¢ in a week"
+   }
+  },
+  {
+   "value": "$5.76",
+   "label": "Diesel, a gallon",
+   "note": "New Hampshire average on Dec. 4, 2026.",
+   "as_of": "2026-12-04",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "icon": "money"
   },
   {
    "value": "14.009¢",
@@ -116,6 +142,51 @@
      "source": {
       "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
       "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasoline and diesel",
+   "note": "AAA daily averages for New Hampshire. The only metro figures published are for Portsmouth-Rochester and Manchester. Prices at individual stations vary.",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "rows": [
+    {
+     "id": "gas-nh",
+     "label": "Regular gasoline, New Hampshire",
+     "value": "$3.64",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "Down 2 cents in a day, 11 cents in a week and 51 cents in a month.",
+     "note": "14 cents above the national average of $3.50.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
+     }
+    },
+    {
+     "id": "diesel-nh",
+     "label": "Diesel, New Hampshire",
+     "value": "$5.76",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
      }
     }
    ]
@@ -295,14 +366,6 @@
  ],
  "notYet": [
   {
-   "label": "Gasoline",
-   "text": "AAA publishes a daily New Hampshire average. The copy that could be opened on Dec. 5 was out of date, so no price is shown yet.",
-   "source": {
-    "label": "AAA gas prices, New Hampshire",
-    "url": "https://gasprices.aaa.com/?state=NH"
-   }
-  },
-  {
    "label": "Other electric utilities",
    "text": "Which utility serves each valley town, and rates other than Eversource's, are not shown yet."
   },
@@ -334,9 +397,9 @@
   },
   {
    "id": "aaa-gas",
-   "what": "Gasoline",
-   "cadence": "Weekly",
-   "url": "https://gasprices.aaa.com/?state=NH"
+   "what": "Gasoline and diesel",
+   "cadence": "Weekly (AAA publishes daily)",
+   "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
   },
   {
    "id": "nh-housing-rent",

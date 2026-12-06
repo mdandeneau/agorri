@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "area": "Portsmouth",
  "note": "What everyday costs are in Portsmouth and which way they are moving, from the agencies and utilities that publish them. Each figure carries its own date and source. Heating fuel prices are New Hampshire averages because no agency publishes a Portsmouth price.",
  "tiles": [
@@ -16,6 +16,21 @@
    "delta": {
     "dir": "up",
     "text": "$1.69 on a year ago"
+   }
+  },
+  {
+   "value": "$3.61",
+   "label": "Gasoline, a gallon",
+   "note": "Regular, Portsmouth-Rochester area average on Dec. 4, 2026. The New Hampshire average was $3.64, down 11 cents in a week and 51 cents in a month.",
+   "as_of": "2026-12-04",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "down",
+    "text": "11¢ in a week, statewide"
    }
   },
   {
@@ -61,6 +76,21 @@
    "delta": {
     "dir": "up",
     "text": "$6.78 a month"
+   }
+  },
+  {
+   "value": "$3.86",
+   "label": "Propane, a gallon",
+   "note": "New Hampshire residential average, week of Nov. 30, 2026. Down 4.0 cents from the week before and up 37.3 cents from a year earlier.",
+   "as_of": "2026-11-30",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating oil and propane prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "37¢ on a year ago"
    }
   }
  ],
@@ -138,6 +168,69 @@
      "source2": {
       "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
       "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasoline and diesel",
+   "note": "AAA daily averages. Prices at individual stations vary.",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "rows": [
+    {
+     "id": "gas-local",
+     "label": "Regular gasoline, Portsmouth-Rochester area",
+     "value": "$3.61",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "3 cents below the New Hampshire average.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
+     }
+    },
+    {
+     "id": "gas-nh",
+     "label": "Regular gasoline, New Hampshire",
+     "value": "$3.64",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "Down 2 cents in a day, 11 cents in a week and 51 cents in a month.",
+     "note": "14 cents above the national average of $3.50.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
+     }
+    },
+    {
+     "id": "diesel-local",
+     "label": "Diesel, Portsmouth-Rochester area",
+     "value": "$5.77",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "The New Hampshire average was $5.76.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     },
+     "source2": {
+      "label": "AAA gas prices, New Hampshire",
+      "url": "https://gasprices.aaa.com/?state=NH"
      }
     }
    ]
@@ -260,14 +353,6 @@
  ],
  "notYet": [
   {
-   "label": "Gasoline",
-   "text": "AAA publishes a daily New Hampshire average. The copy that could be opened on Dec. 5 was out of date, so no price is shown yet.",
-   "source": {
-    "label": "AAA gas prices, New Hampshire",
-    "url": "https://gasprices.aaa.com/?state=NH"
-   }
-  },
-  {
    "label": "Rent in Portsmouth",
    "text": "Only a statewide median was in the sources opened."
   },
@@ -303,9 +388,9 @@
   },
   {
    "id": "aaa-gas",
-   "what": "Gasoline",
-   "cadence": "Weekly",
-   "url": "https://gasprices.aaa.com/?state=NH"
+   "what": "Gasoline and diesel",
+   "cadence": "Weekly (AAA publishes daily)",
+   "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
   },
   {
    "id": "nh-housing-rent",
