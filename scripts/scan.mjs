@@ -13,8 +13,8 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
-const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
+const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod'];
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -134,6 +134,18 @@ for (const t of towns) {
       go('home'); return out;
     });
     nb.forEach(c => problems.push(`${label}: ${c}`));
+    // Most viewed this week (Home layout 7): given counts for real records, it lists them in order and every row opens a page
+    { const mv = await page.evaluate(() => { const keep = S.layout; S.layout = '7'; location.hash = '#home';
+        const dec = r7Items().filter(x => x.g === 'Decisions').slice(0, 2).map(x => ({ t: 'decision', id: x.ref.id, n: 40 }));
+        MV.key = mvKey(); MV.at = Date.now(); MV.busy = false;
+        MV.items = [{ t: 'issue', id: 'no-such-record', n: 99 }, ...(D.issues || []).slice(0, 2).map((i, k) => ({ t: 'issue', id: i.id, n: 60 - k })), ...dec, { t: 'meeting', id: mvMeetId(0), n: 3 }];
+        route(); const sec = document.getElementById('r7-viewed');
+        const rows = sec ? [...sec.querySelectorAll('.ac-row')].map(a => ({ href: (a.getAttribute('href') || '').slice(1), txt: a.innerText })) : [];
+        MV.items = []; S.layout = keep; route(); return rows; });
+      if (mv.length < 3) problems.push(`${label}: Most viewed lists ${mv.length} rows for counted records (expected at least 3)`);
+      mv.forEach(r => { if (!HANDLED.test(r.href)) problems.push(`${label}: Most viewed links to a page that does not exist: ${r.href}`); if (/undefined|NaN|\[object|no-such-record|—/.test(r.txt)) problems.push(`${label}: Most viewed row reads wrong: ${r.txt.slice(0, 80)}`); });
+      if (mv.length && !/^1\s/.test(mv[0].txt)) problems.push(`${label}: Most viewed rows are not numbered from 1`);
+    }
     // Home against the tab pages
     const cmp = await page.evaluate(() => {
       const go = h => { location.hash = '#' + h; route(); return document.getElementById('app').innerText; };
@@ -147,6 +159,35 @@ for (const t of towns) {
     cmp.forEach(c => problems.push(`${label}: ${c}`));
     if (!QUIET) console.log(`${label}: ${ROUTES.length} pages checked`);
   }
+}
+// The box other sites put on their pages (embed.html): every kind of list, for every live town and one town inside each region
+{ const ep = await browser.newPage({ viewport: { width: 440, height: 640 } }); const eerr = []; ep.on('pageerror', e => eerr.push(e.message));
+  for (const t of towns) {
+    const isTown = t.kind === 'Town' || !!t.subtowns;
+    const places = t.subtowns ? ['', (t.subtowns.find(x => !x.of) || {}).id || ''] : [''];
+    for (const place of [...new Set(places)]) for (const show of ['decisions', 'deciding', 'notices', 'viewed']) {
+      eerr.length = 0; const label = `embed ${t.id}${place ? ':' + place : ''}/${show}`;
+      await ep.goto(`http://localhost:${PORT}/embed.html?town=${t.id}${place ? '&place=' + place : ''}&show=${show}&n=5`);
+      await ep.waitForSelector('.hd', { timeout: 8000 }).catch(() => {});
+      const info = await ep.evaluate(({ isTown }) => { const txt = document.body.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        const links = [...document.querySelectorAll('.l a')].map(a => a.getAttribute('href'));
+        return { bad, n: links.length, links, foot: !!document.querySelector('.ft a'), wide: document.documentElement.scrollWidth - innerWidth }; }, { isTown });
+      if (eerr.length) problems.push(`${label}: JS error: ${eerr.join(' | ')}`);
+      if (info.bad.length) problems.push(`${label}: ${info.bad.join(', ')}`);
+      if (!info.n) problems.push(`${label}: the box is empty`);
+      if (!info.foot) problems.push(`${label}: the box has no link back to Agorri`);
+      if (info.wide > 0) problems.push(`${label}: the box is wider than its frame by ${info.wide}px`);
+      const off = info.links.filter(h => !/^https?:\/\//.test(h || '')); if (off.length) problems.push(`${label}: links that are not full addresses: ${off.slice(0, 2).join(', ')}`);
+      if (show !== 'notices') { const dead = info.links.map(h => (h.split('#')[1] || '')).filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}: links to pages that do not exist: ${dead.slice(0, 2).join(', ')}`); }
+    }
+  }
+  eerr.length = 0; await ep.goto(`http://localhost:${PORT}/embed.html?town=no-such-place`); await ep.waitForSelector('.hd', { timeout: 8000 }).catch(() => {});
+  if (eerr.length || !(await ep.evaluate(() => /not on Agorri yet/.test(document.body.innerText)))) problems.push('embed: an unknown town does not get the plain "not on Agorri yet" message');
+  await ep.close();
+  if (!QUIET) console.log('embed box: checked for ' + towns.length + ' towns');
 }
 await browser.close(); srv.close();
 notes.forEach(n => console.log('NOTE ' + n));
