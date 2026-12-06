@@ -1639,6 +1639,18 @@ a.r7-st:hover span{text-decoration:underline}
 .r7-way h3{margin:0 0 4px;font-size:16px}
 .r7-way p{margin:0 0 12px;font-size:14px;line-height:1.45;color:var(--ink2)}
 .r7-empty{padding:18px;border-radius:16px;border:1px dashed var(--line);color:var(--ink2);font-size:14px;line-height:1.45}
+.r7-mv .ac-row{justify-content:flex-start}
+.r7-mv .r7-rk{flex:none;width:24px;font-size:17px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.r7-mv .r7-mt{min-width:0;flex:1;display:flex;flex-direction:column;gap:2px}
+.r7-mv .r7-mt b{font-weight:650}
+.r7-mv .r7-mt small{font-size:13px;color:var(--muted)}
+/* Add to your site (#embed) */
+.em-opt{display:flex;flex-direction:column;gap:22px;min-width:0}
+.em-f{display:flex;flex-direction:column;gap:8px;min-width:0}
+.em-f>b{font-size:15px}
+.em-code{width:100%;min-height:104px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical}
+.em-prev iframe{width:100%;max-width:440px;border:0;display:block}
+.em-notes{margin:0;padding-left:18px;color:var(--ink2);font-size:14.5px;line-height:1.5;display:flex;flex-direction:column;gap:6px}
 @media (max-width:1180px){.r7-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.r7-pro{padding:20px 18px;border-radius:20px}.r7-pro-g{grid-template-columns:1fr;gap:20px}.r7-half+.r7-half{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}.r7-two{grid-template-columns:1fr}}
 @media (max-width:640px){.r7-grid{grid-template-columns:1fr}.r7-bar .btn{flex:1 1 140px;min-height:44px}.r7-chip{min-height:40px}.r7-sh{min-height:44px}.r7-tools .seg{margin-left:0!important;width:100%}.r7-tools .seg button{flex:1;justify-content:center;min-height:40px;padding:0 6px}.r7-way .btn{min-height:44px}}
@@ -2170,17 +2182,17 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <div class="cols"><div class="main"><section class="stack"><h2>Live issues</h2><div class="list">${D.issues.map(i=>{const c=cnt(i.id),n=c.s+c.o;return `<div class="stack" style="gap:4px"><b>${esc(i.title)}</b><span class="muted">${n?`${Math.round(c.s/n*100)}% support · ${n} verified`:'No resident input yet'} · ${i.related.length} decisions on record · next: ${esc(i.next)}</span></div>`;}).join('')}</div></section>
  <section class="stack"><h2>Record quality</h2><div class="strip" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><span class="big num">${nDec}</span><span class="muted">${esc(GBS().toLowerCase())} decisions captured</span></div><div class="tile"><span class="big num">${rev}</span><span class="muted">flagged where minutes are ambiguous</span></div><div class="tile"><span class="big num">${D.council_meetings.filter(m=>m.ocr).length}</span><span class="muted">meetings read from scanned PDFs</span></div></div><p class="muted">Flags are the places the official record is ambiguous or contradicts itself. The Clerk's office could clear these quickly.</p></section></div>
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
-function foot(){return `<footer class="pfoot">${S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+function foot(){return `<footer class="pfoot">${S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
 /* ================= Router ================= */
 let currentArea='Home';
 function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#home').slice(1)||'home';let html,active='home';
  if(!TLIVE()){html=pageSoon();active=['local','issues','social','safety','lookup','friends','neighbors','talk','housing','costs','business','market','parks','election'].includes(h)?h:'home';}
  else
- if(h.startsWith('issue-')){html=pageIssue(h.slice(6));active='issues';}
+ if(h.startsWith('issue-')){html=pageIssue(h.slice(6));active='issues';if((D.issues||[]).some(x=>x.id===h.slice(6)))viewPing('issue',h.slice(6));}
  else if(h.startsWith('official-')){html=pageOfficial(h.slice(9));active='lookup';}
- else if(h.startsWith('decision-')){const x=h.slice(9);const k=(D.council_meetings||[]).findIndex(m=>m.date===x.slice(0,10)&&(m.decisions||[]).some(d=>d&&r7Slug(d.title)===x.slice(11)));html=pageMeeting(k);active='lookup';}
- else if(h.startsWith('meeting-')){html=pageMeeting(+h.slice(8));active='lookup';}
+ else if(h.startsWith('decision-')){const x=h.slice(9);const k=(D.council_meetings||[]).findIndex(m=>m.date===x.slice(0,10)&&(m.decisions||[]).some(d=>d&&r7Slug(d.title)===x.slice(11)));html=pageMeeting(k);active='lookup';if(k>=0)viewPing('decision',x);}
+ else if(h.startsWith('meeting-')){html=pageMeeting(+h.slice(8));active='lookup';viewPing('meeting',mvMeetId(+h.slice(8)));}
  else if(h.startsWith('bmeeting-')){html=pageBoardMeeting(+h.slice(9));active='lookup';}
  else if(h==='issues'){html=pageIssues();active='issues';}
  else if(h==='ideas'){html=pageIdeas();active='ideas';}
@@ -2207,6 +2219,7 @@ function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#h
  else if(h==='unsure'){html=pageUnsure();active='lookup';}
  else if(h==='housing'){html=pageHousing();active='housing';}
  else if(h==='costs'){html=pageCosts();active='costs';}
+ else if(h==='embed'){html=pageEmbed();active='lookup';}
  else if(h==='election'||h==='vote'||h==='candidates'||h==='where'){html=pageElection();active='election';}
  else if(h==='neighbors'){TALK.f.kind='neighbor';html=pageTalk();active='talk';}
  else if(h==='talk'){html=pageTalk();active='talk';}
@@ -3867,7 +3880,57 @@ function r7Voice(){return `<section class="blk r7-sec" id="r7-voice"><div class=
   <div class="r7-way hx-ideas">${r7Ic('bulb')}<div><h3>Community feedback</h3><p>An idea or a question for ${esc(TN())}. Neighbors can support it, and at ${Number(REQ_T).toLocaleString()} verified supporters the ${esc(CW1())} has 30 days to answer.</p><button type="button" class="btn primary" data-r7ideas>Share an idea</button></div></div>
   <div class="r7-way hx-record">${r7Ic('site')}<div><h3>Site feedback</h3><p>Something wrong, missing or confusing on Agorri itself. It goes to the people who build the site, not to ${esc(TN())}.</p><button type="button" class="btn" data-sitefb>Give site feedback</button></div></div>
  </div><div class="r7-way hx-local" style="margin-top:14px">${r7Ic('mail')}<div><h3>Get the latest ${esc(TN())} records in your inbox</h3><p>The Sunday digest: what changed and what is coming up, once a week. Easy to forward.</p>${S.digest?`<p style="margin:0"><b>Subscribed.</b> <span class="muted">Next: ${nextSunday()}.</span></p>`:`<button type="button" class="btn" data-r7digest>Sign up</button>`}</div></div></section>`;}
-function pageHomeRecords(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${r7Promise()}${r7Records()}${comingStrip()}${r7Saved()}${r7Backed()}${r7Voice()}${foot()}`;}
+/* ---- Most viewed this week: counts opens of record pages (/api/views) and lists the most opened ---- */
+/* One count per browser per record per day. The list appears once MV_MIN records have been opened in the last 7 days;
+   the numbers appear once the top record reaches MV_NUM opens, so a quiet week never shows a list of ones and twos. */
+var MV={key:null,at:0,items:null,busy:false,sent:{}};
+const MV_MIN=3,MV_NUM=25;
+function mvPlace(){try{const st=subTown();return st?(st.of||st.id):'';}catch(e){return '';}}
+function mvKey(){return TOWN.id+'/'+mvPlace();}
+function mvMeetId(k){const M=(D&&D.council_meetings)||[],m=M[k];if(!m||!m.date)return '';const nth=M.slice(0,k).filter(x=>x&&x.date===m.date).length;return m.date+(nth?'~'+nth:'');}
+function viewPing(t,id){try{if(!OWNHOST||!TLIVE()||!id||navigator.webdriver)return;const k=mvKey()+'|'+t+'|'+id;if(MV.sent[k])return;MV.sent[k]=1;
+ fetch('/api/views',{method:'POST',keepalive:true,headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,place:mvPlace(),t,id})}).catch(()=>{});}catch(e){}}
+async function loadMV(){if(!OWNHOST||!TLIVE())return;const key=mvKey();if(MV.key===key&&(MV.busy||Date.now()-MV.at<5*60e3))return;MV.key=key;MV.at=Date.now();MV.busy=true;MV.items=null;let items=[];
+ try{const pl=mvPlace();const r=await fetch(`/api/views?town=${encodeURIComponent(TOWN.id)}${pl?'&place='+encodeURIComponent(pl):''}&days=7&limit=30`);if(r.ok){const j=await r.json();if(j&&Array.isArray(j.items))items=j.items;}}catch(e){}
+ if(MV.key!==key)return;MV.items=items;MV.busy=false;
+ if(mvRows(MV_MIN).length>=MV_MIN&&LAYOUT()==='7'&&((location.hash||'#home').slice(1)||'home')==='home'&&$('scrim').hidden&&!tkTyping())rerender();}
+function mvRows(n){if(!MV.items||!TOWN||MV.key!==mvKey())return [];const dec={};try{r7Items().forEach(x=>{if(x.g==='Decisions')dec[x.ref.id]=x;});}catch(e){}const out=[];
+ for(const x of MV.items){let r=null;try{
+   if(x.t==='issue'){const i=(D.issues||[]).find(v=>v.id===x.id);if(i)r={kind:'Being decided',title:i.title,href:'#issue-'+i.id};}
+   else if(x.t==='decision'){const d=dec[x.id];if(d)r={kind:'Decision',title:d.title,date:d.date,href:d.href};}
+   else if(x.t==='meeting'){const k=(D.council_meetings||[]).findIndex((m,j)=>mvMeetId(j)===x.id);if(k>=0){const m=D.council_meetings[k];r={kind:'Meeting',title:(m.body||GB())+' meeting',date:m.date,href:'#meeting-'+k};}}
+  }catch(e){}
+  if(r){r.n=+x.n||0;out.push(r);if(out.length>=n)break;}}
+ return out;}
+function r7Viewed(){loadMV();const rows=mvRows(5);if(rows.length<MV_MIN)return '';const num=rows[0].n>=MV_NUM;
+ return `<section class="blk r7-sec" id="r7-viewed"><div class="hx-hd"><h2>Most viewed this week</h2><p>The decisions, meetings and open questions opened most on Agorri in the last 7 days. It counts opens, not opinions.</p></div>
+  <div class="ac-list r7-mv" role="list">${rows.map((x,i)=>`<a class="ac-row" role="listitem" href="${esc(x.href)}"><span class="r7-rk" aria-hidden="true">${i+1}</span><span class="r7-mt"><b>${esc(x.title)}</b><small>${esc([x.kind,x.date?fmtD(x.date):''].filter(Boolean).join(' · '))}</small></span>${num?`<b class="num">${x.n.toLocaleString()} open${x.n===1?'':'s'}</b>`:''}</a>`).join('')}</div></section>`;}
+/* ---- Add to your site (#embed): a copy-and-paste box for other local websites. The box itself is embed.html ---- */
+var EM={show:'decisions',n:5,theme:'',h:{}};
+const EM_SHOW=[['decisions','Latest decisions'],['deciding','Being decided'],['notices','Notices'],['viewed','Most viewed']];
+function emQuery(){const pl=mvPlace();return 'town='+encodeURIComponent(TOWN.id)+(pl?'&place='+encodeURIComponent(pl):'')+'&show='+EM.show+'&n='+EM.n+(EM.theme?'&theme='+EM.theme:'');}
+function emTitle(){return ({decisions:'Latest decisions',deciding:'Being decided',notices:'Notices',viewed:'Most viewed this week'})[EM.show]+' in '+TN()+', from Agorri';}
+function emHeight(){return EM.h[emQuery()]||(120+EM.n*74);}
+function emCode(){return `<iframe src="https://agorri.com/embed.html?${emQuery().replace(/&/g,'&amp;')}" title="${esc(emTitle())}" width="100%" height="${emHeight()}" style="border:0;max-width:440px" loading="lazy"></iframe>`;}
+function pageEmbed(){const seg=(label,attr,cur,opts)=>`<span class="seg" role="group" aria-label="${label}">${opts.map(([v,l])=>`<button type="button" class="${String(cur)===String(v)?'on':''}" ${attr}="${v}" aria-pressed="${String(cur)===String(v)?'true':'false'}">${l}</button>`).join('')}</span>`;
+ return `<section class="stack"><a href="#home" class="muted" style="text-decoration:none">‹ Back</a><p class="eyebrow">For local websites</p><h1>Add ${esc(TN())} to your site</h1><p class="lead">A small box that shows the latest public records from ${esc(TN())} on your own page. It is free, it updates on its own, and every item opens the full record.</p></section>
+ <section class="blk em-opt">
+  <div class="em-f"><b>1. Pick what it shows</b><div class="r7-tools" style="margin:0" role="group" aria-label="What the box shows">${EM_SHOW.map(([v,l])=>`<button type="button" class="r7-chip${EM.show===v?' on':''}" data-emshow="${v}" aria-pressed="${EM.show===v?'true':'false'}">${l}</button>`).join('')}</div>${EM.show==='viewed'?`<p class="muted" style="margin:0">Until enough records have been opened this week to rank them, the box shows the latest decisions.</p>`:''}</div>
+  <div class="em-f"><b>2. Pick a size and a look</b><div class="row" style="gap:10px;flex-wrap:wrap">${seg('How many items','data-emn',EM.n,[[3,'3 items'],[5,'5 items'],[8,'8 items']])}${seg('Light or dark','data-emtheme',EM.theme,[['','Match the reader'],['light','Light'],['dark','Dark']])}</div></div>
+  <div class="em-f em-prev"><b>How it will look</b><iframe id="emprev" src="embed.html?${esc(emQuery())}" title="${esc(emTitle())}" style="height:${emHeight()}px"></iframe></div>
+  <div class="em-f"><b>3. Copy this code into your page</b><textarea class="em-code" id="emcode" readonly spellcheck="false" aria-label="Code to copy">${esc(emCode())}</textarea><div class="row" style="gap:10px;flex-wrap:wrap"><button type="button" class="btn primary" data-emcopy>Copy the code</button><span class="muted">Paste it anywhere your site accepts HTML. Most site builders have an HTML or embed block for this.</span></div></div>
+  <ul class="em-notes"><li>It shows public records only: no comments, no votes, nothing a resident wrote.</li><li>It sets no cookies and does not count or identify the people who see it.</li><li>Agorri is independent. It is not run by any ${CW1()} government, and the box says so.</li></ul>
+ </section>${foot()}`;}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-emshow],[data-emn],[data-emtheme],[data-emcopy],#emcode');if(!t)return;
+ if(t.id==='emcode'){t.select();return;}
+ if(t.dataset.emshow!==undefined){if(EM_SHOW.some(x=>x[0]===t.dataset.emshow)){EM.show=t.dataset.emshow;rerender();}return;}
+ if(t.dataset.emn!==undefined){EM.n=Math.min(10,Math.max(3,+t.dataset.emn||5));rerender();return;}
+ if(t.dataset.emtheme!==undefined){EM.theme=['light','dark'].includes(t.dataset.emtheme)?t.dataset.emtheme:'';rerender();return;}
+ if(t.dataset.emcopy!==undefined){copyText(emCode(),'Code copied. Paste it into your page.');return;}});
+/* the box reports its own height, so the preview and the copied code fit it exactly */
+addEventListener('message',e=>{try{const d=e.data;if(!d||d.agorriEmbed!==1||e.origin!==location.origin)return;const fr=$('emprev');if(!fr||e.source!==fr.contentWindow||d.q!=='?'+emQuery())return;
+ const h=Math.max(160,Math.min(1400,Math.round(+d.height)||0));EM.h[emQuery()]=h;fr.style.height=h+'px';const c=$('emcode');if(c)c.value=emCode();}catch(err){}});
+function pageHomeRecords(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${r7Promise()}${r7Records()}${r7Viewed()}${comingStrip()}${r7Saved()}${r7Backed()}${r7Voice()}${foot()}`;}
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-r7f],[data-r7d],[data-r7more],[data-r7share],[data-r7copy],[data-r7ideas],[data-r7digest]');if(!t)return;
  const url=h=>/^https?:/.test(h||'')?h:location.origin+location.pathname+(h||location.hash||'#home');
  if(t.dataset.r7f!==undefined){R7F=t.dataset.r7f;R7N=0;rerender();return;}
@@ -4549,7 +4612,8 @@ async function runAsk(q){q=(q||'').trim();if(!q)return;const body=$('askbody');i
 (async()=>{let reg=null;try{const r=await fetch('towns.json',{cache:'no-cache'});if(r.ok)reg=await r.json();}catch(e){}
  TOWNS=(reg&&reg.towns)||[{id:'portsmouth',name:'Portsmouth',state:'NH',stateName:'New Hampshire',kind:'City',status:'live',files:{record:'portsmouth.json',beyond:'beyond.json',local:'local.json'}}];
  const pt=OWNHOST?location.pathname.split('/').filter(Boolean)[0]:null;const isT=(t,x)=>!!x&&(t.id===String(x).toLowerCase()||(t.aliases||[]).includes(String(x).toLowerCase()));const pick=(pt&&TOWNS.find(t=>isT(t,pt)))||TOWNS.find(t=>isT(t,S.town))||TOWNS.find(t=>t.id===(reg&&reg.default))||TOWNS.find(t=>t.status==='live')||TOWNS[0];
- await switchTown(pick.id,true);})();
+ try{const pl=new URLSearchParams(location.search).get('place');if(pl&&pick.subtowns&&(pl===ALL||pick.subtowns.some(x=>x.id===pl))){const stx=pick.subtowns.find(x=>x.id===pl);S.sub=S.sub||{};S.sub[pick.id]=pl;if(stx)S.ward=govName(stx,pick);save();history.replaceState(null,'',location.pathname+location.hash);}}catch(e){}
+  await switchTown(pick.id,true);})();
 </script>
 
 </body>

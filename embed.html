@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Agorri</title>
+<!--
+  The box other sites put on their own pages (see "Add to your site" on Agorri, #embed).
+  Address: /embed.html?town=portsmouth&show=decisions&n=5
+    town   a live town id from towns.json (required)
+    place  one town inside a region (a towns.json "subtowns" id); leave out to show the whole region
+    show   decisions (default) | deciding | notices | viewed
+    n      how many items, 3 to 10 (default 5)
+    theme  light | dark; leave out to follow the reader's device
+  It only reads the same public files the site reads. It sets no cookies, stores nothing, and does not count views.
+-->
+<style>
+:root{--surface:#FFFFFF;--line:#E4E6EB;--ink:#050505;--ink2:#3B4452;--muted:#65676B;--accent:#1B74E4;--soft:#F0F2F5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--surface:#242526;--line:#3E4042;--ink:#E4E6EB;--ink2:#C9CCD1;--muted:#B0B3B8;--accent:#4599FF;--soft:#3A3B3C}}
+:root[data-theme="dark"]{color-scheme:dark;--surface:#242526;--line:#3E4042;--ink:#E4E6EB;--ink2:#C9CCD1;--muted:#B0B3B8;--accent:#4599FF;--soft:#3A3B3C}
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent}
+body{font:14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+.w{display:flex;flex-direction:column;min-height:100vh;padding:14px 16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.hd{display:flex;align-items:center;gap:9px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.hd svg{flex:none;color:var(--accent)}
+.hd h1{margin:0;font-size:15px;line-height:1.25;font-weight:750;letter-spacing:-.005em}
+.l{list-style:none;margin:0;padding:0}
+.l li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.l li:first-child{border-top:0}
+.l .r{flex:none;width:20px;font-weight:750;color:var(--muted);font-variant-numeric:tabular-nums}
+.l .b{min-width:0;display:flex;flex-direction:column;gap:2px}
+.l a{color:var(--ink);font-weight:650;text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.l a:hover{text-decoration:underline}
+.l .m{font-size:12.5px;color:var(--muted)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.ft{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+.ft a{color:var(--accent);font-weight:650;font-size:13px;text-decoration:none}
+.ft a:hover{text-decoration:underline}
+.msg{margin:0;padding:12px 0;color:var(--ink2)}
+</style>
+</head>
+<body>
+<main class="w" id="w"><p class="msg" role="status">Loading the latest records</p></main>
+<script>
+(async function () {
+  const w = document.getElementById('w');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const noEm = s => String(s == null ? '' : s).replace(/\s*\u2014\s*/g, ' - ');
+  const q = new URLSearchParams(location.search);
+  const MARK = '<svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path d="M16 2.5C8.5 2.5 2.5 7.9 2.5 14.6c0 3.6 1.7 6.8 4.5 9L5.6 29.2l6.4-3.2c1.3.4 2.6.6 4 .6 7.5 0 13.5-5.4 13.5-12S23.5 2.5 16 2.5z" fill="currentColor"/><path d="M16 8.2l7.4 4H8.6z" fill="#fff"/><rect x="10.2" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="14.9" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="19.6" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="8.6" y="20.2" width="14.8" height="2" rx=".5" fill="#fff"/></svg>';
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const now = new Date(); const TODAY = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+  const fmtD = s => { const p = String(s || '').split('-'); if (p.length < 3) return ''; return MON[+p[1] - 1] + ' ' + (+p[2]) + (p[0] !== TODAY.slice(0, 4) ? ', ' + p[0] : ''); };
+  const slug = t => String(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 60); // must match r7Slug in index.html
+  const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+  const get = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+  const th = q.get('theme'); if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+  // tell the page that holds this box how tall its content is, so that page can size the frame if it wants to
+  const tell = () => { try { w.style.minHeight = '0'; const h = Math.ceil(w.getBoundingClientRect().height); w.style.minHeight = ''; if (window.parent !== window) window.parent.postMessage({ agorriEmbed: 1, height: h, q: location.search }, '*'); } catch (e) {} };
+  const home = location.origin + '/';
+  const stop = msg => { w.innerHTML = `<div class="hd">${MARK}<h1>Agorri</h1></div><p class="msg">${esc(msg)}</p><div class="ft"><a href="${esc(home)}" target="_blank" rel="noopener">Open Agorri</a></div>`; tell(); };
+
+  const reg = await get('towns.json');
+  if (!reg || !Array.isArray(reg.towns)) return stop('The records could not be loaded just now.');
+  const want = String(q.get('town') || reg.default || '').toLowerCase();
+  const T = reg.towns.find(t => t.status === 'live' && (t.id === want || (t.aliases || []).includes(want)));
+  if (!T) return stop('This place is not on Agorri yet.');
+  const subs = T.subtowns || [];
+  const st = subs.find(x => x.id === String(q.get('place') || '').toLowerCase()) || null;
+  const gov = st ? (subs.find(x => x.id === st.of) || st) : null; // the town whose government this place falls under
+  const place = gov ? gov.name : T.name;
+  const base = home + T.id + (subs.length ? '?place=' + (gov ? gov.id : 'all') : '');
+  const show = ['decisions', 'deciding', 'notices', 'viewed'].includes(q.get('show')) ? q.get('show') : 'decisions';
+  const n = Math.min(10, Math.max(3, parseInt(q.get('n'), 10) || 5));
+
+  // the government record: one file for a city or one town, every town's file for a whole region
+  const F = T.files || {};
+  const files = F.records ? (gov ? [{ name: gov.name, f: F.records[gov.id] }] : subs.filter(x => !x.of && F.records[x.id]).map(x => ({ name: x.name, f: F.records[x.id] }))) : [{ name: T.name, f: F.record }];
+  const recs = (await Promise.all(files.filter(x => x.f).map(async x => ({ name: x.name, D: await get(x.f) })))).filter(x => x.D);
+  if (!recs.length) return stop('The records could not be loaded just now.');
+  const many = recs.length > 1;
+  let asOf = recs.map(r => (r.D.about || {}).as_of).filter(Boolean).sort().pop() || '';
+
+  const decisions = () => { const out = [];
+    recs.forEach(r => (r.D.council_meetings || []).forEach(m => { if (!m || !m.date || m.date > TODAY) return; const body = m.body || (r.D.town && r.D.town.body) || 'City Council';
+      (m.decisions || []).forEach(d => { if (!d || !d.title) return; const id = m.date + ':' + slug(d.title);
+        out.push({ id, title: d.title, date: m.date, meta: [cap(d.outcome || ''), body + ' meeting', many ? r.name : ''].filter(Boolean).join(' · '), href: base + '#decision-' + id }); }); }));
+    return out.sort((a, b) => b.date.localeCompare(a.date)); };
+  const issues = () => { const out = [];
+    recs.forEach(r => (r.D.issues || []).forEach(i => { if (!i || !i.id || !i.title) return;
+      out.push({ id: i.id, title: i.title, meta: [typeof i.next === 'string' && i.next ? 'Next: ' + i.next : (typeof i.status === 'string' ? i.status : ''), many ? r.name : ''].filter(Boolean).join(' · '), href: base + '#issue-' + i.id }); }));
+    return out; };
+  const meetings = () => { const out = [];
+    recs.forEach(r => { const M = r.D.council_meetings || []; M.forEach((m, k) => { if (!m || !m.date) return; const nth = M.slice(0, k).filter(x => x && x.date === m.date).length; const body = m.body || (r.D.town && r.D.town.body) || 'City Council';
+      out.push({ id: m.date + (nth ? '~' + nth : ''), title: body + ' meeting', date: m.date, meta: many ? r.name : '', href: base + '#meeting-' + k, k, one: !many }); }); });
+    return out; };
+
+  let title = 'Latest decisions in ' + place, rows = [], ranked = false;
+  if (show === 'deciding') { title = 'Being decided in ' + place; rows = issues(); }
+  else if (show === 'notices') {
+    title = 'Notices in ' + place;
+    const L = F.local ? await get(F.local) : null; if (L && L.as_of) asOf = L.as_of;
+    const mine = x => { if (!gov || !x.town) return true; const tw = String(x.town); return tw.includes(gov.name) || tw.includes(st.name) || /valley|all towns/i.test(tw); };
+    const N = ((L && L.notices) || []).filter(x => x && x.title && x.date && x.source && /^https?:/.test(x.source.url || '') && mine(x));
+    const end = x => String(x.until || x.date);
+    // what is still ahead comes first, soonest first; then the most recent ones that have passed
+    rows = N.filter(x => end(x) >= TODAY).sort((a, b) => a.date.localeCompare(b.date)).concat(N.filter(x => end(x) < TODAY).sort((a, b) => b.date.localeCompare(a.date)))
+      .map(x => ({ title: x.title, date: x.date, meta: [x.kind || 'Notice', x.source.label || ''].filter(Boolean).join(' · '), href: x.source.url }));
+  }
+  else if (show === 'viewed') {
+    const v = await get('/api/views?town=' + encodeURIComponent(T.id) + (gov ? '&place=' + encodeURIComponent(gov.id) : '') + '&days=7&limit=30');
+    const by = { decision: {}, issue: {}, meeting: {} };
+    decisions().forEach(x => by.decision[x.id] = x); issues().forEach(x => by.issue[x.id] = x); meetings().forEach(x => { if (x.one) by.meeting[x.id] = x; });
+    const top = ((v && v.items) || []).map(x => (by[x.t] || {})[x.id]).filter(Boolean);
+    if (top.length >= 3) { title = 'Most viewed this week in ' + place; rows = top; ranked = true; } else rows = decisions(); // too few views to rank: show the latest decisions
+  }
+  else rows = decisions();
+  rows = rows.slice(0, n);
+
+  document.title = 'Agorri: ' + title;
+  const li = (x, i) => `<li>${ranked ? `<span class="r" aria-hidden="true">${i + 1}</span>` : ''}<span class="b"><a href="${esc(x.href)}" target="_blank" rel="noopener">${esc(noEm(x.title))}</a><span class="m">${esc(noEm([x.meta, x.date ? fmtD(x.date) : ''].filter(Boolean).join(' · ')))}</span></span></li>`;
+  w.innerHTML = `<div class="hd">${MARK}<h1>${esc(title)}</h1></div>
+    ${rows.length ? `<ol class="l">${rows.map(li).join('')}</ol>` : `<p class="msg">Nothing is listed here right now.</p>`}
+    <div class="ft"><a href="${esc(base + '#home')}" target="_blank" rel="noopener">See everything in ${esc(place)} on Agorri</a><span>${asOf ? 'Records as of ' + esc(fmtD(asOf)) + '. ' : ''}${show === 'notices' ? 'Each notice links to its source.' : 'Plain-English summaries written by AI from public records.'} Agorri is independent of local government.</span></div>`;
+  tell(); addEventListener('resize', tell);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+// Offline tests for /api/views (record views and the most-viewed list). Run: node scripts/test-views.mjs
+import * as va from '../functions/api/views.js';
+import fs from 'node:fs';
+const { DatabaseSync } = await import('node:sqlite'); const sdb = new DatabaseSync(':memory:');
+sdb.exec('CREATE TABLE talk_config (k TEXT PRIMARY KEY, v TEXT)');
+const D1 = { prepare(sql) { let a = []; const st = { bind(...x) { a = x; return st; }, async all() { return { results: sdb.prepare(sql).all(...a) }; }, async first() { return sdb.prepare(sql).get(...a) ?? null; }, async run() { const r = sdb.prepare(sql).run(...a); return { success: true, meta: { changes: Number(r.changes) } }; } }; return st; } };
+const root = new URL('../', import.meta.url);
+const ASSETS = { async fetch(u) { const p = new URL(u).pathname.slice(1); try { return new Response(fs.readFileSync(new URL(p, root))); } catch (e) { return new Response('nf', { status: 404 }); } } };
+const ENV = { DB: D1, TALK_SALT: 's', ASSETS };
+let ok = 0, bad = 0; const t = (n, c) => { c ? ok++ : bad++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
+let ipn = 0; // every browser gets its own network address unless a test says otherwise
+const post = (body, cid = 'c1', headers = {}) => va.onRequest({ request: new Request('https://agorri.com/api/views', { method: 'POST', headers: { 'content-type': 'application/json', 'cf-connecting-ip': '10.0.0.' + (++ipn), ...(cid ? { 'x-agorri-client': cid } : {}), ...headers }, body: JSON.stringify(body) }), env: ENV });
+const get = (town, extra = '') => va.onRequest({ request: new Request(`https://agorri.com/api/views?town=${town}${extra}`), env: ENV });
+let r = await get('portsmouth'); let j = await r.json();
+t('empty list before any views', r.status === 200 && j.total === 0 && j.items.length === 0 && j.days === 7);
+r = await post({ town: 'portsmouth', t: 'issue', id: 'parking' }); j = await r.json();
+t('a first view is counted', r.status === 200 && j.counted === true);
+r = await post({ town: 'portsmouth', t: 'issue', id: 'parking' }); j = await r.json();
+t('the same browser is not counted twice in a day', j.counted === false);
+await post({ town: 'portsmouth', t: 'issue', id: 'parking' }, 'c2');
+await post({ town: 'portsmouth', t: 'decision', id: '2026-11-16:free-parking' }, 'c2');
+await post({ town: 'portsmouth', t: 'issue', id: 'parking' }, 'c3');
+r = await get('portsmouth'); j = await r.json();
+t('totals add up across browsers', j.total === 4 && j.items[0].id === 'parking' && j.items[0].n === 3 && j.items[1].n === 1);
+t('the list carries ids and counts only', Object.keys(j.items[0]).sort().join() === 'id,n,t');
+r = await get('portsmouth', '&limit=1'); j = await r.json();
+t('limit is respected', j.items.length === 1);
+r = await get('nashua'); j = await r.json();
+t('each town has its own counts', j.total === 0);
+sdb.prepare("INSERT INTO view_counts (town, ref_t, ref_id, day, n) VALUES ('portsmouth', 'issue', 'old-one', '2020-01-01', 99)").run();
+r = await get('portsmouth'); j = await r.json();
+t('views older than the window are left out', !j.items.some(x => x.id === 'old-one') && j.total === 4);
+const seen = sdb.prepare('SELECT * FROM view_seen').all();
+t('no browser id or address is stored in the clear', seen.length > 0 && seen.every(x => !['c1', 'c2', 'c3'].includes(x.author) && x.author.length === 24 && !/^10\./.test(x.ip) && x.ip.length === 24));
+// one town inside a region keeps its own list
+await post({ town: 'mount-washington-valley', place: 'bartlett', t: 'meeting', id: '2026-11-10' }, 'v1');
+await post({ town: 'mount-washington-valley', t: 'meeting', id: '2026-11-12' }, 'v1');
+r = await get('mount-washington-valley', '&place=bartlett'); j = await r.json();
+t('a town inside a region has its own list', j.total === 1 && j.items[0].id === '2026-11-10');
+r = await get('mount-washington-valley'); j = await r.json();
+t('the region list does not mix in one town', j.total === 1 && j.items[0].id === '2026-11-12');
+t('a village that shares a government is refused as a place', (await post({ town: 'mount-washington-valley', place: 'north-conway', t: 'meeting', id: 'x' }, 'v2')).status === 404);
+t('unknown place refused', (await get('portsmouth', '&place=nowhere')).status === 404);
+// one network address can only add so much to one record
+let counted = 0; for (let i = 0; i < 8; i++) { const x = await (await post({ town: 'nashua', t: 'issue', id: 'stuffed' }, 'h' + i, { 'cf-connecting-ip': '203.0.113.9' })).json(); if (x.counted) counted++; }
+t('one network address adds at most five views to a record in a day', counted === 5);
+r = await (await post({ town: 'nashua', t: 'issue', id: 'stuffed' }, 'h9', { 'cf-connecting-ip': '203.0.113.10' })).json();
+t('another address is still counted', r.counted === true);
+r = await (await post({ town: 'nashua', t: 'issue', id: 'crawled' }, 'b1', { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' })).json();
+t('crawlers are not counted', r.counted === false);
+t('notices are not counted (they open another site)', (await post({ town: 'portsmouth', t: 'notice', id: 'https://example.org/x' })).status === 400);
+t('unknown record type refused', (await post({ town: 'portsmouth', t: 'profile', id: 'x' })).status === 400);
+t('missing id refused', (await post({ town: 'portsmouth', t: 'issue', id: '' })).status === 400);
+t('unknown town refused', (await post({ town: 'nowhere', t: 'issue', id: 'x' })).status === 404);
+t('town that is not live refused', (await post({ town: 'dover', t: 'issue', id: 'x' })).status === 404);
+t('cross-site posts refused', (await post({ town: 'portsmouth', t: 'issue', id: 'x' }, 'c1', { origin: 'https://evil.example' })).status === 403);
+t('missing browser id refused', (await post({ town: 'portsmouth', t: 'issue', id: 'x' }, '')).status === 400);
+for (let i = 0; i < 160; i++) await post({ town: 'san-francisco', t: 'issue', id: 'n' + i }, 'flood');
+r = await get('san-francisco', '&limit=30'); j = await r.json();
+t('one browser cannot add more than the daily cap', j.total === 150);
+console.log(`\n${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);
