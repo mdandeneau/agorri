@@ -57,13 +57,18 @@ for (const t of towns) {
         if (/—/.test(all)) bad.push('em dash');
         if (isTown) { const m = all.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
         const links = [...new Set([...app.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
-        return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '' };
+        // one frame: the page column lines up with the top bar on every page, and nothing runs off the side
+        const cs = getComputedStyle(app), ar = app.getBoundingClientRect(), tb = document.querySelector('.tb-row'); let frame = 0;
+        if (tb) { const ts = getComputedStyle(tb), tr = tb.getBoundingClientRect(); frame = Math.max(Math.abs((ar.left + parseFloat(cs.paddingLeft)) - (tr.left + parseFloat(ts.paddingLeft))), Math.abs((ar.right - parseFloat(cs.paddingRight)) - (tr.right - parseFloat(ts.paddingRight)))); }
+        return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '', frame: Math.round(frame), wide: document.documentElement.scrollWidth - innerWidth };
       }, { isTown });
       info.links.filter(h => h.startsWith('budget-')).forEach(h => blinks.add(h));
       const dead = info.links.filter(h => !HANDLED.test(h));
       if (pageErrors.length) problems.push(`${label}/${r}: JS error: ${pageErrors.join(' | ')}`);
       if (info.bad.length) problems.push(`${label}/${r}: ${info.bad.join(', ')}`);
       if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
+      if (info.frame > 2) problems.push(`${label}/${r}: the page column is ${info.frame}px out of line with the top bar`);
+      if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
       if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
     }
     // Home layout 2 (section blocks) renders clean too
