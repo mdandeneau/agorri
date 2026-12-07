@@ -500,7 +500,13 @@ h3{font-size:14px;font-weight:600}
 .cols,.cols:has(>.rail){grid-template-columns:1fr}
 .cols>.main{grid-column:1}
 .rail{display:none}
-.wrap{max-width:720px;gap:30px}
+/* One frame for the top bar and every page: a 1100px column. Before Dec 6, 2026 section pages were 672px wide,
+   Home was 852px or 1180px depending on the layout, and the top bar was 1044px, so pages jumped and wide screens sat mostly empty. */
+:root{--frame:1156px}
+.wrap{max-width:var(--frame);gap:30px}
+@media (min-width:1000px){.wrap{padding-left:28px;padding-right:28px}}
+/* Lines of text stay a readable length inside the wider column. Grids, tiles, cards and rows use the full width. */
+#app :where(p,li,.srcline,.notconn,.answer,.sd-sum),#app .evt>span,#app .stack>span.muted,#app .unsure-row>*,#app .pv-row>span.muted,#app .stack>a.muted,.pfoot>span{max-width:84ch}
 h1,h2,h3,.big,.brand b,.fact .v,.date b,.mo-d b,.up,.cost b,.icard .title,.kind,.sponsored,.tile .big{font-weight:700}
 .date small,.up small,.kind,.sponsored,.wardbars div,.pipe button,.fact .k,.fact .n,.src,.hit .muted,.fc .src .muted,.mo-d small,.socrow .th,.tabbar a,.pfoot{font-size:12px}
 .date small{letter-spacing:.04em}
@@ -610,7 +616,7 @@ body{padding-left:var(--sidew)}
 .side{gap:2px;padding:22px 14px 20px}
 .side-foot{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--muted);padding:0 12px}
 .tbar{position:sticky;top:0;z-index:19;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.tb-row{display:flex;align-items:center;gap:12px;height:64px;padding:0 28px;max-width:1100px;margin:0 auto}
+.tb-row{display:flex;align-items:center;gap:12px;height:64px;padding:0 28px;max-width:var(--frame);margin:0 auto}
 .tb-brand{display:none}
 .tb-brand i{width:28px;height:28px;border-radius:50%;background:var(--accent);display:inline-block}
 .townbtn{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 12px 0 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;flex-shrink:0}
@@ -1131,7 +1137,6 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 .ba-who{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 24px;align-items:start}.ba-board{padding-left:14px;border-left:3px solid var(--line)}
 .ba-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 16px}
 @media (max-width:640px){.ba-v{font-size:36px}.ba-ev{grid-template-columns:minmax(0,1fr) auto}.ba-d{grid-column:1/-1;padding:0}}
-.wrap.wide{max-width:900px}
 .tbback{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;flex-shrink:0;border-radius:50%;border:0;background:var(--surface);box-shadow:0 0 0 1px var(--line);color:var(--ink);cursor:pointer;margin-right:4px}
 .tbback[hidden]{display:none}.tbback:hover{color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
 @media (max-width:640px){.tbar.has-back .tb-brand{display:none}.tbback{width:34px;height:34px}}
@@ -1353,8 +1358,6 @@ a.wc-t:hover{text-decoration:underline}
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/public-sans-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/public-sans-latin-800-normal.woff2) format('woff2')}
 :root{--l2f:'Public Sans',var(--display)}
-.wrap.l2{max-width:1340px}
-@media (min-width:1000px){.wrap.l2{max-width:1320px;padding-left:clamp(24px,4.5vw,70px);padding-right:clamp(24px,4.5vw,70px)}}
 .wrap.l2 h1{font-family:var(--l2f);letter-spacing:-.02em}
 .hx-sec{display:flex;flex-direction:column;gap:20px;margin-top:10px}
 .hx-hd h2{font-family:var(--l2f);font-size:32px;font-weight:800;letter-spacing:-.025em;line-height:1.1;margin:0;color:var(--ink)}
@@ -1645,11 +1648,17 @@ a.r7-st:hover span{text-decoration:underline}
 .r7-mv .r7-mt b{font-weight:650}
 .r7-mv .r7-mt small{font-size:13px;color:var(--muted)}
 /* Add to your site (#embed) */
+.em-g{display:grid;grid-template-columns:1fr;gap:22px}
+@media (min-width:1260px){.em-g{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:40px;align-items:start}.em-g .em-prev{position:sticky;top:84px}}
 .em-opt{display:flex;flex-direction:column;gap:22px;min-width:0}
+/* Cost of living groups: two across on wide screens; a group with three or more figures takes the whole row */
+.cgs{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 28px;margin-top:6px}
+.cg{display:flex;flex-direction:column;gap:6px;min-width:0}
+@media (min-width:1260px){.cgs{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense}.cg.w2{grid-column:1/-1}.cg:not(.w2) .ec-t{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
 .em-f{display:flex;flex-direction:column;gap:8px;min-width:0}
 .em-f>b{font-size:15px}
 .em-code{width:100%;min-height:104px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical}
-.em-prev iframe{width:100%;max-width:440px;border:0;display:block}
+.em-prev iframe{width:100%;max-width:440px;border:0;border-radius:14px;display:block}
 .em-notes{margin:0;padding-left:18px;color:var(--ink2);font-size:14.5px;line-height:1.5;display:flex;flex-direction:column;gap:6px}
 @media (max-width:1180px){.r7-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.r7-pro{padding:20px 18px;border-radius:20px}.r7-pro-g{grid-template-columns:1fr;gap:20px}.r7-half+.r7-half{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}.r7-two{grid-template-columns:1fr}}
@@ -2182,7 +2191,7 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <div class="cols"><div class="main"><section class="stack"><h2>Live issues</h2><div class="list">${D.issues.map(i=>{const c=cnt(i.id),n=c.s+c.o;return `<div class="stack" style="gap:4px"><b>${esc(i.title)}</b><span class="muted">${n?`${Math.round(c.s/n*100)}% support · ${n} verified`:'No resident input yet'} · ${i.related.length} decisions on record · next: ${esc(i.next)}</span></div>`;}).join('')}</div></section>
  <section class="stack"><h2>Record quality</h2><div class="strip" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><span class="big num">${nDec}</span><span class="muted">${esc(GBS().toLowerCase())} decisions captured</span></div><div class="tile"><span class="big num">${rev}</span><span class="muted">flagged where minutes are ambiguous</span></div><div class="tile"><span class="big num">${D.council_meetings.filter(m=>m.ocr).length}</span><span class="muted">meetings read from scanned PDFs</span></div></div><p class="muted">Flags are the places the official record is ambiguous or contradicts itself. The Clerk's office could clear these quickly.</p></section></div>
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
-function foot(){return `<footer class="pfoot">${S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+function foot(o){return `<footer class="pfoot">${o&&o.noDigest?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
 /* ================= Router ================= */
 let currentArea='Home';
@@ -3244,8 +3253,8 @@ function pageCosts(){const C=LX&&LX.costs;if(!C)return `<section class="stack"><
  <div class="stack" style="gap:6px">
   ${T.length?`<div class="sec bnx-sec"><h2>By the numbers</h2><span class="muted">Each with its date and source</span></div><div class="bnx">${T.map(t=>bnTile(t,w)).join('')}</div>`:''}
   ${N.length?`<div class="sec" id="cost-next"><h2>What changes next</h2></div><div class="ols">${N.map(n=>`<div class="ol">${n.date?dateBox(n.date):''}<span class="evt"><span style="font-weight:600">${esc(n.title)}${n.date?'':' ('+esc(lc1(n.when||''))+')'}</span><span class="muted" style="font-weight:400">${esc(n.text||'')} ${srcLink(n.source)}</span></span></div>`).join('')}</div>`:''}
-  ${G.map(g=>`<div class="sec" id="cost-${esc(g.id||'')}"><h2>${esc(g.title)}</h2>${g.link?`<a href="${esc(g.link.href)}">${esc(g.link.label)} ›</a>`:''}</div>${g.note?`<p class="muted" style="font-size:13px">${esc(g.note)}</p>`:''}<div class="ec-t">${(g.rows||[]).map(r=>costTile(r,g)).join('')}</div>${g.source&&g.source.url?`<span class="srcline">Source: <a href="${esc(g.source.url)}" target="_blank" rel="noopener">${esc(g.source.label||'Source')}</a></span>`:''}`).join('')}
-  ${Y.length?`<div class="sec" id="cost-notyet"><h2>Not shown yet</h2></div><div class="notconn stack" style="gap:8px">${Y.map(y=>`<span><b>${esc(y.label)}.</b> ${esc(y.text||'')} ${srcLink(y.source)}</span>`).join('')}</div>`:''}
+  <div class="cgs">${G.map(g=>`<div class="cg${(g.rows||[]).length>=3?' w2':''}"><div class="sec" id="cost-${esc(g.id||'')}"><h2>${esc(g.title)}</h2>${g.link?`<a href="${esc(g.link.href)}">${esc(g.link.label)} ›</a>`:''}</div>${g.note?`<p class="muted" style="font-size:13px">${esc(g.note)}</p>`:''}<div class="ec-t">${(g.rows||[]).map(r=>costTile(r,g)).join('')}</div>${g.source&&g.source.url?`<span class="srcline">Source: <a href="${esc(g.source.url)}" target="_blank" rel="noopener">${esc(g.source.label||'Source')}</a></span>`:''}</div>`).join('')}
+  ${Y.length?`<div class="cg"><div class="sec" id="cost-notyet"><h2>Not shown yet</h2></div><div class="notconn stack" style="gap:8px">${Y.map(y=>`<span><b>${esc(y.label)}.</b> ${esc(y.text||'')} ${srcLink(y.source)}</span>`).join('')}</div></div>`:''}</div>
   ${C.note?`<p class="muted" style="font-size:13px;margin-top:10px">${esc(C.note)}</p>`:''}
  </div>${foot()}`;}
 /* ---- Jobs on the Business page (Dec 5, 2026): business.json jobs. Counts and postings from public employers' own hiring pages. ---- */
@@ -3858,7 +3867,8 @@ function r7Promise(){const T=(()=>{try{return glanceTiles();}catch(e){return [];
  const st=t=>`<a class="r7-st" href="${esc(t.href)}"><b class="num">${esc(String(t.v))}</b><span>${esc(t.k)}${t.s?`<small>${esc(t.s)}</small>`:''}</span></a>`;
  const voice=[{v:R.length.toLocaleString(),k:R.length===1?'Idea from a resident':'Ideas from residents',s:R.length?'Open to support from anyone':'Post the first one',href:'#ideas'}];
  if(sup)voice.push({v:sup.toLocaleString(),k:sup===1?'Supporter counted':'Supporters counted',s:'Across every idea posted so far',href:'#ideas'});
- voice.push({v:Number(REQ_T).toLocaleString(),k:'Verified supporters to reach the '+CW1(),s:'The '+CW1()+' then has 30 days to answer',href:'#ideas'});
+ if(sup||see.length<3)voice.push({v:Number(REQ_T).toLocaleString(),k:'Verified supporters to reach the '+CW1(),s:'The '+CW1()+' then has 30 days to answer',href:'#ideas'});
+ else{voice.push({v:Number(REQ_T).toLocaleString(),k:'Verified supporters to reach the '+CW1(),s:'Residents whose address has been checked',href:'#ideas'});voice.push({v:'30 days',k:'For the '+CW1()+' to answer in public',s:'Once an idea gets that far',href:'#ideas'});}
  return `<section class="blk r7-pro" aria-label="What Agorri is for"><div class="r7-pro-g">
   <div class="r7-half hx-record"><h2 class="r7-eye">${r7Ic('eye')}Government you can see</h2><div class="r7-stats">${see.length?see.map(st).join(''):`<a class="r7-st" href="#record"><span>Every meeting and decision, on the record</span></a>`}</div><div class="row" style="gap:8px;flex-wrap:wrap"><button type="button" class="btn" data-jump="r7-records">See the latest records</button></div></div>
   <div class="r7-half hx-ideas"><h2 class="r7-eye">${r7Ic('tally')}A voice they can count</h2><div class="r7-stats">${voice.map(st).join('')}</div><div class="row" style="gap:8px;flex-wrap:wrap"><button type="button" class="btn primary" data-r7ideas>Add your voice</button></div></div>
@@ -3879,7 +3889,7 @@ function r7Backed(){const R=(()=>{try{return allRequests().slice().sort((a,b)=>r
 function r7Voice(){return `<section class="blk r7-sec" id="r7-voice"><div class="hx-hd"><h2>Two ways to speak up</h2><p>One goes to ${esc(TN())}. The other goes to the people who build this site.</p></div><div class="r7-two">
   <div class="r7-way hx-ideas">${r7Ic('bulb')}<div><h3>Community feedback</h3><p>An idea or a question for ${esc(TN())}. Neighbors can support it, and at ${Number(REQ_T).toLocaleString()} verified supporters the ${esc(CW1())} has 30 days to answer.</p><button type="button" class="btn primary" data-r7ideas>Share an idea</button></div></div>
   <div class="r7-way hx-record">${r7Ic('site')}<div><h3>Site feedback</h3><p>Something wrong, missing or confusing on Agorri itself. It goes to the people who build the site, not to ${esc(TN())}.</p><button type="button" class="btn" data-sitefb>Give site feedback</button></div></div>
- </div><div class="r7-way hx-local" style="margin-top:14px">${r7Ic('mail')}<div><h3>Get the latest ${esc(TN())} records in your inbox</h3><p>The Sunday digest: what changed and what is coming up, once a week. Easy to forward.</p>${S.digest?`<p style="margin:0"><b>Subscribed.</b> <span class="muted">Next: ${nextSunday()}.</span></p>`:`<button type="button" class="btn" data-r7digest>Sign up</button>`}</div></div></section>`;}
+ </div><div class="r7-way hx-local" style="margin-top:14px">${r7Ic('mail')}<div><h3>Get the latest ${esc(TN())} records in your inbox</h3><p>The Sunday digest: what changed and what is coming up, once a week. Easy to forward.</p>${S.digest?`<p style="margin:0"><b>Subscribed.</b> <span class="muted">Next: ${nextSunday()}.</span></p>`:`<form id="dform" class="row" style="gap:8px;flex-wrap:wrap"><label for="demail" class="sr">Email address</label><input id="demail" type="email" placeholder="you@example.com" required style="height:40px;max-width:260px"><button class="btn primary" type="submit" style="min-height:40px">Subscribe</button></form>`}</div></div></section>`;}
 /* ---- Most viewed this week: counts opens of record pages (/api/views) and lists the most opened ---- */
 /* One count per browser per record per day. The list appears once MV_MIN records have been opened in the last 7 days;
    the numbers appear once the top record reaches MV_NUM opens, so a quiet week never shows a list of ones and twos. */
@@ -3898,7 +3908,7 @@ function mvRows(n){if(!MV.items||!TOWN||MV.key!==mvKey())return [];const dec={};
  for(const x of MV.items){let r=null;try{
    if(x.t==='issue'){const i=(D.issues||[]).find(v=>v.id===x.id);if(i)r={kind:'Being decided',title:i.title,href:'#issue-'+i.id};}
    else if(x.t==='decision'){const d=dec[x.id];if(d)r={kind:'Decision',title:d.title,date:d.date,href:d.href};}
-   else if(x.t==='meeting'){const k=(D.council_meetings||[]).findIndex((m,j)=>mvMeetId(j)===x.id);if(k>=0){const m=D.council_meetings[k];r={kind:'Meeting',title:(m.body||GB())+' meeting',date:m.date,href:'#meeting-'+k};}}
+   else if(x.t==='meeting'){const k=(D.council_meetings||[]).findIndex((m,j)=>mvMeetId(j)===x.id);if(k>=0){const m=D.council_meetings[k];r={kind:'',title:(m.body||GB())+' meeting',date:m.date,href:'#meeting-'+k};}}
   }catch(e){}
   if(r){r.n=+x.n||0;out.push(r);if(out.length>=n)break;}}
  return out;}
@@ -3911,16 +3921,16 @@ const EM_SHOW=[['decisions','Latest decisions'],['deciding','Being decided'],['n
 function emQuery(){const pl=mvPlace();return 'town='+encodeURIComponent(TOWN.id)+(pl?'&place='+encodeURIComponent(pl):'')+'&show='+EM.show+'&n='+EM.n+(EM.theme?'&theme='+EM.theme:'');}
 function emTitle(){return ({decisions:'Latest decisions',deciding:'Being decided',notices:'Notices',viewed:'Most viewed this week'})[EM.show]+' in '+TN()+', from Agorri';}
 function emHeight(){return EM.h[emQuery()]||(120+EM.n*74);}
-function emCode(){return `<iframe src="https://agorri.com/embed.html?${emQuery().replace(/&/g,'&amp;')}" title="${esc(emTitle())}" width="100%" height="${emHeight()}" style="border:0;max-width:440px" loading="lazy"></iframe>`;}
+function emCode(){return `<iframe src="https://agorri.com/embed.html?${emQuery().replace(/&/g,'&amp;')}" title="${esc(emTitle())}" width="100%" height="${emHeight()}" style="border:0;border-radius:14px;max-width:440px" loading="lazy"></iframe>`;}
 function pageEmbed(){const seg=(label,attr,cur,opts)=>`<span class="seg" role="group" aria-label="${label}">${opts.map(([v,l])=>`<button type="button" class="${String(cur)===String(v)?'on':''}" ${attr}="${v}" aria-pressed="${String(cur)===String(v)?'true':'false'}">${l}</button>`).join('')}</span>`;
  return `<section class="stack"><a href="#home" class="muted" style="text-decoration:none">‹ Back</a><p class="eyebrow">For local websites</p><h1>Add ${esc(TN())} to your site</h1><p class="lead">A small box that shows the latest public records from ${esc(TN())} on your own page. It is free, it updates on its own, and every item opens the full record.</p></section>
- <section class="blk em-opt">
+ <section class="blk em-g"><div class="em-opt">
   <div class="em-f"><b>1. Pick what it shows</b><div class="r7-tools" style="margin:0" role="group" aria-label="What the box shows">${EM_SHOW.map(([v,l])=>`<button type="button" class="r7-chip${EM.show===v?' on':''}" data-emshow="${v}" aria-pressed="${EM.show===v?'true':'false'}">${l}</button>`).join('')}</div>${EM.show==='viewed'?`<p class="muted" style="margin:0">Until enough records have been opened this week to rank them, the box shows the latest decisions.</p>`:''}</div>
   <div class="em-f"><b>2. Pick a size and a look</b><div class="row" style="gap:10px;flex-wrap:wrap">${seg('How many items','data-emn',EM.n,[[3,'3 items'],[5,'5 items'],[8,'8 items']])}${seg('Light or dark','data-emtheme',EM.theme,[['','Match the reader'],['light','Light'],['dark','Dark']])}</div></div>
-  <div class="em-f em-prev"><b>How it will look</b><iframe id="emprev" src="embed.html?${esc(emQuery())}" title="${esc(emTitle())}" style="height:${emHeight()}px"></iframe></div>
   <div class="em-f"><b>3. Copy this code into your page</b><textarea class="em-code" id="emcode" readonly spellcheck="false" aria-label="Code to copy">${esc(emCode())}</textarea><div class="row" style="gap:10px;flex-wrap:wrap"><button type="button" class="btn primary" data-emcopy>Copy the code</button><span class="muted">Paste it anywhere your site accepts HTML. Most site builders have an HTML or embed block for this.</span></div></div>
   <ul class="em-notes"><li>It shows public records only: no comments, no votes, nothing a resident wrote.</li><li>It sets no cookies and does not count or identify the people who see it.</li><li>Agorri is independent. It is not run by any ${CW1()} government, and the box says so.</li></ul>
- </section>${foot()}`;}
+ </div>
+  <div class="em-f em-prev"><b>How it will look</b><iframe id="emprev" src="embed.html?${esc(emQuery())}" title="${esc(emTitle())}" style="height:${emHeight()}px"></iframe></div></section>${foot()}`;}
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-emshow],[data-emn],[data-emtheme],[data-emcopy],#emcode');if(!t)return;
  if(t.id==='emcode'){t.select();return;}
  if(t.dataset.emshow!==undefined){if(EM_SHOW.some(x=>x[0]===t.dataset.emshow)){EM.show=t.dataset.emshow;rerender();}return;}
@@ -3930,8 +3940,8 @@ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest
 /* the box reports its own height, so the preview and the copied code fit it exactly */
 addEventListener('message',e=>{try{const d=e.data;if(!d||d.agorriEmbed!==1||e.origin!==location.origin)return;const fr=$('emprev');if(!fr||e.source!==fr.contentWindow||d.q!=='?'+emQuery())return;
  const h=Math.max(160,Math.min(1400,Math.round(+d.height)||0));EM.h[emQuery()]=h;fr.style.height=h+'px';const c=$('emcode');if(c)c.value=emCode();}catch(err){}});
-function pageHomeRecords(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${r7Promise()}${r7Records()}${r7Viewed()}${comingStrip()}${r7Saved()}${r7Backed()}${r7Voice()}${foot()}`;}
-document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-r7f],[data-r7d],[data-r7more],[data-r7share],[data-r7copy],[data-r7ideas],[data-r7digest]');if(!t)return;
+function pageHomeRecords(){if(!WX.ok||WX.town!==TOWN.id)loadWX();return `${todayBand(lyHi())}${subPicker()}${r7Promise()}${r7Records()}${r7Viewed()}${comingStrip()}${r7Saved()}${r7Backed()}${r7Voice()}${foot({noDigest:true})}`;}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-r7f],[data-r7d],[data-r7more],[data-r7share],[data-r7copy],[data-r7ideas]');if(!t)return;
  const url=h=>/^https?:/.test(h||'')?h:location.origin+location.pathname+(h||location.hash||'#home');
  if(t.dataset.r7f!==undefined){R7F=t.dataset.r7f;R7N=0;rerender();return;}
  if(t.dataset.r7d!==undefined){R7D=+t.dataset.r7d||30;R7N=0;rerender();return;}
@@ -3939,7 +3949,6 @@ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest
  if(t.dataset.r7share!==undefined){let o={};try{o=JSON.parse(t.dataset.r7share);}catch(err){}const u=url(o.href);if(navigator.share){navigator.share({title:o.title||'Agorri',text:o.text||o.title||'',url:u}).catch(()=>{});}else copyText(u,'Link copied. Paste it anywhere.');return;}
  if(t.dataset.r7copy!==undefined){copyText(url(t.dataset.r7copy),'Link copied. Paste it anywhere.');return;}
  if(t.dataset.r7ideas!==undefined){openIdeasPanel();return;}
- if(t.dataset.r7digest!==undefined){const f=document.getElementById('dform');if(f){f.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});const i=document.getElementById('demail');if(i)setTimeout(()=>i.focus({preventScroll:true}),350);}return;}
 });
 /* the picker shows each layout's one-line description while it is open */
 function lytLong(on){const el=document.getElementById('lytsel');if(!el)return;if(on){if(!el.style.width&&el.offsetWidth)el.style.width=el.offsetWidth+'px';}else el.style.width='';Array.from(el.options).forEach(o=>{const l=LAYOUTS.find(x=>x.id===o.value);if(l)o.textContent=on?l.name+': '+l.note:l.name;});}
