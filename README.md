@@ -66,6 +66,20 @@ Home opens with **What should <town> do?**: one agree / disagree / pass statemen
 
 **Add to your site** (`#embed`, linked from the footer of every page) gives any local website a copy-and-paste box: `embed.html?town=<id>&show=decisions|deciding|notices|viewed&n=3..10`, plus `place=<id>` for one town inside a region and `theme=light|dark`. The box reads the same public files the site reads, sets no cookies, counts nothing, shows the "as of" date of its records, and links every item to the full record (`#decision-...`, `#issue-...`) or, for notices, to the source. A link from the box can carry `?place=<id>` so a region opens on the right town. `show=viewed` falls back to the latest decisions until 3 records have been opened that week. The page scan (`scripts/scan.mjs`) renders the box for every live town and every kind of list.
 
+## Home at a glance (Dec 7, 2026)
+
+Home carries less text in all seven layouts. The rule for every block on Home: a headline, one short fact and one action, with the detail behind the tap. The router marks Home with `.hm` on `#app`, so pieces Home shares with other pages (the Today and coming up cards, issue rows) are trimmed on Home only and keep their detail on their own pages.
+
+- **Every layout:** no sentence under a section heading. Today and coming up cards show a two-line title and one line under it (when and where, or else the source), with star and comment in the top corner. The town picker on multi-town pages drops its explainer on Home.
+- **Layout 1:** the budget card shows the four biggest lines and folds the rest into one row that opens the full budget. The talking-about wall shows six cards in its All view (`WALL_N`), issues and resident posts first, and official posts older than 30 days wait under the Officials chip. An issue card shows its title and where it stands (`status`) in place of the summary paragraph; the summary is one tap away under Context.
+- **Layouts 2 and 3:** each section block is a headline, at most one short fact, and its link. Badges that repeated the headline are gone, and Layout 3's header no longer repeats the block's link.
+- **Layout 4:** each tile shows a short note (`n`) under its number; the full note (`s`) is the hover explainer and is on the section's own page.
+- **Layout 5:** a day shows up to four items (`WK_CAP`) with a link to the rest, one line under each title, and the last two weeks folded behind one row.
+- **Layout 6:** one short line beside each step, three issues and three meetings with links to all of them, officials as name chips.
+- **Layout 7:** the six newest records instead of nine, numbers without footnotes, and one line on each way to speak up.
+
+The page scan (`scripts/scan.mjs`) now fails if a block of text on Home runs past three lines or a sentence sits under a section heading, in any layout, so later additions keep Home short. The Home as it was before this pass is on the `saved/layout-2026-12-07` branch.
+
 ## One page frame (Dec 6, 2026)
 
 The top bar and every page share one column: 1100px wide on a large screen (`--frame` in `index.html`), narrower only when the screen is. Before this, section pages were 672px, Home was 852px or 1180px depending on the layout, and the top bar was 1044px. Text lines are capped at a readable length (`max-width:84ch`) inside the wider column, while grids, tiles, cards and rows use the full width. Cost of living groups sit two across from 1260px, and a group with three or more figures takes the whole row. The page scan fails if any page's column is out of line with the top bar or runs off the side.

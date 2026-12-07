@@ -105,6 +105,17 @@ for (const t of towns) {
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
     }
+    // Home reads at a glance in every layout (Dec 7, 2026): outside the footer, the day's question and the reader's own
+    // items, no block of text runs past three lines, and a section heading carries no sentence under it.
+    for (const lid of ['1', '2', '3', '4', '5', '6', '7']) {
+      const gl = await page.evaluate((lid) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const bad = [];
+        if (!app.classList.contains('hm')) bad.push('Home is not marked .hm');
+        app.querySelectorAll('p,span,a,b,small,li,h2,h3').forEach(e => { if (e.children.length || !e.offsetParent || e.closest('.pfoot,.qtext,.yscard,.frl,.fcard,#featured,.paused,.sr')) return; const t = e.textContent.trim(); if (t.length < 40) return;
+          const cs = getComputedStyle(e); const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.4; const lines = Math.round(e.getBoundingClientRect().height / lh); if (lines > 3) bad.push(`"${t.slice(0, 60)}" runs ${lines} lines`); });
+        app.querySelectorAll('.hx-hd p').forEach(e => { if (!e.closest('#r7-viewed')) bad.push(`a sentence under a section heading: "${e.textContent.trim().slice(0, 60)}"`); });
+        S.layout = keep; route(); return bad.slice(0, 4); }, lid);
+      if (gl.length) problems.push(`${label}/home layout ${lid}: not a glance: ${gl.join('; ')}`);
+    }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
