@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "north-hampton",
- "updated": "2026-12-07T20:48:12.057Z",
+ "updated": "2026-12-08T19:32:20.415Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 29,
+   "found": 31,
    "new": 3,
-   "checked": "2026-12-07T20:48:12.057Z",
-   "ms": 6018
+   "checked": "2026-12-08T19:32:20.415Z",
+   "ms": 6361
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 3,
-   "checked": "2026-12-07T20:48:12.057Z",
-   "ms": 8339
+   "new": 0,
+   "checked": "2026-12-08T19:32:20.415Z",
+   "ms": 5313
   }
  },
  "notes": [
@@ -23,6 +23,42 @@
   "no text in https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-590 (scanned image?)"
  ],
  "items": [
+  {
+   "key": "town-feeds:08cf86a83753",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "ZBA Public Hearing Notice",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/613",
+   "date": "2026-12-08",
+   "detail": "ZBA Public Hearing Notice",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:40a9db9569c5",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Water Commission Meeting - CANCELLED",
+   "url": "https://www.northhampton-nh.gov/Calendar.aspx?EID=1057",
+   "date": "2026-12-08",
+   "detail": "Event date: December 9, 2026 Event Time: 06:30 PM - 11:59 PM Location: North Hampton, NH 03862",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:02bfa11621b9",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "ZBA Agenda",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/612",
+   "date": "2026-12-07",
+   "detail": "ZBA Agenda Update: Minutes added or updated",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08"
+  },
   {
    "key": "agenda-center:371f674fbad6",
    "source": "agenda-center",
@@ -32,7 +68,7 @@
    "date": "2026-12-09",
    "doc": "agenda",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/371f674fbad6.txt"
   },
   {
@@ -45,7 +81,7 @@
    "date": "2026-12-07",
    "detail": "Library Trustees Meeting Agenda",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:22c848b60226",
@@ -57,7 +93,7 @@
    "date": "2026-12-07",
    "detail": "Section 401 Accessory Dwelling Unit Addendum to 12/15/2026",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:bed995550e85",
@@ -69,7 +105,7 @@
    "date": "2026-12-07",
    "detail": "Event date: December 9, 2026 Event Time: 06:30 PM - 11:59 PM Location: 239 Atlantic Avenue North Hampton, NH 03862",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:99ed711d76a0",
@@ -80,7 +116,7 @@
    "date": "2026-11-30",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/99ed711d76a0.txt"
   },
   {
@@ -92,7 +128,7 @@
    "date": "2026-11-18",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:ef86274c168b",
@@ -103,7 +139,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/ef86274c168b.txt"
   },
   {
@@ -115,7 +151,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/cb356dc01d95.txt"
   },
   {
@@ -128,7 +164,7 @@
    "date": "2026-12-04",
    "detail": "Notice of Quorum",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:71d289d6e8e1",
@@ -140,7 +176,7 @@
    "date": "2026-12-04",
    "detail": "Budget Committee Meeting Agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:353d1763c212",
@@ -176,7 +212,7 @@
    "date": "2026-12-02",
    "detail": "Little Boars Head Commissioners Meeting Update: Minutes added or updated",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:dacf0082d717",
@@ -200,7 +236,7 @@
    "date": "2026-10-20",
    "detail": "Event date: December 17, 2026 Event Time: 06:00 PM - 11:59 PM Location: North Hampton Town Hall 231 Atlantic Avenue North Hampton, NH 03862",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:75294d197823",
@@ -211,7 +247,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/75294d197823.txt"
   },
   {
@@ -247,7 +283,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/525fda96d9ef.txt"
   },
   {
@@ -260,7 +296,7 @@
    "date": "2026-12-01",
    "detail": "Notice of a Quorum - Little Boar's Head Commissioners",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:ee5b93a28f8e",
@@ -272,7 +308,7 @@
    "date": "2026-12-01",
    "detail": "Recreation Commission Meeting Agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:86330e286d76",
@@ -284,7 +320,7 @@
    "date": "2026-12-01",
    "detail": "Event date: December 15, 2026 Event Time: 06:30 PM - 11:59 PM Location: 231 Atlantic Avenue North Hampton, NH 03862",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:929ffbc5f435",
@@ -296,7 +332,7 @@
    "date": "2026-11-30",
    "detail": "North Hampton School Board Agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:86e4f0ee0123",
@@ -308,7 +344,7 @@
    "date": "2026-11-30",
    "detail": "Heritage Commission Demolition Review Committee Update: Minutes added or updated",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:ee5fcde45f64",
@@ -320,7 +356,7 @@
    "date": "2026-11-30",
    "detail": "Heritage Commission Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:aed4304c3d1b",
@@ -332,7 +368,7 @@
    "date": "2026-11-30",
    "detail": "Heritage Commission Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:7b4b3df6f684",
@@ -343,7 +379,7 @@
    "date": "2026-11-19",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/7b4b3df6f684.txt"
   },
   {
@@ -355,7 +391,7 @@
    "date": "2026-10-15",
    "doc": "agenda",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/526519276c90.txt"
   },
   {
@@ -367,7 +403,7 @@
    "date": "2026-10-15",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/8184236eadf5.txt"
   },
   {
@@ -379,7 +415,7 @@
    "date": "2026-09-17",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:2e26b3ab4df4",
@@ -390,7 +426,7 @@
    "date": "2026-09-04",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:ec68569844bb",
@@ -402,7 +438,7 @@
    "date": "2026-12-04",
    "detail": "Event date: December 10, 2026 Event Time: 06:30 PM - 11:59 PM Location: North Hampton Town Hall North Hampton, NH 03862",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:02240c00b543",
@@ -414,7 +450,7 @@
    "date": "2026-09-22",
    "detail": "Event date: December 10, 2026 Event Time: 06:30 PM - 11:59 PM Location: North Hampton, NH 03862",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:0139718327d4",
@@ -426,7 +462,7 @@
    "date": "2026-12-07",
    "detail": "Budget Committee Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:3149c36d6e1d",
@@ -461,7 +497,7 @@
    "date": "2026-11-30",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/0c0f64c84581.txt"
   },
   {
@@ -474,7 +510,19 @@
    "date": "2026-11-25",
    "detail": "Long Range Planning Committee Agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:c833da0bc18c",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "Water Commission Meeting Agenda - CANCELLED",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/600",
+   "date": "2026-12-08",
+   "detail": "Water Commission Meeting Agenda - CANCELLED",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:05479a31f853",
@@ -486,19 +534,7 @@
    "date": "2026-12-07",
    "detail": "Event date: December 8, 2026 Event Time: 07:00 PM - 11:59 PM Location: 231 Atlantic Avenue North Hampton, NH 03862",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-07"
-  },
-  {
-   "key": "town-feeds:c833da0bc18c",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "agenda",
-   "title": "Water Commission Meeting Agenda",
-   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/600",
-   "date": "2026-11-24",
-   "detail": "Water Commission Meeting Agenda",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:e9b0793fe059",
@@ -510,7 +546,7 @@
    "date": "2026-11-21",
    "detail": "Previous email and text notification subscriptions did not transfer. To continue receiving Town and Village District updates, you'll need to create an account and subscribe again.",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:ff86d753878d",
@@ -582,7 +618,7 @@
    "date": "2026-11-30",
    "detail": "Select Board Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:17e1c93ead40",
@@ -629,7 +665,7 @@
    "date": "2026-11-16",
    "doc": "minutes",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/bb059fbd82fd.txt"
   },
   {
@@ -641,7 +677,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/022512fd06dd.txt"
   },
   {
@@ -725,7 +761,7 @@
    "date": "2026-12-07",
    "detail": "Conservation Commission Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:1e5ccfcbb255",
@@ -736,7 +772,7 @@
    "date": "2026-11-18",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/1e5ccfcbb255.txt"
   },
   {
@@ -832,7 +868,7 @@
    "date": "2026-10-13",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/a74463fe79f5.txt"
   },
   {
@@ -844,7 +880,7 @@
    "date": "2026-10-13",
    "doc": "minutes",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/2087f678dafc.txt"
   },
   {
@@ -856,7 +892,7 @@
    "date": "2026-09-08",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:99f0fb239e3b",
@@ -867,7 +903,7 @@
    "date": "2026-09-08",
    "doc": "minutes",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:4f0e62a8c94d",
@@ -878,7 +914,7 @@
    "date": "2026-08-11",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:c60741f550e0",
@@ -890,7 +926,7 @@
    "date": "2026-11-30",
    "detail": "Heritage Commission Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:f4972a388061",
@@ -901,7 +937,7 @@
    "date": "2026-11-19",
    "doc": "agenda",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/f4972a388061.txt"
   },
   {
@@ -949,7 +985,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/03dc0f69d00c.txt"
   },
   {
@@ -1091,7 +1127,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/2c5b77f1c3e9.txt"
   },
   {
@@ -1163,7 +1199,7 @@
    "date": "2026-11-04",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/1d14f0fe078f.txt"
   },
   {
@@ -1187,7 +1223,7 @@
    "date": "2026-10-07",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/e6518c15bd44.txt"
   },
   {
@@ -1282,7 +1318,7 @@
    "date": "2026-11-30",
    "detail": "Select Board Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:3fe17861f6aa",
@@ -1306,7 +1342,7 @@
    "date": "2026-12-04",
    "detail": "Long Range Planning Committee Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:a28e4bea6332",
@@ -1413,7 +1449,7 @@
    "date": "2026-11-04",
    "doc": "agenda",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/dbb9784d4f5a.txt"
   },
   {
@@ -1545,7 +1581,7 @@
    "date": "2026-12-02",
    "detail": "Joint Little Boars Head and Rye Beach Commissioners Meeting Update: Minutes added or updated",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:cfcd3802c94e",
@@ -1580,7 +1616,7 @@
    "date": "2026-11-05",
    "doc": "agenda",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/8fce81b8d135.txt"
   },
   {
@@ -1687,7 +1723,7 @@
    "date": "2026-12-04",
    "detail": "Little Boar's Head Heritage Commission Meeting Update: Minutes added or updated",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:0427047c3651",
@@ -2187,7 +2223,7 @@
    "date": "2026-10-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:f1168afbd9ec",
@@ -2199,7 +2235,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:70c22fec116d",
@@ -2210,7 +2246,7 @@
    "date": "2026-10-07",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/70c22fec116d.txt"
   },
   {
@@ -2222,7 +2258,7 @@
    "date": "2026-09-22",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/fd4c51e658da.txt"
   },
   {
@@ -2234,7 +2270,7 @@
    "date": "2026-09-17",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/350d80f72b6c.txt"
   },
   {
@@ -2246,7 +2282,7 @@
    "date": "2026-09-15",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/cccc0586d182.txt"
   },
   {
@@ -2270,7 +2306,7 @@
    "date": "2026-09-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/cc858dbe00b3.txt"
   },
   {
@@ -2294,7 +2330,7 @@
    "date": "2026-09-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/9cc524d3bfce.txt"
   },
   {
@@ -2306,7 +2342,7 @@
    "date": "2026-09-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/652464076591.txt"
   },
   {
@@ -2318,7 +2354,7 @@
    "date": "2026-09-04",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "text": "inbox/north-hampton/docs/ebeaf775848d.txt"
   },
   {
@@ -2330,7 +2366,7 @@
    "date": "2026-09-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:5133f049e0ac",
@@ -2352,7 +2388,7 @@
    "date": "2026-08-27",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:80d127d7ff17",
@@ -2374,7 +2410,7 @@
    "date": "2026-08-18",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:04f39409facd",
@@ -2385,7 +2421,7 @@
    "date": "2026-08-18",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:e0960cfc3716",
@@ -2418,7 +2454,7 @@
    "date": "2026-08-13",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:fb6563033f60",
@@ -2429,7 +2465,7 @@
    "date": "2026-08-13",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-07"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:e764b624bb11",
