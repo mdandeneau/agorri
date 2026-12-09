@@ -94,7 +94,7 @@ for (const t of towns) {
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
     // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action) and 7 (records first)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections']]) {
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections'], ['9', '.d9-sec', 3, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -105,26 +105,26 @@ for (const t of towns) {
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
     }
-    // Layout 8: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
-    for (const r of ['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk']) {
+    // Layouts 8 and 9: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
+    for (const [lay, r] of [...['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk'].map(r => ['8', r]), ['9', 'home'], ['9', 'talk']]) {
       pageErrors.length = 0;
-      const l8 = await page.evaluate(({ isTown, r }) => { const keep = S.layout; S.layout = '8'; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+      const l8 = await page.evaluate(({ isTown, r, lay }) => { const keep = S.layout; S.layout = lay; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
         if (/—/.test(txt)) bad.push('em dash');
         if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
         const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #nav a[href^="#"], #tabbar a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
         const tabs = [...document.querySelectorAll('#tabbar a')].map(a => a.textContent.trim()); const on = [...document.querySelectorAll('#tabbar a.on')].length;
         const topics = document.querySelectorAll('#nav .navrec a').length; const wide = document.documentElement.scrollWidth - innerWidth;
-        S.layout = keep; route(); return { bad, links, tabs, on, topics, wide, len: txt.length, l8: document.body.classList.contains('l8') }; }, { isTown, r });
-      if (pageErrors.length) problems.push(`${label}/layout 8 ${r}: JS error: ${pageErrors.join(' | ')}`);
-      if (l8.bad.length) problems.push(`${label}/layout 8 ${r}: ${l8.bad.join(', ')}`);
-      const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout 8 ${r}: links to pages that do not exist: ${dead.join(', ')}`);
-      if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout 8 ${r}: tab bar is ${l8.tabs.join(', ')}`);
-      if (l8.on !== 1) problems.push(`${label}/layout 8 ${r}: ${l8.on} tabs lit`);
-      if (l8.topics !== 7) problems.push(`${label}/layout 8 ${r}: sidebar has ${l8.topics} topics`);
-      if (l8.wide > 0) problems.push(`${label}/layout 8 ${r}: the page is ${l8.wide}px wider than the screen`);
-      if (l8.len < 300) problems.push(`${label}/layout 8 ${r}: page is nearly empty (${l8.len} chars)`);
-      if (l8.l8) problems.push(`${label}/layout 8 ${r}: switching back left the Layout 8 menus on`);
+        S.layout = keep; route(); return { bad, links, tabs, on, topics, wide, len: txt.length, l8: document.body.classList.contains('l8') }; }, { isTown, r, lay });
+      if (pageErrors.length) problems.push(`${label}/layout ${lay} ${r}: JS error: ${pageErrors.join(' | ')}`);
+      if (l8.bad.length) problems.push(`${label}/layout ${lay} ${r}: ${l8.bad.join(', ')}`);
+      const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout ${lay} ${r}: links to pages that do not exist: ${dead.join(', ')}`);
+      if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout ${lay} ${r}: tab bar is ${l8.tabs.join(', ')}`);
+      if (l8.on !== 1) problems.push(`${label}/layout ${lay} ${r}: ${l8.on} tabs lit`);
+      if (l8.topics !== 7) problems.push(`${label}/layout ${lay} ${r}: sidebar has ${l8.topics} topics`);
+      if (l8.wide > 0) problems.push(`${label}/layout ${lay} ${r}: the page is ${l8.wide}px wider than the screen`);
+      if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
+      if (l8.l8) problems.push(`${label}/layout ${lay} ${r}: switching back left the Layout 8 menus on`);
     }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
