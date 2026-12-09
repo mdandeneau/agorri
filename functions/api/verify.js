@@ -3,7 +3,7 @@
 // Stores only a salted hash of the matched address (never the address), the public username, and the method.
 // At most 4 browsers per address per town; usernames are unique per town. GET ?town= tells this browser whether it's checked.
 // This is an honor-system check (anyone can type a real address). Upgrade path: mailed codes (method "mail").
-import { censusUrl, addressInTown, osmUrl, osmInTown } from '../../lib/address.js';
+import { censusUrl, addressInTown, osmUrl, osmInTown, withState, addressInState, osmInState } from '../../lib/address.js';
 import { getSalt } from '../../lib/salt.js';
 
 const MAX_PER_ADDRESS = 4;
@@ -33,36 +33,56 @@ export async function onRequest(context) {
   if (origin && new URL(origin).host !== url.host) return json({ error: 'Cross-site requests are not allowed.' }, 403);
   let b; try { b = await request.json(); } catch (e) { return json({ error: 'Bad request.' }, 400); }
   const townId = clean(b.town, 40).toLowerCase();
-  let t = null;
-  try { const reg = await (await env.ASSETS.fetch(new URL('/towns.json', request.url))).json(); t = (reg.towns || []).find(x => x.id === townId && x.status === 'live'); } catch (e) {}
+  let t = null, reg = null;
+  try { reg = await (await env.ASSETS.fetch(new URL('/towns.json', request.url))).json(); t = (reg.towns || []).find(x => x.id === townId && x.status === 'live'); } catch (e) {}
   if (!t) return json({ error: 'Unknown town.' }, 400);
+  // A state page (kind "State"): the address only has to be inside the state. A browser already checked in a live town
+  // of that state carries over without typing the address again: POST {town: <state>, via: <town>}.
+  const isState = t.kind === 'State';
+  if (isState && b.via && !b.address) {
+    const viaId = clean(b.via, 40).toLowerCase();
+    const vt = (reg.towns || []).find(x => x.id === viaId && x.status === 'live' && x.kind !== 'State' && x.state === t.state);
+    if (!vt) return json({ error: `That place is not in ${t.name}.` }, 400);
+    const row = await env.DB.prepare('SELECT addr, username FROM talk_residents WHERE author = ? AND town = ?').bind(me, vt.id).first();
+    if (!row) return json({ error: `This browser has not checked an address in ${vt.name}.` }, 403);
+    let name = row.username;
+    for (let k = 2; k < 60; k++) {
+      const clash = await env.DB.prepare('SELECT 1 AS x FROM talk_residents WHERE town = ? AND lower(username) = lower(?) AND author != ?').bind(t.id, name, me).first();
+      if (!clash) break; name = row.username.slice(0, 21) + '_' + k;
+    }
+    await env.DB.prepare("INSERT INTO talk_residents (author, town, addr, username, method, at) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(author, town) DO UPDATE SET addr = excluded.addr, username = excluded.username, method = excluded.method, at = excluded.at")
+      .bind(me, t.id, row.addr, name, 'town:' + vt.id, new Date().toISOString()).run();
+    return json({ ok: true, username: name, via: vt.id });
+  }
   const username = clean(b.username, 24).replace(/\s+/g, '_');
   if (!/^[A-Za-z0-9_.-]{3,24}$/.test(username)) return json({ error: 'Usernames are 3 to 24 letters, numbers, dots, dashes or underscores.' }, 400);
   const address = clean(b.address, 200);
   if (address.length < 5 || !/\d/.test(address)) return json({ error: 'Enter your street address with the house number.' }, 400);
+  if (isState && !(/,/.test(address) || /\b\d{5}\b/.test(address))) return json({ error: 'Add your town or ZIP code, like 12 Main St, Concord.' }, 400);
+  const query = isState ? withState(address, t.state) : address;
 
   // The Census geocoder is free and usually answers in under a second, but it is sometimes slow or briefly down. Two tries, 12 seconds each.
   let res, lastErr = null;
   for (let attempt = 0; attempt < 2 && !res; attempt++) {
     const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 12000);
     try {
-      const r = await fetch(censusUrl(address, t.name, t.state), { signal: ctl.signal, headers: { 'user-agent': 'Agorri address check (agorri.com)' } });
+      const r = await fetch(censusUrl(query, t.name, t.state), { signal: ctl.signal, headers: { 'user-agent': 'Agorri address check (agorri.com)' } });
       if (!r.ok) throw new Error('census ' + r.status);
-      res = addressInTown(await r.json(), t.name, t.state);
+      res = isState ? addressInState(await r.json(), t.state) : addressInTown(await r.json(), t.name, t.state);
     } catch (e) { lastErr = e; } finally { clearTimeout(timer); }
   }
   // Backup: OpenStreetMap, used only when the Census service didn't answer.
   if (!res) {
     const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 8000);
     try {
-      const r = await fetch(osmUrl(address, t.name, t.state), { signal: ctl.signal, headers: { 'user-agent': 'Agorri address check (agorri.com)', 'accept-language': 'en' } });
+      const r = await fetch(osmUrl(query, t.name, t.state), { signal: ctl.signal, headers: { 'user-agent': 'Agorri address check (agorri.com)', 'accept-language': 'en' } });
       if (!r.ok) throw new Error('osm ' + r.status);
-      res = osmInTown(await r.json(), t.name, t.state);
+      res = isState ? osmInState(await r.json(), t.state) : osmInTown(await r.json(), t.name, t.state);
     } catch (e) { lastErr = e; } finally { clearTimeout(timer); }
   }
   if (!res) return json({ error: 'The address services didn\u2019t answer. Try again in a minute.', detail: String(lastErr && lastErr.message || '') }, 503);
   if (!res.ok && res.reason === 'not_found') return json({ error: 'We couldn’t find that address. Check the house number and street name.' }, 400);
-  if (!res.ok) return json({ error: `That address is in ${res.place || 'another town'}, not ${t.name}.` }, 400);
+  if (!res.ok) return json({ error: isState ? `That address is not in ${t.name}.` : `That address is in ${res.place || 'another town'}, not ${t.name}.` }, 400);
 
   const addr = await hash(res.matched.toUpperCase(), salt);
   const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM talk_residents WHERE town = ? AND addr = ? AND author != ?').bind(t.id, addr, me).first();

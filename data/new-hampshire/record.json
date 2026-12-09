@@ -3,7 +3,7 @@
   "town": "New Hampshire",
   "as_of": "2026-12-09",
   "records_from": "2026-11-03",
-  "documents_used": 23,
+  "documents_used": 35,
   "note": "Plain-English summaries written by AI from news reports and public budget documents; every item links to its source. The Legislature's own website could not be read on Dec. 9, 2026."
  },
  "town": {
@@ -12,16 +12,18 @@
   "body": "Legislature",
   "bodyShort": "Legislature",
   "members": "lawmakers",
-  "registeredVoters": null,
+  "registeredVoters": 925398,
   "registeredByWard": {},
   "turnout2025": null,
   "turnoutLabel": "November 2026 state election",
   "sources": {
    "election": "https://www.multistate.us/elections/state/new-hampshire",
-   "roster": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+   "roster": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip",
+   "voters": "https://www.voterconfirm.com/report/nh/2026-11-03/"
   },
   "nextCityElection": "November 2028",
-  "contactNote": "Contact details are not in this dataset yet."
+  "contactNote": "Contact details are not in this dataset yet.",
+  "votersNote": "That is 1% of the 925,398 names on the checklist at the 2022 general election, the latest statewide count found. The 2026 count was not posted on Dec. 9."
  },
  "next_council_meeting": null,
  "issues": [
@@ -61,10 +63,99 @@
     {
      "label": "The Boston Globe, Dec 3, 2026",
      "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    },
+    {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-1270",
+     "type": "HB",
+     "title": "relative to the funding of public schools and the definition of an \"adequate education.\"",
+     "sponsor": "David Luneau"
+    },
+    {
+     "n": "2027-1273",
+     "type": "HB",
+     "title": "modifying the base cost and differential aid costs of an adequate education.",
+     "sponsor": "David Luneau"
+    },
+    {
+     "n": "2027-1209",
+     "type": "HB",
+     "title": "relative to the state education property tax and the low- and moderate-income homeowners property tax relief program.",
+     "sponsor": "David Luneau"
+    },
+    {
+     "n": "2027-1216",
+     "type": "HB",
+     "title": "relative to the calculation of fiscal capacity disparity aid grants for schools.",
+     "sponsor": "David Luneau"
+    },
+    {
+     "n": "2027-0346",
+     "type": "HB",
+     "title": "relative to statewide education property taxes and other tax revenues.",
+     "sponsor": "Mark Vallone"
+    },
+    {
+     "n": "2027-0215",
+     "type": "HB",
+     "title": "relative to statewide education property taxes and relative to the cost of an adequate education.",
+     "sponsor": "Walter Spilsbury"
+    },
+    {
+     "n": "2027-0216",
+     "type": "HB",
+     "title": "relative to excess funds paid to municipalities for use in school districts.",
+     "sponsor": "Walter Spilsbury"
+    },
+    {
+     "n": "2027-1301",
+     "type": "HB",
+     "title": "relative to the statewide education property tax and establishing a committee to study alternative funding methods for public education and how to reduce reliance on local real estate property taxes.",
+     "sponsor": "Walter Spilsbury"
+    },
+    {
+     "n": "2027-1161",
+     "type": "HB",
+     "title": "establishing a homestead exemption against the statewide education property tax.",
+     "sponsor": "Phillip Walker"
+    },
+    {
+     "n": "2027-0552",
+     "type": "HB",
+     "title": "increasing the base cost of an adequate education and expanding the definition of an adequate education.",
+     "sponsor": "Ben Ming"
+    },
+    {
+     "n": "2027-1052",
+     "type": "HB",
+     "title": "increasing base adequacy grants and lowering the statewide education property tax.",
+     "sponsor": "W. Gordon Allen"
+    },
+    {
+     "n": "2027-0467",
+     "type": "HB",
+     "title": "adopting the findings of certain education funding cases and creating an obligation for the legislature to adequately fund education.",
+     "sponsor": "Lee Nyquist"
+    },
+    {
+     "n": "2027-0457",
+     "type": "HB",
+     "title": "increasing the business profits and business enterprise tax, reestablishing the interest and dividends tax, and earmarking said tax increases to fund public schools and municipalities.",
+     "sponsor": "Lee Nyquist"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   },
   {
    "id": "education-freedom-accounts",
@@ -96,10 +187,81 @@
     {
      "label": "The Boston Globe, Dec 3, 2026",
      "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    },
+    {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-0465",
+     "type": "HB",
+     "title": "relative to education freedom accounts.",
+     "sponsor": "Lee Nyquist"
+    },
+    {
+     "n": "2027-0554",
+     "type": "HB",
+     "title": "relative to education freedom accounts.",
+     "sponsor": "Ben Ming"
+    },
+    {
+     "n": "2027-0649",
+     "type": "HB",
+     "title": "relative to education freedom accounts.",
+     "sponsor": "Tracy Bricchi"
+    },
+    {
+     "n": "2027-0390",
+     "type": "HB",
+     "title": "relative to the use of education freedom account funds in religious schools and institutions of higher education.",
+     "sponsor": "Timothy Horrigan"
+    },
+    {
+     "n": "2027-0394",
+     "type": "HB",
+     "title": "relative to the meaning of \"priority guidelines\" as it pertains to education freedom accounts.",
+     "sponsor": "W Packy Campbell"
+    },
+    {
+     "n": "2027-0701",
+     "type": "HB",
+     "title": "requiring education freedom account students seeking special education differentiated aid to satisfy the same statutory requirements as public school students.",
+     "sponsor": "Peggy Balboni"
+    },
+    {
+     "n": "2027-0751",
+     "type": "HB",
+     "title": "relative to the application requirements for education freedom accounts.",
+     "sponsor": "Peggy Balboni"
+    },
+    {
+     "n": "2027-0852",
+     "type": "HB",
+     "title": "adding definitions and reporting requirements relative to education freedom accounts.",
+     "sponsor": "Peggy Balboni"
+    },
+    {
+     "n": "2027-1364",
+     "type": "HB",
+     "title": "relative to eligibility for education freedom account funds.",
+     "sponsor": "Jonathan King"
+    },
+    {
+     "n": "2027-1074",
+     "type": "HB",
+     "title": "capping the amount of education freedom account funds that can be received by charter schools (the title continues).",
+     "sponsor": "Bob Cote"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   },
   {
    "id": "next-state-budget",
@@ -147,10 +309,57 @@
     {
      "label": "NHPR, Nov 30, 2026",
      "url": "https://nhpr.org/nh-news/2026-11-30/nh-newhampshire-lawmakers-state-house-nh-secretary-of-state-beriont-scanlan"
+    },
+    {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-1580",
+     "type": "HB",
+     "title": "reestablishing the interest and dividends tax.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-1078",
+     "type": "HB",
+     "title": "establishing an interest and dividends tax and distributing interest and dividends revenues to municipalities (the title continues).",
+     "sponsor": "Bob Cote"
+    },
+    {
+     "n": "2027-0240",
+     "type": "HB",
+     "title": "establishing an income tax and establishing a sales tax on certain luxury goods.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-0601",
+     "type": "HB",
+     "title": "requiring the department of administrative services to conduct fiscal stress tests of the state's budget and funds.",
+     "sponsor": "Scott Shepard"
+    },
+    {
+     "n": "2027-0609",
+     "type": "HB",
+     "title": "requiring the department of administrative services to publish a 6-year fiscal projection of the state's revenues and expenses every biennium.",
+     "sponsor": "Scott Shepard"
+    },
+    {
+     "n": "2027-0605",
+     "type": "HB",
+     "title": "relative to the revenue stabilization reserve account.",
+     "sponsor": "Scott Shepard"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   },
   {
    "id": "cost-of-living-bills",
@@ -183,55 +392,220 @@
     {
      "label": "The Boston Globe, Dec 3, 2026",
      "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    },
+    {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-0031",
+     "type": "HB",
+     "title": "relative to increasing the minimum wage.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-0127",
+     "type": "HB",
+     "title": "raising the minimum wage.",
+     "sponsor": "Kris Schultz"
+    },
+    {
+     "n": "2027-0354",
+     "type": "SB",
+     "title": "increasing the minimum wage for tipped employees.",
+     "sponsor": "Pat Long"
+    },
+    {
+     "n": "2027-1502",
+     "type": "HB",
+     "title": "relative to a basic needs living wage and the minimum wage.",
+     "sponsor": "Kris Schultz"
+    },
+    {
+     "n": "2027-0766",
+     "type": "HB",
+     "title": "relative to the eviction process and notification requirements.",
+     "sponsor": "Jodi Newell"
+    },
+    {
+     "n": "2027-0816",
+     "type": "HB",
+     "title": "relative to evictions for good cause.",
+     "sponsor": "Alissandra Murray"
+    },
+    {
+     "n": "2027-0171",
+     "type": "HB",
+     "title": "establishing an affirmative defense to eviction proceedings for certain residential tenants deprived of federal assistance.",
+     "sponsor": "Terri O'Rorke"
+    },
+    {
+     "n": "2027-1320",
+     "type": "HB",
+     "title": "relative to renovation eviction as a ground for wrongful eviction.",
+     "sponsor": "Jessica Margeson"
+    },
+    {
+     "n": "2027-0930",
+     "type": "HB",
+     "title": "establishing a statewide limit on annual residential rent increases.",
+     "sponsor": "Kristopher Levesque"
+    },
+    {
+     "n": "2027-0002",
+     "type": "HB",
+     "title": "establishing a temporary moratorium on data centers.",
+     "sponsor": "Thomas Cormen"
+    },
+    {
+     "n": "2027-0048",
+     "type": "HB",
+     "title": "relative to large energy-use facilities.",
+     "sponsor": "Thomas Cormen"
+    },
+    {
+     "n": "2027-1000",
+     "type": "HB",
+     "title": "relative to data centers, local land use authority, and electric utility rates.",
+     "sponsor": "JD Bernardy"
+    },
+    {
+     "n": "2027-1220",
+     "type": "SB",
+     "title": "relative to municipal data center zoning.",
+     "sponsor": "Debra Altschiller"
+    },
+    {
+     "n": "2027-1489",
+     "type": "HB",
+     "title": "prohibiting the construction and development of large language model data centers in New Hampshire.",
+     "sponsor": "Heather Deiner"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   },
   {
    "id": "judicial-nominees",
    "title": "Nine judicial nominees, two for the Supreme Court",
    "topic": "Government & elections",
-   "status": "Governor is advancing nominees",
-   "next": "The five councilors elected Nov. 3 are sworn in Jan. 6, 2027.",
-   "summary": "Gov. Kelly Ayotte is moving forward with nine nominees for judgeships, including two for the New Hampshire Supreme Court. The Executive Council vets the governor's nominees. The council has four Republicans and one Democrat until Jan. 6, when the five Democrats elected Nov. 3 are sworn in.",
+   "status": "Hearings Dec. 14 and 15; vote set for Dec. 16",
+   "next": "Hearings begin Monday, Dec. 14 at 8 a.m. in the Executive Council chambers at the State House. The council is set to vote Wednesday, Dec. 16.",
+   "summary": "Gov. Kelly Ayotte nominated Justice Daniel Will as chief justice and Superior Court Judges Rudolph Ogden III and Daniel St. Hilaire to the two open seats on the New Hampshire Supreme Court, along with two Superior Court and four Circuit Court judges. The Executive Council, which has four Republicans and one Democrat until Jan. 6, holds public hearings Dec. 14 and 15 and is set to vote Dec. 16. Democrats asked her to wait for the council elected Nov. 3.",
    "points": [
-    "The five-member Executive Council approves or rejects state contracts and vets the governor's nominees, including Supreme Court justices and agency commissioners.",
-    "The names of the nominees and the dates of any hearings or votes were not in the sources read for this page."
+    "Monday, Dec. 14: Daniel Will for chief justice, 8 to 9 a.m.; Rudolph Ogden III for the Supreme Court, 9 to 11 a.m.; Daniel St. Hilaire for the Supreme Court, 11 a.m. to 1 p.m.; Matthew Broadhead, an associate attorney general, for Superior Court, 2 to 4 p.m.; Sawako Gardner, a Circuit Court judge, for Superior Court, 4 to 6 p.m.",
+    "Tuesday, Dec. 15, all for Circuit Court: Abigail Albee, 8 to 10 a.m.; Kelvin Allen Brooks, 10 a.m. to noon; Tracy Culberson, 1 to 3 p.m.; Sarah Rogers, 3 to 5 p.m.",
+    "The hearings are open to the public, and people can ask to speak on whether a nominee is qualified. State law requires at least seven days' public notice before a hearing.",
+    "Why the seats are open: Chief Justice Gordon MacDonald resigned in September, and Justice Bryan Gould said he will leave by the end of the year, citing health.",
+    "The five incoming Democratic councilors said they were \"deeply concerned\" about confirming nine nominees before the new council takes office. Republicans have defended the governor's right to fill the posts.",
+    "In November the New Hampshire Bar Association said it would stop evaluating judicial nominees. The Bar says the Supreme Court's justices directed the change.",
+    "The five-member Executive Council approves or rejects state contracts and vets the governor's nominees, including Supreme Court justices and agency commissioners."
    ],
    "keywords": [
     "judges",
     "supreme court",
     "judicial nominees",
     "executive council",
-    "nominations"
+    "nominations",
+    "chief justice",
+    "hearing",
+    "impeachment"
    ],
    "sources": [
     {
-     "label": "The Boston Globe, Dec 2, 2026",
-     "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+     "label": "New Hampshire Bulletin, Dec 9, 2026 (in The Keene Sentinel)",
+     "url": "https://www.keenesentinel.com/state_news/republican-executive-council-set-to-vet-9-judicial-nominees-ahead-of-democratic-takeover/article_c40e65c8-d6d2-4f96-a7c1-42549e83419b.html"
+    },
+    {
+     "label": "NHPR, Dec 8, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-08/nh-newhampshire-bar-association-judicial-reviews-judges-supreme-court-ayotte"
+    },
+    {
+     "label": "NHPR, Dec 1, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-01/ayotte-judges-nh-newhampshire-nominees-supreme-court"
+    },
+    {
+     "label": "New Hampshire Bulletin, Dec 1, 2026",
+     "url": "https://www.newsfromthestates.com/node/440511"
     },
     {
      "label": "New Hampshire Bulletin, Nov 4, 2026",
      "url": "https://www.newsfromthestates.com/node/436846"
     },
     {
-     "label": "MultiState, updated Dec 8, 2026",
-     "url": "https://www.multistate.us/elections/state/new-hampshire"
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-1372",
+     "type": "HR",
+     "title": "authorizing and directing the house judiciary committee to investigate whether cause exists for the impeachment of Patrick E. Donovan, Melissa Countway, or Brian K. Gould, associate justices of the New Hampshire supreme court.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-1375",
+     "type": "HR",
+     "title": "authorizing and directing the house judiciary committee to investigate whether cause exists for the impeachment of Todd Prevett, circuit court judge.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-0458",
+     "type": "HB",
+     "title": "increasing oversight over New Hampshire supreme court justices.",
+     "sponsor": "Lee Nyquist"
+    },
+    {
+     "n": "2027-0607",
+     "type": "CACR",
+     "title": "relating to legislative oversight of the judicial branch. Providing that the general court has the power to oversee and recommend discipline for members of the judicial branch.",
+     "sponsor": "Susan DeRoy"
+    },
+    {
+     "n": "2027-0684",
+     "type": "CACR",
+     "title": "relating to the retirement age for judges. Providing that the mandatory judicial retirement age shall be increased from 70 to 75.",
+     "sponsor": "Bob Lynn"
+    },
+    {
+     "n": "2027-0385",
+     "type": "HB",
+     "title": "relative to judicial performance evaluations.",
+     "sponsor": "Bob Lynn"
+    },
+    {
+     "n": "2027-1215",
+     "type": "HB",
+     "title": "limiting judicial immunity.",
+     "sponsor": "Ellen Read"
+    }
+   ],
+   "requestsNote": "Related requests on the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   },
+   "decides": "The Executive Council"
   },
   {
    "id": "legal-marijuana",
    "title": "Legal marijuana, medical cannabis and psilocybin",
    "topic": "Health & human services",
-   "status": "17 bill requests listed for 2027",
+   "status": "At least 14 bill requests on the Legislature's list",
    "next": "The House and Senate convene Jan. 6, 2027. Requests are being drafted into bills, which go to committees in the new year.",
-   "summary": "A Nov. 27 list of 2027 bill requests from lawmakers of both parties names 17 on marijuana, medical cannabis, hemp products and psychedelics. Four are titled as legalization bills. Gov. Kelly Ayotte opposes legalization.",
+   "summary": "The Legislature's list for 2027 has at least 14 bill requests on cannabis, hemp products and psilocybin. Three would legalize cannabis for adults; a fourth legalization request was withdrawn. Gov. Kelly Ayotte opposes legalization.",
    "points": [
-    "The legalization requests come from Reps. Jared Sullivan (D) and Alissandra Murray (D); Rep.-elect Kristopher Levesque (D), who proposes a state-supervised franchise model; and Rep.-elect Packy Campbell (R), who proposes state-run sales tied to federal legalization. Campbell told the Concord Monitor he does not support legalization but wants to help shape a bill.",
+    "The legalization requests come from Reps. Jared Sullivan (D) and Alissandra Murray (D) and Rep.-elect Packy Campbell (R), whose request ties legal sales to school funding and a lower statewide education property tax. Campbell told the Concord Monitor he does not support legalization but wants to help shape a bill. Rep.-elect Kristopher Levesque's request for a state-supervised franchise model was withdrawn.",
     "Medical cannabis requests cover growing by patients and caregivers, possession limits, use in hospitals and nursing homes, and which conditions qualify.",
     "Psilocybin requests include a medical program run by the state health department, an advisory board, and changed penalties for possession by people 18 and older.",
     "Ayotte has said: \"I don't think that legalizing cannabis improves our quality of life.\" In June lawmakers overrode her veto of a bill on greenhouse growing of medical cannabis.",
@@ -247,6 +621,14 @@
    ],
    "sources": [
     {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+    },
+    {
+     "label": "NH Cannabis Association list, updated Dec 3, 2026",
+     "url": "https://nhcann.org/"
+    },
+    {
      "label": "Marijuana Moment, Nov 27, 2026",
      "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/"
     },
@@ -256,7 +638,98 @@
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-1230",
+     "type": "HB",
+     "title": "relative to the legalization and regulation of cannabis and making appropriations therefor.",
+     "sponsor": "Jared Sullivan"
+    },
+    {
+     "n": "2027-1195",
+     "type": "HB",
+     "title": "legalizing cannabis for persons 21 years of age or older.",
+     "sponsor": "Alissandra Murray"
+    },
+    {
+     "n": "2027-0669",
+     "type": "HB",
+     "title": "relative to the legalization and regulated sale of cannabis, education funding, and reductions to the statewide education property tax.",
+     "sponsor": "W Packy Campbell"
+    },
+    {
+     "n": "2027-0461",
+     "type": "HB",
+     "title": "permitting qualifying patients and designated caregivers to cultivate cannabis for therapeutic use.",
+     "sponsor": "Wendy Thomas"
+    },
+    {
+     "n": "2027-0543",
+     "type": "HB",
+     "title": "relative to the therapeutic use of cannabis by qualifying patients in hospitals, nursing homes, and long-term care facilities.",
+     "sponsor": "Wendy Thomas"
+    },
+    {
+     "n": "2027-0771",
+     "type": "HB",
+     "title": "relative to administration of the therapeutic cannabis program.",
+     "sponsor": "Wendy Thomas"
+    },
+    {
+     "n": "2027-0724",
+     "type": "HB",
+     "title": "relative to patient possession and acquisition limits under the therapeutic cannabis program.",
+     "sponsor": "Anita Burroughs"
+    },
+    {
+     "n": "2027-0663",
+     "type": "SB",
+     "title": "relative to qualifying medical conditions for the therapeutic cannabis program.",
+     "sponsor": "Regina Birdsell"
+    },
+    {
+     "n": "2027-1067",
+     "type": "SB",
+     "title": "relative to statewide information campaigns regarding the use of cannabis and driving under the influence of cannabis.",
+     "sponsor": "Kurt Webber"
+    },
+    {
+     "n": "2027-1428",
+     "type": "HB",
+     "title": "relative to the penalty for the underage consumption of cannabis and to the response by schools and law enforcement to underage cannabis consumption.",
+     "sponsor": "Daniel Veilleux"
+    },
+    {
+     "n": "2027-1355",
+     "type": "SB",
+     "title": "relative to THC advertising and labeling.",
+     "sponsor": "Bill Gannon"
+    },
+    {
+     "n": "2027-1358",
+     "type": "SB",
+     "title": "relative to hemp-derived products containing THC.",
+     "sponsor": "Bill Gannon"
+    },
+    {
+     "n": "2027-0419",
+     "type": "HB",
+     "title": "amending the penalties for the possession and use of psilocybin for persons 18 years of age or older.",
+     "sponsor": "Tom Mannion"
+    },
+    {
+     "n": "2027-1109",
+     "type": "HB",
+     "title": "establishing a program in the department of health and human services for the medical use of psilocybin.",
+     "sponsor": "Michael Moffett"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   },
   {
    "id": "ai-rules",
@@ -284,10 +757,111 @@
     {
      "label": "The Boston Globe, Dec 3, 2026",
      "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-ai-regulation-legislature-bills/"
+    },
+    {
+     "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+     "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
     }
    ],
    "scope": "state",
-   "related": []
+   "related": [],
+   "requests": [
+    {
+     "n": "2027-1380",
+     "type": "HB",
+     "title": "relative to the use of artificial intelligence chat bots.",
+     "sponsor": "Alice Wade"
+    },
+    {
+     "n": "2027-0949",
+     "type": "HB",
+     "title": "requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.",
+     "sponsor": "Gregory Sargent"
+    },
+    {
+     "n": "2027-0946",
+     "type": "HB",
+     "title": "restricting certain uses of artificial intelligence relative to the collection of consumer personal data.",
+     "sponsor": "Gregory Sargent"
+    },
+    {
+     "n": "2027-0728",
+     "type": "HB",
+     "title": "relative to the use of artificial intelligence in clinical health care decisions.",
+     "sponsor": "Anita Burroughs"
+    },
+    {
+     "n": "2027-1250",
+     "type": "HB",
+     "title": "requiring health insurance carriers to provide notice of the use of artificial intelligence in making health care coverage decisions.",
+     "sponsor": "Zoe Manos"
+    },
+    {
+     "n": "2027-0738",
+     "type": "HB",
+     "title": "relative to health carrier recordkeeping requirements in utilization review, including specifications regarding the use of artificial intelligence.",
+     "sponsor": "Kate Cook"
+    },
+    {
+     "n": "2027-1520",
+     "type": "HB",
+     "title": "relative to the licensure and regulation of artificial intelligence clinical services.",
+     "sponsor": "Mary Murphy"
+    },
+    {
+     "n": "2027-0778",
+     "type": "HB",
+     "title": "relative to the use of artificial intelligence in adverse employment actions.",
+     "sponsor": "Wendy Thomas"
+    },
+    {
+     "n": "2027-1056",
+     "type": "HB",
+     "title": "relative to data collection and automated decision-making systems for employees.",
+     "sponsor": "Kathryn Brennan"
+    },
+    {
+     "n": "2027-1496",
+     "type": "HB",
+     "title": "prohibiting employers from using artificial intelligence to obtain union organization information.",
+     "sponsor": "Thomas Cormen"
+    },
+    {
+     "n": "2027-1492",
+     "type": "HB",
+     "title": "establishing a commission to study the effects of artificial intelligence on the labor force.",
+     "sponsor": "Thomas Cormen"
+    },
+    {
+     "n": "2027-1548",
+     "type": "HB",
+     "title": "prohibiting the use of generative artificial intelligence by any political subdivision of the state and establishing penalties for violation of such prohibition.",
+     "sponsor": "Zoe Hill"
+    },
+    {
+     "n": "2027-1565",
+     "type": "HB",
+     "title": "prohibiting the use of generative artificial intelligence relative to number plate scanning devices.",
+     "sponsor": "Zoe Hill"
+    },
+    {
+     "n": "2027-1583",
+     "type": "HB",
+     "title": "relative to a moratorium on state use of artificial intelligence and a prohibition on the construction of data centers.",
+     "sponsor": "Ellen Read"
+    },
+    {
+     "n": "2027-1395",
+     "type": "HB",
+     "title": "creating an exception to the restricted uses of artificial intelligence by state agencies.",
+     "sponsor": "Thomas Cormen"
+    }
+   ],
+   "requestsNote": "A selection from the Legislature's list. These are request numbers. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "requestsSource": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   }
   }
  ],
  "council_meetings": [
@@ -420,7 +994,7 @@
   },
   {
    "topic": "Government & elections",
-   "count": 4
+   "count": 5
   },
   {
    "topic": "Budget & taxes",
@@ -534,6 +1108,26 @@
    }
   },
   "dates": [
+   {
+    "date": "2026-12-14",
+    "title": "Hearings on nine judicial nominees",
+    "text": "Monday and Tuesday, from 8 a.m. in the Executive Council chambers at the State House. Open to the public.",
+    "source": {
+     "label": "New Hampshire Bulletin, Dec 9, 2026 (in The Keene Sentinel)",
+     "url": "https://www.keenesentinel.com/state_news/republican-executive-council-set-to-vet-9-judicial-nominees-ahead-of-democratic-takeover/article_c40e65c8-d6d2-4f96-a7c1-42549e83419b.html"
+    },
+    "href": "#issue-judicial-nominees"
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Executive Council meets",
+    "text": "The council is set to vote on the governor's judicial nominees.",
+    "source": {
+     "label": "NHPR, Dec 8, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-08/nh-newhampshire-bar-association-judicial-reviews-judges-supreme-court-ayotte"
+    },
+    "href": "#issue-judicial-nominees"
+   },
    {
     "date": "2027-01-06",
     "title": "The Legislature convenes",
@@ -656,15 +1250,19 @@
      "pct": "-3.1%"
     }
    ],
-   "changesNote": "Change from the budget before, by the state's six spending categories. About two-thirds of all appropriations go to Health and Social Services and Education together. The report read for this page does not give a dollar total for each category.",
+   "changesNote": "Change from the budget before, by the state's six spending categories. About two-thirds of all appropriations go to Health and Social Services and Education together.",
    "facts": [
+    {
+     "label": "Department of Health and Human Services",
+     "text": "$7.1 billion over the two years, up 7.6% from $6.6 billion in the budget before."
+    },
     {
      "label": "University System of New Hampshire",
      "text": "State support cut by $35 million, or 17.6%, from the budget before."
     },
     {
      "label": "Unspecified cuts agencies must find",
-     "text": "$112.7 million over two years, including $10.0 million at Corrections."
+     "text": "$112.7 million over two years, including $51.0 million in General Funds at Health and Human Services and $10.0 million at Corrections."
     },
     {
      "label": "Rainy Day Fund",
@@ -691,6 +1289,55 @@
    "nextSource": {
     "label": "National Association of State Budget Officers, New Hampshire",
     "url": "https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget"
+   },
+   "categories": {
+    "title": "Where it goes",
+    "year": "Fiscal year 2027",
+    "total": 8271480025,
+    "totalLabel": "$8.27 billion",
+    "rows": [
+     {
+      "label": "Health and Social Services",
+      "amount": 3624559659,
+      "text": "$3.62 billion",
+      "pct": "44%"
+     },
+     {
+      "label": "Education",
+      "amount": 1763460156,
+      "text": "$1.76 billion",
+      "pct": "21%"
+     },
+     {
+      "label": "Administration of Justice and Public Protection",
+      "amount": 958537147,
+      "text": "$958.5 million",
+      "pct": "11%"
+     },
+     {
+      "label": "Transportation",
+      "amount": 793261391,
+      "text": "$793.3 million",
+      "pct": "10%"
+     },
+     {
+      "label": "General Government",
+      "amount": 658329855,
+      "text": "$658.3 million",
+      "pct": "8%"
+     },
+     {
+      "label": "Resource Protection and Development",
+      "amount": 473331817,
+      "text": "$473.3 million",
+      "pct": "6%"
+     }
+    ],
+    "note": "One year, as the state's own budget site lists the authorized budget as enacted. The $15.89 billion on this page is a two-year figure counted by the NH Fiscal Policy Institute. The two sources count the budget differently, so the figures do not add up the same way.",
+    "source": {
+     "label": "TransparentNH, NH Department of Administrative Services",
+     "url": "https://www.transparentnh.das.nh.gov/where-money-goes"
+    }
    }
   },
   "officials": {
@@ -964,20 +1611,60 @@
   "notYet": [
    {
     "label": "Bill numbers and hearing dates",
-    "text": "The Legislature's own website could not be read by this page's tools on Dec. 9, 2026. Bill requests are described from news reports until it can be."
+    "text": "Each item shows request numbers from the Legislature's list. Bill numbers and hearing dates are expected in late December and January."
    },
    {
     "label": "Executive Council agendas and votes",
-    "text": "Only meetings covered in news reports are listed. The date of the next meeting was not in the sources read."
-   },
-   {
-    "label": "A dollar total for each budget category",
-    "text": "The budget report read for this page gives the change in each category, not its total."
+    "text": "The state's agendas, results and minutes are linked on State officials. This page's tools could not open the PDFs, so only meetings covered in news reports are summarized."
    },
    {
     "label": "The exact House count",
     "text": "Sources differ by one seat: 293 Democrats and 106 Republicans in a count updated Dec. 8, 292 and 107 in news reports from Dec. 1 to 3."
+   },
+   {
+    "label": "The 2026 voter count",
+    "text": "The number of names on the checklist at the Nov. 3 election was not posted on Dec. 9. The ideas threshold uses the 2022 count until it is."
    }
-  ]
+  ],
+  "requests": {
+   "count": 1226,
+   "last": "2027-1589",
+   "as_of": "2026-12-09",
+   "text": "The Legislature's public list had 1,226 bill requests for 2027 on Dec. 9, numbered up to 2027-1589. Bill numbers, bill text and hearing dates are expected in late December and January.",
+   "source": {
+    "label": "NH General Court, 2027 bill request list (read Dec 9, 2026)",
+    "url": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+   },
+   "source2": {
+    "label": "NH Cannabis Association list, updated Dec 3, 2026",
+    "url": "https://nhcann.org/"
+   }
+  },
+  "council": {
+   "next": "The council is set to meet Wednesday, Dec. 16, 2026 and to vote on the governor's nine judicial nominees. The agenda for that meeting was not on the Secretary of State's page on Dec. 9.",
+   "nextSource": {
+    "label": "NHPR, Dec 8, 2026",
+    "url": "https://www.nhpr.org/nh-news/2026-12-08/nh-newhampshire-bar-association-judicial-reviews-judges-supreme-court-ayotte"
+   },
+   "records": [
+    {
+     "label": "Dec. 2, 2026: quick results of the meeting (PDF)",
+     "url": "https://media.sos.nh.gov/govcouncil/2026/1202/Quick-Results-120226.pdf"
+    },
+    {
+     "label": "Dec. 2, 2026: agenda (PDF)",
+     "url": "https://media.sos.nh.gov/govcouncil/2026/1202/GC-Agenda-120226-PRINT.pdf"
+    },
+    {
+     "label": "Nov. 10, 2026: minutes (PDF)",
+     "url": "https://media.sos.nh.gov/govcouncil/2026/1110/GC-Minutes-111026.pdf"
+    },
+    {
+     "label": "Every meeting since 2012, from the Secretary of State",
+     "url": "https://www.sos.nh.gov/administration/governor-executive-council/meetings"
+    }
+   ],
+   "note": "These are the state's own records. Agorri links to them and has not summarized them: this page's tools could not open the PDFs."
+  }
  }
 }

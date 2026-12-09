@@ -9,7 +9,7 @@ import { addressInTown, osmInTown } from '../lib/address.js';
 const db = new DatabaseSync(':memory:');
 for (const f of ['setup-all.sql']) db.exec(fs.readFileSync(new URL('../migrations/' + f, import.meta.url), 'utf8'));
 const D1 = { prepare(sql) { let a = []; const st = { bind(...x) { a = x; return st; }, async all() { return { results: db.prepare(sql).all(...a) }; }, async first() { return db.prepare(sql).get(...a) ?? null; }, async run() { const r = db.prepare(sql).run(...a); return { success: true, meta: { changes: r.changes } }; } }; return st; } };
-const TOWNS = { towns: [{ id: 'portsmouth', name: 'Portsmouth', state: 'NH', status: 'live' }, { id: 'nashua', name: 'Nashua', state: 'NH', status: 'live' }] };
+const TOWNS = { towns: [{ id: 'portsmouth', name: 'Portsmouth', state: 'NH', status: 'live' }, { id: 'nashua', name: 'Nashua', state: 'NH', status: 'live' }, { id: 'new-hampshire', name: 'New Hampshire', state: 'NH', kind: 'State', status: 'live' }, { id: 'san-francisco', name: 'San Francisco', state: 'CA', kind: 'City', status: 'live' }] };
 const ASSETS = { fetch: async () => new Response(JSON.stringify(TOWNS)) };
 const geo = (addr, place) => ({ result: { addressMatches: [{ matchedAddress: addr, geographies: { 'County Subdivisions': [{ NAME: place + ' city', BASENAME: place, STATE: '33' }], 'Incorporated Places': [{ NAME: place + ' city', BASENAME: place, STATE: '33' }] } }] } });
 let aiCalls = 0;
@@ -18,7 +18,10 @@ globalThis.fetch = async (u, init) => {
   if (u.includes('geocoding.geo.census.gov')) {
     const a = decodeURIComponent(new URL(u).searchParams.get('address')).toLowerCase();
     if (a.includes('nowhere')) return new Response(JSON.stringify({ result: { addressMatches: [] } }));
+    if (a.includes('boston')) return new Response(JSON.stringify({ result: { addressMatches: [{ matchedAddress: '1 CITY HALL SQ, BOSTON, MA, 02201', addressComponents: { state: 'MA', city: 'BOSTON' }, geographies: { 'County Subdivisions': [{ NAME: 'Boston city', BASENAME: 'Boston', STATE: '25' }] } }] } }));
+    if (a.includes('concord')) return new Response(JSON.stringify({ result: { addressMatches: [{ matchedAddress: '107 N MAIN ST, CONCORD, NH, 03301', addressComponents: { state: 'NH', city: 'CONCORD' }, geographies: { 'County Subdivisions': [{ NAME: 'Concord city', BASENAME: 'Concord', STATE: '33' }] } }] } }));
     if (a.includes('dover')) return new Response(JSON.stringify(geo('1 MAIN ST, DOVER, NH, 03820', 'Dover')));
+    if (a.includes('nashua')) return new Response(JSON.stringify(geo('9 MAIN ST, NASHUA, NH, 03060', 'Nashua')));
     const n = (a.match(/^\d+/) || ['1'])[0];
     return new Response(JSON.stringify(geo(n + ' JUNKINS AVE, PORTSMOUTH, NH, 03801', 'Portsmouth')));
   }
@@ -76,6 +79,24 @@ t('verify: username taken', (await req(verify, 'POST', { town: 'portsmouth', add
 for (const c of ['bob', 'carol', 'dave', 'gina']) await req(verify, 'POST', { town: 'portsmouth', address: '5 Junkins Ave', username: c + '_p' }, c);
 t('verify: at most 4 accounts per address', (await req(verify, 'POST', { town: 'portsmouth', address: '5 Junkins Ave', username: 'frank_p' }, 'frank')).status === 409);
 t('verify: checked for one town only', (await post({ id: 'n0', kind: 'idea', title: 'Nashua idea here' }, 'alice', ENV, 'nashua')).status === 403);
+// A state page: any address inside the state passes, and a town check carries over
+r = await req(verify, 'POST', { town: 'new-hampshire', address: '107 N Main St', username: 'zed_nh' }, 'zed');
+t('verify state: needs a town or ZIP in the address', r.status === 400 && /town or ZIP/.test(r.j.error));
+r = await req(verify, 'POST', { town: 'new-hampshire', address: '1 City Hall Sq, Boston, MA', username: 'zed_nh' }, 'zed');
+t('verify state: an address in another state is refused', r.status === 400 && /not in New Hampshire/.test(r.j.error));
+r = await req(verify, 'POST', { town: 'new-hampshire', address: '107 N Main St, Concord', username: 'zed_nh' }, 'zed');
+t('verify state: an address anywhere in the state passes', r.status === 200 && r.j.username === 'zed_nh');
+t('verify state: the check is stored for the state', !!db.prepare("SELECT 1 AS x FROM talk_residents WHERE town = 'new-hampshire' AND username = 'zed_nh'").get());
+r = await req(verify, 'POST', { town: 'new-hampshire', via: 'portsmouth' }, 'alice');
+t('verify state: a browser checked in a town of the state carries over', r.status === 200 && r.j.username === 'alice_p' && r.j.via === 'portsmouth');
+t('verify state: carry-over lets that browser post on the state page', (await post({ id: 's0', kind: 'idea', title: 'A state idea from a Portsmouth resident' }, 'alice', ENV, 'new-hampshire')).status === 200);
+r = await req(verify, 'POST', { town: 'new-hampshire', via: 'portsmouth' }, 'nobody');
+t('verify state: no carry-over for a browser that is not checked in that town', r.status === 403);
+r = await req(verify, 'POST', { town: 'new-hampshire', via: 'san-francisco' }, 'alice');
+t('verify state: no carry-over from a town in another state', r.status === 400);
+await req(verify, 'POST', { town: 'nashua', address: '9 Main St, Nashua, NH', username: 'zed_nh' }, 'nash1');
+r = await req(verify, 'POST', { town: 'new-hampshire', via: 'nashua' }, 'nash1');
+t('verify state: a username already used on the state page gets a suffix', r.status === 200 && r.j.username === 'zed_nh_2');
 
 // moderation on post
 r = await post({ id: 'i1', kind: 'idea', title: 'Add a crosswalk at Islington and Cass', body: 'Kids cross here.' });
