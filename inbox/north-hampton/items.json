@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "north-hampton",
- "updated": "2026-12-08T19:32:20.415Z",
+ "updated": "2026-12-09T22:28:43.658Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 31,
-   "new": 3,
-   "checked": "2026-12-08T19:32:20.415Z",
-   "ms": 6361
+   "found": 0,
+   "new": 0,
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 6014
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 0,
-   "checked": "2026-12-08T19:32:20.415Z",
-   "ms": 5313
+   "new": 1,
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 8319
   }
  },
  "notes": [
@@ -23,6 +23,18 @@
   "no text in https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-590 (scanned image?)"
  ],
  "items": [
+  {
+   "key": "agenda-center:8d83e86d53e6",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Minutes: Budget Committee Meeting Agenda",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_12072026-608",
+   "date": "2026-12-07",
+   "doc": "minutes",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "text": "inbox/north-hampton/docs/8d83e86d53e6.txt"
+  },
   {
    "key": "town-feeds:08cf86a83753",
    "source": "town-feeds",
@@ -68,7 +80,7 @@
    "date": "2026-12-09",
    "doc": "agenda",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/371f674fbad6.txt"
   },
   {
@@ -116,7 +128,7 @@
    "date": "2026-11-30",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/99ed711d76a0.txt"
   },
   {
@@ -128,7 +140,7 @@
    "date": "2026-11-18",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:ef86274c168b",
@@ -139,7 +151,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/ef86274c168b.txt"
   },
   {
@@ -151,7 +163,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/cb356dc01d95.txt"
   },
   {
@@ -247,7 +259,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/75294d197823.txt"
   },
   {
@@ -283,7 +295,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/525fda96d9ef.txt"
   },
   {
@@ -379,7 +391,7 @@
    "date": "2026-11-19",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/7b4b3df6f684.txt"
   },
   {
@@ -391,7 +403,7 @@
    "date": "2026-10-15",
    "doc": "agenda",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/526519276c90.txt"
   },
   {
@@ -403,7 +415,7 @@
    "date": "2026-10-15",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/8184236eadf5.txt"
   },
   {
@@ -415,7 +427,7 @@
    "date": "2026-09-17",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:2e26b3ab4df4",
@@ -426,7 +438,7 @@
    "date": "2026-09-04",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "town-feeds:ec68569844bb",
@@ -497,7 +509,7 @@
    "date": "2026-11-30",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/0c0f64c84581.txt"
   },
   {
@@ -665,7 +677,7 @@
    "date": "2026-11-16",
    "doc": "minutes",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/bb059fbd82fd.txt"
   },
   {
@@ -677,7 +689,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/022512fd06dd.txt"
   },
   {
@@ -772,7 +784,7 @@
    "date": "2026-11-18",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/1e5ccfcbb255.txt"
   },
   {
@@ -868,7 +880,7 @@
    "date": "2026-10-13",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/a74463fe79f5.txt"
   },
   {
@@ -880,7 +892,7 @@
    "date": "2026-10-13",
    "doc": "minutes",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/2087f678dafc.txt"
   },
   {
@@ -892,7 +904,7 @@
    "date": "2026-09-08",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:99f0fb239e3b",
@@ -903,7 +915,7 @@
    "date": "2026-09-08",
    "doc": "minutes",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:4f0e62a8c94d",
@@ -914,7 +926,7 @@
    "date": "2026-08-11",
    "doc": "agenda",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "town-feeds:c60741f550e0",
@@ -937,7 +949,7 @@
    "date": "2026-11-19",
    "doc": "agenda",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/f4972a388061.txt"
   },
   {
@@ -985,7 +997,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/03dc0f69d00c.txt"
   },
   {
@@ -1127,7 +1139,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/2c5b77f1c3e9.txt"
   },
   {
@@ -1199,7 +1211,7 @@
    "date": "2026-11-04",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/1d14f0fe078f.txt"
   },
   {
@@ -1223,7 +1235,7 @@
    "date": "2026-10-07",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/e6518c15bd44.txt"
   },
   {
@@ -1449,7 +1461,7 @@
    "date": "2026-11-04",
    "doc": "agenda",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/dbb9784d4f5a.txt"
   },
   {
@@ -1616,7 +1628,7 @@
    "date": "2026-11-05",
    "doc": "agenda",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/8fce81b8d135.txt"
   },
   {
@@ -1780,7 +1792,8 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-10"
+   "lastSeen": "2026-12-09",
+   "text": "inbox/north-hampton/docs/456c9884a1a7.txt"
   },
   {
    "key": "agenda-center:58deaef8f05c",
@@ -2223,7 +2236,7 @@
    "date": "2026-10-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:f1168afbd9ec",
@@ -2235,7 +2248,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:70c22fec116d",
@@ -2246,7 +2259,7 @@
    "date": "2026-10-07",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/70c22fec116d.txt"
   },
   {
@@ -2258,7 +2271,7 @@
    "date": "2026-09-22",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/fd4c51e658da.txt"
   },
   {
@@ -2270,7 +2283,7 @@
    "date": "2026-09-17",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/350d80f72b6c.txt"
   },
   {
@@ -2282,7 +2295,7 @@
    "date": "2026-09-15",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/cccc0586d182.txt"
   },
   {
@@ -2306,7 +2319,7 @@
    "date": "2026-09-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/cc858dbe00b3.txt"
   },
   {
@@ -2330,7 +2343,7 @@
    "date": "2026-09-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/9cc524d3bfce.txt"
   },
   {
@@ -2342,7 +2355,7 @@
    "date": "2026-09-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/652464076591.txt"
   },
   {
@@ -2354,7 +2367,7 @@
    "date": "2026-09-04",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "text": "inbox/north-hampton/docs/ebeaf775848d.txt"
   },
   {
@@ -2366,7 +2379,7 @@
    "date": "2026-09-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:5133f049e0ac",
@@ -2388,7 +2401,7 @@
    "date": "2026-08-27",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:80d127d7ff17",
@@ -2410,7 +2423,7 @@
    "date": "2026-08-18",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:04f39409facd",
@@ -2421,7 +2434,7 @@
    "date": "2026-08-18",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:e0960cfc3716",
@@ -2454,7 +2467,7 @@
    "date": "2026-08-13",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:fb6563033f60",
@@ -2465,7 +2478,7 @@
    "date": "2026-08-13",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-08"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:e764b624bb11",
