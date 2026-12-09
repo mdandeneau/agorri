@@ -1,7 +1,8 @@
 // Renders every page of every live town in a headless browser and fails on anything a resident would see as broken:
 // a JavaScript error, leaked code or placeholders in the text (undefined, NaN, [object Object], ${...}), a link to a
 // page that does not exist, a page that came out nearly empty, or a page that says "the city" for a town.
-// Also compares Home's numbers to the tab pages (events count, upcoming sales). Run: node scripts/scan.mjs [--quiet]
+// Also compares Home's numbers to the tab pages (events count, upcoming sales). A state page (kind "State") gets its own pass:
+// its pages, its links, and the zoom button out from each town in the state and back in. Run: node scripts/scan.mjs [--quiet]
 // Needs Playwright with Chromium (npm i -D playwright && npx playwright install chromium). CI runs it on every push.
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
@@ -13,8 +14,8 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
-const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
+const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction'];
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -26,7 +27,10 @@ const srv = http.createServer((req, res) => {
   res.end(fs.readFileSync(f));
 });
 
-const towns = JSON.parse(fs.readFileSync(path.join(ROOT, 'towns.json'), 'utf8')).towns.filter(t => t.status === 'live');
+const places = JSON.parse(fs.readFileSync(path.join(ROOT, 'towns.json'), 'utf8')).towns.filter(t => t.status === 'live');
+const towns = places.filter(t => t.kind !== 'State'), states = places.filter(t => t.kind === 'State');
+const ST_ROUTES = ['home', 'issues', 'budget', 'officials', 'costs'];
+const ST_HANDLED = /^(issue-.+|meeting-.+|decision-.+|issues|budget|officials|costs|home)$/;
 const problems = [], notes = [];
 await new Promise(r => srv.listen(PORT, r));
 const browser = await chromium.launch();
@@ -94,7 +98,7 @@ for (const t of towns) {
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
     // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action) and 7 (records first)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections']]) {
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections'], ['9', '.d9-sec', 3, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -104,6 +108,27 @@ for (const t of towns) {
       if (pageErrors.length) problems.push(`${label}/home layout ${lid}: JS error: ${pageErrors.join(' | ')}`);
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
+    }
+    // Layouts 8 and 9: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
+    for (const [lay, r] of [...['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk'].map(r => ['8', r]), ['9', 'home'], ['9', 'talk']]) {
+      pageErrors.length = 0;
+      const l8 = await page.evaluate(({ isTown, r, lay }) => { const keep = S.layout; S.layout = lay; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #nav a[href^="#"], #tabbar a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+        const tabs = [...document.querySelectorAll('#tabbar a')].map(a => a.textContent.trim()); const on = [...document.querySelectorAll('#tabbar a.on')].length;
+        const topics = document.querySelectorAll('#nav .navrec a').length; const wide = document.documentElement.scrollWidth - innerWidth;
+        S.layout = keep; route(); return { bad, links, tabs, on, topics, wide, len: txt.length, l8: document.body.classList.contains('l8') }; }, { isTown, r, lay });
+      if (pageErrors.length) problems.push(`${label}/layout ${lay} ${r}: JS error: ${pageErrors.join(' | ')}`);
+      if (l8.bad.length) problems.push(`${label}/layout ${lay} ${r}: ${l8.bad.join(', ')}`);
+      const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout ${lay} ${r}: links to pages that do not exist: ${dead.join(', ')}`);
+      if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout ${lay} ${r}: tab bar is ${l8.tabs.join(', ')}`);
+      if (l8.on !== 1) problems.push(`${label}/layout ${lay} ${r}: ${l8.on} tabs lit`);
+      if (l8.topics !== 7) problems.push(`${label}/layout ${lay} ${r}: sidebar has ${l8.topics} topics`);
+      if (l8.wide > 0) problems.push(`${label}/layout ${lay} ${r}: the page is ${l8.wide}px wider than the screen`);
+      if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
+      if (l8.l8) problems.push(`${label}/layout ${lay} ${r}: switching back left the Layout 8 menus on`);
     }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
@@ -122,9 +147,9 @@ for (const t of towns) {
     // every sidebar section opens with By the numbers, and its figures agree with the page under it
     const nb = await page.evaluate(() => {
       const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
-      const need = ['local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'safety', 'election'];
+      const need = ['local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'safety', 'election', 'construction'];
       for (const h of need) {
-        if (h === 'market' && !(LX && LX.market)) continue; if (h === 'schools' && !(LX && LX.schools)) continue; if (h === 'sports' && !(LX && LX.sports)) continue;
+        if (h === 'construction' && !(LX && LX.construction)) continue; if (h === 'market' && !(LX && LX.market)) continue; if (h === 'schools' && !(LX && LX.schools)) continue; if (h === 'sports' && !(LX && LX.sports)) continue;
         const app = go(h); const band = app.querySelector('.nband') || (h === 'business' ? app.querySelector('.bnx, .bn') : null);
         if (!band) { out.push(`${h}: no By the numbers strip`); continue; }
         const tiles = band.querySelectorAll('.bn-t, .bnx-t'); if (tiles.length < 2) out.push(`${h}: By the numbers has ${tiles.length} tile`);
@@ -165,12 +190,78 @@ for (const t of towns) {
     if (!QUIET) console.log(`${label}: ${ROUTES.length} pages checked`);
   }
 }
+// State pages: every page renders clean, every link lands, town-only pages fall back to the state's Home, and zoom round-trips
+for (const t of states) {
+  pageErrors.length = 0;
+  await page.evaluate(async id => { await switchTown(id, true); }, t.id);
+  await page.waitForTimeout(900);
+  if (pageErrors.length) problems.push(`${t.id}: JS error on load: ${pageErrors.join(' | ')}`);
+  const extra = await page.evaluate(() => [...(D.issues || []).map(i => 'issue-' + i.id), ...(D.council_meetings || []).map((m, k) => 'meeting-' + k), ...stDecided().map(x => 'decision-' + x.slug)]);
+  for (const r of [...ST_ROUTES, ...extra, ...ROUTES.filter(x => !ST_ROUTES.includes(x))]) {
+    pageErrors.length = 0;
+    await page.evaluate(h => { location.hash = '#' + h; route(); }, r);
+    await page.waitForTimeout(100);
+    const info = await page.evaluate(() => {
+      const app = document.getElementById('app'); const txt = app.innerText; const tips = [...document.querySelectorAll('#app [data-tip], #nav [data-tip]')].map(e => e.getAttribute('data-tip')).join(' ');
+      const all = txt + ' ' + tips; const bad = [];
+      for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (all.includes(w)) bad.push(w);
+      if (/\u2014/.test(all)) bad.push('em dash');
+      const m = all.match(/[^.\n]*\b(the city|City Hall|Town Hall|City Council|Select Board|verified residents)\b[^.\n]*/i); if (m) bad.push('town wording on a state page: "' + m[0].trim().slice(0, 80) + '"');
+      const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #nav a[href^="#"], #tabbar a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+      const cs = getComputedStyle(app), ar = app.getBoundingClientRect(), tb = document.querySelector('.tb-row'); let frame = 0;
+      if (tb) { const ts = getComputedStyle(tb), tr = tb.getBoundingClientRect(); frame = Math.max(Math.abs((ar.left + parseFloat(cs.paddingLeft)) - (tr.left + parseFloat(ts.paddingLeft))), Math.abs((ar.right - parseFloat(cs.paddingRight)) - (tr.right - parseFloat(ts.paddingRight)))); }
+      const vis = id => { const e = document.getElementById(id); return !!e && !e.hidden; };
+      return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '', frame: Math.round(frame), wide: document.documentElement.scrollWidth - innerWidth, on: document.querySelectorAll('#tabbar a.on').length, townOnly: ['ideasbtn', 'who', 'lytsel'].filter(vis), l8: document.body.classList.contains('l8') };
+    });
+    const label = `${t.id}/${r}`;
+    if (pageErrors.length) problems.push(`${label}: JS error: ${pageErrors.join(' | ')}`);
+    if (info.bad.length) problems.push(`${label}: ${info.bad.join(', ')}`);
+    const dead = info.links.filter(h => !ST_HANDLED.test(h)); if (dead.length) problems.push(`${label}: links to pages a state does not have: ${dead.join(', ')}`);
+    if (info.frame > 2) problems.push(`${label}: the page column is ${info.frame}px out of line with the top bar`);
+    if (info.wide > 0) problems.push(`${label}: the page is ${info.wide}px wider than the screen`);
+    if (info.len < 300) problems.push(`${label}: page is nearly empty (${info.len} chars)`);
+    if (info.on !== 1) problems.push(`${label}: ${info.on} tabs lit`);
+    if (info.townOnly.length) problems.push(`${label}: town-only controls showing on a state page: ${info.townOnly.join(', ')}`);
+    if (info.l8) problems.push(`${label}: the Layout 8 menus are on for a state page`);
+    if (!ST_ROUTES.includes(r) && !extra.includes(r) && info.h1 !== t.name) problems.push(`${label}: a town-only page did not fall back to the state's Home (shows "${info.h1}")`);
+  }
+  // what the pages say agrees with the record
+  const cmp = await page.evaluate(() => { const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
+    const home = go('home'); const n = home.querySelectorAll('.st-l a.st-t[href^="#issue-"]').length - home.querySelectorAll('.st-l .date + .evt a.st-t[href^="#issue-"]').length; if (n !== Math.min(8, D.issues.length)) out.push(`Home lists ${n} things being decided, record has ${D.issues.length}`);
+    const iss = go('issues'); const cards = iss.querySelectorAll('.st-i').length; if (cards !== D.issues.length) out.push(`Being decided shows ${cards} cards, record has ${D.issues.length}`);
+    const off = go('officials'); const ppl = (D.state.officials.groups || []).reduce((a, g) => a + (g.people || []).length, 0); const rows = off.querySelectorAll('.st-og .ol').length; if (rows !== ppl) out.push(`State officials shows ${rows} people, record has ${ppl}`);
+    const bud = go('budget'); if (!bud.innerText.includes(D.state.budget.totalLabel)) out.push('State budget page does not show the budget total');
+    go('home'); return out; });
+  cmp.forEach(c => problems.push(`${t.id}: ${c}`));
+  // zoom: each live town in the state zooms out to it on the matching page, and the state zooms back in to that town
+  const hasCosts = await page.evaluate(() => !!(LX && LX.costs));
+  for (const tw of towns.filter(x => x.state === t.state)) {
+    pageErrors.length = 0;
+    const z = await page.evaluate(async ({ id, st }) => {
+      await switchTown(id, true); location.hash = '#budget'; route();
+      const b = document.getElementById('zoombtn'); if (!b || b.hidden || b.dataset.zoom !== st) return { err: 'no zoom-out button for ' + st };
+      await zoomTo(st); const out = { town: TOWN.id, hash: location.hash, path: location.pathname, h1: (document.querySelector('#app h1') || {}).innerText || '' };
+      const b2 = document.getElementById('zoombtn'); const back = b2 && !b2.hidden ? b2.dataset.zoom : '';
+      if (back) await zoomTo(back); return { out, back, town: TOWN.id, hash: location.hash, path: location.pathname };
+    }, { id: tw.id, st: t.id });
+    if (pageErrors.length) problems.push(`${tw.id} zoom: JS error: ${pageErrors.join(' | ')}`);
+    if (z.err) { problems.push(`${tw.id}: ${z.err}`); continue; }
+    if (z.out.town !== t.id || z.out.hash !== '#budget' || z.out.path !== '/' + t.id) problems.push(`${tw.id}: zooming out from Budget landed on ${z.out.path}${z.out.hash}`);
+    if (z.back !== tw.id || z.town !== tw.id || z.hash !== '#budget') problems.push(`${tw.id}: zooming back in landed on ${z.path}${z.hash} (button pointed at "${z.back}")`);
+  }
+  for (const tw of towns.filter(x => x.state !== t.state)) {
+    const shown = await page.evaluate(async id => { await switchTown(id, true); location.hash = '#home'; route(); const b = document.getElementById('zoombtn'); return !!b && !b.hidden; }, tw.id);
+    if (shown && !states.some(s => s.state === tw.state)) problems.push(`${tw.id}: shows a zoom button but its state has no page`);
+  }
+  if (!QUIET) console.log(`${t.id}: state pages and zoom checked`);
+}
 // The box other sites put on their pages (embed.html): every kind of list, for every live town and one town inside each region
 { const ep = await browser.newPage({ viewport: { width: 440, height: 640 } }); const eerr = []; ep.on('pageerror', e => eerr.push(e.message));
-  for (const t of towns) {
+  for (const t of places) {
     const isTown = t.kind === 'Town' || !!t.subtowns;
-    const places = t.subtowns ? ['', (t.subtowns.find(x => !x.of) || {}).id || ''] : [''];
-    for (const place of [...new Set(places)]) for (const show of ['decisions', 'deciding', 'notices', 'viewed']) {
+    const spots = t.subtowns ? ['', (t.subtowns.find(x => !x.of) || {}).id || ''] : [''];
+    // a state has no local notices
+    for (const place of [...new Set(spots)]) for (const show of (t.kind === 'State' ? ['decisions', 'deciding', 'viewed'] : ['decisions', 'deciding', 'notices', 'viewed'])) {
       eerr.length = 0; const label = `embed ${t.id}${place ? ':' + place : ''}/${show}`;
       await ep.goto(`http://localhost:${PORT}/embed.html?town=${t.id}${place ? '&place=' + place : ''}&show=${show}&n=5`);
       await ep.waitForSelector('.hd', { timeout: 8000 }).catch(() => {});
@@ -186,16 +277,16 @@ for (const t of towns) {
       if (!info.foot) problems.push(`${label}: the box has no link back to Agorri`);
       if (info.wide > 0) problems.push(`${label}: the box is wider than its frame by ${info.wide}px`);
       const off = info.links.filter(h => !/^https?:\/\//.test(h || '')); if (off.length) problems.push(`${label}: links that are not full addresses: ${off.slice(0, 2).join(', ')}`);
-      if (show !== 'notices') { const dead = info.links.map(h => (h.split('#')[1] || '')).filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}: links to pages that do not exist: ${dead.slice(0, 2).join(', ')}`); }
+      if (show !== 'notices') { const dead = info.links.map(h => (h.split('#')[1] || '')).filter(h => !(t.kind === 'State' ? ST_HANDLED : HANDLED).test(h)); if (dead.length) problems.push(`${label}: links to pages that do not exist: ${dead.slice(0, 2).join(', ')}`); }
     }
   }
   eerr.length = 0; await ep.goto(`http://localhost:${PORT}/embed.html?town=no-such-place`); await ep.waitForSelector('.hd', { timeout: 8000 }).catch(() => {});
   if (eerr.length || !(await ep.evaluate(() => /not on Agorri yet/.test(document.body.innerText)))) problems.push('embed: an unknown town does not get the plain "not on Agorri yet" message');
   await ep.close();
-  if (!QUIET) console.log('embed box: checked for ' + towns.length + ' towns');
+  if (!QUIET) console.log('embed box: checked for ' + places.length + ' places');
 }
 await browser.close(); srv.close();
 notes.forEach(n => console.log('NOTE ' + n));
 problems.forEach(p => console.log('PROBLEM ' + p));
-console.log(problems.length ? `FAILED (${problems.length} problems)` : 'OK: every page of every live town renders clean');
+console.log(problems.length ? `FAILED (${problems.length} problems)` : 'OK: every page of every live town and state renders clean');
 process.exit(problems.length ? 1 : 0);

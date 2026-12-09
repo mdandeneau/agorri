@@ -1,0 +1,408 @@
+{
+  "as_of": "2026-12-08",
+  "note": "New construction in Portsmouth. Permits: new housing units authorized by building permits, from the Census Bureau Building Permits Survey annual place data (units permitted, not homes finished). Projects: new buildings and new homes that have come before the Planning Board, Zoning Board of Adjustment or Historic District Commission since October 2025, picked by hand from the meeting record. Each project's dates and decisions are read from record.json at page load by matching its address, so the list stays current as the record updates.",
+  "method": "How the project list is made: new buildings and new homes that came before the Planning Board, Zoning Board of Adjustment or Historic District Commission since October 2025, picked from the meeting record. Hearing dates and decisions come from the meeting record and change when it does.",
+  "permits": {
+    "source": {
+      "label": "Census Bureau, Building Permits Survey, annual place data",
+      "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"
+    },
+    "places": [
+      {
+        "town": "Portsmouth",
+        "years": [
+          {
+            "year": 2023,
+            "months": 12,
+            "one": 59,
+            "two": 6,
+            "three4": 0,
+            "five": 32,
+            "five_bldgs": 5,
+            "value": 25594142,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2023a.txt"
+          },
+          {
+            "year": 2024,
+            "months": 12,
+            "one": 37,
+            "two": 0,
+            "three4": 4,
+            "five": 72,
+            "five_bldgs": 3,
+            "value": 23859303,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2024a.txt"
+          },
+          {
+            "year": 2025,
+            "months": 12,
+            "one": 25,
+            "two": 2,
+            "three4": 0,
+            "five": 529,
+            "five_bldgs": 16,
+            "value": 131864908,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2025a.txt"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "mcintyre",
+      "match": [
+        "62 Daniel St"
+      ],
+      "name": "McIntyre Federal Building",
+      "address": "62 Daniel St",
+      "what": "Renovate the McIntyre Federal Building and add three new multi-story buildings on the site.",
+      "kind": "Downtown, mixed use",
+      "homes": null
+    },
+    {
+      "id": "163-deer",
+      "match": [
+        "163 Deer St"
+      ],
+      "address": "163 Deer St",
+      "what": "Tear down the existing building and build a new multi-story building with several units.",
+      "kind": "Apartments",
+      "homes": null
+    },
+    {
+      "id": "134-pleasant",
+      "match": [
+        "134 Pleasant St"
+      ],
+      "address": "134 Pleasant St",
+      "what": "Keep and expand the bank, and add a new building with 27 apartments (up from 24 in the approved plan) and commercial space.",
+      "kind": "Mixed use",
+      "homes": 27
+    },
+    {
+      "id": "94-langdon",
+      "match": [
+        "94 Langdon St and 98 Cornwall St"
+      ],
+      "address": "94 Langdon St and 98 Cornwall St",
+      "what": "Merge two lots, take down the buildings and build three single-family houses.",
+      "kind": "Homes",
+      "homes": 3
+    },
+    {
+      "id": "303-islington",
+      "match": [
+        "303 Islington St"
+      ],
+      "address": "303 Islington St",
+      "what": "Turn a building with one shop and four apartments into seven apartments.",
+      "kind": "Apartments",
+      "homes": 7,
+      "homesNote": "7 apartments, up from 4"
+    },
+    {
+      "id": "0-melbourne",
+      "match": [
+        "0 Melbourne St"
+      ],
+      "address": "0 Melbourne St",
+      "what": "A new single-family house on a vacant lot.",
+      "kind": "Homes",
+      "homes": 1
+    },
+    {
+      "id": "0-woodworth",
+      "match": [
+        "0 Woodworth Ave"
+      ],
+      "address": "0 Woodworth Ave",
+      "what": "A new house on a vacant lot.",
+      "kind": "Homes",
+      "homes": 1
+    },
+    {
+      "id": "20-woodworth",
+      "match": [
+        "20 Woodworth Ave"
+      ],
+      "address": "20 Woodworth Ave",
+      "what": "Replace the garage with a new garage that includes a detached accessory dwelling unit.",
+      "kind": "Accessory dwelling unit",
+      "homes": 1
+    },
+    {
+      "id": "borthwick-road",
+      "match": [
+        "650 Borthwick Ave and 100 Coakley Rd"
+      ],
+      "address": "650 Borthwick Ave and 100 Coakley Rd",
+      "what": "A new 300-foot public road with a sidewalk, which needs a wetland permit.",
+      "kind": "New road",
+      "homes": null
+    },
+    {
+      "id": "197-richards",
+      "match": [
+        "197 Richards Ave"
+      ],
+      "address": "197 Richards Ave",
+      "what": "Turn a three-family home into a single-family home and build a second single-family home on the lot.",
+      "kind": "Homes",
+      "homes": 1,
+      "homesNote": "1 new house; the lot goes from 3 homes to 2"
+    },
+    {
+      "id": "221-woodbury",
+      "match": [
+        "221 Woodbury Ave"
+      ],
+      "address": "221 Woodbury Ave",
+      "what": "Split the lot in two and build a new home on the new lot.",
+      "kind": "Homes",
+      "homes": 1
+    },
+    {
+      "id": "54-lincoln",
+      "match": [
+        "54 Lincoln Ave"
+      ],
+      "address": "54 Lincoln Ave",
+      "what": "An accessory dwelling unit on a second floor over an existing garage.",
+      "kind": "Accessory dwelling unit",
+      "homes": 1
+    },
+    {
+      "id": "58-humphreys",
+      "match": [
+        "58 Humphrey's Court",
+        "58 Humphrey's Ct"
+      ],
+      "address": "58 Humphrey's Court",
+      "what": "Tear down a single-family home and build a new two-family home.",
+      "kind": "Homes",
+      "homes": 2,
+      "homesNote": "2 homes where there was 1"
+    },
+    {
+      "id": "20-central",
+      "match": [
+        "20 Central Ave"
+      ],
+      "address": "20 Central Ave",
+      "what": "Divide one lot into three, each with a single-family home.",
+      "kind": "Homes",
+      "homes": 3
+    },
+    {
+      "id": "238-austin",
+      "match": [
+        "238 Austin St"
+      ],
+      "address": "238 Austin St",
+      "what": "Split one lot into two, take down the barn and house, and build a single-family home on each lot.",
+      "kind": "Homes",
+      "homes": 2
+    },
+    {
+      "id": "20-pray",
+      "match": [
+        "20 Pray St"
+      ],
+      "address": "20 Pray St",
+      "what": "A new single-family house and detached garage in the historic district.",
+      "kind": "Homes",
+      "homes": 1
+    },
+    {
+      "id": "315-bartlett",
+      "match": [
+        "315 Bartlett St"
+      ],
+      "address": "315 Bartlett St",
+      "what": "Tear down a house and build a new one.",
+      "kind": "Homes",
+      "homes": 1,
+      "homesNote": "Replaces an existing house"
+    },
+    {
+      "id": "445-marcy",
+      "match": [
+        "445 Marcy St"
+      ],
+      "address": "445 Marcy St",
+      "what": "A new single-family house; the existing \"Candy Cottage\" moves and becomes a garage or garden shed.",
+      "kind": "Homes",
+      "homes": 1
+    },
+    {
+      "id": "0-lafayette",
+      "match": [
+        "0 Lafayette Rd"
+      ],
+      "address": "0 Lafayette Rd",
+      "what": "An early concept for a 15-unit, 11,200-square-foot apartment building.",
+      "kind": "Apartments",
+      "homes": 15
+    },
+    {
+      "id": "150-portsmouth-blvd",
+      "match": [
+        "150 Portsmouth Blvd"
+      ],
+      "address": "150 Portsmouth Blvd",
+      "what": "Three 6-story apartment buildings with parking, and a rebuilt Portsmouth Boulevard in front.",
+      "kind": "Apartments",
+      "homes": null
+    },
+    {
+      "id": "1-congress",
+      "match": [
+        "1 Congress St"
+      ],
+      "address": "1 Congress St",
+      "what": "A revised design for an approved downtown project, including replacing the building at 18 High St.",
+      "kind": "Downtown, mixed use",
+      "homes": null
+    },
+    {
+      "id": "181-hill",
+      "match": [
+        "181 Hill St"
+      ],
+      "address": "181 Hill St",
+      "what": "Replace three 4-unit buildings with two three-story buildings over underground parking (18 homes in an early concept).",
+      "kind": "Apartments",
+      "homes": 18
+    },
+    {
+      "id": "86-farm",
+      "match": [
+        "86 Farm Ln"
+      ],
+      "address": "86 Farm Ln",
+      "what": "Divide one lot into three, with two new homes on a short new road.",
+      "kind": "Homes",
+      "homes": 2
+    },
+    {
+      "id": "614-broad",
+      "match": [
+        "614 Broad St"
+      ],
+      "address": "614 Broad St",
+      "what": "Replace a garage with a two-story garage that has an accessory dwelling unit above, plus a porch and an addition.",
+      "kind": "Accessory dwelling unit",
+      "homes": 1
+    },
+    {
+      "id": "south-richards",
+      "match": [
+        "0 South St and Richards Ave"
+      ],
+      "address": "0 South St and Richards Ave",
+      "what": "Split one lot into two, each with a single-family home.",
+      "kind": "Homes",
+      "homes": 2
+    },
+    {
+      "id": "1151-sagamore",
+      "match": [
+        "1151 Sagamore Ave"
+      ],
+      "address": "1151 Sagamore Ave",
+      "what": "Take down the existing building and build four detached single-family condominium homes on a shared driveway.",
+      "kind": "Homes",
+      "homes": 4
+    },
+    {
+      "id": "698-middle",
+      "match": [
+        "698 Middle Rd"
+      ],
+      "address": "698 Middle Rd",
+      "what": "A new residential care facility.",
+      "kind": "Care facility",
+      "homes": null
+    },
+    {
+      "id": "1980-woodbury",
+      "match": [
+        "1980 Woodbury Ave"
+      ],
+      "address": "1980 Woodbury Ave",
+      "what": "Take down the gas station and build a 5,500-square-foot convenience store with six fueling islands.",
+      "kind": "Commercial",
+      "homes": null,
+      "about": [
+        "gas station",
+        "convenience store",
+        "fueling"
+      ]
+    },
+    {
+      "id": "floros",
+      "match": [
+        "84 Pleasant St and 266-278 State St (Floros Building)",
+        "266-278 State St and 84 Pleasant St"
+      ],
+      "name": "Floros Building",
+      "address": "84 Pleasant St and 266-278 State St",
+      "what": "Merge four lots, remodel the buildings and build new ones, including one that recreates the former Times building.",
+      "kind": "Downtown, mixed use",
+      "homes": null
+    },
+    {
+      "id": "14-market-sq",
+      "match": [
+        "14 Market Square"
+      ],
+      "address": "14 Market Square",
+      "what": "Turn office space into apartments, with no parking spaces where four are required.",
+      "kind": "Apartments",
+      "homes": null
+    },
+    {
+      "id": "233-dennett",
+      "match": [
+        "233 Dennett St"
+      ],
+      "address": "233 Dennett St",
+      "what": "A detached accessory dwelling unit and garage.",
+      "kind": "Accessory dwelling unit",
+      "homes": 1
+    },
+    {
+      "id": "48-50-langdon",
+      "match": [
+        "48-50 Langdon St",
+        "48 Langdon St"
+      ],
+      "address": "48-50 Langdon St",
+      "what": "Split one lot into two, each with a single-family home and an accessory dwelling unit.",
+      "kind": "Homes",
+      "homes": 4,
+      "homesNote": "2 houses and 2 accessory dwelling units"
+    },
+    {
+      "id": "2299-lafayette",
+      "match": [
+        "2299 Lafayette Rd"
+      ],
+      "address": "2299 Lafayette Rd",
+      "what": "Clear the site and build a new car wash.",
+      "kind": "Commercial",
+      "homes": null
+    },
+    {
+      "id": "62-mckinley",
+      "match": [
+        "62 McKinley Rd"
+      ],
+      "address": "62 McKinley Rd",
+      "what": "A detached accessory dwelling unit.",
+      "kind": "Accessory dwelling unit",
+      "homes": 1
+    }
+  ]
+}

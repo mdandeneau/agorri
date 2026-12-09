@@ -1,0 +1,300 @@
+{
+ "as_of": "2026-12-09",
+ "area": "New Hampshire",
+ "note": "Statewide averages. Each figure carries its own date and source. Your own town can be higher or lower.",
+ "tiles": [
+  {
+   "id": "heating-oil",
+   "label": "Heating oil, a gallon",
+   "value": "$5.35",
+   "icon": "money",
+   "delta": {
+    "dir": "up",
+    "text": "$1.69 on a year ago"
+   },
+   "note": "New Hampshire residential average, week of Nov. 30, 2026. Down 21.0 cents from the week before and up $1.69 from a year earlier.",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating fuel prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   }
+  },
+  {
+   "id": "gasoline",
+   "label": "Gasoline, a gallon",
+   "value": "$3.64",
+   "icon": "money",
+   "delta": {
+    "dir": "down",
+    "text": "11¢ in a week"
+   },
+   "note": "Regular, New Hampshire average on Dec. 4, 2026. Down 51 cents in a month. The national average was $3.50.",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   }
+  },
+  {
+   "id": "home",
+   "label": "Median house price",
+   "value": "$543,223",
+   "icon": "building",
+   "delta": {
+    "dir": "up",
+    "text": "1.5% on a year ago"
+   },
+   "note": "Single-family homes sold in October 2026, per the New Hampshire Association of Realtors. NHPR reports a record high of $580,000 over the summer.",
+   "source": {
+    "label": "New Hampshire Bulletin, Nov 18, 2026",
+    "url": "https://www.newsfromthestates.com/node/438866"
+   },
+   "source2": {
+    "label": "NHPR, Nov 17, 2026",
+    "url": "https://www.nhpr.org/business/2026-11-17/nh-housing-market-cooling-good-news-ends-there-newhampshire"
+   }
+  },
+  {
+   "id": "rent",
+   "label": "Median rent, a month",
+   "value": "$2,011",
+   "icon": "building",
+   "note": "Statewide, from New Hampshire Housing's yearly report for 2026.",
+   "source": {
+    "label": "Valley News, Sept 28, 2026 (New Hampshire Housing yearly report)",
+    "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+   }
+  },
+  {
+   "id": "power",
+   "label": "Eversource default power, per kWh",
+   "value": "14.009¢",
+   "icon": "money",
+   "note": "Default supply rate from Aug. 1, 2026 through Jan. 31, 2027, for homes on Eversource that have not chosen another supplier.",
+   "source": {
+    "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+    "url": "https://www.portsmouthnh.gov/node/727391"
+   }
+  },
+  {
+   "id": "wage",
+   "label": "Minimum wage, an hour",
+   "value": "$7.25",
+   "icon": "money",
+   "note": "Democrats plan a 2027 bill to raise it.",
+   "source": {
+    "label": "NHPR, Dec 2, 2026",
+    "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "heat",
+   "title": "Heat",
+   "note": "Statewide residential averages from the federal weekly survey, published in heating season.",
+   "source": {
+    "label": "U.S. Energy Information Administration, weekly heating fuel prices",
+    "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+   },
+   "rows": [
+    {
+     "id": "heating-oil",
+     "label": "Heating oil",
+     "value": "$5.353",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 21.0 cents in a week. Up $1.69 from a year earlier.",
+     "note": "Filling a 250-gallon tank at this price costs about $1,338 (calculated).",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating fuel prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    },
+    {
+     "id": "propane",
+     "label": "Propane",
+     "value": "$3.857",
+     "unit": "per gallon",
+     "period": "Week of Nov. 30, 2026",
+     "change": "Down 4.0 cents in a week. Up 37.3 cents from a year earlier.",
+     "as_of": "2026-11-30",
+     "source": {
+      "label": "U.S. Energy Information Administration, weekly heating fuel prices",
+      "url": "https://www.eia.gov/oog/info/hopu/hopu.asp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "Gasoline and diesel",
+   "note": "AAA daily state averages.",
+   "source": {
+    "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+    "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+   },
+   "rows": [
+    {
+     "id": "gas-nh",
+     "label": "Regular gasoline",
+     "value": "$3.64",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "Down 11 cents in a week and 51 cents in a month.",
+     "note": "14 cents above the national average of $3.50.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     }
+    },
+    {
+     "id": "diesel-nh",
+     "label": "Diesel",
+     "value": "$5.76",
+     "unit": "per gallon",
+     "period": "Dec. 4, 2026",
+     "change": "Down 14 cents in a week and 55 cents in a month.",
+     "as_of": "2026-12-04",
+     "source": {
+      "label": "AAA daily averages for Dec. 4, 2026, as republished by Gasolytics",
+      "url": "https://www.gasolytics.com/gas-prices/new-hampshire"
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Housing",
+   "note": "",
+   "rows": [
+    {
+     "id": "median-sale",
+     "label": "Median single-family sale price",
+     "value": "$543,223",
+     "unit": "",
+     "period": "October 2026",
+     "change": "Up 1.5% from a year earlier. Below the record high of $580,000 over the summer.",
+     "note": "The state's housing affordability index is down 10.2% from a year ago.",
+     "as_of": "2026-11-18",
+     "source": {
+      "label": "New Hampshire Bulletin, Nov 18, 2026",
+      "url": "https://www.newsfromthestates.com/node/438866"
+     },
+     "source2": {
+      "label": "NHPR, Nov 17, 2026",
+      "url": "https://www.nhpr.org/business/2026-11-17/nh-housing-market-cooling-good-news-ends-there-newhampshire"
+     }
+    },
+    {
+     "id": "rent-nh",
+     "label": "Median rent",
+     "value": "$2,011",
+     "unit": "a month",
+     "period": "2026",
+     "note": "From New Hampshire Housing's yearly report.",
+     "as_of": "2026-09-28",
+     "source": {
+      "label": "Valley News, Sept 28, 2026 (New Hampshire Housing yearly report)",
+      "url": "https://vnews.com/2026/09/28/nh-home-prices-record-high/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electricity",
+   "note": "New Hampshire has several electric utilities, each with its own rate. Only Eversource's was in the sources read.",
+   "rows": [
+    {
+     "id": "eversource",
+     "label": "Eversource default service",
+     "value": "14.009",
+     "unit": "cents per kWh",
+     "period": "Aug. 1, 2026 to Jan. 31, 2027",
+     "note": "For homes on Eversource that have not chosen another supplier.",
+     "change": "Up from 11.303 cents in the six months before.",
+     "as_of": "2026-07-06",
+     "source": {
+      "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+      "url": "https://www.portsmouthnh.gov/node/727391"
+     },
+     "source2": {
+      "label": "City of Dover notice listing the approved Eversource rate (July 6, 2026)",
+      "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/community-power-sets-new-rates-effective-aug-1.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "title": "Wages and business tax",
+   "note": "",
+   "rows": [
+    {
+     "id": "min-wage",
+     "label": "Minimum wage",
+     "value": "$7.25",
+     "unit": "an hour",
+     "period": "December 2026",
+     "note": "Democrats plan a 2027 bill to raise it.",
+     "as_of": "2026-12-02",
+     "source": {
+      "label": "NHPR, Dec 2, 2026",
+      "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+     }
+    },
+    {
+     "id": "bpt",
+     "label": "Business profits tax",
+     "value": "7.5%",
+     "unit": "",
+     "period": "December 2026",
+     "note": "One 2027 proposal would raise it to 8.5% and use the money to cut the statewide education property tax.",
+     "as_of": "2026-11-16",
+     "source": {
+      "label": "New Hampshire Bulletin, Nov 16, 2026",
+      "url": "https://www.newsfromthestates.com/node/438454"
+     }
+    }
+   ]
+  }
+ ],
+ "coming": [
+  {
+   "date": "2027-01-31",
+   "title": "Eversource default rate period ends",
+   "text": "The 14.009 cents per kWh rate runs through Jan. 31, 2027. The next rate was not in the sources read.",
+   "source": {
+    "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+    "url": "https://www.portsmouthnh.gov/node/727391"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "The Legislature convenes",
+   "text": "Bills on the minimum wage, evictions, energy and property taxes are being drafted for the 2027 session.",
+   "source": {
+    "label": "NHPR, Dec 2, 2026",
+    "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+   }
+  }
+ ],
+ "notYet": [
+  {
+   "label": "Other electric utilities",
+   "text": "Rates for Unitil, Liberty and the New Hampshire Electric Co-op were not in the sources read."
+  },
+  {
+   "label": "Property tax rates",
+   "text": "Each town sets its own. See your town's Cost of living page."
+  }
+ ],
+ "watch": [
+  "https://www.eia.gov/oog/info/hopu/hopu.asp",
+  "https://www.gasolytics.com/gas-prices/new-hampshire",
+  "https://www.newsfromthestates.com/node/438866",
+  "https://vnews.com/2026/09/28/nh-home-prices-record-high/",
+  "https://www.portsmouthnh.gov/node/727391"
+ ]
+}

@@ -1,28 +1,88 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "rye",
- "updated": "2026-12-06T16:23:42.215Z",
+ "updated": "2026-12-09T22:28:43.658Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 23,
+   "found": 0,
    "new": 0,
-   "checked": "2026-12-06T16:23:42.215Z",
-   "ms": 6309
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 6006
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 0,
-   "checked": "2026-12-06T16:23:42.215Z",
-   "ms": 4594
+   "new": 2,
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 7890
   }
  },
  "notes": [
+  "no text in https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12172026-907 (scanned image?)",
   "no text in https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12072026-899 (scanned image?)",
   "no text in https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_10192026-783 (scanned image?)"
  ],
  "items": [
+  {
+   "key": "agenda-center:80d92ec427be",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Agenda: Budget Committee Work Session",
+   "url": "https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12172026-907",
+   "date": "2026-12-17",
+   "doc": "agenda",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09"
+  },
+  {
+   "key": "agenda-center:a9e3dc6e84c0",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Agenda: Conservation Commission Agenda",
+   "url": "https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12102026-906",
+   "date": "2026-12-10",
+   "doc": "agenda",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "text": "inbox/rye/docs/a9e3dc6e84c0.txt"
+  },
+  {
+   "key": "town-feeds:36106e91e9cd",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Budget Committee Town Budget Work Session",
+   "url": "https://www.ryenh.gov/Calendar.aspx?EID=1544",
+   "date": "2026-11-02",
+   "detail": "Event date: December 22, 2026 Event Time: 06:30 PM - 08:30 PM Location: 10 Central Rd Rye, NH 03870",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:4bde3f401f2b",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Parsons Creek Advisory Committee",
+   "url": "https://www.ryenh.gov/Calendar.aspx?EID=1258",
+   "date": "2026-12-07",
+   "detail": "Event date: December 9, 2026 Event Time: 08:30 AM - 09:30 AM Location: Rye, NH 03870",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:6b039c225057",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Historic District Commission",
+   "url": "https://www.ryenh.gov/Calendar.aspx?EID=876",
+   "date": "2026-12-07",
+   "detail": "Event date: December 9, 2026 Event Time: 05:30 PM - 08:30 PM Location: 10 Central Rd Rye, NH 03870",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-08"
+  },
   {
    "key": "agenda-center:6e4930176a88",
    "source": "agenda-center",
@@ -32,7 +92,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/6e4930176a88.txt"
   },
   {
@@ -45,7 +105,7 @@
    "date": "2026-12-04",
    "detail": "Event date: December 7, 2026 Event Time: 05:30 PM - 08:30 PM Location: Rye, NH 03870",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "key": "agenda-center:e191f5f3d68b",
@@ -56,7 +116,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/e191f5f3d68b.txt"
   },
   {
@@ -69,7 +129,19 @@
    "date": "2026-12-03",
    "detail": "Recreation Commission Meeting",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
+  },
+  {
+   "key": "town-feeds:3554c4d90e3d",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Recycling Education Committee",
+   "url": "https://www.ryenh.gov/Calendar.aspx?EID=1451",
+   "date": "2026-12-07",
+   "detail": "Event date: December 15, 2026 Event Time: 06:00 PM - 08:00 PM Location: Rye Public Library 581 Washington Rd Rye, NH 03870",
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:74255d99ee60",
@@ -81,7 +153,7 @@
    "date": "2026-12-02",
    "detail": "Planning Board July 14, 2026 Update: Minutes added or updated",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:726a1934eb36",
@@ -93,7 +165,7 @@
    "date": "2026-11-02",
    "detail": "Event date: December 17, 2026 Event Time: 06:30 PM - 08:30 PM Location: 10 Central Rd Rye, NH 03870",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:d96c72ba8948",
@@ -105,19 +177,7 @@
    "date": "2026-10-14",
    "detail": "Event date: December 16, 2026 Event Time: 09:00 AM - 11:00 AM Location: Rye Public Library 581 Washington Rd Rye, NH 03870",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "key": "town-feeds:3554c4d90e3d",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "calendar",
-   "title": "Recycling Education Committee",
-   "url": "https://www.ryenh.gov/Calendar.aspx?EID=1451",
-   "date": "2026-08-17",
-   "detail": "Event date: December 16, 2026 Event Time: 06:00 PM - 08:00 PM Location: Rye Public Library 581 Washington Rd Rye, NH 03870",
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:cc6c9a533b99",
@@ -129,7 +189,7 @@
    "date": "2026-12-02",
    "detail": "Event date: December 7, 2026 Event Time: 01:30 PM - 11:59 PM Location: 10 Central Rd Rye, NH 03870",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "key": "agenda-center:0945e1d72b24",
@@ -140,7 +200,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:85035610f8e5",
@@ -163,7 +223,7 @@
    "date": "2026-12-01",
    "doc": "agenda",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/96811ae4de5f.txt"
   },
   {
@@ -212,7 +272,7 @@
    "date": "2026-11-24",
    "detail": "Planning Board",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:5f1c4f4b8656",
@@ -224,7 +284,7 @@
    "date": "2026-11-24",
    "detail": "Zoning Board of Adjustment",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:a5de0496d6fe",
@@ -236,7 +296,7 @@
    "date": "2026-11-24",
    "detail": "Master Plan Implementation Committee",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:6dceb71d6ac9",
@@ -271,7 +331,7 @@
    "url": "https://www.ryenh.gov/CivicAlerts.aspx?aid=55",
    "date": "2026-11-24",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:4bdd8580695d",
@@ -282,7 +342,7 @@
    "url": "https://www.ryenh.gov/CivicAlerts.aspx?aid=54",
    "date": "2026-11-23",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:4c44cfb7989f",
@@ -305,7 +365,7 @@
    "date": "2026-09-03",
    "detail": "Event date: December 8, 2026 Event Time: 06:00 PM - 11:59 PM Location: 10 Central Rd Rye, NH 03870",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "town-feeds:ead47162f226",
@@ -317,7 +377,7 @@
    "date": "2026-11-30",
    "detail": "Event date: December 7, 2026 Event Time: 06:30 PM - 08:30 PM Location: 501 Washington Rd Rye, NH 03870",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "key": "town-feeds:21f2b671a2e1",
@@ -364,7 +424,7 @@
    "date": "2026-11-12",
    "doc": "minutes",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/c8b2d69e21cc.txt"
   },
   {
@@ -508,7 +568,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/86ec243dcae9.txt"
   },
   {
@@ -544,7 +604,7 @@
    "date": "2026-11-12",
    "doc": "agenda",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/8e9c78b06465.txt"
   },
   {
@@ -579,7 +639,7 @@
    "date": "2026-11-10",
    "doc": "agenda",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/3296c5f8ca8f.txt"
   },
   {
@@ -757,7 +817,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/349e8a44c927.txt"
   },
   {
@@ -805,7 +865,7 @@
    "date": "2026-11-04",
    "doc": "agenda",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/a88fed3f75db.txt"
   },
   {
@@ -865,7 +925,7 @@
    "date": "2026-12-04",
    "detail": "Zoning Board of Adjustment Update: Minutes added or updated",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "agenda-center:9ff2183f28f6",
@@ -912,7 +972,7 @@
    "date": "2026-11-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/e4dda5966628.txt"
   },
   {
@@ -924,7 +984,7 @@
    "date": "2026-11-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/9ebddeaf9791.txt"
   },
   {
@@ -936,7 +996,7 @@
    "date": "2026-11-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/79c43618e013.txt"
   },
   {
@@ -1139,7 +1199,7 @@
    "date": "2026-10-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:59c1d41abbe5",
@@ -1150,7 +1210,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/59c1d41abbe5.txt"
   },
   {
@@ -1174,7 +1234,7 @@
    "date": "2026-10-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/ca1767b544aa.txt"
   },
   {
@@ -1186,7 +1246,7 @@
    "date": "2026-10-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/67d2e7dec902.txt"
   },
   {
@@ -1198,7 +1258,7 @@
    "date": "2026-10-08",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/ee4ea22a0567.txt"
   },
   {
@@ -1210,7 +1270,7 @@
    "date": "2026-10-08",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/40e0094abba8.txt"
   },
   {
@@ -1256,7 +1316,7 @@
    "date": "2026-10-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/400e6398177f.txt"
   },
   {
@@ -1268,7 +1328,7 @@
    "date": "2026-10-05",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/a0f95d5d447e.txt"
   },
   {
@@ -1280,7 +1340,7 @@
    "date": "2026-10-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/506a7f0fb6a8.txt"
   },
   {
@@ -1292,7 +1352,7 @@
    "date": "2026-10-02",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/bac4a46d2029.txt"
   },
   {
@@ -1304,7 +1364,7 @@
    "date": "2026-10-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/b4820969ab0c.txt"
   },
   {
@@ -1340,7 +1400,7 @@
    "date": "2026-09-23",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/5faca44624ea.txt"
   },
   {
@@ -1352,7 +1412,7 @@
    "date": "2026-09-23",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/0441ad6eeb91.txt"
   },
   {
@@ -1364,7 +1424,7 @@
    "date": "2026-09-23",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/1ea9768f3a0d.txt"
   },
   {
@@ -1376,7 +1436,7 @@
    "date": "2026-09-23",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/127c729d6392.txt"
   },
   {
@@ -1388,7 +1448,7 @@
    "date": "2026-09-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/1d00edf85011.txt"
   },
   {
@@ -1400,7 +1460,7 @@
    "date": "2026-09-10",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/e658ab709600.txt"
   },
   {
@@ -1412,7 +1472,7 @@
    "date": "2026-09-07",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/bc5a887822c2.txt"
   },
   {
@@ -1424,7 +1484,7 @@
    "date": "2026-09-07",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/rye/docs/70a3ea0dffce.txt"
   },
   {
@@ -1460,7 +1520,7 @@
    "date": "2026-09-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:4bae4e75c51c",
@@ -1471,7 +1531,7 @@
    "date": "2026-09-01",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:17b433ae41d1",
@@ -1482,7 +1542,7 @@
    "date": "2026-09-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:4f61fe427ab7",
@@ -1493,7 +1553,7 @@
    "date": "2026-09-01",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:94a550ebcc3d",
@@ -1504,7 +1564,7 @@
    "date": "2026-08-31",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:25877525c66d",
@@ -1515,7 +1575,7 @@
    "date": "2026-08-31",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:f846bb47ab72",
@@ -1526,7 +1586,7 @@
    "date": "2026-08-24",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:897ada028b12",
@@ -1537,7 +1597,7 @@
    "date": "2026-08-24",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "town-feeds:8fdb311842e5",
@@ -1560,7 +1620,7 @@
    "date": "2026-08-20",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:1d875b0526d7",
@@ -1571,7 +1631,7 @@
    "date": "2026-08-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:91cb6d1639f5",
@@ -1582,7 +1642,7 @@
    "date": "2026-08-19",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:e830dc79ddf3",
@@ -1593,7 +1653,7 @@
    "date": "2026-08-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:3fb8eb800763",
@@ -1604,7 +1664,7 @@
    "date": "2026-08-13",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:9653d41a79b4",
@@ -1615,7 +1675,7 @@
    "date": "2026-08-13",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:b8437de25f1c",
@@ -1626,7 +1686,7 @@
    "date": "2026-08-11",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:a42e40b946ff",
@@ -1637,7 +1697,7 @@
    "date": "2026-08-11",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:f6d22e7f342b",
@@ -1648,7 +1708,7 @@
    "date": "2026-08-11",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:3b3c69d19923",
@@ -1659,7 +1719,7 @@
    "date": "2026-08-11",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "agenda-center:6a2bd47d2c84",

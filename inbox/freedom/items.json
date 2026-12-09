@@ -1,32 +1,68 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "freedom",
- "updated": "2026-12-06T16:23:42.215Z",
+ "updated": "2026-12-09T22:28:43.658Z",
  "sources": {
   "feed": {
    "ok": true,
    "found": 9,
    "new": 0,
-   "checked": "2026-12-06T16:23:42.215Z",
-   "ms": 1026
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 727
   },
   "feed2": {
    "ok": true,
    "found": 0,
    "new": 0,
-   "checked": "2026-12-06T16:23:42.215Z",
-   "ms": 1015
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 1194
   },
   "meeting-docs": {
    "ok": true,
    "found": 150,
    "new": 0,
-   "checked": "2026-12-06T16:23:42.215Z",
-   "ms": 978
+   "checked": "2026-12-09T22:28:43.658Z",
+   "ms": 2644
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "meeting-docs:8fc1e5d4715d",
+   "source": "meeting-docs",
+   "kind": "meeting-doc",
+   "title": "11.30.2026",
+   "url": "https://townoffreedomnh.gov/wp-content/uploads/2026/12/11.30.26-BOS-Minutes-1.pdf",
+   "date": "2026-11-30",
+   "doc": "minutes",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
+   "text": "inbox/freedom/docs/8fc1e5d4715d.txt"
+  },
+  {
+   "key": "meeting-docs:3089761e554b",
+   "source": "meeting-docs",
+   "kind": "meeting-doc",
+   "title": "11.23.2026",
+   "url": "https://townoffreedomnh.gov/wp-content/uploads/2026/12/11.23.26-BOS-Minutes.pdf",
+   "date": "2026-11-23",
+   "doc": "minutes",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
+   "text": "inbox/freedom/docs/3089761e554b.txt"
+  },
+  {
+   "key": "meeting-docs:0ecb45a7af8f",
+   "source": "meeting-docs",
+   "kind": "meeting-doc",
+   "title": "11.16.2026",
+   "url": "https://townoffreedomnh.gov/wp-content/uploads/2026/12/11.16.26-BOS-Minutes.pdf",
+   "date": "2026-11-16",
+   "doc": "minutes",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
+   "text": "inbox/freedom/docs/0ecb45a7af8f.txt"
+  },
   {
    "key": "meeting-docs:37d687ebdde6",
    "source": "meeting-docs",
@@ -36,7 +72,7 @@
    "date": "2026-11-09",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/37d687ebdde6.txt"
   },
   {
@@ -48,7 +84,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/7a46ef95d46a.txt"
   },
   {
@@ -60,7 +96,7 @@
    "date": "2026-12-01",
    "detail": "If you have changed your mailing address, please notify the office by phone 603-539-6323 or email at office@townoffreedomnh.gov to avoid not receiving any important correspondence from the office in a timely manner such as you tax bill or any land use board notices.",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "feed:0ca82cd46bd4",
@@ -103,7 +139,7 @@
    "date": "2026-10-26",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/4806ef49e364.txt"
   },
   {
@@ -115,7 +151,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/3ffc3a10a0c2.txt"
   },
   {
@@ -127,7 +163,7 @@
    "date": "2026-10-05",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/7c0cdd8476df.txt"
   },
   {
@@ -139,7 +175,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/0a8fbfbd843a.txt"
   },
   {
@@ -237,7 +273,7 @@
    "date": "2026-09-21",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/0655accab729.txt"
   },
   {
@@ -249,7 +285,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-09",
    "text": "inbox/freedom/docs/030a3bf44a6f.txt"
   },
   {
@@ -272,7 +308,7 @@
    "date": "2026-08-31",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "meeting-docs:79e862cf0c9f",
@@ -283,7 +319,7 @@
    "date": "2026-08-17",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-09"
   },
   {
    "key": "meeting-docs:abe08fd0cef4",
@@ -294,7 +330,7 @@
    "date": "2026-08-10",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-08"
   },
   {
    "key": "meeting-docs:92d757580a0c",

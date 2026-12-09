@@ -122,8 +122,8 @@ Two scripts guard consistency and both run in GitHub Actions on every push (`.gi
 ## Files
 - `index.html`: the whole site.
 - `data/<town>/record.json` (meetings, votes, officials, budget), `local.json` (events, notices, housing, businesses, police and fire, social accounts), `beyond.json` (county, state, federal), `feeds.json` (live feed sources).
-- `towns.json`: town registry. To add a town: add its four files in `data/<id>/`, an entry with `"status": "live"`, and `/<id> / 200` in `_redirects` (rewriting to `/index.html` makes Cloudflare redirect to the home page).
-- `_redirects`: serves the page at `/portsmouth`, `/nashua`, etc.
+- `towns.json`: town and state registry. A place with `"kind": "State"` (New Hampshire, `data/new-hampshire/`) is a state page: what the state is deciding, the state budget, state officials and statewide costs. Every live town in that state gets a zoom button in the top bar that opens the state on the matching page, and the state zooms back in (see "State pages" in `docs/DATA_GUIDE.md`). To add a town: add its four files in `data/<id>/`, an entry with `"status": "live"`, and `/<id> / 200` in `_redirects` (rewriting to `/index.html` makes Cloudflare redirect to the home page).
+- `_redirects`: serves the page at `/portsmouth`, `/nashua`, `/new-hampshire`, etc.
 - `docs/DATA_GUIDE.md`: field definitions. `UPDATE.md`: the daily refresh runbook.
 - `scripts/check.mjs`: validates the data before a push. `scripts/test-feed.mjs` and `scripts/test-talk.mjs`: offline tests for the feed and Talk functions.
 - `functions/api/talk.js`, `functions/api/verify.js`, `lib/moderation.js`, `lib/address.js` and `migrations/`: Talk, moderation and the address check.
