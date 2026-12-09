@@ -13,8 +13,8 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
-const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|home|home-classic|home-v39|home-v40)$/;
+const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction'];
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -94,7 +94,7 @@ for (const t of towns) {
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
     // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action) and 7 (records first)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections']]) {
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -104,6 +104,27 @@ for (const t of towns) {
       if (pageErrors.length) problems.push(`${label}/home layout ${lid}: JS error: ${pageErrors.join(' | ')}`);
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
+    }
+    // Layout 8: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
+    for (const r of ['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk']) {
+      pageErrors.length = 0;
+      const l8 = await page.evaluate(({ isTown, r }) => { const keep = S.layout; S.layout = '8'; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #nav a[href^="#"], #tabbar a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+        const tabs = [...document.querySelectorAll('#tabbar a')].map(a => a.textContent.trim()); const on = [...document.querySelectorAll('#tabbar a.on')].length;
+        const topics = document.querySelectorAll('#nav .navrec a').length; const wide = document.documentElement.scrollWidth - innerWidth;
+        S.layout = keep; route(); return { bad, links, tabs, on, topics, wide, len: txt.length, l8: document.body.classList.contains('l8') }; }, { isTown, r });
+      if (pageErrors.length) problems.push(`${label}/layout 8 ${r}: JS error: ${pageErrors.join(' | ')}`);
+      if (l8.bad.length) problems.push(`${label}/layout 8 ${r}: ${l8.bad.join(', ')}`);
+      const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout 8 ${r}: links to pages that do not exist: ${dead.join(', ')}`);
+      if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout 8 ${r}: tab bar is ${l8.tabs.join(', ')}`);
+      if (l8.on !== 1) problems.push(`${label}/layout 8 ${r}: ${l8.on} tabs lit`);
+      if (l8.topics !== 7) problems.push(`${label}/layout 8 ${r}: sidebar has ${l8.topics} topics`);
+      if (l8.wide > 0) problems.push(`${label}/layout 8 ${r}: the page is ${l8.wide}px wider than the screen`);
+      if (l8.len < 300) problems.push(`${label}/layout 8 ${r}: page is nearly empty (${l8.len} chars)`);
+      if (l8.l8) problems.push(`${label}/layout 8 ${r}: switching back left the Layout 8 menus on`);
     }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
@@ -122,9 +143,9 @@ for (const t of towns) {
     // every sidebar section opens with By the numbers, and its figures agree with the page under it
     const nb = await page.evaluate(() => {
       const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
-      const need = ['local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'safety', 'election'];
+      const need = ['local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'safety', 'election', 'construction'];
       for (const h of need) {
-        if (h === 'market' && !(LX && LX.market)) continue; if (h === 'schools' && !(LX && LX.schools)) continue; if (h === 'sports' && !(LX && LX.sports)) continue;
+        if (h === 'construction' && !(LX && LX.construction)) continue; if (h === 'market' && !(LX && LX.market)) continue; if (h === 'schools' && !(LX && LX.schools)) continue; if (h === 'sports' && !(LX && LX.sports)) continue;
         const app = go(h); const band = app.querySelector('.nband') || (h === 'business' ? app.querySelector('.bnx, .bn') : null);
         if (!band) { out.push(`${h}: no By the numbers strip`); continue; }
         const tiles = band.querySelectorAll('.bn-t, .bnx-t'); if (tiles.length < 2) out.push(`${h}: By the numbers has ${tiles.length} tile`);

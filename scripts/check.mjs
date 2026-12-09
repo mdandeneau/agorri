@@ -66,7 +66,7 @@ for (const t of units) {
   const QS = opt('questions');
   if (QS) { const ids = new Set(); (QS.questions || []).forEach((q, i) => { if (!q.id || !q.date || !q.text || !q.status) errs.push(`${id}: questions[${i}] needs id, date, text and status`); if (ids.has(q.id)) errs.push(`${id}: question id ${q.id} is used twice`); ids.add(q.id); if (!['draft', 'approved', 'retired'].includes(q.status)) errs.push(`${id}: question ${q.id} status must be draft, approved or retired`); if (q.issue && P && !(q.town && id.includes(':') && !id.endsWith(':' + q.town)) && !(P.issues || []).some(x => x.id === q.issue)) errs.push(`${id}: question ${q.id} links to unknown issue ${q.issue}`); if (q.text && q.text.length > 220) warns.push(`${id}: question ${q.id} is long; keep it to one sentence`); });
     if (!(QS.questions || []).some(q => q.status === 'approved' && q.date <= today)) warns.push(`${id}: no approved question for today`); }
-  const SP = opt('sports'), MK = opt('market'), SC = opt('schools'), FA = opt('faith'), FT = opt('featured'), CS = opt('costs');
+  const SP = opt('sports'), MK = opt('market'), SC = opt('schools'), FA = opt('faith'), FT = opt('featured'), CS = opt('costs'), CN = opt('construction');
   // ---- consistency: every section of a live town refreshed together, and shapes the page relies on ----
   if (!t.paused) {
     const fresh = (what, d, max) => { if (!d) { stale(`${id}: ${what} has no as_of`); return; } const n = daysAgo(d); if (n > max) stale(`${id}: ${what} is ${n} days old (limit ${max})`); };
@@ -105,13 +105,26 @@ for (const t of units) {
     (CS.groups || []).forEach(g => (g.rows || []).forEach((r, i) => { if (!r.label || !r.value || !r.source || !r.source.url) errs.push(`${id}: costs ${g.title || g.id} row ${i} needs label, value and source.url`); if (!/^\d{4}-\d{2}-\d{2}$/.test(r.as_of || '')) errs.push(`${id}: costs ${g.title || g.id} row "${r.label}" needs as_of (YYYY-MM-DD)`); }));
     (CS.coming || []).forEach((n, i) => { if (!n.title || !(n.date || n.when) || !n.source || !n.source.url) errs.push(`${id}: costs.coming[${i}] needs title, date or when, and source.url`); if (n.date && n.date < today) warns.push(`${id}: costs.coming "${n.title}" is past; update or remove it`); });
   }
+  if (CN) {
+    // New construction: permits by year (Census Bureau) and projects matched to the meeting record by address
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(CN.as_of || '')) errs.push(`${id}: construction needs as_of (YYYY-MM-DD)`);
+    const pm = CN.permits || {}; if (!(pm.source && pm.source.url)) errs.push(`${id}: construction.permits needs source.url`);
+    (pm.places || []).forEach(pl => { if (!pl.town || !(pl.years || []).length) errs.push(`${id}: construction.permits place ${pl.town || '?'} needs town and years`);
+      (pl.years || []).forEach(y => { if (!(y.year > 1999) || ['one', 'two', 'three4', 'five'].some(k => typeof y[k] !== 'number' || y[k] < 0)) errs.push(`${id}: construction.permits ${pl.town} ${y.year || '?'} needs year and one, two, three4, five as counts`); }); });
+    const cids = new Set(); const norm = x => String(x || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\bstreet\b/g, 'st').replace(/\bavenue\b/g, 'ave').replace(/\broad\b/g, 'rd').replace(/\bcourt\b/g, 'ct').replace(/\blane\b/g, 'ln').replace(/\bboulevard\b/g, 'blvd').replace(/\bdrive\b/g, 'dr').replace(/\bsquare\b/g, 'sq').replace(/\s+/g, ' ').trim();
+    const addrs = new Set(((P && P.board_meetings) || []).flatMap(m => (m.items || []).map(i => norm(i.address))));
+    const unit = String(id).split(':')[1]; const gov = unit && t.subtowns ? (((t.subtowns || []).find(x => x.id === unit) || {}).of || unit) : null;
+    (CN.projects || []).forEach((x, i) => { if (!x.id || !x.address || !x.what || !(x.match || []).length) errs.push(`${id}: construction.projects[${i}] needs id, address, what and match`); if (cids.has(x.id)) errs.push(`${id}: construction project id ${x.id} is used twice`); cids.add(x.id);
+      if (x.homes != null && !(Number.isInteger(x.homes) && x.homes > 0)) errs.push(`${id}: construction project ${x.id} homes must be a whole number or null`);
+      if ((!gov || x.town === gov) && (!t.subtowns || x.town) && !(x.match || []).some(a => addrs.has(norm(a)))) warns.push(`${id}: construction project ${x.id} matches no meeting in the record; check its match addresses`); });
+  }
   if (BZ && BZ.jobs) {
     (BZ.jobs.employers || []).forEach((e, i) => { if (!e.name || !e.url || !e.source || !e.source.url) errs.push(`${id}: business.jobs.employers[${i}] needs name, url and source.url`); });
     (BZ.jobs.postings || []).forEach((p, i) => { if (!p.id || !p.title || !p.employer || !p.url || !p.source || !p.source.url) errs.push(`${id}: business.jobs.postings[${i}] needs id, title, employer, url and source.url`); if (p.seen && daysAgo(p.seen) > 21) warns.push(`${id}: job posting "${p.title}" was last seen ${daysAgo(p.seen)} days ago; confirm it is still open`); });
   }
   // a Town (or a region of towns) should not call itself a city in its own notes and labels
   if (t.kind === 'Town' || t.subtowns) { const ntxt = JSON.stringify([L && L.note, BZ && BZ.note, PK && PK.note, MK && MK.note, SP && SP.note, SC && SC.note, CS && CS.note, BZ && BZ.jobs && BZ.jobs.note]); if (/\bthe city\b|City Hall|city's/i.test(ntxt)) warns.push(`${id}: a data note says "city" for a town; say town`); }
-  const txt = JSON.stringify([P, L, B, PK, BZ, CD, QS, SP, MK, SC, FA, FT, CS]);
+  const txt = JSON.stringify([P, L, B, PK, BZ, CD, QS, SP, MK, SC, FA, FT, CS, CN]);
   if (txt.includes('—')) errs.push(`${id}: em dash found in data (house style: none)`);
 }
 warns.forEach(w => console.log('WARN ' + w));

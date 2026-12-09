@@ -72,6 +72,22 @@ t('finds a budget area page with its amount and latest policy', ba && ba.title =
 t('budget areas without curated details resolve by their line name', findItem({ t: 'budget', id: 'area:police' }, port)?.obj.title === 'Police');
 t('a curated policy on an area page resolves by its title', !!findItem({ t: 'budget', id: sfd.records[0].budget.areas[0].policies[0].title }, sfd));
 
+// ---- new construction projects: status from the meeting record, matched by address ----
+const fakeC = { records: [{ town: { name: 'Testtown' }, board_meetings: [
+  { date: '2026-11-01', body: 'Planning Board', items: [{ address: '12 Main Street', decision: 'Continued', request: 'Build 10 apartments' }] },
+  { date: '2026-12-20', body: 'Planning Board', items: [{ address: '12 Main St', decision: null, request: 'Build 10 apartments' }, { address: '9 Elm St', decision: null, request: 'A larger sign' }] },
+  { date: '2026-10-01', body: 'Zoning Board of Adjustment', items: [{ address: '9 Elm St', decision: 'Approved', request: 'Build a new house' }] }] }],
+  construction: { projects: [{ id: 'main', match: ['12 Main St'], address: '12 Main St', name: 'Main Street apartments' }, { id: 'elm', match: ['9 Elm Street'], address: '9 Elm St', about: ['house'] }] } };
+const cnA = findItem({ t: 'project', id: 'cn:main' }, fakeC, '2026-12-08')?.obj;
+t('a project with a hearing ahead gives the date for its reminder', !!cnA && cnA.title === 'Main Street apartments' && cnA.status === 'Hearing ahead' && cnA.date === '2026-12-20' && cnA.next === 'Planning Board, Sun, Dec 20');
+const cnB = findItem({ t: 'project', id: 'cn:main' }, fakeC, '2026-12-21')?.obj;
+t('after its hearing a project waits on the recorded decision', !!cnB && cnB.status === 'Waiting on a decision' && cnB.next === 'None scheduled' && !cnB.date && /^No decision recorded \(Planning Board/.test(cnB.outcome));
+t('a project limited to its own requests skips other hearings at the address', findItem({ t: 'project', id: 'cn:elm' }, fakeC, '2026-12-08')?.obj.status === 'Approved');
+t('an unknown project is not found', findItem({ t: 'project', id: 'cn:nope' }, fakeC, '2026-12-08') === null);
+t('every Portsmouth construction project resolves for email updates', (port.construction.projects || []).length > 0 && port.construction.projects.every(p => !!findItem({ t: 'project', id: 'cn:' + p.id }, port)?.obj.title));
+const mwv = await loadTownData(async p => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8')); } catch (e) { return null; } }, 'mount-washington-valley', ['conway', 'bartlett', 'tamworth', 'madison', 'jackson']);
+t('a valley project is read from its own town record', (x => !!x && x.status !== 'Not on a recent agenda')(findItem({ t: 'project', id: 'cn:' + mwv.construction.projects[0].id }, mwv)?.obj));
+
 // ---- the notify run ----
 const NENV = { DB: D1 };
 const mails = []; const send = async (to, m, h) => { mails.push({ to, m, h }); return true; };

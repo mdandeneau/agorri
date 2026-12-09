@@ -1,0 +1,214 @@
+{
+  "as_of": "2026-12-08",
+  "note": "New construction in the Mount Washington Valley. Permits: new housing units authorized by building permits, from the Census Bureau Building Permits Survey annual place data (units permitted, not homes finished). Bartlett did not report to the Census in these years, so its figures are Census estimates. Tamworth is left out: the Census lists no permit counts for it in 2023 or 2024. Projects: new homes and new development before the planning boards, picked by hand from each town's meeting record and matched to it by address at page load.",
+  "method": "How the project list is made: new homes and new development that came before the town planning boards, picked from each town's meeting record. Hearing dates and decisions come from the meeting record and change when it does.",
+  "permits": {
+    "source": {
+      "label": "Census Bureau, Building Permits Survey, annual place data",
+      "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"
+    },
+    "places": [
+      {
+        "town": "Conway",
+        "id": "conway",
+        "years": [
+          {
+            "year": 2023,
+            "months": 12,
+            "one": 27,
+            "two": 10,
+            "three4": 0,
+            "five": 18,
+            "five_bldgs": 1,
+            "value": 28860772,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2023a.txt"
+          },
+          {
+            "year": 2024,
+            "months": 12,
+            "one": 43,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 16466796,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2024a.txt"
+          },
+          {
+            "year": 2025,
+            "months": 12,
+            "one": 29,
+            "two": 4,
+            "three4": 0,
+            "five": 156,
+            "five_bldgs": 6,
+            "value": 41181643,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2025a.txt"
+          }
+        ]
+      },
+      {
+        "town": "Bartlett",
+        "id": "bartlett",
+        "estimate": true,
+        "years": [
+          {
+            "year": 2023,
+            "months": 0,
+            "one": 31,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 12906852,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2023a.txt"
+          },
+          {
+            "year": 2024,
+            "months": 0,
+            "one": 30,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 12499532,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2024a.txt"
+          },
+          {
+            "year": 2025,
+            "months": 0,
+            "one": 32,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 13331327,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2025a.txt"
+          }
+        ]
+      },
+      {
+        "town": "Jackson",
+        "id": "jackson",
+        "years": [
+          {
+            "year": 2023,
+            "months": 12,
+            "one": 8,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 6125514,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2023a.txt"
+          },
+          {
+            "year": 2024,
+            "months": 12,
+            "one": 16,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 12198393,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2024a.txt"
+          },
+          {
+            "year": 2025,
+            "months": 12,
+            "one": 9,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 4818000,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2025a.txt"
+          }
+        ]
+      },
+      {
+        "town": "Madison",
+        "id": "madison",
+        "years": [
+          {
+            "year": 2023,
+            "months": 12,
+            "one": 21,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 5668000,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2023a.txt"
+          },
+          {
+            "year": 2024,
+            "months": 12,
+            "one": 11,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 3000000,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2024a.txt"
+          },
+          {
+            "year": 2025,
+            "months": 12,
+            "one": 11,
+            "two": 0,
+            "three4": 0,
+            "five": 0,
+            "five_bldgs": 0,
+            "value": 3425000,
+            "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2025a.txt"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "id": "tamworth",
+        "town": "Tamworth",
+        "note": "The Census Bureau lists no building permit counts for Tamworth in 2023 or 2024, so Tamworth is not in these figures."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "bartlett-thorn-pud",
+      "town": "bartlett",
+      "match": [
+        "Tax Map 1THORN, Lots 54L00 and 42L00"
+      ],
+      "name": "Cedarcroft Farm planned unit development",
+      "address": "Tax Map 1THORN, Lots 54L00 and 42L00",
+      "what": "A 33-unit planned unit development (homes grouped together, with the rest of the land shared), waiting on the state's Route 16 widening and turn lane review.",
+      "kind": "Homes",
+      "homes": 33
+    },
+    {
+      "id": "bartlett-stillings-g",
+      "town": "bartlett",
+      "match": [
+        "Tax Map 5STLNG, Parcel 000G00 (Stillings Grant)"
+      ],
+      "name": "Stillings Grant, Block G",
+      "address": "Tax Map 5STLNG, Parcel 000G00 (Stillings Grant)",
+      "what": "Phase 1 of the Block G subdivision: extend Cave Mountain Road and create a lot for a water system storage tank.",
+      "kind": "Subdivision",
+      "homes": null
+    },
+    {
+      "id": "tamworth-43-tamworth-rd",
+      "town": "tamworth",
+      "match": [
+        "43 Tamworth Road (Map 202, Lot 16)"
+      ],
+      "address": "43 Tamworth Road",
+      "what": "A multi-unit housing development, approved with conditions on June 25, 2025; revised plans came back to the board in March 2026.",
+      "kind": "Apartments",
+      "homes": null
+    }
+  ]
+}
