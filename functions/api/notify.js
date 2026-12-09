@@ -32,7 +32,7 @@ export async function runNotify(env, opts) {
   for (const f of rows) {
     const ref = { t: f.ref_t, id: f.ref_id };
     const data = await dataFor(f.town);
-    const hit = findItem(ref, data);
+    const hit = findItem(ref, data, today);
     const lines = [];
     if (!hit) {
       // Past dated things drop off the site; forget those follows. Anything else may come back, so keep it quietly.

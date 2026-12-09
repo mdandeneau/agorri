@@ -1745,6 +1745,122 @@ a.r7-st:hover span{text-decoration:underline}
 .hist em.now{background:var(--accent)}
 @media (max-width:900px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rc{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (max-width:640px){.cgrid{grid-template-columns:1fr}.dec{grid-template-columns:1fr}.mrow{grid-template-columns:62px minmax(0,1fr)}}
+/* ---- Layout 8: first-visit briefing, four places, Explore ---- */
+.l8-explain p{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink2);max-width:74ch}
+.l8-explain b{color:var(--ink)}
+.l8-k{display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.l8-k2{margin:14px 0 2px}
+.l8-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start}
+.l8-main,.l8-side{display:flex;flex-direction:column;gap:18px;min-width:0}
+@media (max-width:900px){.l8-grid{grid-template-columns:minmax(0,1fr)}}
+.l8-brief h2{margin:2px 0 2px;font-size:21px}
+.l8-ts{display:flex;flex-direction:column}
+.l8-t{display:flex;flex-direction:column;gap:6px;padding:13px 0;border-top:1px solid var(--line)}
+.l8-t:first-child{border-top:0;padding-top:8px}
+.l8-tag{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-soft-ink)}
+.l8-tag.warn{background:var(--amber-soft);color:var(--amber-ink)}
+.l8-p{margin:0;font-size:15px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.l8-p b{color:var(--ink);font-weight:700}
+.l8-m{display:flex;align-items:center;gap:6px;min-width:0}
+.l8-src{flex:1;min-width:0;font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l8-m .ibar{margin-left:0}
+.l8-go{font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;padding:4px 2px}
+.l8-why{margin:2px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.45}
+.l8-why a{font-weight:700;text-decoration:none;white-space:nowrap}
+.l8-all{font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
+.l8-cn{display:flex;align-items:baseline;gap:10px;margin-top:10px}
+.l8-cn-v{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--ink)}
+.l8-cn span{font-size:13.5px;color:var(--ink2);line-height:1.35}
+.cn-mini{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:6px 10px;align-items:center;margin-top:10px;font-size:12.5px}
+.cn-mini-y{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.cn-mini-t{display:block;min-width:0}
+.cn-mini-t i{display:block;height:10px;border-radius:0 4px 4px 0;background:var(--accent);opacity:.42}
+.cn-mini-t i.hi{opacity:1}
+.cn-mini b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.l8-nx{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.l8-nx li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:1px 10px;padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.35}
+.l8-nx li:first-child{border-top:0}
+.l8-nx-d{grid-row:span 2;font-weight:700;color:var(--ink)}
+.l8-nx a{font-weight:600;text-decoration:none;color:var(--ink)}
+.l8-nx a:hover{color:var(--accent)}
+.l8-nx-b{font-size:12.5px;color:var(--muted)}
+.l8-src2{display:block;margin-top:10px;font-size:12px;color:var(--muted)}
+.l8-mail{background:var(--dark);color:var(--dark-ink);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.l8-mail h2{color:var(--dark-ink);font-size:18px}
+.l8-mail p{margin:0;font-size:14px;line-height:1.45;opacity:.88}
+.l8-mail p svg{vertical-align:-2px}
+.l8-mail .btn{align-self:flex-start;margin-top:2px}
+.l8-mailon{display:flex;flex-direction:column;gap:4px}
+.l8-mailon svg{vertical-align:-2px}
+.l8-dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.l8-door{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);padding:14px}
+.l8-door b{font-size:15px;line-height:1.25}
+.l8-door:hover b{color:var(--accent)}
+.l8-door-ic{width:34px;height:34px;flex:none;border-radius:10px;background:var(--accent-soft);color:var(--accent-soft-ink);display:flex;align-items:center;justify-content:center}
+.l8-door-d{font-size:12.5px;color:var(--muted);line-height:1.35}
+@media (max-width:900px){.l8-dg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.l8-door{flex-direction:row;align-items:center;gap:10px;padding:12px}.l8-door-d{display:none}.l8-door b{font-size:14px}.l8-brief h2{font-size:19px}}
+.l8-sub{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:-14px;padding:2px 0}
+.l8-sub::-webkit-scrollbar{display:none}
+.l8-sub a{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink2);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+.l8-sub a:hover{color:var(--ink);border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.l8-sub a.on{background:var(--dark);border-color:var(--dark);color:var(--dark-ink)}
+/* on a phone, Layout 8 keeps one floating button: site feedback stays in the footer of every page */
+@media (max-width:640px){body.l8 #sitefb{display:none}body.l8 .fbbtn{font-size:0;gap:0;width:48px;height:48px;min-height:48px;padding:0;justify-content:center}body.l8 .fbbtn .fbcount{position:absolute;top:-4px;right:-4px;font-size:11px}}
+.ex8{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ex8-t{display:flex;flex-direction:column;gap:10px}
+.ex8-h{display:flex;align-items:flex-start;gap:12px;text-decoration:none;color:var(--ink)}
+.ex8-h:hover b{color:var(--accent)}
+.ex8-ic{flex:none;width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent-soft-ink);display:flex;align-items:center;justify-content:center}
+.ex8-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ex8-tx b{font-size:16px}
+.ex8-d{font-size:13.5px;color:var(--muted);line-height:1.4}
+.ex8-go{margin-left:auto;color:var(--muted);font-size:20px;line-height:1}
+.ex8-p{display:flex;flex-wrap:wrap;gap:6px;padding-left:50px}
+.ex8-p a{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;text-decoration:none;color:var(--ink2)}
+.ex8-p a:hover{color:var(--ink);border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+@media (max-width:760px){.ex8{grid-template-columns:minmax(0,1fr)}.ex8-p{padding-left:0}}
+/* ---- New construction: new homes permitted by building size (an ordered blue scale, validated for light and dark) and the projects ---- */
+:root{--cn1:#84b9f3;--cn2:#338ced;--cn3:#1757ac}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cn1:#1b64be;--cn2:#338ced;--cn3:#9dc8f7}}
+:root[data-theme="dark"]{--cn1:#1b64be;--cn2:#338ced;--cn3:#9dc8f7}
+.cn-c1{background:var(--cn1)}.cn-c2{background:var(--cn2)}.cn-c3{background:var(--cn3)}
+.cn-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--ink2)}
+.cn-legend span{display:inline-flex;align-items:center;gap:6px}
+.cn-legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
+.cn-rows{display:flex;flex-direction:column;gap:12px}
+.cn-row{display:grid;grid-template-columns:42px minmax(0,1fr) 52px;gap:10px;align-items:center}
+.cn-y{font-size:13px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums}
+.cn-track{display:block;min-width:0}
+.cn-fill{display:flex;gap:2px;height:20px}
+.cn-seg{display:block;min-width:2px;height:100%}
+.cn-seg:last-child{border-radius:0 4px 4px 0}
+.cn-t{font-size:14px;font-weight:800;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.cn-note{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.cn-tbl summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--accent)}
+.cn-tw{overflow-x:auto}
+.cn-tbl table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+.cn-tbl th,.cn-tbl td{padding:5px 8px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cn-tbl thead th{border-top:0;color:var(--muted);font-weight:700}
+.cn-tbl th:first-child{text-align:left}
+.cn-list{display:flex;flex-direction:column;padding-top:6px;padding-bottom:6px}
+.cn-p{display:flex;flex-direction:column;gap:5px;padding:14px 0;border-top:1px solid var(--line)}
+.cn-p:first-child{border-top:0}
+.cn-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.cn-n{font-size:15.5px;color:var(--ink)}
+.cn-a{font-size:12.5px}
+.cn-w{margin:0;font-size:14px;color:var(--ink2);line-height:1.45}
+.cn-f{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:13px}
+.cn-step{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--ink2)}
+.cn-rec{font-weight:700;text-decoration:none;white-space:nowrap}
+.cn-f .ibar{margin-left:auto}
+.cn-hist summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--muted)}
+.cn-hist ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:13px}
+.cn-hist li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.cn-hd{min-width:54px;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.cn-hist a{text-decoration:none;font-weight:600}
+.cn-empty{margin:0;font-size:14px;color:var(--ink2)}
+.cn-dlong{font-size:13px;color:var(--ink);font-weight:600}
 </style>
 
 <aside class="side" id="side" aria-label="Main">
@@ -2191,7 +2307,7 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <div class="cols"><div class="main"><section class="stack"><h2>Live issues</h2><div class="list">${D.issues.map(i=>{const c=cnt(i.id),n=c.s+c.o;return `<div class="stack" style="gap:4px"><b>${esc(i.title)}</b><span class="muted">${n?`${Math.round(c.s/n*100)}% support · ${n} verified`:'No resident input yet'} · ${i.related.length} decisions on record · next: ${esc(i.next)}</span></div>`;}).join('')}</div></section>
  <section class="stack"><h2>Record quality</h2><div class="strip" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><span class="big num">${nDec}</span><span class="muted">${esc(GBS().toLowerCase())} decisions captured</span></div><div class="tile"><span class="big num">${rev}</span><span class="muted">flagged where minutes are ambiguous</span></div><div class="tile"><span class="big num">${D.council_meetings.filter(m=>m.ocr).length}</span><span class="muted">meetings read from scanned PDFs</span></div></div><p class="muted">Flags are the places the official record is ambiguous or contradicts itself. The Clerk's office could clear these quickly.</p></section></div>
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
-function foot(o){return `<footer class="pfoot">${o&&o.noDigest?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+function foot(o){return `<footer class="pfoot">${(o&&o.noDigest)||LAYOUT()==='8'?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
 /* ================= Router ================= */
 let currentArea='Home';
@@ -2236,22 +2352,26 @@ function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#h
  else if(h.startsWith('talk-')){html=pageTalkThread(h.slice(5));active='talk';}
  else if(h==='friends'){if(!FRIENDS)S.fTab='board';html=pageFriends();active=FRIENDS?'friends':'neighbors';}
  else if(h==='staff'){html=pageStaff();active='home';}
+ else if(h==='explore'){html=pageExplore();active='explore';}
+ else if(h==='construction'){html=pageConstruction();active='housing';}
  else if(h==='home-classic')html=pageHome();
  else if(h==='home-v39')html=pageHome2();
  else if(h==='home-v40')html=pageHome40();
  else html=pageHomeL();
- currentArea={home:'Home',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote'}[active]||'Home';
+ currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote'}[active]||'Home';
+ const L8=LAYOUT()==='8';document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
  $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
- const L=[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
+ const L=L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
  const SL=[['home','Home'],['local','Local'],['housing','Housing'],...(LX&&LX.costs?[['costs','Cost of living']]:[]),['business','Business'],['parks','Parks & public works'],['schools','Schools'],['sports','Sports'],['issues','Issues'],['talk','Talk'],['safety','Safety'],['election','Vote']];
  const REC=[['budget','Budget and taxes'],['officials',ISTOWN()?'Town officials':'City officials'],['beyond','County, state, federal'],['record','Meeting record'],['around','Around town'],['town','Voters']];
  const TIP={talk:'Talk: ideas, questions, debate and comments from residents, all in one place. Post as yourself or anonymously',home:'Home: this week in '+TN()+', what is being decided, and what is going on',local:'Local: events, housing prices, '+CW1()+' notices, estate sales and auctions',issues:'Issues: what the '+CW()+' '+CWIS()+' deciding now. Weigh in with Support or Oppose',friends:'Friends: see how friends weigh in and what they post. Mutual friends only',neighbors:'Neighbors: a reviewed board for events, lost and found, recommendations and free stuff. Post as yourself or anonymously',social:'Social: posts and accounts from the city, police, fire, library and your elected officials',safety:'Safety: police and fire activity from the departments\' own logs and releases. No names, never on Home',lookup:'More: budget, officials, meeting record, voters, business, parks and everything else',costs:'Cost of living: heating fuel, gasoline, electricity, housing and tax costs, each with its date and source',housing:'Housing: home prices, recent sales, the market report, what owning costs and housing before the boards',business:'Business: the local economy, business news, openings and closings, permits and who to call',market:'Buy and sell: town surplus auctions, estate sales, book and yard sales, and nearby pickup listings. Only from sources that allow it',parks:'Parks and recreation: parks, fields, pools, trails, programs and projects',sports:'Sports: high school scores and schedules, youth and adult leagues, local teams and where they play',schools:'Schools: the school board, budget, schools and what is being decided',election:'Vote: every race on your ballot and every candidate, in their own words'};
+ TIP.explore='Explore: every topic, from schools and taxes to parks and new construction';if(L8){TIP.home='Today: the things to know in '+TN()+' this week, in plain English';TIP.issues='Decisions: what the '+CW()+' '+CWIS()+' deciding now, the meeting record, and what is happening around town';}
  const I={market:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',social:'<circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/>',home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/>',local:'<path d="M4 4h13v16H4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h4"/>',ideas:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',issues:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',lookup:'<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>',neighbors:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-.5a5.5 5.5 0 0 1 11 0v.5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21.5 18.5v.5"/>'};
- I.sports='<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>';I.schools='<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>';I.costs='<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>';I.housing='<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>';I.business='<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 14v7h14v-7"/><path d="M10 21v-4h4v4"/>';I.parks='<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>';I.election='<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>';I.lookup='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';I.friends=I.neighbors;I.talk='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>';I.safety='<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>';
- $('nav').innerHTML=SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button><div class="navrec lbl"><span class="navrec-h">Records</span>${REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')}</div>`;
+ I.sports='<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>';I.schools='<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>';I.costs='<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>';I.housing='<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>';I.business='<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 14v7h14v-7"/><path d="M10 21v-4h4v4"/>';I.parks='<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>';I.election='<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>';I.lookup='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';I.friends=I.neighbors;I.explore=I8.explore;I.talk='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>';I.safety='<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>';
+ $('nav').innerHTML=L8?nav8(h,L,TIP,I):SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button><div class="navrec lbl"><span class="navrec-h">Records</span>${REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')}</div>`;
  fillTopics(SL,I,REC);layoutPicker();
- $('tabbar').innerHTML=L.map(l=>`<a href="#${l[0]}" class="${(active===l[0]||(['social','safety','housing','costs','business','parks','schools','sports','election'].includes(active)&&l[0]==='lookup'))?'on':''}" aria-label="${l[1]}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg>${l[1]}</a>`).join('');
+ $('tabbar').innerHTML=L.map(l=>`<a href="#${l[0]}" class="${(L8?p8(h)===l[0]:(active===l[0]||(['social','safety','housing','costs','business','parks','schools','sports','election'].includes(active)&&l[0]==='lookup')))?'on':''}" aria-label="${l[1]}"${L8&&p8(h)===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg>${l[1]}</a>`).join('');
  const w=$('who');w.className='who'+(S.verified?' ok':'');w.innerHTML=S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
  w.setAttribute('data-tip',S.verified?'Address checked as @'+S.username+'. Your address stays private.':'Verify your address so your Support and Oppose are counted. Your address is never shown.');
  const ib=$('ideasbtn');if(ib){ib.setAttribute('data-tip','Community Feedback: residents\' ideas for the '+CW1()+'. At '+REQ_T+' verified supporters the '+CW1()+' owes a public answer.');ib.hidden=(h==='ideas');const n=allRequests().filter(d=>!d.mine).length;$('ideascount').textContent=n;$('ideascount').hidden=!n;const sc=$('sideforumcount');if(sc)sc.textContent=n;}}
@@ -3027,10 +3147,10 @@ function mailKey(){if(!S.mail||typeof S.mail!=='object')S.mail={};if(!S.mail.key
 function mailOn(){return !!(S.mail&&(S.mail.status==='on'||S.mail.status==='pending'));}
 function mailRef(ref){return {t:ref.t,id:ref.id,label:ref.label||'',href:ref.href||'',url:ref.url||''};}
 async function mailApi(body){try{const r=await fetch('/api/follow',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({key:mailKey(),town:TOWN.id,...body})});const j=await r.json().catch(()=>({}));if(j.status){S.mail.status=j.status;S.mail.email=j.status==='none'?'':(j.email||S.mail.email||'');save();}return {ok:r.ok&&j.ok!==false,...j};}catch(e){return {ok:false,error:'Couldn’t reach Agorri. Check your connection and try again.'};}}
-function mailSheetHtml(ref,st,err){const lbl=ref&&ref.label?`<b>${esc(ref.label)}</b>`:'the things you star';
+function mailSheetHtml(ref,st,err){const one=!!(ref&&ref.label);const lbl=one?`<b>${esc(ref.label)}</b>`:'the things you star';
  if(st==='sent')return `<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>Check your inbox</h2><button class="x" data-close aria-label="Close">×</button></div><p>We sent a link to <b>${esc(S.mail.email||'your email')}</b>. Tap it to turn on updates. Nothing else is sent until you do.</p><p class="muted">Not there in a minute? Check spam, or <button type="button" class="linkish" data-mail="resend">send it again</button>.</p><div><button class="btn sm" data-close>Done</button></div>`;
- return `<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>Email me when this changes?</h2><button class="x" data-close aria-label="Close">×</button></div>
- <p>Get an email when ${lbl} changes: a new date, time or place, a status or a result, new comments, and a reminder the day before. At most twice a day, and you can stop from any email.</p>
+ return `<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>${one?'Email me when this changes?':'Email me when things I star change'}</h2><button class="x" data-close aria-label="Close">×</button></div>
+ <p>Get an email when ${lbl} change${one?'s':''}: a new date, time or place, a status or a result, new comments, and a reminder the day before. At most twice a day, and you can stop from any email.</p>
  <form id="mailform" class="stack" style="gap:8px"><label for="mailin" class="muted" style="font-size:13px;font-weight:600">Your email</label><input id="mailin" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" style="height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;background:var(--card);color:var(--ink)">
  ${err?`<p role="alert" style="color:var(--danger,#B3261E);font-weight:600;font-size:13px">${esc(err)}</p>`:''}
  <div class="row" style="gap:8px"><button type="submit" class="btn">Email me updates</button><button type="button" class="btn ghost" data-close>Not now</button></div></form>
@@ -3344,6 +3464,7 @@ function pageHousing(){if(!LX||!LX.housing)return pageLocal();const H=LX.housing
   ${rt?`<div class="sec" id="hs-cost"><h2>What owning costs</h2><span class="muted">Property tax at this year's rate</span></div>
   <div class="hs-cost"><a class="card stack" href="#budget" style="gap:6px;text-decoration:none;color:var(--ink)"><span class="muted" style="font-size:13px">On a ${money(hv)} home</span><b class="num" style="font-size:26px">$${Math.round(hv/1000*rt).toLocaleString()} a year</b><span class="muted" style="font-size:13px">At $${rt.toFixed(2)} per $1,000 of assessed value. Change the home value on the Budget page ›</span></a>
   ${medV?`<div class="card stack" style="gap:6px"><span class="muted" style="font-size:13px">At today's median sale price, ${money(medV)}</span><b class="num" style="font-size:26px">$${Math.round(medV/1000*rt).toLocaleString()} a year</b><span class="muted" style="font-size:13px">If the home were assessed at its sale price. Assessments often lag sale prices.</span></div>`:''}</div>`:''}
+  ${LX.construction?`<a class="card ol" href="#construction" style="padding:12px 16px"><span class="evt"><span style="font-weight:600">New construction</span><span class="muted">New homes permitted each year, and every building project before the boards</span></span><span class="muted" style="margin-left:auto">›</span></a>`:''}
   <div class="sec" id="hs-boards"><h2>Housing before the boards</h2><span class="muted">${cases.length} in the last 6 months</span></div>
   <div class="ols">${moreList(cases.map(c=>`<div class="stack" style="gap:3px;padding:8px 0;border-top:1px solid var(--line)"><div class="row" style="gap:8px;flex-wrap:nowrap"><a href="#bmeeting-${c.midx}" style="font-weight:600;text-decoration:none;color:var(--ink)">${esc(c.address)}</a>${c.decision?outTag(c.decision):'<span class="out">Pending</span>'}<span class="muted">${fmtD(c.date)} · ${esc(shortBody(c.body))}</span>${itemBar({t:'case',id:c.midx+':'+c.address,label:c.address+': '+(c.request||'').split('. ')[0],href:'#bmeeting-'+c.midx},{sm:true})}</div><p style="font-size:13px;color:var(--ink2)">${esc(c.request)}</p></div>`),5,'','','housing cases')||'<p class="muted">No housing cases before the boards in the last six months.</p>'}</div>
   ${iss.length?`<div class="sec"><h2>What the ${CW()} ${CWIS()} deciding about housing</h2></div><div class="ols">${iss.map(issueRow).join('')}</div>`:''}
@@ -3746,11 +3867,11 @@ document.addEventListener('change',e=>{const w=e.target.closest('[data-trward]')
 /* ---- Saved Home layouts (picker in the top bar, kept in this browser). Layout 1 is the Home as it was (pageHome3).
    Layout 2 keeps everything above "What X is talking about" and replaces the rest with a block for each section of the
    site: a graphic drawn from that section's own data and a live headline. Add a layout here to put it in the picker. ---- */
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'}];
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
@@ -4452,6 +4573,159 @@ function numInject(){const h=(location.hash||'#home').slice(1);const key=h==='vo
  let html='';try{html=numBand(f(),(NB_SUB[key]||(()=>''))());}catch(e){return;}if(!html)return;
  let at=[...app.children].find(el=>el.querySelector&&el.querySelector('h1'));if(!at)return;while(at.nextElementSibling&&/\b(subpick|sos)\b/.test(at.nextElementSibling.className||''))at=at.nextElementSibling;
  at.insertAdjacentHTML('afterend',html);}
+/* ================= Layout 8: a first-visit briefing and four places to go =================
+   Home says what Agorri is, then the few things to know this week (picked by the rule in l8Picks), the question of the
+   day, what is being built, email updates on stars (the real /api/follow flow) and the topics. With Layout 8 picked, the
+   menus become four places (Today, Decisions, Talk, Explore) and seven topics. Every page stays where it was. */
+const I8={home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/>',issues:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',talk:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>',explore:'<circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/>',schools:'<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>',costs:'<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',safety:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',housing:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>',parks:'<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>',local:'<path d="M4 4h13v16H4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h4"/>',election:'<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>',more:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'};
+function ic8(k,s){s=s||20;return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I8[k]||''}</svg>`;}
+/* The seven topics: what residents look for, each with the pages under it ([hash, label, pattern for its detail pages]) */
+function X8(){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);const has=k=>!!(LX&&LX[k]);
+ return [
+  {id:'schools',name:'Schools',ic:'schools',d:'The school board, the school budget, each school and what is being decided',pages:[['schools','Schools']]},
+  {id:'money',name:'Money and taxes',ic:'costs',d:`The ${CW1()} budget, what your tax bill pays for, and what heat, fuel, power and housing cost`,pages:[['budget','Budget and taxes',/^budget-/],...(has('costs')?[['costs','Cost of living']]:[])]},
+  {id:'safety',name:'Safety',ic:'safety',d:"Police and fire activity from the departments' own logs and releases",pages:[['safety','Police and fire',/^safety-/]]},
+  {id:'housing',name:'Housing and business',ic:'housing',d:has('construction')?'Home prices and sales, what is being built, and businesses opening and closing':'Home prices and sales, and businesses opening and closing',pages:[['housing','Housing'],...(has('construction')?[['construction','New construction']]:[]),['business','Business']]},
+  {id:'parks',name:'Parks and roads',ic:'parks',d:'Parks, fields and programs, plus roads, trash and water',pages:[['parks','Parks and public works']]},
+  {id:'life',name:'Events and local life',ic:'local',d:'Events, local news and notices, sports, and sales and auctions',pages:[['local','Local'],['events','Events'],...(has('sports')?[['sports','Sports']]:[]),...(has('market')?[['market','Buy and sell']]:[]),...(has('faith')?[['faith','Faith']]:[])]},
+  {id:'gov',name:'Officials and elections',ic:'election',d:'Who represents you at every level, voters, and what is on the ballot',pages:[['officials',T?'Town officials':'City officials',/^official-/],['beyond','County, state, federal',/^person-/],['town','Voters'],['election','Vote',/^(vote|candidates|where|candidate-.+)$/]]}];}
+const DEC8=()=>[['issues','Being decided'],['record','Meeting record'],['around','Around town']];
+function t8(h){if(/^(issues|issue-.+|record|around|b?meeting-.+|decision-.+)$/.test(h))return 'dec';const x=X8().find(x=>x.pages.some(p=>p[0]===h||(p[2]&&p[2].test(h))));return x?x.id:'';}
+function p8(h){if(/^(home|home-.+)$/.test(h))return 'home';if(t8(h)==='dec')return 'issues';if(/^(talk|talk-.+|ideas|social|neighbors|mod|friends)$/.test(h))return 'talk';return 'explore';}
+/* the pages of one topic as a chip row at the top of each of them */
+function sub8(h){const k=t8(h);const g=k==='dec'?{name:'Decisions',pages:DEC8()}:X8().find(x=>x.id===k);if(!g||g.pages.length<2||!g.pages.some(p=>p[0]===h))return '';
+ return `<nav class="l8-sub" aria-label="${esc(g.name)}">${g.pages.map(p=>`<a href="#${p[0]}"${p[0]===h?' class="on" aria-current="page"':''}>${esc(p[1])}</a>`).join('')}</nav>`;}
+function nav8(h,L,TIP,I){const p=p8(h),tp=t8(h);const svg=k=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]||I8[k]||''}</svg>`;
+ return L.map(l=>`<a href="#${l[0]}" class="${p===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${esc(TIP[l[0]]||'')}"${p===l[0]?' aria-current="page"':''}>${svg(l[0])}<span class="lbl">${l[1]}</span></a>`).join('')
+ +`<div class="navrec lbl"><span class="navrec-h">Topics</span>${X8().map(x=>`<a href="#${x.pages[0][0]}" class="${tp===x.id?'on':''}">${esc(x.name)}</a>`).join('')}</div>`
+ +`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button>`;}
+
+/* ================= New construction =================
+   data/<town>/construction.json: new homes authorized by building permits each year (Census Bureau, Building Permits
+   Survey) and the building projects that came before the boards, picked by hand. Each project's hearings and decisions
+   are read from the meeting record at page load by matching its address, so its status moves with the record.
+   lib/follow.js reads projects the same way for email updates. Schema: docs/DATA_GUIDE.md. */
+const CN_FINAL=/approv|denied|deny|withdr/i;
+function cnNorm(s){return String(s||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').replace(/\bstreet\b/g,'st').replace(/\bavenue\b/g,'ave').replace(/\broad\b/g,'rd').replace(/\bcourt\b/g,'ct').replace(/\blane\b/g,'ln').replace(/\bboulevard\b/g,'blvd').replace(/\bdrive\b/g,'dr').replace(/\bsquare\b/g,'sq').replace(/\s+/g,' ').trim();}
+function cnGov(){const st=TOWN&&TOWN.subtowns?subTown():null;return st?(st.of||st.id):null;}
+function cnTownName(id){const s=TOWN&&TOWN.subtowns&&TOWN.subtowns.find(x=>x.id===id);return s?s.name:'';}
+const cnList=a=>a.length<3?a.join(' and '):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+function cnProjects(){const C=LX&&LX.construction;if(!C||!D)return [];const gov=cnGov();const idx={};
+ (D.board_meetings||[]).forEach((m,k)=>(m.items||[]).forEach(it=>{const a=cnNorm(it.address);if(a)(idx[a]=idx[a]||[]).push({k,date:m.date,body:m.body,town:m.town||'',decision:it.decision||null,vote:it.vote||null,request:it.request||''});}));
+ return (C.projects||[]).filter(p=>!gov||!p.town||p.town===gov).map(p=>{const tn=p.town?cnTownName(p.town):'';const ab=(p.about||[]).map(s=>String(s).toLowerCase());const steps=[];
+  (p.match||[]).forEach(a=>(idx[cnNorm(a)]||[]).forEach(s=>{if(tn&&s.town&&s.town!==tn)return;if(ab.length&&!ab.some(w=>s.request.toLowerCase().includes(w)))return;if(!steps.some(x=>x.k===s.k))steps.push(s);}));
+  steps.sort((a,b)=>b.date.localeCompare(a.date));
+  const next=steps.filter(s=>s.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date))[0]||null;const last=steps.find(s=>s.date<TODAY)||null;
+  const st=next?'next':!last?'':last.decision&&CN_FINAL.test(last.decision)?(/approv/i.test(last.decision)?'approved':'stopped'):'review';
+  return {...p,tn,steps,next,last,st};}).filter(p=>p.st);}
+/* projects a piece of text names by address, for the briefing */
+function cnMentions(txt){const C=LX&&LX.construction;if(!C)return [];const t=' '+cnNorm(txt)+' ';return (C.projects||[]).filter(p=>(p.match||[]).some(m=>{const n=cnNorm(m);return n&&t.includes(' '+n+' ');})).map(p=>p.id);}
+function cnPermitPlaces(){const C=LX&&LX.construction;const P=(C&&C.permits&&C.permits.places)||[];const g=cnGov();return g?P.filter(p=>p.id===g):P;}
+function cnYearTotals(places){const ys={};places.forEach(p=>(p.years||[]).forEach(y=>{const o=ys[y.year]=ys[y.year]||{year:y.year,one:0,two:0,three4:0,five:0,value:0,est:false,url:y.url||''};o.one+=y.one||0;o.two+=y.two||0;o.three4+=y.three4||0;o.five+=y.five||0;o.value+=y.value||0;if(p.estimate||y.months===0)o.est=true;}));
+ return Object.values(ys).sort((a,b)=>a.year-b.year).map(o=>({...o,total:o.one+o.two+o.three4+o.five}));}
+/* one series, the latest year in full color: Home's glance */
+function cnMini(ys){if(ys.length<2)return '';const mx=Math.max(...ys.map(y=>y.total),1);
+ return `<div class="cn-mini" role="img" aria-label="${esc('New homes permitted: '+ys.map(y=>y.year+', '+fmtN(y.total)).join('; '))}">${ys.map((y,i)=>`<span class="cn-mini-y">${y.year}</span><span class="cn-mini-t"><i class="${i===ys.length-1?'hi':''}" style="width:${Math.max(1.5,y.total/mx*100).toFixed(1)}%"></i></span><b>${fmtN(y.total)}</b>`).join('')}</div>`;}
+/* by building size, an ordered scale of one hue (validated light and dark), a legend, a hover label on each part and the table under it */
+const CN_T=[['c1','Single-family','one'],['c2','2 to 4 homes','small'],['c3','5 or more homes','five']];
+function cnVal(y,k){return k==='small'?y.two+y.three4:y[k];}
+const cnDec=d=>String(d).length>32?`<span class="cn-dlong">${esc(CAP(String(d)))}</span>`:outTag(d);
+function cnChart(ys){if(!ys.length)return '';const mx=Math.max(...ys.map(y=>y.total),1);const lbl={one:'single-family homes',small:'homes in buildings with 2 to 4',five:'homes in buildings with 5 or more'};
+ return `<div class="cn-legend" aria-hidden="true">${CN_T.map(t=>`<span><i class="cn-${t[0]}"></i>${t[1]}</span>`).join('')}</div>
+ <div class="cn-rows">${ys.map(y=>{const parts=CN_T.map(t=>[t,cnVal(y,t[2])]).filter(p=>p[1]>0);const al=`${y.year}: ${fmtN(y.total)} new homes permitted${y.est?', partly Census estimates':''}. `+parts.map(p=>`${p[0][1]}, ${fmtN(p[1])}`).join('; ');
+  return `<div class="cn-row" role="img" aria-label="${esc(al)}"><span class="cn-y">${y.year}</span><span class="cn-track">${parts.length?`<span class="cn-fill" style="width:${Math.max(1,y.total/mx*100).toFixed(1)}%">${parts.map(p=>`<i class="cn-seg cn-${p[0][0]}" style="flex:${p[1]} 0 0" data-tip="${esc(`${y.year}: ${fmtN(p[1])} ${lbl[p[0][2]]}, ${Math.round(p[1]/y.total*100)}% of ${fmtN(y.total)}`)}"></i>`).join('')}</span>`:''}</span><b class="cn-t">${fmtN(y.total)}</b></div>`;}).join('')}</div>`;}
+function cnTable(ys){return `<details class="cn-tbl"><summary>See the numbers</summary><div class="cn-tw"><table><thead><tr><th scope="col">Year</th><th scope="col">Single-family</th><th scope="col">2 to 4</th><th scope="col">5 or more</th><th scope="col">Total</th><th scope="col">Value</th></tr></thead><tbody>${ys.map(y=>`<tr><th scope="row">${y.url?`<a href="${esc(y.url)}" target="_blank" rel="noopener">${y.year}</a>`:y.year}</th><td>${fmtN(y.one)}</td><td>${fmtN(y.two+y.three4)}</td><td>${fmtN(y.five)}</td><td><b>${fmtN(y.total)}</b></td><td>${bgtMoney(y.value)}</td></tr>`).join('')}</tbody></table></div><p class="cn-note">Value is the construction cost listed on the permits. Each year links to the Census Bureau's file.</p></details>`;}
+function cnStep(p){if(p.st==='next')return `<span class="cn-step"><b>Next:</b> ${esc(p.next.body)}, ${esc(l8When(p.next.date))}</span>`;const s=p.last;
+ return `<span class="cn-step">${s.decision?cnDec(s.decision):'<span class="out">No decision recorded</span>'}<span>${esc(s.body)}, ${fmtD(s.date)}${s.vote?' · '+esc(s.vote):''}</span></span>`;}
+function cnRow(p){const ref={t:'project',id:'cn:'+p.id,label:p.name||p.address,href:'#construction'};const s=p.st==='next'?p.next:p.last;const homes=p.homesNote||(p.homes?fmtN(p.homes)+(p.homes===1?' home':' homes'):'');
+ const sub=[p.name?p.address:'',ALLMODE()?p.tn:''].filter(Boolean).join(' · ');
+ return `<article class="cn-p"><div class="cn-h"><b class="cn-n">${esc(p.name||p.address)}</b>${p.kind?`<span class="tag">${esc(p.kind)}</span>`:''}${homes?`<span class="tag cn-homes">${esc(homes)}</span>`:''}</div>${sub?`<span class="muted cn-a">${esc(sub)}</span>`:''}
+ <p class="cn-w">${esc(p.what)}</p>
+ <div class="cn-f">${cnStep(p)}<a class="cn-rec" href="#bmeeting-${s.k}">Agenda and record ›</a>${itemBar(ref,{sm:true})}</div>
+ ${p.steps.length>1?`<details class="cn-hist"><summary>All ${p.steps.length} hearings</summary><ul>${p.steps.map(x=>`<li><span class="cn-hd">${fmtD(x.date)}</span><a href="#bmeeting-${x.k}">${esc(shortBody(x.body))}</a>${x.decision?cnDec(x.decision):x.date>=TODAY?'<span class="out">Coming up</span>':'<span class="out">No decision recorded</span>'}</li>`).join('')}</ul></details>`:''}</article>`;}
+function pageConstruction(){const C=LX&&LX.construction;if(!C)return pageHousing();const places=cnPermitPlaces();const ys=cnYearTotals(places);const pr=cnProjects();const gov=cnGov();const L=ys[ys.length-1];
+ const est=places.filter(p=>p.estimate).map(p=>p.town);const miss=((C.permits&&C.permits.missing)||[]).filter(m=>!gov||m.id===gov);
+ const G=[['next','At the boards soon','Each project with its next hearing date.'],['review','Waiting on a decision','No final decision at the latest hearing: none recorded yet, postponed or continued, or sent back for changes.'],['approved','Approved','Approved at the most recent hearing. Some projects need more than one board; the full history is under each one.'],['stopped','Denied or withdrawn','']];
+ const by=k=>pr.filter(p=>p.st===k).sort((a,b)=>k==='next'?a.next.date.localeCompare(b.next.date)||((b.homes||0)-(a.homes||0)):b.last.date.localeCompare(a.last.date));
+ return `<section class="stack" style="gap:4px"><h1>New construction</h1><p class="lead">What is being built in ${esc(TN())}: new homes permitted each year, and the building projects before the ${CWP()} boards, with every hearing and decision.</p></section>
+ ${ys.length?`<section class="blk"><div class="sec"><h2>New homes permitted each year</h2><span class="muted">${esc(ALLMODE()&&places.length>1?cnList(places.map(p=>p.town)):TN())}</span></div>
+ <div class="card stack cn-permits" style="gap:10px">${cnChart(ys)}
+  <p class="cn-note">Homes authorized by building permits, counted in the year the permit was issued, not when the home is finished.${L&&L.total?` In ${L.year}, ${Math.round(L.five/L.total*100)}% were in buildings with 5 or more homes.`:''}${est.length?` ${esc(cnList(est))} did not report to the Census Bureau in these years, so ${est.length>1?'their':'its'} figures are Census estimates.`:''}${miss.length?' '+miss.map(m=>esc(m.note)).join(' '):''}</p>
+  ${ALLMODE()&&places.length>1&&L?`<p class="cn-note">${L.year} by town: ${esc(places.map(p=>{const y=(p.years||[]).find(v=>v.year===L.year);return y?`${p.town} ${fmtN(y.one+y.two+y.three4+y.five)}${p.estimate?' (estimate)':''}`:'';}).filter(Boolean).join(', '))}.</p>`:''}
+  ${cnTable(ys)}<span class="srcline">Source: ${srcLink(C.permits&&C.permits.source)}</span></div></section>`
+ :miss.length?`<section class="blk"><div class="sec"><h2>New homes permitted each year</h2></div><div class="card"><p class="cn-empty">${miss.map(m=>esc(m.note)).join(' ')}</p></div></section>`:''}
+ ${pr.length?G.map(([k,t,n])=>{const L2=by(k);return L2.length?`<section class="blk"><div class="sec"><h2>${t}</h2><span class="muted">${L2.length} project${L2.length===1?'':'s'}</span></div>${n?`<p class="cn-note" style="margin:0 2px">${n}</p>`:''}<div class="card cn-list">${L2.map(cnRow).join('')}</div></section>`:'';}).join('')
+  :`<section class="blk"><div class="sec"><h2>Projects before the boards</h2></div><div class="card"><p class="cn-empty">No building projects from ${esc(TN())}'s planning and zoning boards are on this list yet. <a href="#record">See the meeting record ›</a></p></div></section>`}
+ ${C.method?`<p class="cn-note">${esc(C.method)}</p>`:''}
+ <a class="card ol" href="#housing" style="padding:12px 16px"><span class="evt"><span style="font-weight:600">Housing</span><span class="muted">Home prices, recent sales, what owning costs, and every housing case before the boards</span></span><span class="muted" style="margin-left:auto">›</span></a>
+ ${foot()}`;}
+NB.construction=function(){const C=LX.construction;if(!C)return [];const ys=cnYearTotals(cnPermitPlaces());const L=ys[ys.length-1],Pv=ys[ys.length-2];const pr=cnProjects();const yr=TODAY.slice(0,4);
+ const nx=pr.filter(p=>p.st==='next').sort((a,b)=>a.next.date.localeCompare(b.next.date));const ap=pr.filter(p=>p.steps.some(s=>s.date<TODAY&&s.date.slice(0,4)===yr&&/approv/i.test(s.decision||'')));const hm=ap.reduce((n,p)=>n+(p.homes||0),0);
+ return [L?{v:L.total,l:'New homes permitted in '+L.year,n:[Pv?fmtN(Pv.total)+' in '+Pv.year:'',L.est?'Partly estimated':''].filter(Boolean).join(' · '),g:nbSpark(ys.map(y=>y.total),ys.length-1),src:C.permits&&C.permits.source?{url:C.permits.source.url,label:'Census Bureau'}:null}:null,
+  L&&L.total?{v:Math.round(L.five/L.total*100)+'%',l:'Share in buildings with 5 or more homes',n:fmtN(L.five)+' of '+fmtN(L.total)+' in '+L.year,g:nbMeter(L.five/L.total*100)}:null,
+  pr.length?{v:nx.length,l:nx.length===1?'Project with a hearing ahead':'Projects with a hearing ahead',n:nx[0]?'Next: '+fmtD(nx[0].next.date)+', '+shortBody(nx[0].next.body):'None scheduled yet'}:null,
+  ap.length?{v:ap.length,l:'Projects approved by a board in '+yr,n:hm?fmtN(hm)+' homes among them':''}:null];};
+NB_SUB.construction=()=>TN()+' homes and buildings';
+
+/* ================= Layout 8 Home ================= */
+function l8When(d){if(d===TODAY)return 'Today';if(d===addDays(TODAY,1))return 'Tomorrow';const x=ld(d);return x.toLocaleDateString('en-US',{weekday:'short'})+', '+MON[x.getMonth()]+' '+x.getDate();}
+const l8Stop=s=>{s=String(s||'').trim();return /[.!?…]$/.test(s)?s:s+'.';};
+/* what a notice is about, for one-per-subject picking: its kind first, then (for hearings and meetings) its words */
+function l8Bucket(kind,txt){const k=String(kind||'').toLowerCase(),t=String(txt||'').toLowerCase();
+ if(/election|vote/.test(k))return 'Election';if(/weather/.test(k))return 'Weather';if(/tax|budget/.test(k))return 'Money';if(/school/.test(k))return 'Schools';
+ if(/housing/.test(k))return 'Housing';if(/planning|zoning/.test(k))return 'Development';if(/parking/.test(k))return 'Parking';if(/road|transport|detour/.test(k))return 'Roads';
+ if(/water|trash|transfer|sewer|service/.test(k))return 'Utilities';if(/police|fire|safety/.test(k))return 'Safety';if(/park/.test(k))return 'Parks';if(/holiday/.test(k))return 'Holiday';
+ if(/library/.test(k))return 'Library';if(/volunteer/.test(k))return 'Volunteer';if(/closure/.test(k))return 'Closure';if(/event|arts/.test(k))return 'Event';
+ if(/\bhousing\b|apartment|affordab|79-e/.test(t))return 'Housing';if(/\bbudget|\btax(es)?\b|capital improvement|\bbond\b|\bwarrant\b/.test(t))return 'Money';if(/\bschools?\b/.test(t))return 'Schools';
+ if(/planning board|zoning|historic district|site plan|subdivision|variance|new building|multi-story/.test(t))return 'Development';if(/solid waste|\btrash|recycling|\bwater\b|\bsewer/.test(t))return 'Utilities';
+ if(/meeting|council|hearing|board|government|select/.test(k))return 'Council';return 'Notice';}
+const L8_W={Election:12,Weather:10,Money:9,Schools:9,Housing:8,Parking:8,Development:7,Roads:7,Utilities:7,Safety:7,Council:6,Notice:5,Holiday:4,Parks:4,Closure:3,Library:2,Volunteer:2,Event:1};
+const L8_LB={Money:'Money and taxes',Development:'Building and zoning',Roads:'Getting around',Utilities:'Trash and water',Closure:'Closures'};
+/* The things to know: happening, or decided, within 7 days. Candidates are weather alerts, Election Day, notices in effect
+   now or dated within the week (a hearing or meeting counts on its meeting day), the governing body's next meeting and its
+   decisions from the past week, and events. One per subject, ranked by weight (above) then date; a hearing on a project
+   from the New construction list ranks a step higher. At most three; fewer when the week is quiet. */
+function l8Picks(){if(!LX||!D)return [];const wk=addDays(TODAY,7);const c=[];const fx=featuredItem();
+ const tm=s=>{try{return new Date(s).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});}catch(x){return '';}};
+ if(WX.ok&&WX.town===TOWN.id)(WX.alerts||[]).slice(0,1).forEach(a=>c.push({b:'Weather',lb:'Weather alert',w:L8_W.Weather,day:TODAY,when:a.ends?'Until '+tm(a.ends):'Now',title:a.event,line:a.headline&&a.headline!==a.event?a.headline:'',href:a.url,ext:true,src:'National Weather Service',warn:true,ref:{t:'notice',id:a.url,label:a.event,href:'#home',url:a.url}}));
+ const e=LX.election;if(e&&e.date>=TODAY&&e.date<=wk&&!(fx&&fx.kind==='election'))c.push({b:'Election',lb:'Election',w:L8_W.Election,day:e.date,when:l8When(e.date),title:e.date===TODAY?'Election Day is today':'Election Day',line:e.hours||'',href:LX.cand?'#election':'#local',ref:{t:'election',id:e.date,label:'Election Day, '+fmtD(e.date),href:'#election'}});
+ (LX.notices||[]).filter(n=>worksTownOk(n)).forEach(n=>{const mtg=/hearing|meeting/i.test(n.kind||'');let day,when;
+  if(mtg&&n.until){if(n.until<TODAY||n.until>wk)return;day=n.until;when=l8When(day);}
+  else if(n.date>TODAY){if(n.date>wk)return;day=n.date;when=l8When(day);}
+  else if(n.date===TODAY){day=TODAY;when='Today';}
+  else if(n.until&&n.until>=TODAY){day=TODAY;when=n.until===TODAY?'Today':'Through '+fmtD(n.until);}
+  else return;
+  const txt=n.title+' '+(n.detail||'');const b=l8Bucket(n.kind,txt);const cn=cnMentions(txt);const det=String(n.detail||n.stripLine||'').replace(/\s+/g,' ').trim();const url=n.source&&n.source.url;
+  c.push({b,lb:L8_LB[b]||(b==='Council'?GB():b==='Notice'||b==='Event'?(n.kind||'Notice'):b),w:(L8_W[b]||5)+(b==='Development'&&cn.length?1:0),day,when,title:n.title,line:det&&det.slice(0,40)!==String(n.title).slice(0,40)?det:'',href:url||'#local',ext:!!url,src:n.source&&n.source.label,cn,ref:{t:'notice',id:url||n.date+'|'+String(n.strip||n.title).slice(0,60),label:n.strip||n.title,href:'#local',url:url||''}});});
+ const nm=D.next_council_meeting;if(nm&&nm.date>=TODAY&&nm.date<=wk){const u=nm.url||nm.agenda_url;c.push({b:'Council',lb:GB(),w:L8_W.Council+1,day:nm.date,when:l8When(nm.date),title:`${GB()} meets ${nm.date===TODAY?'tonight':l8When(nm.date)}`,line:nm.summary||(nm.items||[]).slice(0,3).map(i=>i.item).filter(Boolean).join('; '),href:u||'#issues',ext:!!u,src:u?'Agenda':'',ref:{t:'meeting',id:nm.date,label:GB()+', '+fmtD(nm.date),href:'#issues'}});}
+ const cm=(D.council_meetings||[])[0];if(cm&&cm.date<TODAY&&cm.date>=addDays(TODAY,-7)&&(cm.decisions||[]).length)c.push({b:'Council',lb:GB(),w:L8_W.Council+1,day:cm.date,when:'Decided '+fmtD(cm.date),title:cm.headline||`${GB()} made ${cm.decisions.length} decisions`,line:'',href:'#meeting-0',src:(cm.body||GB())+', '+fmtD(cm.date),ref:{t:'meeting',id:cm.date,label:(cm.body||GB())+', '+fmtD(cm.date),href:'#meeting-0'}});
+ upcomingEvents().filter(x=>x.date<=wk).forEach(x=>c.push({b:'Event:'+(x.kind||'Event'),lb:x.kind||'Event',w:L8_W.Event,day:x.date,when:l8When(x.date),title:x.title,line:[x.time,x.venue].filter(Boolean).join(' · '),href:x.url||'#events',ext:!!x.url,src:x.source,ref:{t:'event',id:x.url||x.date+'|'+String(x.title||'').slice(0,60),label:x.title,href:'#events',url:x.url||''}}));
+ c.sort((a,b)=>b.w-a.w||a.day.localeCompare(b.day));const out=[],seen=new Set();for(const x of c){if(seen.has(x.b)||out.some(o=>o.title===x.title))continue;seen.add(x.b);out.push(x);if(out.length===3)break;}return out;}
+function l8Explain(){const who=ALLMODE()?`the towns of ${TOWN.name} are`:`${TN()}'s ${CW1()} government is`;
+ return `<section class="l8-sec l8-explain"><p><b>What ${esc(who)} doing, in plain English.</b> Agorri is independent: it is not run by ${ALLMODE()?'any of the towns':'the '+CW1()}. Every item links to its public source.</p></section>`;}
+function l8Brief(picks){const n=picks.length;
+ return `<section class="card l8-sec l8-brief" aria-labelledby="l8b-h"><span class="l8-k">This week in ${esc(TN())}</span><h2 id="l8b-h">${n===1?'One thing':CAP(NUMW(n))+' things'} to know</h2>
+ <div class="l8-ts">${picks.map(p=>`<article class="l8-t"><span class="l8-tag${p.warn?' warn':''}">${esc(p.lb)} · ${esc(p.when)}</span><p class="l8-p"><b>${esc(l8Stop(p.title))}</b>${p.line?' '+esc(p.line):''}</p><div class="l8-m"><span class="l8-src">${esc(p.src||'')}</span>${p.ref?itemBar(p.ref,{sm:true}):''}<a class="l8-go" href="${esc(p.href)}"${p.ext?' target="_blank" rel="noopener"':''}>${p.ext?'Source ↗':'Details ›'}</a></div></article>`).join('')}</div>
+ <p class="l8-why">Why these: they happen or were decided within 7 days, and they touch the most residents. <a href="#events">Everything coming up ›</a></p></section>`;}
+function l8Build(picks){const C=LX&&LX.construction;if(!C)return '';const pl=cnPermitPlaces();const ys=cnYearTotals(pl);const allEst=pl.length&&pl.every(p=>p.estimate);const L=ys[ys.length-1],Pv=ys[ys.length-2];const pr=cnProjects();const used=new Set(picks.flatMap(p=>p.cn||[]));
+ const nx=pr.filter(p=>p.st==='next'&&!used.has(p.id)).sort((a,b)=>a.next.date.localeCompare(b.next.date)||((b.homes||0)-(a.homes||0))).slice(0,3);if(!L&&!nx.length)return '';
+ return `<section class="card l8-sec l8-build" aria-labelledby="l8c-h"><div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><span class="l8-k">New construction</span><h2 id="l8c-h">What is being built</h2></div><a class="l8-all" href="#construction">All projects ›</a></div>
+ ${L?`<div class="l8-cn"><b class="l8-cn-v">${fmtN(L.total)}</b><span>new homes permitted in ${L.year}${Pv?`, ${L.total>Pv.total?'up':L.total<Pv.total?'down':'the same'} from ${fmtN(Pv.total)} in ${Pv.year}`:''}${L.est?(allEst?'. These figures are Census estimates':'. Some figures are Census estimates'):''}.</span></div>${cnMini(ys)}`:''}
+ ${nx.length?`<span class="l8-k l8-k2">Next at the boards</span><ul class="l8-nx">${nx.map(p=>`<li><span class="l8-nx-d">${esc(l8When(p.next.date))}</span><a href="#bmeeting-${p.next.k}">${esc(p.name||p.address)}</a><span class="l8-nx-b">${esc([p.kind,shortBody(p.next.body)].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`:''}
+ ${L&&C.permits&&C.permits.source?`<span class="l8-src2">Homes permitted: ${srcLink(C.permits.source)}</span>`:''}</section>`;}
+function l8Mail(){if(mailOn())return `<section class="card l8-sec l8-mailon">${mailLine()}<p class="muted" style="margin:0">Tap ${STAR} on a meeting, project, issue or event to add it to your updates.</p></section>`;
+ return `<section class="l8-sec l8-mail" aria-labelledby="l8m-h"><h2 id="l8m-h">Get an email when something changes</h2><p>Tap ${STAR} on a meeting, project, issue or event. When it changes, you get an email: a new date, a decision, new comments, and a reminder the day before. At most twice a day, and you can stop from any email.</p><button type="button" class="btn primary" data-mail="ask">Turn on email updates</button></section>`;}
+function l8Doors(){return `<section class="l8-sec l8-doors" aria-labelledby="l8d-h"><div class="sec"><h2 id="l8d-h">Explore ${esc(TN())}</h2><a href="#explore">Everything ›</a></div><div class="l8-dg">${X8().map(x=>`<a class="card l8-door" href="#${x.pages[0][0]}"><span class="l8-door-ic">${ic8(x.ic,18)}</span><b>${esc(x.name)}</b><span class="l8-door-d">${esc(x.d)}</span></a>`).join('')}<a class="card l8-door" href="#explore"><span class="l8-door-ic">${ic8('more',18)}</span><b>Everything else</b><span class="l8-door-d">Every page on Agorri, in one list</span></a></div></section>`;}
+function pageHome8(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
+ const picks=l8Picks();
+ return `${heroHead(hi)}${l8Explain()}${subPicker()}${featuredBlock()}
+ <div class="l8-grid"><div class="l8-main">${picks.length?l8Brief(picks):comingStrip()}${askCard()}</div><div class="l8-side">${l8Build(picks)}${l8Mail()}</div></div>
+ ${l8Doors()}${foot({noDigest:true})}`;}
+/* Explore: every topic with the pages under it, and the decision pages */
+function pageExplore(){const card=(href,ic,name,d,pages)=>`<section class="card ex8-t"><a class="ex8-h" href="#${href}"><span class="ex8-ic">${ic8(ic,20)}</span><span class="ex8-tx"><b>${esc(name)}</b><span class="ex8-d">${esc(d)}</span></span><span class="ex8-go" aria-hidden="true">›</span></a>${pages.length>1?`<div class="ex8-p">${pages.map(p=>`<a href="#${p[0]}">${esc(p[1])}</a>`).join('')}</div>`:''}</section>`;
+ return `<section class="stack" style="gap:4px"><h1>Explore ${esc(TN())}</h1><p class="lead">Every topic on Agorri, grouped by what residents look for. Every item links to its public source.</p></section>
+ <div class="ex8">${X8().map(x=>card(x.pages[0][0],x.ic,x.name,x.d,x.pages)).join('')}${card('issues','issues','Decisions',`What the ${CW()} ${CWIS()} deciding now, every meeting and vote, and what is happening around town`,DEC8())}</div>
+ ${foot()}`;}
 /* Buy and sell lives under Local: the next few sales and auctions, with the full list at #market */
 function marketLocal(){const M=LX&&LX.market;if(!M)return '';const up=(M.sales||[]).filter(x=>!x.date||x.date>=TODAY).sort((a,b)=>String(a.date||'').localeCompare(String(b.date||'')));
  return `<div class="sec" id="local-market"><h2>Buy and sell</h2><a href="#market">${up.length?'All '+up.length+' sales and auctions':'Surplus, estate sales, auctions'} ›</a></div>
@@ -4525,7 +4799,7 @@ function townList(filter){const f=(filter||'').trim().toLowerCase();const subRow
  return subRows+ts.map(t=>`<button type="button" class="townrow${TOWN&&t.id===TOWN.id&&(!t.subtowns||subId(TOWN)==='all')?' on':''}" data-town="${t.id}"${t.subtowns?' data-sub="all"':''}><span class="stack" style="gap:1px;min-width:0"><b>${esc(townLabel(t))}</b><span class="muted">${esc(t.kind)}</span></span>${t.status==='live'?'<span class="tag green">Live</span>':(S.townReq[t.id]?'<span class="tag">Requested</span>':'<span class="tag">Coming soon</span>')}</button>`).join('')||`<p class="muted" style="padding:10px 0">No town by that name yet. <button type="button" class="btn ghost sm" data-reqother="${esc(f)}">Request ${esc(filter)}</button></p>`;}
 function openTownPicker(){panel=null;openSheet(`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><h2>Choose your town</h2><p class="muted">Each town is built from its own public record. More are on the way.</p></div><button class="x" data-close aria-label="Close" data-tip="Close">×</button></div>
  <input id="townq" placeholder="Search towns" autocomplete="off" aria-label="Search towns"><div id="townlist" class="stack" style="gap:0">${townList('')}</div>`);}
-async function loadTownData(t){const sid=subId(t);const ck=t.id+(sid?':'+sid:'');if(TCACHE[ck])return TCACHE[ck];const f={...(t.files||{})};if(sid&&f.records&&f.records[sid])f.record=f.records[sid];const allRec=sid==='all'?loadAllRecords(t):null;if(allRec)delete f.record;delete f.records;const keys=Object.keys(f).filter(k=>k!=='feeds');const got=await Promise.all(keys.map(k=>fetch(f[k]).then(r=>r.ok?r.json():(k==='record'?Promise.reject(new Error(r.status)):null)).catch(e=>{if(k==='record')throw e;return null;})));const g={};keys.forEach((k,i)=>g[k]=got[i]);if(allRec)g.record=await allRec;if(!g.record)throw new Error('record');const LXo=g.local||null;if(LXo){LXo.parks=g.parks||null;LXo.biz=g.business||null;LXo.cand=g.candidates||null;LXo.questions=g.questions||null;LXo.schools=g.schools||null;LXo.sports=g.sports||null;LXo.faith=g.faith||null;LXo.featured=g.featured||null;LXo.market=g.market||null;LXo.costs=g.costs||null;mergeExtraEvents(LXo);LXo.area=g.area||null;if(g.safety&&t.subtowns)LXo.safety=composeSafety(LXo.safety,g.safety,t,sid,g.area);}const out={D:g.record,BX:g.beyond||null,LX:LXo};TCACHE[ck]=out;return out;}
+async function loadTownData(t){const sid=subId(t);const ck=t.id+(sid?':'+sid:'');if(TCACHE[ck])return TCACHE[ck];const f={...(t.files||{})};if(sid&&f.records&&f.records[sid])f.record=f.records[sid];const allRec=sid==='all'?loadAllRecords(t):null;if(allRec)delete f.record;delete f.records;const keys=Object.keys(f).filter(k=>k!=='feeds');const got=await Promise.all(keys.map(k=>fetch(f[k]).then(r=>r.ok?r.json():(k==='record'?Promise.reject(new Error(r.status)):null)).catch(e=>{if(k==='record')throw e;return null;})));const g={};keys.forEach((k,i)=>g[k]=got[i]);if(allRec)g.record=await allRec;if(!g.record)throw new Error('record');const LXo=g.local||null;if(LXo){LXo.parks=g.parks||null;LXo.biz=g.business||null;LXo.cand=g.candidates||null;LXo.questions=g.questions||null;LXo.schools=g.schools||null;LXo.sports=g.sports||null;LXo.faith=g.faith||null;LXo.featured=g.featured||null;LXo.market=g.market||null;LXo.costs=g.costs||null;LXo.construction=g.construction||null;mergeExtraEvents(LXo);LXo.area=g.area||null;if(g.safety&&t.subtowns)LXo.safety=composeSafety(LXo.safety,g.safety,t,sid,g.area);}const out={D:g.record,BX:g.beyond||null,LX:LXo};TCACHE[ck]=out;return out;}
 async function switchTown(id,quiet){const t=(TOWNS||[]).find(x=>x.id===id);if(!t)return;if(!S.vtowns){S.vtowns={};if(S.verified)S.vtowns[id]={at:new Date().toISOString(),method:'demo'};}S.verified=!!S.vtowns[id];TOWN=t;S.town=id;save();setTownChrome();if(!$('scrim').hidden)closeSheet();
  if(t.status==='live'){$('app').innerHTML='<p class="muted">Loading '+esc(t.name)+' records…</p>';try{const r=await loadTownData(t);D=r.D;BX=r.BX;LX=r.LX;REQ_T=reqT();}catch(err){$('app').innerHTML=`<div class="card stack"><h2>Couldn't load the ${esc(t.name)} records</h2><p class="muted">The data file didn't load (${esc(err.message)}). Reload the page to try again.</p></div>`;return;}}
  route();window.scrollTo(0,0);if(TLIVE()){sweepNotifs();startLive();tkInit();}else clearInterval(LIVE.timer);updateBell();if(!quiet)toast(t.status==='live'?'Showing '+t.name+'.':t.name+' is not live yet.');}
@@ -4621,6 +4895,7 @@ async function runAsk(q){q=(q||'').trim();if(!q)return;const body=$('askbody');i
 (async()=>{let reg=null;try{const r=await fetch('towns.json',{cache:'no-cache'});if(r.ok)reg=await r.json();}catch(e){}
  TOWNS=(reg&&reg.towns)||[{id:'portsmouth',name:'Portsmouth',state:'NH',stateName:'New Hampshire',kind:'City',status:'live',files:{record:'portsmouth.json',beyond:'beyond.json',local:'local.json'}}];
  const pt=OWNHOST?location.pathname.split('/').filter(Boolean)[0]:null;const isT=(t,x)=>!!x&&(t.id===String(x).toLowerCase()||(t.aliases||[]).includes(String(x).toLowerCase()));const pick=(pt&&TOWNS.find(t=>isT(t,pt)))||TOWNS.find(t=>isT(t,S.town))||TOWNS.find(t=>t.id===(reg&&reg.default))||TOWNS.find(t=>t.status==='live')||TOWNS[0];
+ try{const q=new URLSearchParams(location.search);const ly=q.get('layout');if(ly&&LAYOUTS.some(l=>l.id===ly)){S.layout=ly;save();q.delete('layout');history.replaceState(null,'',location.pathname+(String(q)?'?'+q:'')+location.hash);}}catch(e){}
  try{const pl=new URLSearchParams(location.search).get('place');if(pl&&pick.subtowns&&(pl===ALL||pick.subtowns.some(x=>x.id===pl))){const stx=pick.subtowns.find(x=>x.id===pl);S.sub=S.sub||{};S.sub[pick.id]=pl;if(stx)S.ward=govName(stx,pick);save();history.replaceState(null,'',location.pathname+location.hash);}}catch(e){}
   await switchTown(pick.id,true);})();
 </script>
