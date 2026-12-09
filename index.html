@@ -1291,8 +1291,10 @@ a.wc-t:hover{text-decoration:underline}
 .wall-empty{column-span:all;padding:12px 2px}
 .topics{display:flex;flex-direction:column;gap:8px;margin-top:6px;padding-top:14px;border-top:1px solid var(--line)}
 .topics-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.topics-row{display:flex;flex-wrap:wrap;gap:4px 2px}
-.tp{display:flex;flex-direction:column;align-items:center;gap:4px;width:84px;padding:8px 2px;border-radius:12px;text-decoration:none;color:var(--ink2);text-align:center}
+/* one line, always: every door gets an equal share of the row; when the row is too narrow to hold them all it scrolls sideways instead of wrapping */
+.topics-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(54px,1fr);gap:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.topics-row::-webkit-scrollbar{display:none}
+.tp{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;padding:8px 2px;border-radius:12px;text-decoration:none;color:var(--ink2);text-align:center}
 .tp:hover{background:var(--soft);color:var(--ink)}
 .tp-ic{width:38px;height:38px;border-radius:50%;background:var(--surface);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:var(--muted)}
 .tp:hover .tp-ic{color:var(--accent)}
@@ -1305,8 +1307,7 @@ a.wc-t:hover{text-decoration:underline}
  .tband-sec{margin-top:22px}
  .tband-cr{top:8px;right:10px}
  .wall{column-count:1}
- .topics-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
- .tp{width:auto}
+ .topics-row{grid-auto-columns:76px}
 }
 
 /* ---- Candidate page ---- */
