@@ -65,6 +65,9 @@ for (const t of units) {
   if (L && !STATE) {
     (L.notices || []).forEach((n, i) => { if (!n.date || !n.title || !n.source || !n.source.url) errs.push(`${id}: notices[${i}] needs date, title and source.url`); });
     (L.events || []).forEach((e, i) => { if (!e.date || !e.title || !e.url) errs.push(`${id}: events[${i}] needs date, title and url`); });
+    // "about" is the one-line preview shown on event cards: one or two plain sentences, from the event's own page (or about_src)
+    (L.events || []).forEach((e, i) => { if (e.about != null && (typeof e.about !== 'string' || e.about.trim().length < 12 || e.about.length > 220)) errs.push(`${id}: events[${i}].about must be one or two plain sentences, 12 to 220 characters`); if (e.about_src != null && !/^https?:\/\//.test(String(e.about_src))) errs.push(`${id}: events[${i}].about_src must be a full web address`); if (e.about_src && !e.about) errs.push(`${id}: events[${i}] has about_src but no about`); });
+    { const up = (L.events || []).filter(e => e.date >= today); const withAbout = up.filter(e => e.about).length; if (up.length >= 5 && withAbout < up.length / 2) warns.push(`${id}: only ${withAbout} of ${up.length} upcoming events have a preview line (about)`); }
     const seen = new Set(); (L.events || []).forEach(e => { const k = e.date + '|' + e.title; if (seen.has(k)) errs.push(`${id}: duplicate event ${k}`); seen.add(k); });
     const upcoming = (L.events || []).filter(e => e.date >= today).length; if (upcoming < 5) warns.push(`${id}: only ${upcoming} upcoming events`);
     if (L.events_as_of && daysAgo(L.events_as_of) > 3) warns.push(`${id}: events are ${daysAgo(L.events_as_of)} days old`);
