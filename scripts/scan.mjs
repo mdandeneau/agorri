@@ -126,6 +126,9 @@ for (const t of towns) {
       if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
       if (l8.l8) problems.push(`${label}/layout ${lay} ${r}: switching back left the Layout 8 menus on`);
     }
+    // Home's "More in <town>" row of icon doors stays on one line (Dec 9, 2026)
+    { const tr = await page.evaluate(() => { const keep = S.layout; S.layout = '1'; location.hash = '#home'; route(); const it = [...document.querySelectorAll('.topics-row .tp')]; const lines = new Set(it.map(e => Math.round(e.getBoundingClientRect().top))).size; S.layout = keep; route(); return { n: it.length, lines }; });
+      if (tr.n && tr.lines > 1) problems.push(`${label}/home: the "More in" row wraps onto ${tr.lines} lines`); }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
