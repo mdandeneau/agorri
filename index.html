@@ -1759,7 +1759,7 @@ a.r7-st:hover span{text-decoration:underline}
 .l8-t:first-child{border-top:0;padding-top:8px}
 .l8-tag{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-soft-ink)}
 .l8-tag.warn{background:var(--amber-soft);color:var(--amber-ink)}
-.l8-p{margin:0;font-size:15px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.l8-p{margin:0;font-size:15px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .l8-p b{color:var(--ink);font-weight:700}
 .l8-m{display:flex;align-items:center;gap:6px;min-width:0}
 .l8-src{flex:1;min-width:0;font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -4702,7 +4702,7 @@ function l8Picks(){if(!LX||!D)return [];const wk=addDays(TODAY,7);const c=[];con
  upcomingEvents().filter(x=>x.date<=wk).forEach(x=>c.push({b:'Event:'+(x.kind||'Event'),lb:x.kind||'Event',w:L8_W.Event,day:x.date,when:l8When(x.date),title:x.title,line:[x.time,x.venue].filter(Boolean).join(' · '),href:x.url||'#events',ext:!!x.url,src:x.source,ref:{t:'event',id:x.url||x.date+'|'+String(x.title||'').slice(0,60),label:x.title,href:'#events',url:x.url||''}}));
  c.sort((a,b)=>b.w-a.w||a.day.localeCompare(b.day));const out=[],seen=new Set();for(const x of c){if(seen.has(x.b)||out.some(o=>o.title===x.title))continue;seen.add(x.b);out.push(x);if(out.length===3)break;}return out;}
 function l8Explain(){const who=ALLMODE()?`the towns of ${TOWN.name} are`:`${TN()}'s ${CW1()} government is`;
- return `<section class="l8-sec l8-explain"><p><b>What ${esc(who)} doing, in plain English.</b> Agorri is independent: it is not run by ${ALLMODE()?'any of the towns':'the '+CW1()}. Every item links to its public source.</p></section>`;}
+ return `<section class="l8-sec l8-explain"><p><b>What ${esc(who)} doing, in plain English.</b> Independent, not run by ${ALLMODE()?'any of the towns':'the '+CW1()}. Every item links to its source.</p></section>`;}
 function l8Brief(picks){const n=picks.length;
  return `<section class="card l8-sec l8-brief" aria-labelledby="l8b-h"><span class="l8-k">This week in ${esc(TN())}</span><h2 id="l8b-h">${n===1?'One thing':CAP(NUMW(n))+' things'} to know</h2>
  <div class="l8-ts">${picks.map(p=>`<article class="l8-t"><span class="l8-tag${p.warn?' warn':''}">${esc(p.lb)} · ${esc(p.when)}</span><p class="l8-p"><b>${esc(l8Stop(p.title))}</b>${p.line?' '+esc(p.line):''}</p><div class="l8-m"><span class="l8-src">${esc(p.src||'')}</span>${p.ref?itemBar(p.ref,{sm:true}):''}<a class="l8-go" href="${esc(p.href)}"${p.ext?' target="_blank" rel="noopener"':''}>${p.ext?'Source ↗':'Details ›'}</a></div></article>`).join('')}</div>
