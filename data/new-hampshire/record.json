@@ -1,0 +1,983 @@
+{
+ "about": {
+  "town": "New Hampshire",
+  "as_of": "2026-12-09",
+  "records_from": "2026-11-03",
+  "documents_used": 23,
+  "note": "Plain-English summaries written by AI from news reports and public budget documents; every item links to its source. The Legislature's own website could not be read on Dec. 9, 2026."
+ },
+ "town": {
+  "name": "New Hampshire",
+  "state": "NH",
+  "body": "Legislature",
+  "bodyShort": "Legislature",
+  "members": "lawmakers",
+  "registeredVoters": null,
+  "registeredByWard": {},
+  "turnout2025": null,
+  "turnoutLabel": "November 2026 state election",
+  "sources": {
+   "election": "https://www.multistate.us/elections/state/new-hampshire",
+   "roster": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+  },
+  "nextCityElection": "November 2028",
+  "contactNote": "Contact details are not in this dataset yet."
+ },
+ "next_council_meeting": null,
+ "issues": [
+  {
+   "id": "school-funding",
+   "title": "How the state pays for schools, and what that does to property taxes",
+   "topic": "Schools",
+   "status": "Bills being drafted for 2027",
+   "next": "The House and Senate convene Jan. 6, 2027. Requests are being drafted into bills, which go to committees in the new year.",
+   "summary": "In 2025 the New Hampshire Supreme Court found the state's school funding unconstitutionally low and urged lawmakers and the governor to act. The new Democratic leaders pledged to lower local property taxes through more state investment. The House Republican leader has criticized proposals for income and sales taxes.",
+   "points": [
+    "Rep. Dave Luneau (D-Hopkinton) plans to bring back \"opportunity grants\": state aid weighted for poverty, special education, teacher pay, enrollment size and population density, in place of the same base amount per student.",
+    "Rep. Mark Vallone (D-Epping) plans to refile a bill raising the business profits tax from 7.5% to 8.5% and using the money to cut the statewide education property tax towns must collect by about $90 million a year. The House killed it in 2026 without debate.",
+    "Rep. Walter Spilsbury (R-Charlestown) plans three bills: towns that collect more statewide education property tax than they need would send the extra to the state; the statewide rate would rise to $5 per $1,000, from an average of about $1, with cuts of up to 40% for qualifying residents; and a committee would study other revenue.",
+    "Luneau also supports looking at a homestead exemption, for example on the first $300,000 of a home's assessed value.",
+    "House Republican Leader Jason Osborne said the Republican minority would work with Democrats on \"any legitimate attempt to address the cost of living.\" He has criticized proposals for income and sales taxes.",
+    "The 2025 budget added $32 million for special education and brought back extra aid for towns with little property wealth."
+   ],
+   "keywords": [
+    "school funding",
+    "adequacy",
+    "property tax",
+    "statewide education property tax",
+    "SWEPT",
+    "schools",
+    "education"
+   ],
+   "sources": [
+    {
+     "label": "New Hampshire Bulletin, Nov 16, 2026",
+     "url": "https://www.newsfromthestates.com/node/438454"
+    },
+    {
+     "label": "NHPR, Dec 2, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+    },
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "education-freedom-accounts",
+   "title": "Education Freedom Accounts: repeal, limit or keep",
+   "topic": "Schools",
+   "status": "Bills being drafted for 2027",
+   "next": "The House and Senate convene Jan. 6, 2027. Requests are being drafted into bills, which go to committees in the new year.",
+   "summary": "Education Freedom Accounts give families state money for private school and other education costs. The program began in 2021 and its income limits were removed in 2025. It is capped at 12,500 students and is projected to cost about $68 million in the coming school year. Some Democrats want to repeal it and others want limits. Some of the most ambitious ideas could be vetoed by Gov. Kelly Ayotte.",
+   "points": [
+    "Some Democrats want to repeal the program outright.",
+    "Rep. Dave Luneau (D-Hopkinton) named approaches Democrats may take: bring back an income limit, audit the Children's Scholarship Fund, add anti-fraud rules, and phase the program out with a sunset clause for families now in it.",
+    "Rep. Jonah Wheeler (D-Peterborough) would require private schools that accept the accounts to use the same admissions standards as public schools.",
+    "Sen. Daryl Abbas (R-Salem) would pay a school district 15% of per-student state aid, about $653 for a full-credit course, for each course an account student takes there. A law the governor signed in June (HB 1817) lets those students take up to half their class time in public schools.",
+    "Democrats hold more than two-thirds of the 400 House seats. In the Senate they hold 15 of 24 and cannot override a veto without Republican votes; that takes 16."
+   ],
+   "keywords": [
+    "education freedom accounts",
+    "EFA",
+    "school choice",
+    "vouchers",
+    "private school",
+    "schools"
+   ],
+   "sources": [
+    {
+     "label": "New Hampshire Bulletin, Nov 16, 2026",
+     "url": "https://www.newsfromthestates.com/node/438454"
+    },
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "next-state-budget",
+   "title": "The next two-year state budget",
+   "topic": "Budget & taxes",
+   "status": "Governor's proposal due by Feb. 15, 2027",
+   "next": "The governor submits a budget by Feb. 15. The new fiscal year begins July 1, 2027.",
+   "summary": "The current budget runs through June 30, 2027 and appropriates $15.89 billion over two years. The next one will be written in 2027 by Republican Gov. Kelly Ayotte and a Legislature where both chambers have Democratic majorities for the first time in six years.",
+   "points": [
+    "Nearly one-third of the current budget, about $5.26 billion, is federal money.",
+    "The current budget made no major changes to existing taxes. Its new revenue came mainly from expanded gambling and 131 increased fines, fees and charges.",
+    "Democratic leaders pledged to lower local property taxes through more state investment, and Democrats plan a bill to bring back the interest and dividends tax, which was eliminated in 2025.",
+    "At preliminary budget hearings in November, Gov. Ayotte said: \"We protected our New Hampshire advantage by ensuring there were no new taxes in our state.\" She named income, interest and dividends, sales and death taxes.",
+    "The Budget page shows where the current $15.89 billion comes from and what changed."
+   ],
+   "keywords": [
+    "state budget",
+    "budget",
+    "taxes",
+    "spending",
+    "interest and dividends tax",
+    "fees"
+   ],
+   "sources": [
+    {
+     "label": "NH Fiscal Policy Institute, The State Budget for Fiscal Years 2026 and 2027",
+     "url": "https://nhfpi.org/resource/the-state-budget-for-fiscal-years-2026-and-2027/"
+    },
+    {
+     "label": "National Association of State Budget Officers, New Hampshire",
+     "url": "https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget"
+    },
+    {
+     "label": "The Boston Globe, Dec 2, 2026",
+     "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+    },
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    },
+    {
+     "label": "NHPR, Dec 2, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+    },
+    {
+     "label": "NHPR, Nov 30, 2026",
+     "url": "https://nhpr.org/nh-news/2026-11-30/nh-newhampshire-lawmakers-state-house-nh-secretary-of-state-beriont-scanlan"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "cost-of-living-bills",
+   "title": "Wages, evictions and energy: the cost-of-living bills",
+   "topic": "Cost of living",
+   "status": "Planned for 2027",
+   "next": "The House and Senate convene Jan. 6, 2027. Requests are being drafted into bills, which go to committees in the new year.",
+   "summary": "The new House Speaker and Senate President pledged to lower the cost of living. Democrats plan bills to raise the $7.25 minimum wage, reverse laws that made evictions easier, expand renewable energy, block data centers and bring back the interest and dividends tax.",
+   "points": [
+    "House Speaker Alexis Simpson said on Dec. 2: \"We must act together to lower the cost of living for working families.\"",
+    "Simpson and Senate President Rebecca Perkins Kwoka pledged to lower local property taxes through more state investment, address health care costs in the North Country, take on energy costs and put more into public education.",
+    "House Republican Leader Jason Osborne said he supports affordability but criticized proposals for income and sales taxes and for repealing the administrative spending caps.",
+    "Democrats hold more than two-thirds of the 400 House seats. In the Senate they hold 15 of 24 and cannot override a veto without Republican votes; that takes 16."
+   ],
+   "keywords": [
+    "minimum wage",
+    "evictions",
+    "energy",
+    "renewable energy",
+    "data centers",
+    "affordability",
+    "cost of living",
+    "interest and dividends tax"
+   ],
+   "sources": [
+    {
+     "label": "NHPR, Dec 2, 2026",
+     "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+    },
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "judicial-nominees",
+   "title": "Nine judicial nominees, two for the Supreme Court",
+   "topic": "Government & elections",
+   "status": "Governor is advancing nominees",
+   "next": "The five councilors elected Nov. 3 are sworn in Jan. 6, 2027.",
+   "summary": "Gov. Kelly Ayotte is moving forward with nine nominees for judgeships, including two for the New Hampshire Supreme Court. The Executive Council vets the governor's nominees. The council has four Republicans and one Democrat until Jan. 6, when the five Democrats elected Nov. 3 are sworn in.",
+   "points": [
+    "The five-member Executive Council approves or rejects state contracts and vets the governor's nominees, including Supreme Court justices and agency commissioners.",
+    "The names of the nominees and the dates of any hearings or votes were not in the sources read for this page."
+   ],
+   "keywords": [
+    "judges",
+    "supreme court",
+    "judicial nominees",
+    "executive council",
+    "nominations"
+   ],
+   "sources": [
+    {
+     "label": "The Boston Globe, Dec 2, 2026",
+     "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+    },
+    {
+     "label": "New Hampshire Bulletin, Nov 4, 2026",
+     "url": "https://www.newsfromthestates.com/node/436846"
+    },
+    {
+     "label": "MultiState, updated Dec 8, 2026",
+     "url": "https://www.multistate.us/elections/state/new-hampshire"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "legal-marijuana",
+   "title": "Legal marijuana, medical cannabis and psilocybin",
+   "topic": "Health & human services",
+   "status": "17 bill requests listed for 2027",
+   "next": "The House and Senate convene Jan. 6, 2027. Requests are being drafted into bills, which go to committees in the new year.",
+   "summary": "A Nov. 27 list of 2027 bill requests from lawmakers of both parties names 17 on marijuana, medical cannabis, hemp products and psychedelics. Four are titled as legalization bills. Gov. Kelly Ayotte opposes legalization.",
+   "points": [
+    "The legalization requests come from Reps. Jared Sullivan (D) and Alissandra Murray (D); Rep.-elect Kristopher Levesque (D), who proposes a state-supervised franchise model; and Rep.-elect Packy Campbell (R), who proposes state-run sales tied to federal legalization. Campbell told the Concord Monitor he does not support legalization but wants to help shape a bill.",
+    "Medical cannabis requests cover growing by patients and caregivers, possession limits, use in hospitals and nursing homes, and which conditions qualify.",
+    "Psilocybin requests include a medical program run by the state health department, an advisory board, and changed penalties for possession by people 18 and older.",
+    "Ayotte has said: \"I don't think that legalizing cannabis improves our quality of life.\" In June lawmakers overrode her veto of a bill on greenhouse growing of medical cannabis.",
+    "Democrats hold more than two-thirds of the 400 House seats. In the Senate they hold 15 of 24 and cannot override a veto without Republican votes; that takes 16."
+   ],
+   "keywords": [
+    "marijuana",
+    "cannabis",
+    "legalization",
+    "medical cannabis",
+    "psilocybin",
+    "hemp"
+   ],
+   "sources": [
+    {
+     "label": "Marijuana Moment, Nov 27, 2026",
+     "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/"
+    },
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  },
+  {
+   "id": "ai-rules",
+   "title": "Rules for artificial intelligence",
+   "topic": "Technology",
+   "status": "Nearly 20 bill requests filed for 2027",
+   "next": "The Office of Legislative Services drafts each request into a bill. Bills are introduced for committee review in the new year.",
+   "summary": "Lawmakers have filed nearly 20 requests for bills on artificial intelligence, most of them from Democrats. The requests cover chatbots, health care, hiring and firing, schools and policing.",
+   "points": [
+    "Chatbots: Reps. Alice Wade (D-Dover) and Gregory Sargent (D-New London) would require chatbots to say they are not human. Wade's request adds crisis steps for users at risk of self-harm; Sargent's adds limits on medical advice and disclosure of sponsored answers.",
+    "Health care: Rep. Anita Burroughs (D-Bartlett) would require a human medical professional to approve AI-made clinical recommendations. Rep. Zoe Manos (D-Stratham) would require health insurers to disclose AI use in coverage decisions. Rep. Mary Murphy (R-Francestown) filed a request on licensing AI clinical services.",
+    "Work: Rep. Wendy Thomas (D-Merrimack) would require human review before an automated system can recommend firing or restricting a worker.",
+    "Schools: Rep. Lee Ann Kluger (D-Nashua) would require every public and charter school board to adopt an AI policy.",
+    "Policing: Rep. Zoe Hill (D-Lebanon) would bar generative AI in license plate scanning devices.",
+    "A separate group of requests would regulate large data centers. A task force convened by the New Hampshire Tech Alliance, a tech advocacy group, recommended a short, foundational law."
+   ],
+   "keywords": [
+    "artificial intelligence",
+    "AI",
+    "chatbots",
+    "data centers",
+    "privacy"
+   ],
+   "sources": [
+    {
+     "label": "The Boston Globe, Dec 3, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-ai-regulation-legislature-bills/"
+    }
+   ],
+   "scope": "state",
+   "related": []
+  }
+ ],
+ "council_meetings": [
+  {
+   "body": "Legislature",
+   "date": "2026-12-02",
+   "minutes_url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip",
+   "minutes_status": "news reports",
+   "ocr": false,
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "Organization Day: the new House and Senate were sworn in and chose their leaders and the Secretary of State.",
+   "decisions": [
+    {
+     "title": "Alexis Simpson elected Speaker of the House",
+     "detail": "Simpson, a Democrat from Exeter, received 269 of 383 votes. Jonah Wheeler (D-Peterborough) received 57 and Republican Leader Jason Osborne received 53.",
+     "outcome": "269 of 383 votes",
+     "topic": "Government & elections",
+     "source": {
+      "label": "NHPR, Dec 2, 2026",
+      "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+     }
+    },
+    {
+     "title": "Rebecca Perkins Kwoka elected Senate President",
+     "detail": "Perkins Kwoka, a Democrat from Portsmouth, was elected by a unanimous vote of the Senate.",
+     "outcome": "unanimous",
+     "topic": "Government & elections",
+     "source": {
+      "label": "NHPR, Dec 2, 2026",
+      "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+     }
+    },
+    {
+     "title": "Carleigh Beriont elected Secretary of State",
+     "detail": "Lawmakers chose Beriont over David Scanlan, 246 to 154. Scanlan had held the office since 2022. She is sworn in Jan. 6, 2027 and will be the first woman elected to the office.",
+     "outcome": "246 to 154",
+     "topic": "Government & elections",
+     "source": {
+      "label": "NHPR live updates, Dec 2, 2026",
+      "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+     }
+    },
+    {
+     "title": "Monica Mezzapelle re-elected State Treasurer",
+     "detail": "Lawmakers re-elected Mezzapelle, who has held the office since 2020. No vote count was reported.",
+     "outcome": "re-elected",
+     "topic": "Government & elections",
+     "source": {
+      "label": "NHPR live updates, Dec 2, 2026",
+      "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+     }
+    }
+   ],
+   "discussed": [],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "Executive Council",
+   "date": "2026-11-10",
+   "minutes_url": "https://www.newsfromthestates.com/node/437963",
+   "minutes_status": "news reports",
+   "ocr": false,
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "The first Executive Council meeting after the election approved a larger, longer contract for the state child care website.",
+   "decisions": [
+    {
+     "title": "Child care website contract enlarged and extended to 2029",
+     "detail": "The council amended the Department of Health and Human Services contract with MTX for New Hampshire Connections, the state's child care search and management website. The contract grows from over $812,000 to over $1.9 million and now runs to June 2029 instead of June 2027. The work adds Head Start and Early Head Start, improves accessibility and covers maintenance. It passed with no debate; the vote count was not reported.",
+     "outcome": "approved",
+     "topic": "Health & human services",
+     "dollars": 1900000,
+     "source": {
+      "label": "New Hampshire Bulletin, Nov 11, 2026",
+      "url": "https://www.newsfromthestates.com/node/437963"
+     }
+    }
+   ],
+   "discussed": [],
+   "public_comment": [],
+   "coming_up": []
+  }
+ ],
+ "board_meetings": [],
+ "officials": {
+  "council": [
+   {
+    "name": "Kelly Ayotte",
+    "last": "Ayotte",
+    "role": "Governor",
+    "term": "2027-2028",
+    "votes2025": null
+   },
+   {
+    "name": "Alexis Simpson",
+    "last": "Simpson",
+    "role": "Speaker of the House",
+    "term": "2027-2028",
+    "votes2025": null
+   },
+   {
+    "name": "Rebecca Perkins Kwoka",
+    "last": "Perkins Kwoka",
+    "role": "Senate President",
+    "term": "2027-2028",
+    "votes2025": null
+   }
+  ],
+  "councilNote": "",
+  "staff": [],
+  "schoolBoard": {
+   "note": "",
+   "members": []
+  },
+  "commissions": [],
+  "boards": [],
+  "railNote": ""
+ },
+ "roll_call_votes": [],
+ "topics": [
+  {
+   "topic": "Schools",
+   "count": 2
+  },
+  {
+   "topic": "Government & elections",
+   "count": 4
+  },
+  {
+   "topic": "Budget & taxes",
+   "count": 1
+  },
+  {
+   "topic": "Health & human services",
+   "count": 2
+  },
+  {
+   "topic": "Cost of living",
+   "count": 1
+  },
+  {
+   "topic": "Technology",
+   "count": 1
+  }
+ ],
+ "budget": {
+  "fiscalYear": "Fiscal years 2026 and 2027",
+  "adopted": null,
+  "adoptedVote": null,
+  "generalFund": null,
+  "priorGeneralFund": null,
+  "changePct": null,
+  "departments": [],
+  "departmentsNote": "",
+  "drivers": [],
+  "revenue": null,
+  "taxRate": null,
+  "taxDollar": null,
+  "enterprise": [],
+  "waterSewerBill": null,
+  "debtOutstanding": null,
+  "valuation": null,
+  "cip": null,
+  "sources": {
+   "report": "https://nhfpi.org/resource/the-state-budget-for-fiscal-years-2026-and-2027/"
+  },
+  "areas": []
+ },
+ "attendance": {},
+ "attendance_from": "2026-12-02",
+ "state": {
+  "as_of": "2026-12-09",
+  "lead": "What the state is deciding, what it spends, who decides, and what living here costs.",
+  "control": {
+   "title": "Who holds what after the Nov. 3 election",
+   "rows": [
+    {
+     "k": "Governor",
+     "v": "Kelly Ayotte",
+     "party": "R",
+     "tag": "Republican",
+     "s": "Re-elected, 51.4% to 47.0% over Cinde Warmington (D). First elected in 2024.",
+     "source": {
+      "label": "MultiState, updated Dec 8, 2026",
+      "url": "https://www.multistate.us/elections/state/new-hampshire"
+     }
+    },
+    {
+     "k": "House",
+     "v": "293 of 400",
+     "party": "D",
+     "tag": "Democrats",
+     "s": "Democrats 293, Republicans 106, one independent, in a count updated Dec. 8. News reports from Dec. 1 to 3 said 292 and 107. Republicans held 220 seats before.",
+     "source": {
+      "label": "MultiState, updated Dec 8, 2026",
+      "url": "https://www.multistate.us/elections/state/new-hampshire"
+     },
+     "source2": {
+      "label": "NHPR, Dec 2, 2026",
+      "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+     }
+    },
+    {
+     "k": "Senate",
+     "v": "15 of 24",
+     "party": "D",
+     "tag": "Democrats",
+     "s": "Democrats 15, Republicans 9. Republicans held 16 before.",
+     "source": {
+      "label": "MultiState, updated Dec 8, 2026",
+      "url": "https://www.multistate.us/elections/state/new-hampshire"
+     }
+    },
+    {
+     "k": "Executive Council",
+     "v": "5 of 5",
+     "party": "D",
+     "tag": "Democrats",
+     "s": "From Jan. 6, 2027. Until then: four Republicans and one Democrat.",
+     "source": {
+      "label": "MultiState, updated Dec 8, 2026",
+      "url": "https://www.multistate.us/elections/state/new-hampshire"
+     },
+     "source2": {
+      "label": "The Boston Globe, Dec 2, 2026",
+      "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+     }
+    }
+   ],
+   "note": "Both chambers have Democratic majorities for the first time in six years, with a Republican governor. Democrats hold more than two-thirds of the 400 House seats. In the Senate they hold 15 of 24 and cannot override a veto without Republican votes; that takes 16.",
+   "noteSource": {
+    "label": "The Boston Globe, Dec 2, 2026",
+    "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+   },
+   "noteSource2": {
+    "label": "The Boston Globe, Dec 3, 2026",
+    "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+   }
+  },
+  "dates": [
+   {
+    "date": "2027-01-06",
+    "title": "The Legislature convenes",
+    "text": "The House and Senate open the 2027-28 session. The five Executive Councilors elected Nov. 3 and the new Secretary of State are sworn in the same day.",
+    "source": {
+     "label": "NHPR live updates, Dec 2, 2026",
+     "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+    },
+    "source2": {
+     "label": "The Boston Globe, Dec 2, 2026",
+     "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+    }
+   },
+   {
+    "date": "2027-01-31",
+    "title": "Eversource default power rate ends",
+    "text": "The 14.009 cents per kWh default supply rate runs through Jan. 31, 2027.",
+    "source": {
+     "label": "City of Portsmouth, Community Power rates effective Aug. 1, 2026",
+     "url": "https://www.portsmouthnh.gov/node/727391"
+    },
+    "href": "#costs"
+   },
+   {
+    "date": "2027-02-15",
+    "title": "Governor's budget due",
+    "text": "The governor submits the next two-year budget by Feb. 15.",
+    "source": {
+     "label": "National Association of State Budget Officers, New Hampshire",
+     "url": "https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget"
+    },
+    "href": "#issue-next-state-budget"
+   },
+   {
+    "date": "2027-06-30",
+    "title": "Current budget ends",
+    "text": "The new fiscal year begins July 1, 2027.",
+    "source": {
+     "label": "National Association of State Budget Officers, New Hampshire",
+     "url": "https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget"
+    },
+    "href": "#budget"
+   }
+  ],
+  "budget": {
+   "title": "State budget",
+   "period": "July 2025 through June 2027 (state fiscal years 2026 and 2027)",
+   "short": "Two years, July 2025 through June 2027. Nearly one-third is federal money.",
+   "total": 15.89,
+   "totalLabel": "$15.89 billion",
+   "totalNote": "As counted by the NH Fiscal Policy Institute.",
+   "change": {
+    "amount": "$475.1 million",
+    "pct": "3.1%",
+    "from": "$15.42 billion",
+    "note": "More than the budget before it, adjusted for accounting differences and not for inflation."
+   },
+   "sources_of_money": [
+    {
+     "label": "Federal funds",
+     "amount": 5.26,
+     "text": "$5.26 billion",
+     "note": "Nearly one-third of the budget."
+    },
+    {
+     "label": "General Fund",
+     "amount": 3.85,
+     "text": "$3.85 billion",
+     "note": "24.3% of the total, down from $4.27 billion (28.1%) in the budget before."
+    },
+    {
+     "label": "Education Trust Fund",
+     "amount": 2.61,
+     "text": "$2.61 billion",
+     "note": "16.4% of the total, up from $2.50 billion."
+    },
+    {
+     "label": "Everything else",
+     "amount": 4.17,
+     "text": "$4.17 billion",
+     "note": "Calculated: the total minus the three funds above. Includes highway and turnpike funds.",
+     "calc": true
+    }
+   ],
+   "changes": [
+    {
+     "label": "Health and Social Services",
+     "delta": 502.2,
+     "text": "+$502.2 million",
+     "pct": "+7.6%"
+    },
+    {
+     "label": "Resource Protection and Development",
+     "delta": 124.5,
+     "text": "+$124.5 million",
+     "pct": "+14.3%"
+    },
+    {
+     "label": "Justice and Public Protection",
+     "delta": 106.2,
+     "text": "+$106.2 million",
+     "pct": "+6.2%"
+    },
+    {
+     "label": "Education",
+     "delta": 61.8,
+     "text": "+$61.8 million",
+     "pct": "+1.8%"
+    },
+    {
+     "label": "Transportation",
+     "delta": 26.5,
+     "text": "+$26.5 million",
+     "pct": "+1.7%"
+    },
+    {
+     "label": "General Government",
+     "delta": -29.4,
+     "text": "-$29.4 million",
+     "pct": "-3.1%"
+    }
+   ],
+   "changesNote": "Change from the budget before, by the state's six spending categories. About two-thirds of all appropriations go to Health and Social Services and Education together. The report read for this page does not give a dollar total for each category.",
+   "facts": [
+    {
+     "label": "University System of New Hampshire",
+     "text": "State support cut by $35 million, or 17.6%, from the budget before."
+    },
+    {
+     "label": "Unspecified cuts agencies must find",
+     "text": "$112.7 million over two years, including $10.0 million at Corrections."
+    },
+    {
+     "label": "Rainy Day Fund",
+     "text": "Projected at $228.4 million by June 30, 2027."
+    },
+    {
+     "label": "New revenue",
+     "text": "No major changes to existing taxes. New money comes mainly from expanded gambling and 131 increased fines, fees and charges."
+    },
+    {
+     "label": "Education Freedom Accounts",
+     "text": "Projected to cost about $68 million in the coming school year.",
+     "source": {
+      "label": "New Hampshire Bulletin, Nov 16, 2026",
+      "url": "https://www.newsfromthestates.com/node/438454"
+     }
+    }
+   ],
+   "next": "The governor submits the next two-year budget by Feb. 15, 2027. The new fiscal year begins July 1, 2027.",
+   "source": {
+    "label": "NH Fiscal Policy Institute, The State Budget for Fiscal Years 2026 and 2027",
+    "url": "https://nhfpi.org/resource/the-state-budget-for-fiscal-years-2026-and-2027/"
+   },
+   "nextSource": {
+    "label": "National Association of State Budget Officers, New Hampshire",
+    "url": "https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget"
+   }
+  },
+  "officials": {
+   "groups": [
+    {
+     "title": "Governor",
+     "people": [
+      {
+       "name": "Kelly Ayotte",
+       "party": "R",
+       "office": "Governor",
+       "status": "Re-elected Nov. 3, 2026, 51.4% to 47.0% over Cinde Warmington (D). First elected in 2024.",
+       "source": {
+        "label": "MultiState, updated Dec 8, 2026",
+        "url": "https://www.multistate.us/elections/state/new-hampshire"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Legislature",
+     "note": "400 representatives and 24 senators. The 2027-28 session convenes Jan. 6, 2027.",
+     "noteSource": {
+      "label": "NHPR live updates, Dec 2, 2026",
+      "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+     },
+     "people": [
+      {
+       "name": "Alexis Simpson",
+       "party": "D",
+       "office": "Speaker of the House",
+       "status": "Of Exeter. Elected Dec. 2, 2026 with 269 of 383 votes.",
+       "source": {
+        "label": "NHPR, Dec 2, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+       }
+      },
+      {
+       "name": "Rebecca Perkins Kwoka",
+       "party": "D",
+       "office": "Senate President",
+       "status": "Of Portsmouth, a former Portsmouth city councilor. Elected Dec. 2, 2026 by a unanimous vote of the Senate.",
+       "source": {
+        "label": "NHPR, Dec 2, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+       },
+       "source2": {
+        "label": "The Boston Globe, Dec 3, 2026",
+        "url": "https://www.bostonglobe.com/2026/12/03/metro/nh-general-assembly-new-leaders-simpson-perkins-kwoka/"
+       }
+      },
+      {
+       "name": "Jason Osborne",
+       "party": "R",
+       "office": "House Republican Leader",
+       "status": "Of Auburn.",
+       "source": {
+        "label": "NHPR live updates, Dec 2, 2026",
+        "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Other statewide offices",
+     "note": "The Secretary of State and the Treasurer are chosen by the Legislature. The Attorney General is appointed.",
+     "noteSource": {
+      "label": "MultiState, updated Dec 8, 2026",
+      "url": "https://www.multistate.us/elections/state/new-hampshire"
+     },
+     "people": [
+      {
+       "name": "Carleigh Beriont",
+       "party": "D",
+       "office": "Secretary of State-elect",
+       "status": "Of Hampton, a selectboard member. Chosen by the Legislature on Dec. 2, 2026, 246 to 154 over David Scanlan. Sworn in Jan. 6, 2027. She will be the first woman elected to the office.",
+       "source": {
+        "label": "NHPR live updates, Dec 2, 2026",
+        "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+       },
+       "source2": {
+        "label": "WCAX, Dec 2, 2026",
+        "url": "https://www.wcax.com/2026/12/02/nh-democrats-set-sights-agenda-with-veto-proof-house-majority/?outputType=amp"
+       },
+       "elect": true
+      },
+      {
+       "name": "David Scanlan",
+       "party": "R",
+       "office": "Secretary of State until January",
+       "status": "In office since 2022.",
+       "source": {
+        "label": "NHPR, Dec 2, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+       }
+      },
+      {
+       "name": "Monica Mezzapelle",
+       "party": "",
+       "office": "State Treasurer",
+       "status": "Re-elected by the Legislature on Dec. 2, 2026. In office since 2020.",
+       "source": {
+        "label": "NHPR live updates, Dec 2, 2026",
+        "url": "https://www.nhpr.org/live-updates/nh-lawmakers-elect-leaders-statehouse-newhampshire"
+       },
+       "source2": {
+        "label": "New Hampshire Bulletin, Dec 1, 2026",
+        "url": "https://www.newsfromthestates.com/node/440414"
+       }
+      },
+      {
+       "name": "John Formella",
+       "party": "R",
+       "office": "Attorney General",
+       "status": "Appointed. Not on the 2026 ballot.",
+       "source": {
+        "label": "MultiState, updated Dec 8, 2026",
+        "url": "https://www.multistate.us/elections/state/new-hampshire"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Executive Council from Jan. 6, 2027",
+     "note": "Five members, one from each district. The council approves or rejects state contracts and vets the governor's nominees, including Supreme Court justices and agency commissioners.",
+     "noteSource": {
+      "label": "New Hampshire Bulletin, Nov 4, 2026",
+      "url": "https://www.newsfromthestates.com/node/436846"
+     },
+     "people": [
+      {
+       "name": "Luz Bay",
+       "party": "D",
+       "office": "District 1",
+       "status": "Of Dover. A scientist and two-term state representative. Defeated five-term Councilor Joe Kenney (R).",
+       "source": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       },
+       "source2": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       },
+       "elect": true
+      },
+      {
+       "name": "Karen Liot Hill",
+       "party": "D",
+       "office": "District 2",
+       "status": "Former mayor of Lebanon. Won a second term. The only Democrat on the council before the election.",
+       "source": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       },
+       "source2": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       },
+       "elect": false
+      },
+      {
+       "name": "Lisa Kennedy Sheldon",
+       "party": "D",
+       "office": "District 3",
+       "status": "Of Portsmouth, a nurse. Defeated three-term Councilor Janet Stevens (R). District 3 covers the state's southeastern corner.",
+       "source": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       },
+       "source2": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       },
+       "elect": true
+      },
+      {
+       "name": "Jim O'Connell",
+       "party": "D",
+       "office": "District 4",
+       "status": "A former Manchester School Board member. Defeated Councilor John Stephen (R).",
+       "source": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       },
+       "source2": {
+        "label": "The Boston Globe, Dec 2, 2026",
+        "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+       },
+       "elect": true
+      },
+      {
+       "name": "Melanie Levesque",
+       "party": "D",
+       "office": "District 5",
+       "status": "Of Brookline, a former state senator and representative. Defeated Councilor David Wheeler (R), who sought a ninth term.",
+       "source": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       },
+       "source2": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       },
+       "elect": true
+      }
+     ]
+    },
+    {
+     "title": "Executive Council until Jan. 6",
+     "note": "Still votes on contracts and nominees until the new council is sworn in.",
+     "people": [
+      {
+       "name": "Joe Kenney",
+       "party": "R",
+       "office": "District 1",
+       "status": "Five terms.",
+       "source": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       }
+      },
+      {
+       "name": "Karen Liot Hill",
+       "party": "D",
+       "office": "District 2",
+       "status": "Former mayor of Lebanon.",
+       "source": {
+        "label": "New Hampshire Bulletin, Nov 4, 2026",
+        "url": "https://www.newsfromthestates.com/node/436846"
+       }
+      },
+      {
+       "name": "Janet Stevens",
+       "party": "R",
+       "office": "District 3",
+       "status": "Three terms.",
+       "source": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       }
+      },
+      {
+       "name": "John Stephen",
+       "party": "R",
+       "office": "District 4",
+       "status": "",
+       "source": {
+        "label": "The Boston Globe, Dec 2, 2026",
+        "url": "https://bostonglobe.com/2026/12/02/metro/nh-legislature-organization-day-democrats/"
+       }
+      },
+      {
+       "name": "David Wheeler",
+       "party": "R",
+       "office": "District 5",
+       "status": "Of Milford.",
+       "source": {
+        "label": "NHPR, Nov 4, 2026",
+        "url": "https://www.nhpr.org/nh-news/2026-11-04/democrats-sweep-nh-newhampshire-state-house-executive-council-majorities-legislature-election"
+       }
+      }
+     ]
+    }
+   ],
+   "yours": "Your own state senator and representatives are listed on your town's page, under County, state, federal.",
+   "votesNote": "The 2027-28 Legislature has not voted on any bill yet. It convenes Jan. 6, 2027. Votes will be listed here as they happen.",
+   "notYet": [
+    "Federal offices: the U.S. senators and representatives are on each town's page."
+   ]
+  },
+  "notYet": [
+   {
+    "label": "Bill numbers and hearing dates",
+    "text": "The Legislature's own website could not be read by this page's tools on Dec. 9, 2026. Bill requests are described from news reports until it can be."
+   },
+   {
+    "label": "Executive Council agendas and votes",
+    "text": "Only meetings covered in news reports are listed. The date of the next meeting was not in the sources read."
+   },
+   {
+    "label": "A dollar total for each budget category",
+    "text": "The budget report read for this page gives the change in each category, not its total."
+   },
+   {
+    "label": "The exact House count",
+    "text": "Sources differ by one seat: 293 Democrats and 106 Republicans in a count updated Dec. 8, 292 and 107 in news reports from Dec. 1 to 3."
+   }
+  ]
+ }
+}

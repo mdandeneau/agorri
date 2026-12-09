@@ -1861,6 +1861,66 @@ a.r7-st:hover span{text-decoration:underline}
 .cn-hist a{text-decoration:none;font-weight:600}
 .cn-empty{margin:0;font-size:14px;color:var(--ink2)}
 .cn-dlong{font-size:13px;color:var(--ink);font-weight:600}
+/* ---- State pages and the zoom button (Dec 9, 2026) ---- */
+.zoombtn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 13px 0 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;flex-shrink:0;cursor:pointer}
+.zoombtn svg{color:var(--accent);flex-shrink:0}
+.zoombtn span{overflow:hidden;text-overflow:ellipsis}
+.zoombtn .zs{display:none}
+.zoombtn:hover{border-color:var(--accent)}
+.side .nav .navrec button{display:block;width:100%;text-align:left;border:0;padding:6px 12px;font-size:13.5px;font-weight:500;color:var(--ink2);border-radius:8px;background:transparent;cursor:pointer}
+.side .nav .navrec button:hover{background:var(--soft);color:var(--ink)}
+.st-ctl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.st-ctl.st-b3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.st-c{display:flex;flex-direction:column;gap:5px;padding:14px 16px;min-width:0}
+.st-c .k,.st-k .k{font-size:12.5px;font-weight:650;color:var(--muted)}
+.st-c .v{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.2;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.st-c .s,.st-k .s{font-size:13px;color:var(--ink2);line-height:1.45}
+.st-c .srcline{margin-top:auto;padding-top:2px}
+.st-note{font-size:13px;margin:8px 2px 0}
+.st-g{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 28px;align-items:start;margin-top:6px}
+.st-l{padding:2px 16px}
+.st-t{font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.35}
+a.st-t:hover{color:var(--accent)}
+.st-more{font-size:13px;font-weight:700;color:var(--accent);text-decoration:none}
+.st-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.st-k{display:flex;flex-direction:column;gap:6px;padding:16px 18px;text-decoration:none;color:var(--ink);min-width:0}
+.st-k:hover{box-shadow:0 0 0 2px var(--accent)}
+.st-k>b{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.st-k .st-more{margin-top:auto;padding-top:4px}
+.st-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.st-figs span{display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--ink2);line-height:1.35;min-width:0}
+.st-figs b{font-size:21px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.st-pl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.st-p{display:flex;align-items:center;gap:10px;padding:12px 14px;text-align:left;font-size:14px;cursor:pointer;color:var(--ink)}
+.st-p svg{color:var(--accent);flex-shrink:0}
+.st-p:hover{box-shadow:0 0 0 2px var(--accent)}
+.st-il{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.st-i{display:flex;flex-direction:column;gap:8px;padding:16px 18px;min-width:0}
+.st-i p{font-size:14px;color:var(--ink2);line-height:1.5;margin:0}
+.st-m{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--ink2);line-height:1.45}
+.st-pts{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5;color:var(--ink2)}
+.st-n{font-size:15px;white-space:nowrap}
+.st-ch{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(40px,1fr) auto auto;gap:9px 12px;align-items:center;font-size:13.5px}
+.st-ch .l{font-weight:600;min-width:0}
+.st-ch .t{height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.st-ch .t i{display:block;height:100%;border-radius:5px;background:var(--accent)}
+.st-ch .t i.dn{background:var(--amber)}
+.st-ch b{white-space:nowrap;text-align:right}
+.st-ch .muted{text-align:right}
+.st-og>section{break-inside:avoid;margin-bottom:16px}
+.blk>.st-ctl,.blk>.st-2,.blk>.st-pl{margin-top:6px}
+.st-pn{display:flex!important;align-items:center;gap:8px;flex-wrap:wrap}
+@media (min-width:1000px){.st-g{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.st-g.st-even,.st-il{grid-template-columns:repeat(2,minmax(0,1fr))}.st-og{columns:2;column-gap:28px}}
+@media (max-width:999px){.st-ctl{grid-template-columns:repeat(2,minmax(0,1fr))}.st-ctl.st-b3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  .st-ctl,.st-2{grid-template-columns:minmax(0,1fr)}
+  .st-figs b{font-size:18px}
+  .st-ch{grid-template-columns:minmax(0,1fr) auto auto}.st-ch .t{display:none}
+  .zoombtn{height:40px;order:4;font-size:13.5px;max-width:150px}
+  .zoombtn .zl{display:none}.zoombtn .zs{display:inline}
+  .tb-row:has(.zoombtn:not([hidden])) #gask{flex:1 1 170px;min-width:0}
+  .tb-row:has(.zoombtn:not([hidden])) .lyt{order:4}
+}
 </style>
 
 <aside class="side" id="side" aria-label="Main">
@@ -1873,6 +1933,7 @@ a.r7-st:hover span{text-decoration:underline}
     <button type="button" class="tbback" id="tbback" hidden aria-label="Back" data-tip="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
     <a class="tb-brand" href="#home" aria-label="Agorri home" data-tip="Agorri home"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" class="mark" width="28" height="28" aria-hidden="true"><path d="M16 2.5C8.5 2.5 2.5 7.9 2.5 14.6c0 3.6 1.7 6.8 4.5 9L5.6 29.2l6.4-3.2c1.3.4 2.6.6 4 .6 7.5 0 13.5-5.4 13.5-12S23.5 2.5 16 2.5z" fill="currentColor"/><path d="M16 8.2l7.4 4H8.6z" fill="#fff"/><rect x="10.2" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="14.9" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="19.6" y="13.4" width="2.2" height="6" rx=".5" fill="#fff"/><rect x="8.6" y="20.2" width="14.8" height="2" rx=".5" fill="#fff"/></svg></a>
     <button class="townbtn" id="townbtn" aria-haspopup="dialog" aria-label="Change town" data-tip="Change town or city."><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="townname">Portsmouth, NH</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+    <button type="button" class="zoombtn" id="zoombtn" hidden></button>
     <form class="ask" id="gask" role="search"><span class="tipicon" data-tip="Ask anything about the town. Answers come only from the public record, each with its source."><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><input id="gaskq" placeholder="Ask anything about Portsmouth" autocomplete="off" aria-label="Ask anything about Portsmouth"></form>
     <select class="lyt" id="lytsel" aria-label="Home layout" data-tip="Home layouts: switch between saved versions of the Home page. Your choice is kept in this browser."><option value="1">Layout 1</option><option value="2">Layout 2</option><option value="3">Layout 3</option><option value="4">Layout 4</option><option value="5">Layout 5</option><option value="6">Layout 6</option></select>
     <button class="tbicon" id="bell" aria-label="Your notifications" data-tip="Notifications: replies and support on your posts, new comments on things you follow, and when something you weighed in on comes up at a meeting. Only you see them."><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="fbcount" id="bellcount" hidden></span></button>
@@ -1905,7 +1966,7 @@ const WARDS=()=>(D&&D.town&&D.town.registeredByWard)?Object.keys(D.town.register
 const NUMW=n=>['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][n]||String(n);
 const CAP=s=>s?s[0].toUpperCase()+s.slice(1):s;
 /* The word for the place in running text: city for a city, town for a town, towns when a region shows every town at once. */
-const CW=()=>ALLMODE()?'towns':(ISTOWN()||(TOWN&&TOWN.subtowns))?'town':'city';const CWIS=()=>ALLMODE()?'are':'is';const CW1=()=>(ISTOWN()||(TOWN&&TOWN.subtowns))?'town':'city';const CWP=()=>ALLMODE()?"towns'":CW()+"'s";const HALL=()=>(ISTOWN()||(TOWN&&TOWN.subtowns))?'Town Hall':'City Hall';
+const CW=()=>ALLMODE()?'towns':ISSTATE()?'state':(ISTOWN()||(TOWN&&TOWN.subtowns))?'town':'city';const CWIS=()=>ALLMODE()?'are':'is';const CW1=()=>ISSTATE()?'state':(ISTOWN()||(TOWN&&TOWN.subtowns))?'town':'city';const CWP=()=>ALLMODE()?"towns'":CW()+"'s";const HALL=()=>ISSTATE()?'the State House':(ISTOWN()||(TOWN&&TOWN.subtowns))?'Town Hall':'City Hall';
 const ATT=()=>(D&&(D.attendance||D.attendance_since_2026_01_05))||{};
 const ATT_FROM=()=>(D&&D.attendance_from)||'2026-01-05';
 const fmtDY=s=>{if(!s)return '';const [y,m,d]=s.split('-');return `${MON[+m-1]} ${+d}, ${y}`;};
@@ -2309,10 +2370,152 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
 function foot(o){return `<footer class="pfoot">${(o&&o.noDigest)||LAYOUT()==='8'?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
+/* While a place's records are loading, TOWN is already the new place and D is still the old one: do not draw then. */
+let TSW=0;
+/* ================= State pages (Dec 9, 2026) =================
+   A place with kind "State" in towns.json (New Hampshire). Its record.json carries a "state" block: who holds what,
+   dates, the budget and officials. Its issues use the town issue shape, and decisions sit in council_meetings, so
+   search, stars, comments, view counts and the box for other sites work unchanged. A town in the same state zooms
+   out to it from the top bar and keeps its section (Cost of living to Cost of living); the state zooms back in.
+   Nothing on a state page promises an answer from the state: no Support or Oppose tally, no ideas button. */
+const ISSTATE=()=>!!(TOWN&&TOWN.kind==='State');
+const stateOf=t=>t&&t.kind!=='State'?((TOWNS||[]).find(x=>x.kind==='State'&&x.status==='live'&&x.state===t.state)||null):null;
+const stPlaces=()=>(TOWNS||[]).filter(t=>t.kind!=='State'&&TOWN&&t.state===TOWN.state);
+const ST=()=>(D&&D.state)||{};
+const ST_PARTY={D:'Democrat',R:'Republican',I:'Independent'};
+const stParty=p=>ST_PARTY[p]?`<span class="tag">${ST_PARTY[p]}</span>`:'';
+const stSrc=(a,b)=>{const L=[a,b].filter(s=>s&&s.url);return L.length?`<span class="srcline">Source: ${L.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label||'Source')}</a>`).join('; ')}</span>`:'';};
+const ST_ZO='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6"/></svg>';
+const ST_ZI='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg>';
+/* The town you zoomed out from (kept per state), if it is still live */
+function zoomInTown(){const id=S.zoomFrom&&TOWN&&S.zoomFrom[TOWN.state];const t=id&&(TOWNS||[]).find(x=>x.id===id&&x.status==='live'&&x.kind!=='State');return t||null;}
+/* The page that matches the one you are on, one level out or one level in */
+function zoomHash(h,out){h=h||'home';
+ if(out){if(h==='costs')return 'costs';if(h==='budget'||h.startsWith('budget-'))return 'budget';if(h==='issues'||h.startsWith('issue-'))return 'issues';if(h==='officials'||h==='beyond'||h.startsWith('official-')||h.startsWith('person-'))return 'officials';return 'home';}
+ if(h==='costs')return 'costs';if(h==='budget')return 'budget';if(h==='issues'||h.startsWith('issue-'))return 'issues';if(h==='officials')return 'beyond';return 'home';}
+async function zoomTo(id){const t=(TOWNS||[]).find(x=>x.id===id);if(!t||!TOWN||t.id===TOWN.id)return;const out=t.kind==='State';
+ const to=zoomHash((location.hash||'#home').slice(1),out);
+ if(out){S.zoomFrom=S.zoomFrom||{};S.zoomFrom[TOWN.state]=TOWN.id;save();}
+ try{history.pushState(null,'',(OWNHOST?'/'+t.id:location.pathname)+location.search+'#'+to);navTrack();}catch(e){}
+ await switchTown(id,true);toast(out?'Zoomed out to '+t.name+'.':'Zoomed in to '+t.name+'.');}
+/* Back and Forward across a zoom: the address names the place, so follow it */
+window.addEventListener('popstate',()=>{if(!OWNHOST||!TOWNS||!TOWN)return;const p=(location.pathname.split('/').filter(Boolean)[0]||'').toLowerCase();const t=p&&TOWNS.find(x=>x.id===p||(x.aliases||[]).includes(p));if(t&&t.id!==TOWN.id)switchTown(t.id,true);});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-zoom]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();if(b.dataset.zoom)zoomTo(b.dataset.zoom);else openTownPicker();},true);
+/* The zoom button in the top bar: out to the state from a town, back in from the state */
+function setZoom(){const b=$('zoombtn');if(!b)return;const up=TLIVE()?stateOf(TOWN):null;
+ if((up||ISSTATE())&&window.innerWidth<=640)document.querySelectorAll('[id=gaskq]').forEach(q=>{q.placeholder='Ask about '+TOWN.name;});
+ if(up){b.hidden=false;b.dataset.zoom=up.id;b.innerHTML=ST_ZO+'<span class="zl">'+esc(up.name)+'</span><span class="zs">'+esc(up.state)+'</span>';b.setAttribute('aria-label','Zoom out to '+up.name);b.setAttribute('data-tip','Zoom out to '+up.name+': what the state is deciding, its budget, its officials and statewide costs.');return;}
+ if(ISSTATE()){const dn=zoomInTown();b.hidden=false;b.dataset.zoom=dn?dn.id:'';b.innerHTML=ST_ZI+'<span>'+esc(dn?dn.name:'Choose a town')+'</span>';b.setAttribute('aria-label',dn?'Zoom in to '+dn.name:'Zoom in: choose a town');b.setAttribute('data-tip',dn?'Zoom back in to '+dn.name+'.':'Zoom in: choose a town or city in '+TOWN.name+'.');return;}
+ b.hidden=true;}
+
+/* Sidebar on a state page: the places to zoom in to */
+function stNavPlaces(){const live=stPlaces().filter(t=>t.status==='live');return live.length?`<div class="navrec lbl"><span class="navrec-h">Zoom in</span>${live.map(t=>`<button type="button" data-zoom="${esc(t.id)}">${esc(t.name)}</button>`).join('')}</div>`:'';}
+function stFoot(){return `<footer class="pfoot"><span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any government.${D&&D.about?` Built from ${D.about.documents_used} public sources as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+const stCtl=r=>`<div class="card st-c"><span class="k">${esc(r.k)}</span><span class="v">${esc(r.v)}${r.tag?`<span class="tag">${esc(r.tag)}</span>`:''}</span>${r.s?`<span class="s">${esc(r.s)}</span>`:''}${stSrc(r.source,r.source2)}</div>`;
+const stIssueRow=i=>`<div class="ol"><span class="evt"><a class="st-t" href="#issue-${esc(i.id)}">${esc(i.title)}</a><span class="muted" style="font-weight:400">${esc(i.status)}</span></span>${itemBar({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</div>`;
+const stIssueFull=i=>`<div class="card st-i"><span class="is-topic">${esc(i.topic)}</span><a class="st-t" href="#issue-${esc(i.id)}">${esc(i.title)}</a><p>${esc(i.summary)}</p><div class="st-m"><span><b>Where it stands.</b> ${esc(i.status)}</span>${i.next?`<span><b>Next.</b> ${esc(i.next)}</span>`:''}</div><div class="between"><a href="#issue-${esc(i.id)}" class="st-more">The proposals and sources ›</a>${itemBar({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</div></div>`;
+const stDateRow=d=>`<div class="ol">${dateBox(d.date)}<span class="evt">${d.href?`<a class="st-t" href="${esc(d.href)}">${esc(d.title)}</a>`:`<span style="font-weight:600">${esc(d.title)}</span>`}<span class="muted" style="font-weight:400">${esc(d.text||'')} ${srcLink(d.source)}</span></span></div>`;
+function stDecided(){const o=[];(D.council_meetings||[]).forEach((m,k)=>(m.decisions||[]).forEach(d=>{if(d&&d.title)o.push({m,k,d,slug:m.date+'-'+r7Slug(d.title)});}));return o;}
+const stDecRow=x=>`<div class="ol">${dateBox(x.m.date)}<span class="evt"><a class="st-t" href="#decision-${esc(x.slug)}">${esc(x.d.title)}</a><span class="muted" style="font-weight:400">${esc([x.m.body,x.d.outcome].filter(Boolean).join(' · '))}</span></span></div>`;
+const stNotYetBody=Y=>`<div class="notconn stack" style="gap:8px">${(Y||[]).map(y=>typeof y==='string'?`<span>${esc(y)}</span>`:`<span><b>${esc(y.label)}.</b> ${esc(y.text||'')}</span>`).join('')}</div>`;
+const stNotYet=Y=>(Y||[]).length?`<section class="blk"><div class="sec"><h2>Not shown yet</h2></div>${stNotYetBody(Y)}</section>`:'';
+
+function stHome(){const X=ST(),C=X.control||{},I=D.issues||[],B=X.budget||{};
+ const dates=(X.dates||[]).filter(d=>d.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date)),dec=stDecided();
+ const CT=((LX&&LX.costs&&LX.costs.tiles)||[]).slice(0,3);const pl=stPlaces(),live=pl.filter(t=>t.status==='live'),soon=pl.filter(t=>t.status!=='live');
+ return `<section class="stack" style="gap:4px"><span class="is-topic">State</span><h1>${esc(TN())}</h1><p class="lead">${esc(X.lead||'')}${X.as_of?' Checked '+esc(fmtD(X.as_of))+'.':''}</p></section>
+ ${(C.rows||[]).length?`<section class="blk"><div class="sec"><h2>${esc(C.title||'Who holds what')}</h2><a href="#officials">State officials ›</a></div><div class="st-ctl">${C.rows.map(stCtl).join('')}</div>${C.note?`<p class="muted st-note">${esc(C.note)} ${srcLink(C.noteSource)}</p>`:''}</section>`:''}
+ <div class="st-g">
+  <section class="blk"><div class="sec"><h2>What the state is deciding</h2><a href="#issues">The details ›</a></div><div class="card ols st-l">${I.slice(0,8).map(stIssueRow).join('')}</div></section>
+  <div class="stack" style="gap:14px">
+   ${dates.length?`<section class="blk"><div class="sec"><h2>Coming up</h2></div><div class="card ols st-l">${dates.slice(0,3).map(stDateRow).join('')}</div></section>`:''}
+   ${dec.length?`<section class="blk"><div class="sec"><h2>Just decided</h2><a href="#issues">All ${dec.length} ›</a></div><div class="card ols st-l">${dec.slice(0,3).map(stDecRow).join('')}</div></section>`:''}
+  </div>
+ </div>
+ <section class="blk"><div class="sec"><h2>Money</h2></div>
+ <div class="st-2">
+  ${B.totalLabel?`<a class="card st-k" href="#budget"><span class="k">State budget</span><b class="num">${esc(B.totalLabel)}</b><span class="s">${esc(B.short||B.period||'')}</span><span class="st-more">Where it comes from and what changed ›</span></a>`:''}
+  ${CT.length?`<a class="card st-k" href="#costs"><span class="k">Cost of living</span><span class="st-figs">${CT.map(t=>`<span><b class="num">${esc(t.value)}</b>${esc(t.label)}</span>`).join('')}</span><span class="st-more">Every statewide figure, with its date ›</span></a>`:''}
+ </div></section>
+ ${pl.length?`<section class="blk" id="st-places"><div class="sec"><h2>Zoom in</h2><span class="muted">Places in ${esc(TN())} on Agorri</span></div><div class="st-pl">${live.map(t=>`<button type="button" class="card st-p" data-zoom="${esc(t.id)}">${ST_ZI}<span class="stack" style="gap:1px;min-width:0"><b>${esc(t.name)}</b><span class="muted">${t.subtowns?t.subtowns.filter(x=>!x.of).length+' towns':esc(t.kind)}</span></span></button>`).join('')}</div>${soon.length?`<p class="muted st-note">Coming: ${esc(soon.map(t=>t.name).join(', '))}.</p>`:''}</section>`:''}
+ ${(X.notYet||[]).length?`<details class="more"><summary>What this page does not show yet</summary>${stNotYetBody(X.notYet)}</details>`:''}
+ ${stFoot()}`;}
+
+function stDeciding(){const I=D.issues||[],dec=stDecided();
+ return `<section class="stack" style="gap:4px"><a href="#home" class="muted" style="text-decoration:none">‹ ${esc(TN())}</a><h1>Being decided</h1><p class="lead">${CAP(NUMW(I.length))} things the state is deciding now, and what it just decided. Each one links to its sources.</p></section>
+ <div class="st-il">${I.map(stIssueFull).join('')}</div>
+ ${dec.length?`<section class="blk" id="st-decided"><div class="sec"><h2>Just decided</h2></div><div class="card ols st-l">${dec.map(stDecRow).join('')}</div></section>`:''}
+ ${stNotYet((ST().notYet||[]).filter(y=>/bill|council/i.test(y.label||'')))}
+ ${stFoot()}`;}
+
+function stIssue(id){const i=(D.issues||[]).find(x=>x.id===id);if(!i)return stDeciding();
+ return `<section class="stack" style="gap:6px"><a href="#issues" class="muted" style="text-decoration:none">‹ Being decided</a><span class="is-topic">${esc(i.topic)}</span><h1>${esc(i.title)}</h1><p class="lead" style="max-width:68ch">${esc(i.summary)}</p></section>
+ <div class="is-facts"><div><span>Where it stands</span><b>${esc(i.status)}</b></div>${i.next?`<div><span>What's next</span><b>${esc(i.next)}</b></div>`:''}<div><span>Who decides</span><b>${esc(i.decides||'The Legislature and the governor')}</b></div></div>
+ <section class="card stack" style="gap:10px"><div class="between"><h2>What is on the table</h2><span class="row" style="gap:6px">${intBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}${cmtBtn({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})}</span></div><ul class="st-pts">${(i.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></section>
+ <section class="card stack" style="gap:6px"><h2>Sources</h2>${(i.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="font-size:14px;font-weight:600;text-decoration:none">${esc(s.label||'Source')} ↗</a>`).join('')}<p class="muted" style="font-size:12.5px">Summaries are AI-written from these reports. Star this to follow it, or leave a comment. Nothing here is sent to the state on your behalf.</p></section>
+ ${stFoot()}`;}
+
+function stMeeting(k){const m=(D.council_meetings||[])[k];if(!m)return stDeciding();
+ return `<section class="stack" style="gap:6px"><a href="#issues" class="muted" style="text-decoration:none">‹ Being decided</a><span class="is-topic">${esc(m.body||'')}</span><h1>${esc(fmtDY(m.date))}</h1><p class="lead" style="max-width:68ch">${esc(m.headline||'')}</p></section>
+ <div class="st-il">${(m.decisions||[]).map(d=>{const sl=m.date+'-'+r7Slug(d.title);return `<div class="card st-i" id="d-${esc(sl)}"><div class="between" style="align-items:flex-start;flex-wrap:nowrap;gap:10px"><b class="st-t">${esc(d.title)}</b>${d.outcome?`<span class="tag green">${esc(d.outcome)}</span>`:''}</div><p>${esc(d.detail||'')}</p><div class="between">${srcLink(d.source||{url:m.minutes_url,label:'Source'})}${itemBar({t:'decision',id:m.date+':'+r7Slug(d.title),label:d.title,href:'#decision-'+sl},{sm:true})}</div></div>`;}).join('')}</div>
+ ${stFoot()}`;}
+
+function stBudget(){const B=ST().budget;if(!B)return `<section class="stack"><h1>State budget</h1><p class="muted">The state budget is not set up for ${esc(TN())} yet.</p></section>${stFoot()}`;
+ const M=B.sources_of_money||[],fund=M.filter(x=>!x.calc),C=B.changes||[],F=B.facts||[];const mx=Math.max(1,...C.map(c=>Math.abs(c.delta||0)));
+ return `<section class="stack" style="gap:4px"><a href="#home" class="muted" style="text-decoration:none">‹ ${esc(TN())}</a><h1>${esc(B.title||'State budget')}</h1><p class="lead">${esc(B.totalLabel)} over two years: ${esc(B.period||'')}.</p><div class="row" style="gap:8px">${itemBar({t:'notice',id:'state:budget',label:TN()+' state budget',href:'#budget'},{sm:true})}<span class="muted" style="font-size:13px">Comment on the state budget</span></div></section>
+ <div class="st-ctl st-b3">
+  <div class="card st-c"><span class="k">Two years, all funds</span><span class="v">${esc(B.totalLabel)}</span><span class="s">${esc(B.totalNote||'')}</span></div>
+  ${B.change?`<div class="card st-c"><span class="k">Change from the last budget</span><span class="v">+${esc(B.change.amount)}</span><span class="s">Up ${esc(B.change.pct)} from ${esc(B.change.from)}. ${esc(B.change.note||'')}</span></div>`:''}
+  ${M[0]?`<div class="card st-c"><span class="k">${esc(M[0].label)}</span><span class="v">${esc(M[0].text)}</span><span class="s">${esc(M[0].note||'')}</span></div>`:''}
+ </div>
+ <div class="st-g st-even">
+  <section class="blk"><div class="sec"><h2>Where the money comes from</h2></div><div class="card stack" style="gap:12px">${bnSplit({parts:fund.map(x=>({label:x.label,value:x.amount,display:x.text})),total:B.total,rest:'Everything else'})}<div class="ols">${M.map(x=>`<div class="ol"><span class="evt"><span style="font-weight:600">${esc(x.label)}</span><span class="muted" style="font-weight:400">${esc(x.note||'')}</span></span><b class="num st-n">${esc(x.text)}</b></div>`).join('')}</div>${stSrc(B.source)}</div></section>
+  <section class="blk"><div class="sec"><h2>What changed from the last budget</h2></div><div class="card stack" style="gap:10px"><div class="st-ch">${C.map(c=>`<span class="l">${esc(c.label)}</span><span class="t"><i class="${c.delta<0?'dn':''}" style="width:${Math.max(2,Math.abs(c.delta||0)/mx*100).toFixed(1)}%"></i></span><b class="num">${esc(c.text)}</b><span class="muted num">${esc(c.pct)}</span>`).join('')}</div>${B.changesNote?`<p class="muted" style="font-size:12.5px">${esc(B.changesNote)}</p>`:''}${stSrc(B.source)}</div></section>
+ </div>
+ ${F.length?`<section class="blk"><div class="sec"><h2>Also in this budget</h2></div><div class="card ols st-l">${F.map(f=>`<div class="ol"><span class="evt"><span style="font-weight:600">${esc(f.label)}</span><span class="muted" style="font-weight:400">${esc(f.text)} ${srcLink(f.source)}</span></span></div>`).join('')}<div class="ol">${stSrc(B.source)}</div></div></section>`:''}
+ ${B.next?`<section class="blk"><div class="sec"><h2>What happens next</h2>${(D.issues||[]).some(x=>x.id==='next-state-budget')?'<a href="#issue-next-state-budget">The next budget ›</a>':''}</div><div class="card stack" style="gap:6px"><p>${esc(B.next)}</p>${stSrc(B.nextSource)}</div></section>`:''}
+ ${stNotYet((ST().notYet||[]).filter(y=>/budget/i.test(y.label||'')))}
+ ${stFoot()}`;}
+
+function stOfficials(){const O=ST().officials||{},G=O.groups||[];
+ const person=p=>`<div class="ol"><span class="evt"><span class="st-pn"><b>${esc(p.name)}</b>${stParty(p.party)}${p.elect?'<span class="tag blue">Takes office in January</span>':''}</span><span class="muted" style="font-weight:400">${esc(p.office)}.${p.status?' '+esc(p.status):''} ${srcLink(p.source)}</span></span></div>`;
+ return `<section class="stack" style="gap:4px"><a href="#home" class="muted" style="text-decoration:none">‹ ${esc(TN())}</a><h1>State officials</h1><p class="lead">Who runs ${esc(TN())}, and who takes office in January.</p></section>
+ ${(ST().control||{}).note?`<p class="muted st-note">${esc(ST().control.note)} ${srcLink(ST().control.noteSource)}</p>`:''}
+ <div class="st-og">${G.map(g=>`<section class="blk"><div class="sec"><h2>${esc(g.title)}</h2></div>${g.note?`<p class="muted" style="font-size:13px">${esc(g.note)} ${srcLink(g.noteSource)}</p>`:''}<div class="card ols st-l">${(g.people||[]).map(person).join('')}</div></section>`).join('')}</div>
+ ${O.votesNote?`<section class="blk"><div class="sec"><h2>Votes</h2></div><div class="notconn">${esc(O.votesNote)}</div></section>`:''}
+ ${O.yours?`<section class="blk"><div class="sec"><h2>Your own senator and representatives</h2></div><div class="card stack" style="gap:8px"><p>${esc(O.yours)}</p><div class="row" style="gap:8px;flex-wrap:wrap">${stPlaces().filter(t=>t.status==='live').map(t=>`<button type="button" class="btn sm" data-zoom="${esc(t.id)}">${esc(t.name)}</button>`).join('')}</div></div></section>`:''}
+ ${stNotYet(O.notYet)}
+ ${stFoot()}`;}
+
+/* Search on a state page: the same index shape as a town, built from the state block */
+function stIndex(){const o=[],X=ST();
+ (D.issues||[]).forEach(i=>idxAdd(o,'Being decided',i.title,[i.summary,(i.points||[]).join(' '),i.status,i.next?'Next: '+i.next:'',(i.keywords||[]).join(' ')].join(' '),'#issue-'+i.id,'',900));
+ stDecided().forEach(x=>idxAdd(o,(x.m.body||'State')+' decision',x.d.title,[x.d.detail,x.d.outcome?'Outcome: '+x.d.outcome+'.':''].join(' '),'#decision-'+x.slug,x.m.date));
+ ((X.control||{}).rows||[]).forEach(r=>idxAdd(o,'Who holds what',r.k+': '+r.v+(ST_PARTY[r.party]?' ('+ST_PARTY[r.party]+')':''),r.s,'#officials',''));
+ if((X.control||{}).note)idxAdd(o,'Who holds what','Party control and vetoes',X.control.note,'#officials','');
+ ((X.officials||{}).groups||[]).forEach(g=>(g.people||[]).forEach(p=>idxAdd(o,'State official',p.name+', '+p.office,[ST_PARTY[p.party]||'',p.status,g.title,g.note].filter(Boolean).join('. '),'#officials','')));
+ (X.dates||[]).forEach(d=>idxAdd(o,'Coming up',d.title,d.text,d.href||'#home',d.date));
+ const B=X.budget;if(B){idxAdd(o,'State budget',(B.title||'State budget')+', '+(B.period||''),[B.totalLabel+' over two years.',B.totalNote,B.change?'Up '+B.change.amount+' ('+B.change.pct+') from '+B.change.from+'.':'',(B.sources_of_money||[]).map(x=>x.label+' '+x.text+'. '+(x.note||'')).join(' '),B.next].filter(Boolean).join(' '),'#budget','',900);
+  idxAdd(o,'State budget','What changed from the last budget',(B.changes||[]).map(c=>c.label+' '+c.text+' ('+c.pct+')').join('; ')+'. '+(B.changesNote||''),'#budget','',700);
+  (B.facts||[]).forEach(f=>idxAdd(o,'State budget',f.label,f.text,'#budget',''));}
+ const C=LX&&LX.costs;if(C)(C.groups||[]).forEach(g=>(g.rows||[]).forEach(r=>idxAdd(o,'Cost of living',r.label+': '+r.value+(r.unit?' '+r.unit:''),[r.period,r.change,r.note].filter(Boolean).join('. '),'#costs',r.as_of||'')));
+ return o;}
+
+function stateRoute(h){
+ if(h.startsWith('issue-')){const id=h.slice(6);if((D.issues||[]).some(x=>x.id===id))viewPing('issue',id);return {html:stIssue(id),active:'issues'};}
+ if(h.startsWith('decision-')){const x=h.slice(9);const k=(D.council_meetings||[]).findIndex(m=>m.date===x.slice(0,10)&&(m.decisions||[]).some(d=>d&&r7Slug(d.title)===x.slice(11)));if(k>=0)viewPing('decision',x);return {html:stMeeting(k),active:'issues'};}
+ if(h.startsWith('meeting-')){const k=+h.slice(8);if((D.council_meetings||[])[k])viewPing('meeting',mvMeetId(k));return {html:stMeeting(k),active:'issues'};}
+ if(h==='issues')return {html:stDeciding(),active:'issues'};
+ if(h==='budget')return {html:stBudget(),active:'budget'};
+ if(h==='officials')return {html:stOfficials(),active:'officials'};
+ if(h==='costs')return {html:pageCosts().replace(foot(),()=>stFoot()),active:'costs'};
+ return {html:stHome(),active:'home'};}
+
 /* ================= Router ================= */
 let currentArea='Home';
-function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#home').slice(1)||'home';let html,active='home';
+function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;let h=(location.hash||'#home').slice(1)||'home';let html,active='home';
  if(!TLIVE()){html=pageSoon();active=['local','issues','social','safety','lookup','friends','neighbors','talk','housing','costs','business','market','parks','election'].includes(h)?h:'home';}
+ else if(ISSTATE()){const r=stateRoute(h);html=r.html;active=r.active;}
  else
  if(h.startsWith('issue-')){html=pageIssue(h.slice(6));active='issues';if((D.issues||[]).some(x=>x.id===h.slice(6)))viewPing('issue',h.slice(6));}
  else if(h.startsWith('official-')){html=pageOfficial(h.slice(9));active='lookup';}
@@ -2358,23 +2561,24 @@ function route(){if(!TOWN)return;if(TLIVE()&&!D)return;let h=(location.hash||'#h
  else if(h==='home-v39')html=pageHome2();
  else if(h==='home-v40')html=pageHome40();
  else html=pageHomeL();
- currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote'}[active]||'Home';
- const L8=LAYOUT()==='8';document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
+ currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote',budget:'State budget',officials:'State officials'}[active]||'Home';
+ const STP=TLIVE()&&ISSTATE();const L8=LAYOUT()==='8'&&!STP;document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
  $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
- const L=L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
- const SL=[['home','Home'],['local','Local'],['housing','Housing'],...(LX&&LX.costs?[['costs','Cost of living']]:[]),['business','Business'],['parks','Parks & public works'],['schools','Schools'],['sports','Sports'],['issues','Issues'],['talk','Talk'],['safety','Safety'],['election','Vote']];
- const REC=[['budget','Budget and taxes'],['officials',ISTOWN()?'Town officials':'City officials'],['beyond','County, state, federal'],['record','Meeting record'],['around','Around town'],['town','Voters']];
+ const L=STP?[['home','State'],['issues','Deciding'],['budget','Budget'],['officials','Officials'],['costs','Costs']]:L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
+ const SL=STP?[['home','Home'],['issues','Being decided'],['budget','State budget'],['officials','State officials'],['costs','Cost of living']]:[['home','Home'],['local','Local'],['housing','Housing'],...(LX&&LX.costs?[['costs','Cost of living']]:[]),['business','Business'],['parks','Parks & public works'],['schools','Schools'],['sports','Sports'],['issues','Issues'],['talk','Talk'],['safety','Safety'],['election','Vote']];
+ const REC=STP?[]:[['budget','Budget and taxes'],['officials',ISTOWN()?'Town officials':'City officials'],['beyond','County, state, federal'],['record','Meeting record'],['around','Around town'],['town','Voters']];
  const TIP={talk:'Talk: ideas, questions, debate and comments from residents, all in one place. Post as yourself or anonymously',home:'Home: this week in '+TN()+', what is being decided, and what is going on',local:'Local: events, housing prices, '+CW1()+' notices, estate sales and auctions',issues:'Issues: what the '+CW()+' '+CWIS()+' deciding now. Weigh in with Support or Oppose',friends:'Friends: see how friends weigh in and what they post. Mutual friends only',neighbors:'Neighbors: a reviewed board for events, lost and found, recommendations and free stuff. Post as yourself or anonymously',social:'Social: posts and accounts from the city, police, fire, library and your elected officials',safety:'Safety: police and fire activity from the departments\' own logs and releases. No names, never on Home',lookup:'More: budget, officials, meeting record, voters, business, parks and everything else',costs:'Cost of living: heating fuel, gasoline, electricity, housing and tax costs, each with its date and source',housing:'Housing: home prices, recent sales, the market report, what owning costs and housing before the boards',business:'Business: the local economy, business news, openings and closings, permits and who to call',market:'Buy and sell: town surplus auctions, estate sales, book and yard sales, and nearby pickup listings. Only from sources that allow it',parks:'Parks and recreation: parks, fields, pools, trails, programs and projects',sports:'Sports: high school scores and schedules, youth and adult leagues, local teams and where they play',schools:'Schools: the school board, budget, schools and what is being decided',election:'Vote: every race on your ballot and every candidate, in their own words'};
+ if(STP){TIP.home='Home: '+TN()+' at a glance. Who holds what, what the state is deciding and what is coming up';TIP.issues='Being decided: what the state is deciding now, and what it just decided';TIP.budget='State budget: where the money comes from and what changed from the last budget';TIP.officials='State officials: the governor, the Executive Council, legislative leaders and other statewide offices';}
  TIP.explore='Explore: every topic, from schools and taxes to parks and new construction';if(L8){TIP.home='Today: the things to know in '+TN()+' this week, in plain English';TIP.issues='Decisions: what the '+CW()+' '+CWIS()+' deciding now, the meeting record, and what is happening around town';}
  const I={market:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',social:'<circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/>',home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/>',local:'<path d="M4 4h13v16H4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h4"/>',ideas:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',issues:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',lookup:'<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>',neighbors:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-.5a5.5 5.5 0 0 1 11 0v.5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21.5 18.5v.5"/>'};
- I.sports='<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>';I.schools='<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>';I.costs='<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>';I.housing='<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>';I.business='<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 14v7h14v-7"/><path d="M10 21v-4h4v4"/>';I.parks='<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>';I.election='<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>';I.lookup='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';I.friends=I.neighbors;I.explore=I8.explore;I.talk='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>';I.safety='<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>';
- $('nav').innerHTML=L8?nav8(h,L,TIP,I):SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button><div class="navrec lbl"><span class="navrec-h">Records</span>${REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')}</div>`;
- fillTopics(SL,I,REC);layoutPicker();
+ I.sports='<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>';I.schools='<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>';I.costs='<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>';I.housing='<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>';I.business='<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 14v7h14v-7"/><path d="M10 21v-4h4v4"/>';I.parks='<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>';I.election='<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>';I.lookup='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';I.friends=I.neighbors;I.explore=I8.explore;I.talk='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>';I.safety='<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>';I.budget='<path d="M3 21h18"/><path d="M6 21V11M11 21V4M16 21v-7M21 21v-4"/>';I.officials=I.neighbors;
+ $('nav').innerHTML=L8?nav8(h,L,TIP,I):SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button>${STP?stNavPlaces():'<div class="navrec lbl"><span class="navrec-h">Records</span>'+REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')+'</div>'}`;
+ fillTopics(SL,I,REC);layoutPicker();{const ls=$('lytsel');if(ls)ls.hidden=STP;}setZoom();
  $('tabbar').innerHTML=L.map(l=>`<a href="#${l[0]}" class="${(L8?p8(h)===l[0]:(active===l[0]||(['social','safety','housing','costs','business','parks','schools','sports','election'].includes(active)&&l[0]==='lookup')))?'on':''}" aria-label="${l[1]}"${L8&&p8(h)===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg>${l[1]}</a>`).join('');
- const w=$('who');w.className='who'+(S.verified?' ok':'');w.innerHTML=S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
+ const w=$('who');w.hidden=STP;w.className='who'+(S.verified?' ok':'');w.innerHTML=S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
  w.setAttribute('data-tip',S.verified?'Address checked as @'+S.username+'. Your address stays private.':'Verify your address so your Support and Oppose are counted. Your address is never shown.');
- const ib=$('ideasbtn');if(ib){ib.setAttribute('data-tip','Community Feedback: residents\' ideas for the '+CW1()+'. At '+REQ_T+' verified supporters the '+CW1()+' owes a public answer.');ib.hidden=(h==='ideas');const n=allRequests().filter(d=>!d.mine).length;$('ideascount').textContent=n;$('ideascount').hidden=!n;const sc=$('sideforumcount');if(sc)sc.textContent=n;}}
+ const ib=$('ideasbtn');if(ib){ib.setAttribute('data-tip','Community Feedback: residents\' ideas for the '+CW1()+'. At '+REQ_T+' verified supporters the '+CW1()+' owes a public answer.');ib.hidden=(h==='ideas')||STP;const n=allRequests().filter(d=>!d.mine).length;$('ideascount').textContent=n;$('ideascount').hidden=!n;const sc=$('sideforumcount');if(sc)sc.textContent=n;}}
 let panel=null;
 function rerender(){const y=window.scrollY;route();window.scrollTo(0,y);if(panel==='ideas'&&!$('scrim').hidden){const sy=$('sheet').scrollTop;$('sheet').innerHTML=ideasPanel();$('sheet').scrollTop=sy;}}
 function ideasPanel(){return `<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><h2>Community Feedback</h2><p class="muted">Ideas for ${TN()}. Support what you'd like the ${CW1()} to do. ${REQ_T} verified residents and the ${CW1()} has 30 days to answer. <a href="#ideas">How it works ›</a></p></div><button class="x" data-close aria-label="Close" data-tip="Close">×</button></div>${ideasView(!!S.draft)}`;}
@@ -3540,7 +3744,7 @@ function newCounts(){const p=sincePrev();if(!p||!D)return {issues:0,talk:0,local
  return {issues:D.issues.filter(i=>isNewDate(issueLast(i))).length,talk:(window.TALK&&TALK.ready?tkTop().filter(x=>!x.mine&&x.at>p).length:0),local:((LX&&LX.notices)||[]).filter(n=>isNewDate(n.date)&&n.date<=TODAY).length};}
 const NEWDOT='<span class="newdot" title="New since your last visit">New</span>';
 function applyNavBadges(){const n=newCounts();[['issues',n.issues],['talk',n.talk],['local',n.local]].forEach(([k,c])=>{document.querySelectorAll(`#nav a[href="#${k}"],#tabbar a[href="#${k}"]`).forEach(a=>{let b=a.querySelector('.navnew');if(!c){if(b)b.remove();return;}if(!b){b=document.createElement('span');b.className='navnew';a.appendChild(b);}b.textContent=c;b.title=c+' new since your last visit';});});}
-var SEEN_ONCE={};const _route39=route;route=function(){if(TOWN&&!SEEN_ONCE[TOWN.id]){SEEN_ONCE[TOWN.id]=1;try{seenInit();}catch(e){}}if(TOWN&&TOWN.subtowns){const st=subTown();if(st&&S.ward!==govName(st)){S.ward=govName(st);}}_route39();try{applyNavBadges();hcSync();navChrome();subInject();valleyDeptInject();valleyBudgetInject();marketInject();numInject();if((location.hash||'')==='#where'){const w=document.getElementById('where-to-vote');if(w)setTimeout(()=>w.scrollIntoView({block:'start'}),0);}}catch(e){}};
+var SEEN_ONCE={};const _route39=route;route=function(){if(TOWN&&!SEEN_ONCE[TOWN.id]){SEEN_ONCE[TOWN.id]=1;try{seenInit();}catch(e){}}if(TOWN&&TOWN.subtowns){const st=subTown();if(st&&S.ward!==govName(st)){S.ward=govName(st);}}_route39();try{if(TOWN&&TOWN.kind==='State'){navChrome();return;}applyNavBadges();hcSync();navChrome();subInject();valleyDeptInject();valleyBudgetInject();marketInject();numInject();if((location.hash||'')==='#where'){const w=document.getElementById('where-to-vote');if(w)setTimeout(()=>w.scrollIntoView({block:'start'}),0);}}catch(e){}};
 /* live text from outside sources (weather alerts, officials' posts, feed headlines) can carry an em dash; show a spaced hyphen instead */
 function noEm(s){return String(s==null?'':s).replace(/\s*\u2014\s*/g,' - ');}
 /* ---- weather alerts from the National Weather Service ---- */
@@ -4793,16 +4997,16 @@ async function loadLiveFeed(){if(!TLIVE()||!LX)return;let items=null,updated=nul
 function startLive(){clearInterval(LIVE.timer);LIVE.on=false;loadLiveFeed();LIVE.timer=setInterval(()=>{if(document.visibilityState==='visible')loadLiveFeed();},60*1000);}
 
 /* ================= Towns ================= */
-function townLabel(t){return t.name+', '+t.state;}
+function townLabel(t){return t.kind==='State'?t.name:t.name+', '+t.state;}
 function setTownChrome(){const n=$('townname');if(n)n.textContent=TOWN?townLabel(TOWN):'Choose a town';const tb=$('townbtn');if(tb){const lv=(TOWNS||[]).filter(t=>t.status==='live').map(t=>t.name);tb.setAttribute('data-tip','Change town. Live now: '+lv.join(', ')+'. More are coming.');}if(OWNHOST&&TOWN){const want='/'+TOWN.id;if(location.pathname!==want)history.replaceState(null,'',want+location.search+location.hash);}document.querySelectorAll('#gaskq,[id=gaskq]').forEach(q=>{q.placeholder='Ask anything about '+(TOWN?TOWN.name:TN());q.setAttribute('aria-label','Ask anything about '+(TOWN?TOWN.name:TN()));});document.title='Agorri · '+(TOWN?TOWN.name:TN());}
-function townList(filter){const f=(filter||'').trim().toLowerCase();const subRows=(TOWNS||[]).filter(t=>t.status==='live'&&t.subtowns).flatMap(t=>t.subtowns.filter(x=>!f||x.name.toLowerCase().includes(f)||t.name.toLowerCase().includes(f)).map(x=>`<button type="button" class="townrow sub${TOWN&&t.id===TOWN.id&&subId(TOWN)===x.id?' on':''}" data-town="${t.id}" data-sub="${esc(x.id)}"><span class="stack" style="gap:1px;min-width:0"><b>${esc(x.name)}, ${esc(t.state)}</b><span class="muted">${esc(t.name)}${x.of?' · village in the Town of '+esc(govName(x,t)):''}</span></span><span class="tag green">Live</span></button>`)).join('');const ts=(TOWNS||[]).filter(t=>!f||t.name.toLowerCase().includes(f)).sort((a,b)=>(a.status==='live'?0:1)-(b.status==='live'?0:1)||a.name.localeCompare(b.name));
- return subRows+ts.map(t=>`<button type="button" class="townrow${TOWN&&t.id===TOWN.id&&(!t.subtowns||subId(TOWN)==='all')?' on':''}" data-town="${t.id}"${t.subtowns?' data-sub="all"':''}><span class="stack" style="gap:1px;min-width:0"><b>${esc(townLabel(t))}</b><span class="muted">${esc(t.kind)}</span></span>${t.status==='live'?'<span class="tag green">Live</span>':(S.townReq[t.id]?'<span class="tag">Requested</span>':'<span class="tag">Coming soon</span>')}</button>`).join('')||`<p class="muted" style="padding:10px 0">No town by that name yet. <button type="button" class="btn ghost sm" data-reqother="${esc(f)}">Request ${esc(filter)}</button></p>`;}
+function townList(filter){const f=(filter||'').trim().toLowerCase();const subRows=(TOWNS||[]).filter(t=>t.status==='live'&&t.subtowns).flatMap(t=>t.subtowns.filter(x=>!f||x.name.toLowerCase().includes(f)||t.name.toLowerCase().includes(f)).map(x=>`<button type="button" class="townrow sub${TOWN&&t.id===TOWN.id&&subId(TOWN)===x.id?' on':''}" data-town="${t.id}" data-sub="${esc(x.id)}"><span class="stack" style="gap:1px;min-width:0"><b>${esc(x.name)}, ${esc(t.state)}</b><span class="muted">${esc(t.name)}${x.of?' · village in the Town of '+esc(govName(x,t)):''}</span></span><span class="tag green">Live</span></button>`)).join('');const ts=(TOWNS||[]).filter(t=>!f||t.name.toLowerCase().includes(f)).sort((a,b)=>(a.status==='live'?0:1)-(b.status==='live'?0:1)||(a.kind==='State'?0:1)-(b.kind==='State'?0:1)||a.name.localeCompare(b.name));
+ return subRows+ts.map(t=>`<button type="button" class="townrow${TOWN&&t.id===TOWN.id&&(!t.subtowns||subId(TOWN)==='all')?' on':''}" data-town="${t.id}"${t.subtowns?' data-sub="all"':''}><span class="stack" style="gap:1px;min-width:0"><b>${esc(townLabel(t))}</b><span class="muted">${esc(t.kind==='State'?'The whole state':t.kind)}</span></span>${t.status==='live'?'<span class="tag green">Live</span>':(S.townReq[t.id]?'<span class="tag">Requested</span>':'<span class="tag">Coming soon</span>')}</button>`).join('')||`<p class="muted" style="padding:10px 0">No town by that name yet. <button type="button" class="btn ghost sm" data-reqother="${esc(f)}">Request ${esc(filter)}</button></p>`;}
 function openTownPicker(){panel=null;openSheet(`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><h2>Choose your town</h2><p class="muted">Each town is built from its own public record. More are on the way.</p></div><button class="x" data-close aria-label="Close" data-tip="Close">×</button></div>
  <input id="townq" placeholder="Search towns" autocomplete="off" aria-label="Search towns"><div id="townlist" class="stack" style="gap:0">${townList('')}</div>`);}
 async function loadTownData(t){const sid=subId(t);const ck=t.id+(sid?':'+sid:'');if(TCACHE[ck])return TCACHE[ck];const f={...(t.files||{})};if(sid&&f.records&&f.records[sid])f.record=f.records[sid];const allRec=sid==='all'?loadAllRecords(t):null;if(allRec)delete f.record;delete f.records;const keys=Object.keys(f).filter(k=>k!=='feeds');const got=await Promise.all(keys.map(k=>fetch(f[k]).then(r=>r.ok?r.json():(k==='record'?Promise.reject(new Error(r.status)):null)).catch(e=>{if(k==='record')throw e;return null;})));const g={};keys.forEach((k,i)=>g[k]=got[i]);if(allRec)g.record=await allRec;if(!g.record)throw new Error('record');const LXo=g.local||null;if(LXo){LXo.parks=g.parks||null;LXo.biz=g.business||null;LXo.cand=g.candidates||null;LXo.questions=g.questions||null;LXo.schools=g.schools||null;LXo.sports=g.sports||null;LXo.faith=g.faith||null;LXo.featured=g.featured||null;LXo.market=g.market||null;LXo.costs=g.costs||null;LXo.construction=g.construction||null;mergeExtraEvents(LXo);LXo.area=g.area||null;if(g.safety&&t.subtowns)LXo.safety=composeSafety(LXo.safety,g.safety,t,sid,g.area);}const out={D:g.record,BX:g.beyond||null,LX:LXo};TCACHE[ck]=out;return out;}
 async function switchTown(id,quiet){const t=(TOWNS||[]).find(x=>x.id===id);if(!t)return;if(!S.vtowns){S.vtowns={};if(S.verified)S.vtowns[id]={at:new Date().toISOString(),method:'demo'};}S.verified=!!S.vtowns[id];TOWN=t;S.town=id;save();setTownChrome();if(!$('scrim').hidden)closeSheet();
- if(t.status==='live'){$('app').innerHTML='<p class="muted">Loading '+esc(t.name)+' records…</p>';try{const r=await loadTownData(t);D=r.D;BX=r.BX;LX=r.LX;REQ_T=reqT();}catch(err){$('app').innerHTML=`<div class="card stack"><h2>Couldn't load the ${esc(t.name)} records</h2><p class="muted">The data file didn't load (${esc(err.message)}). Reload the page to try again.</p></div>`;return;}}
- route();window.scrollTo(0,0);if(TLIVE()){sweepNotifs();startLive();tkInit();}else clearInterval(LIVE.timer);updateBell();if(!quiet)toast(t.status==='live'?'Showing '+t.name+'.':t.name+' is not live yet.');}
+ if(t.status==='live'){$('app').innerHTML='<p class="muted">Loading '+esc(t.name)+' records…</p>';TSW++;try{const r=await loadTownData(t);D=r.D;BX=r.BX;LX=r.LX;REQ_T=reqT();TSW--;}catch(err){TSW--;$('app').innerHTML=`<div class="card stack"><h2>Couldn't load the ${esc(t.name)} records</h2><p class="muted">The data file didn't load (${esc(err.message)}). Reload the page to try again.</p></div>`;return;}}
+ route();window.scrollTo(0,0);if(TLIVE()){sweepNotifs();if(ISSTATE())clearInterval(LIVE.timer);else startLive();tkInit();}else clearInterval(LIVE.timer);updateBell();if(!quiet)toast(t.status==='live'?'Showing '+t.name+'.':t.name+' is not live yet.');}
 async function requestTown(id,name){S.townReq[id||name]=true;save();const label=name||((TOWNS||[]).find(t=>t.id===id)||{}).name||id;let saved=false;
  if(FB.db&&FB.uid&&FB.canSave){try{const ref=FB.db.doc('feedback/'+FB.uid);const cur=await ref.get();const data=cur.exists?cur.data():{};const item={id:'f'+Date.now().toString(36),kind:'Add something',area:'Town request',text:'Bring Agorri to '+label,at:new Date().toISOString()};await ref.set({items:(data.items||[]).concat([item]),plus:data.plus||[]});saved=true;}catch(e){}}
  toast(saved?'Request sent for '+label+'.':'Request noted for '+label+' on this device.');rerender();const l=$('townlist');if(l)l.innerHTML=townList($('townq')?$('townq').value:'');}
@@ -4819,7 +5023,7 @@ function pageSoon(){const t=TOWN;const live=(TOWNS||[]).filter(x=>x.status==='li
 /* ================= Ask Agorri ================= */
 let askCtl=null;
 const ASK_SUG=()=>[LX&&LX.election&&LX.election.date>=TODAY?'Where do I vote on November 3?':null,TODAY<='2026-10-31'?'What time is trick-or-treat?':null,'What are home prices doing in '+TN()+'?','Who represents '+WD()+' 3 in the '+LEG()+'?',D&&D.issues[0]?'What did the '+GBS()+' decide about '+(D.issues[0].keywords[0]||'parking')+'?':null,'How much does the '+CW1()+' spend on schools?',LX&&LX.safety?'What have police and fire responded to lately?':null].filter(Boolean).slice(0,6);
-const ASK_RULES=()=>`You are the search assistant on Agorri, a nonpartisan civic information site for ${TN()}, ${TOWN?TOWN.stateName:''}. Today is ${TODAY}. A resident typed a question. Answer it using ONLY the numbered records below, which are plain-English summaries of official city documents and public profiles.
+const ASK_RULES=()=>`You are the search assistant on Agorri, a nonpartisan civic information site for ${TN()}${TOWN&&TOWN.kind!=='State'?', '+TOWN.stateName:''}. Today is ${TODAY}. A resident typed a question. Answer it using ONLY the numbered records below, which are plain-English summaries of official city documents and public profiles.
 Rules:
 - Answer in 2 to 5 short sentences of plain English. No headings, no markdown, no em dashes. A short list is fine when the question asks for several items.
 - Use only facts in the records. If the records do not answer the question, say so plainly in one sentence and suggest a better search word or the ${CW1()} office that would know. Never guess and never add outside knowledge.
@@ -4829,7 +5033,7 @@ const ASK_STOP=new Set('the a an of to in on for and or is are was were be what 
 const ASK_SYN={senator:['senate'],senate:['senator'],congress:['representative','district 1'],congressman:['representative'],congresswoman:['representative'],representative:['house','representative'],rep:['representative'],reps:['representative'],cop:['police'],cops:['police'],taxes:['tax','budget'],tax:['budget','rate','levy'],spend:['budget','fy27'],spending:['budget','fy27'],cost:['dollars','budget','million','$'],money:['budget','dollars'],councilor:['council','aldermen'],councilors:['council','aldermen'],alderman:['aldermen','board of aldermen'],aldermen:['alderman','board of aldermen'],mayor:['mayor'],crime:['police','arrest'],police:['police'],fire:['fire'],ambulance:['ems','fire'],ems:['fire','medical'],arrest:['police','arrest'],accident:['crash','police'],crash:['crash','motor vehicle'],emergency:['911','emergency'],vote:['voted','outcome','passed'],voted:['vote','outcome'],meeting:['meets','council'],meets:['meeting'],road:['rd','street'],avenue:['ave'],school:['schools','school board'],housing:['zoning','variance','units'],election:['ballot','votes','nov 3'],garage:['parking'],sheriff:['sheriff'],lot:['parking'],facebook:['facebook','social media'],twitter:['x','social media'],instagram:['instagram','social media'],social:['social media'],halloween:['trick-or-treat','parade'],trash:['trash','recycling','bins'],recycling:['trash','bins'],price:['median','sale price'],prices:['median','sale price'],home:['median','housing'],homes:['median','housing'],house:['housing','median'],poll:['vote','ward'],polls:['vote','ward'],polling:['vote','ward'],november:['nov','election day'],nov:['november','election day'],october:['oct'],oct:['october']};
 function adate(s){if(!s||!/^\d{4}-\d{2}-\d{2}/.test(s))return s||'';const d=ld(s.slice(0,10));return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:d.getFullYear()===2026?undefined:'numeric'});}
 function idxAdd(o,kind,title,text,href,date,cap){title=String(title||'').trim();text=String(text||'').replace(/\s+/g,' ').trim().slice(0,cap||500);if(!title&&!text)return;o.push({kind,title,text,href,date:date||'',lc:(title+' '+text).toLowerCase()});}
-function buildIndex(){const o=[];
+function buildIndex(){if(ISSTATE())return stIndex();const o=[];
  D.issues.forEach(i=>idxAdd(o,'Issue',i.title,[i.summary,(i.points||[]).join(' '),i.status,'Next: '+i.next,(i.keywords||[]).join(' ')].join(' '),'#issue-'+i.id,'',700));
  D.council_meetings.forEach((m,k)=>{const h='#meeting-'+k;
   const gb=m.body||GB();(m.decisions||[]).forEach(d=>idxAdd(o,gb+' decision',d.title,[d.detail,d.outcome?'Outcome: '+d.outcome+'.':'',d.moved_by?'Moved by '+d.moved_by+'.':'',d.dollars?'$'+Number(d.dollars).toLocaleString()+'.':'',d.topic].join(' '),h,m.date));

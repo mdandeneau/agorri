@@ -18,28 +18,51 @@ const live = ((T && T.towns) || []).filter(t => t.status === 'live');
 if (T && !live.length) errs.push('towns.json has no live town');
 if (T && !live.some(t => t.id === T.default)) errs.push('towns.json default is not a live town');
 
+// A state record's own block (record.json "state"): who holds what, dates, the budget and officials. Every row needs its source.
+function checkState(P, id) {
+  const X = P.state; if (!X) { errs.push(`${id}: a State record needs a "state" block`); return; }
+  const src = s => !!(s && /^https?:\/\//.test(s.url || '')); const day = d => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
+  if (!day(X.as_of)) errs.push(`${id}: state.as_of needs a date (YYYY-MM-DD)`);
+  const rows = (X.control || {}).rows || []; if (!rows.length) errs.push(`${id}: state.control.rows is empty`);
+  rows.forEach((r, i) => { if (!r.k || !r.v || !src(r.source)) errs.push(`${id}: state.control.rows[${i}] needs k, v and source.url`); if (String(r.v).length > 16) errs.push(`${id}: state.control.rows[${i}] value "${r.v}" is too long for a tile`); });
+  (X.dates || []).forEach((d, i) => { if (!day(d.date) || !d.title || !src(d.source)) errs.push(`${id}: state.dates[${i}] needs date, title and source.url`); else if (d.date < today) warns.push(`${id}: state.dates "${d.title}" is past; update or remove it`); });
+  const B = X.budget;
+  if (!B) errs.push(`${id}: state.budget missing`);
+  else { if (!B.totalLabel || !(B.total > 0) || !src(B.source)) errs.push(`${id}: state.budget needs total, totalLabel and source.url`);
+    const M = B.sources_of_money || []; M.forEach((x, i) => { if (!x.label || !x.text || typeof x.amount !== 'number') errs.push(`${id}: state.budget.sources_of_money[${i}] needs label, text and amount`); });
+    const sum = M.reduce((a, x) => a + (x.amount || 0), 0); if (M.length && B.total && Math.abs(sum - B.total) > B.total * 0.01) errs.push(`${id}: state.budget.sources_of_money adds to ${sum.toFixed(2)}, not the total ${B.total}`);
+    (B.changes || []).forEach((c, i) => { if (!c.label || !c.text || !c.pct || typeof c.delta !== 'number') errs.push(`${id}: state.budget.changes[${i}] needs label, text, pct and delta`); else if ((c.delta < 0) !== /^-/.test(c.text)) errs.push(`${id}: state.budget.changes "${c.label}" sign of delta and text disagree`); }); }
+  const G = (X.officials || {}).groups || []; if (!G.length) errs.push(`${id}: state.officials.groups is empty`);
+  G.forEach(g => (g.people || []).forEach((p, i) => { if (!p.name || !p.office || !src(p.source)) errs.push(`${id}: state official ${p.name || g.title + '[' + i + ']'} needs name, office and source.url`); }));
+  (P.issues || []).forEach(x => { if (!(x.sources || []).some(src)) errs.push(`${id}: issue ${x.id} needs a source with a url`); });
+  (P.council_meetings || []).forEach(m => (m.decisions || []).forEach(d => { if (!d.title || !src(d.source)) errs.push(`${id}: decision "${d.title || '?'}" on ${m.date} needs title and source.url`); }));
+}
+
 // A region (towns.json "subtowns") has one record per town: check each one with the shared files.
 const units = live.flatMap(t => t.files && t.files.records ? Object.entries(t.files.records).map(([k, r]) => ({ ...t, id: t.id + ':' + k, files: { ...t.files, record: r } })) : [t]);
 for (const t of units) {
   const id = t.id, f = t.files || {};
-  for (const k of ['record', 'local', 'beyond', 'feeds']) if (!f[k]) errs.push(`${id}: towns.json files.${k} missing`); else if (!exists(f[k])) errs.push(`${id}: towns.json points to missing ${f[k]}`);
+  // A state page (kind "State") has no wards, tax rate, local desk or county-state-federal file; it carries a "state" block instead.
+  const STATE = t.kind === 'State';
+  for (const k of STATE ? ['record', 'local', 'feeds'] : ['record', 'local', 'beyond', 'feeds']) if (!f[k]) errs.push(`${id}: towns.json files.${k} missing`); else if (!exists(f[k])) errs.push(`${id}: towns.json points to missing ${f[k]}`);
   const load = k => { if (!f[k] || !exists(f[k])) return null; try { return read(f[k]); } catch (e) { errs.push(`${id}: ${f[k]} does not parse: ${e.message}`); return null; } };
   const P = load('record'), L = load('local'), B = load('beyond'), F = load('feeds');
   if (P) {
     for (const k of ['about', 'issues', 'council_meetings', 'board_meetings', 'officials', 'budget', 'town', 'roll_call_votes', 'topics']) if (!(k in P)) errs.push(`${id}: record missing ${k}`);
     const tw = P.town || {};
-    for (const k of ['name', 'body', 'bodyShort', 'registeredByWard', 'sources']) if (tw[k] == null) errs.push(`${id}: record town.${k} missing`);
-    for (const k of ['registeredVoters', 'turnout2025']) if (!(k in tw)) errs.push(`${id}: record town.${k} missing`); else if (tw[k] == null) warns.push(`${id}: town.${k} not published (null)`);
+    for (const k of STATE ? ['name', 'body', 'bodyShort', 'sources'] : ['name', 'body', 'bodyShort', 'registeredByWard', 'sources']) if (tw[k] == null) errs.push(`${id}: record town.${k} missing`);
+    if (!STATE) for (const k of ['registeredVoters', 'turnout2025']) if (!(k in tw)) errs.push(`${id}: record town.${k} missing`); else if (tw[k] == null) warns.push(`${id}: town.${k} not published (null)`);
     if (!(P.officials && (P.officials.council || []).length)) errs.push(`${id}: officials.council is empty`);
     const lasts = (P.officials && P.officials.council || []).map(c => c.last); if (new Set(lasts).size !== lasts.length) errs.push(`${id}: two officials share a "last" key; use "F. Last"`);
     (P.council_meetings || []).forEach((m, i) => { if (!m.date || !m.minutes_url) errs.push(`${id}: council_meetings[${i}] needs date and minutes_url`); if (!m.attendance) errs.push(`${id}: council_meetings[${i}] needs attendance`); });
     (P.board_meetings || []).forEach((m, i) => { if (!m.date || !m.record_url || !m.body) errs.push(`${id}: board_meetings[${i}] needs body, date and record_url`); });
     (P.issues || []).forEach((x, i) => { for (const k of ['id', 'title', 'topic', 'status', 'summary', 'points', 'keywords', 'sources', 'related']) if (x[k] == null) errs.push(`${id}: issues[${i}] missing ${k}`); });
     for (const key of ['council_meetings', 'board_meetings']) { const d = (P[key] || []).map(m => m.date); if (d.join() !== [...d].sort().reverse().join()) errs.push(`${id}: ${key} must be newest first`); }
-    const bg = P.budget || {}; if (!bg.taxRate || !(bg.taxRate.fy27Estimate || bg.taxRate.fy26)) errs.push(`${id}: budget.taxRate needs fy27Estimate or fy26`);
+    const bg = P.budget || {}; if (!STATE && (!bg.taxRate || !(bg.taxRate.fy27Estimate || bg.taxRate.fy26))) errs.push(`${id}: budget.taxRate needs fy27Estimate or fy26`);
+    if (STATE) checkState(P, id);
     if (P.about && daysAgo(P.about.as_of) > 10) warns.push(`${id}: record as_of is ${daysAgo(P.about.as_of)} days old`);
   }
-  if (L) {
+  if (L && !STATE) {
     (L.notices || []).forEach((n, i) => { if (!n.date || !n.title || !n.source || !n.source.url) errs.push(`${id}: notices[${i}] needs date, title and source.url`); });
     (L.events || []).forEach((e, i) => { if (!e.date || !e.title || !e.url) errs.push(`${id}: events[${i}] needs date, title and url`); });
     const seen = new Set(); (L.events || []).forEach(e => { const k = e.date + '|' + e.title; if (seen.has(k)) errs.push(`${id}: duplicate event ${k}`); seen.add(k); });
@@ -70,15 +93,15 @@ for (const t of units) {
   // ---- consistency: every section of a live town refreshed together, and shapes the page relies on ----
   if (!t.paused) {
     const fresh = (what, d, max) => { if (!d) { stale(`${id}: ${what} has no as_of`); return; } const n = daysAgo(d); if (n > max) stale(`${id}: ${what} is ${n} days old (limit ${max})`); };
-    if (P && P.about) fresh('record', P.about.as_of, 3);
-    if (L) { fresh('local', L.as_of, 7); fresh('events', L.events_as_of, 1); if (L.paper) fresh('paper headlines', L.paper.asOf, 1); if (L.safety) fresh('safety', L.safety.as_of, 3); }
+    if (P && P.about) fresh('record', P.about.as_of, STATE ? 8 : 3);
+    if (L && !STATE) { fresh('local', L.as_of, 7); fresh('events', L.events_as_of, 1); if (L.paper) fresh('paper headlines', L.paper.asOf, 1); if (L.safety) fresh('safety', L.safety.as_of, 3); }
     const SF = opt('safety'); if (SF) fresh('safety file', SF.as_of, 3);
     if (BZ) fresh('business', BZ.as_of, 7); if (PK) fresh('parks', PK.as_of, 7); if (SC) fresh('schools', SC.as_of, 7); if (FA) fresh('faith', FA.as_of, 14);
     if (SP) fresh('sports', SP.as_of, 3); if (MK) { fresh('market', MK.as_of, 7); fresh('market sales', MK.sales_as_of, 3); }
     if (B) fresh('beyond', B.as_of, 30);
     if (CD && CD.election && CD.election.date >= today) fresh('candidates', CD.as_of, 7);
     if (FT) fresh('featured', FT.as_of, 3);
-    if (CS) fresh('costs', CS.as_of, 7); if (BZ && BZ.jobs) fresh('jobs', BZ.jobs.as_of, 7);
+    if (CS) fresh('costs', CS.as_of, STATE ? 8 : 7); if (BZ && BZ.jobs) fresh('jobs', BZ.jobs.as_of, 7);
   }
   if (SP) {
     // a team whose source stopped updating is left honest: recordAsOf stays old, needs_review says why, and it is exempt from the same-date rule
@@ -124,6 +147,7 @@ for (const t of units) {
   }
   // a Town (or a region of towns) should not call itself a city in its own notes and labels
   if (t.kind === 'Town' || t.subtowns) { const ntxt = JSON.stringify([L && L.note, BZ && BZ.note, PK && PK.note, MK && MK.note, SP && SP.note, SC && SC.note, CS && CS.note, BZ && BZ.jobs && BZ.jobs.note]); if (/\bthe city\b|City Hall|city's/i.test(ntxt)) warns.push(`${id}: a data note says "city" for a town; say town`); }
+  if (STATE) { const stxt = JSON.stringify([P && P.state, P && P.issues, CS && CS.note]); if (/\bthe city\b|City Hall|Town Hall|\bthe town\b/i.test(stxt)) warns.push(`${id}: state data says "the city" or "the town"; name the place or say the state`); }
   const txt = JSON.stringify([P, L, B, PK, BZ, CD, QS, SP, MK, SC, FA, FT, CS, CN]);
   if (txt.includes('—')) errs.push(`${id}: em dash found in data (house style: none)`);
 }

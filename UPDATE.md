@@ -1,6 +1,6 @@
 # Daily refresh runbook
 
-This is what the scheduled Agorri refresh does every morning, for every town with `"status": "live"` in `towns.json` except towns marked `"paused"` (Nashua since Nov 1, 2026: its page stays up with a banner and is not refreshed). Today that means Portsmouth, the Mount Washington Valley and San Francisco. A person can follow it too.
+This is what the scheduled Agorri refresh does every morning, for every town with `"status": "live"` in `towns.json` except towns marked `"paused"` (Nashua since Nov 1, 2026: its page stays up with a banner and is not refreshed). Today that means Portsmouth, the Mount Washington Valley and San Francisco. A person can follow it too. A place with `"kind": "State"` (New Hampshire) is not a town: skip the daily town steps for it and follow "State pages" below.
 
 All towns share one page (`index.html`). Only edit data in `data/<town>/`. Never edit `index.html` or `functions/` during a refresh.
 
@@ -65,9 +65,19 @@ Use the source lists further down for anything the inbox does not cover (events,
 9. **Officials** (`beyond.json`, and `record.json` officials after a city election). Update winners from official results. Until results are certified, label them unofficial in `status`.
 9b. **Results** (`candidates.json`, optional, only when the official count is readable). Add `result: {votes, pct, won: true/false, source}` to each candidate from the official count (NH Secretary of State or the City Clerk), set `note` to say results are unofficial until certified, and leave the page up for 30 days. Then remove `candidates.json` from the town's files in `towns.json` until the next election's filing period, and drop the `cand-*` feed sources from `feeds.json`.
 
+## State pages (New Hampshire), every Monday and on any day the state decides something
+The state page (`data/new-hampshire/`) shows what the state is deciding, the state budget, state officials and statewide costs. `check.mjs --strict` allows its record and costs 8 days, so it must be re-read at least weekly. Field definitions are under "State pages" in `docs/DATA_GUIDE.md`.
+S1. **Decisions** (`record.json` `council_meetings`): add what the Legislature, the Executive Council or the governor decided since the newest entry (a bill passed or killed on the floor, a veto, an override, a contract or nominee the council voted on). Title, detail, outcome exactly as reported, and the source. Newest first.
+S2. **Being decided** (`record.json` `issues`): update `status`, `next` and `points` for each issue as bills get numbers, hearings and votes. Add an issue when a statewide question is before the Legislature, the council or the governor and at least one source lays out who proposes what; drop one when it is settled and move the outcome to S1. Keep sponsors' names, parties and towns as the source prints them. No characterizing.
+S3. **Who holds what and officials** (`state.control`, `state.officials`): after a swearing-in, a special election, a resignation or an appointment, update the rows and the people. Remove `elect: true` once someone takes office (Jan. 6, 2027 for the council and the Secretary of State), and delete the "until Jan. 6" council group that day. When sources disagree on a count, say so in the row and in `state.notYet`.
+S4. **Dates** (`state.dates`): remove past dates; add hearing, session, budget and rate dates the sources give.
+S5. **Budget** (`state.budget`): changes only when a budget is proposed, amended or signed. From Feb. 15, 2027, add the governor's proposal as its own facts and keep the enacted budget's figures as they are until a new one is signed.
+S6. **Cost of living** (`costs.json`): the same weekly pass as a town's (step 6c), statewide figures only.
+S7. Set `about.as_of`, `state.as_of` and `costs.as_of` to today, and `about.documents_used` to the number of sources read. If nothing changed, still re-read the sources and move the dates, so the page's "Checked" date is true.
+
 ## Before pushing
 10. Run `node scripts/check.mjs --strict` (checks every live town; in strict mode a section that was not refreshed today is an ERROR, so every section moves together: record within 3 days, events and paper headlines daily, safety within 3 days, sports every team on the same date, local, business, parks, schools and market within a week). Fix every ERROR. Mention WARNs in the summary.
-10b. Run `node scripts/scan.mjs` (renders every page of every live town headless and fails on a JavaScript error, leaked code or placeholders, a link to a page that does not exist, Home disagreeing with a tab page, or "the city" on a town's page). Fix every PROBLEM. Both scripts also run in GitHub Actions on every push (`.github/workflows/check.yml`). CI runs check.mjs without --strict, so stale sections are warnings there and only broken data or pages turn it red.
+10b. Run `node scripts/scan.mjs` (renders every page of every live town and state headless and fails on a JavaScript error, leaked code or placeholders, a link to a page that does not exist, Home disagreeing with a tab page, or "the city" on a town's page). Fix every PROBLEM. Both scripts also run in GitHub Actions on every push (`.github/workflows/check.yml`). CI runs check.mjs without --strict, so stale sections are warnings there and only broken data or pages turn it red.
 11. Commit to `main` as "Daily refresh YYYY-MM-DD: what changed" and push. Cloudflare redeploys in about a minute.
 12. End with a short summary per town: what was added, what was removed, anything marked needs_review, any source that failed.
 
@@ -111,3 +121,9 @@ North Conway is a village of the Town of Conway, so its record is the Town of Co
 - Police: https://conwaypdnh.gov. Its Logs page links to a public Google Drive folder of daily dispatch logs, but Drive blocks automated reading, so there is no daily digest; the Conway Daily Sun prints the log now and then (add it to `police.recent` as a news item). Fire in North Conway: North Conway Water Precinct.
 - Other valley police figures: Tamworth posts monthly stats at https://www.tamworthnh.gov/1386/Police-Stats---2026 (one document per month; add each new month to Tamworth's `police.stats` as "Calls for service, <Month YYYY>", plus arrests and crashes). Bartlett, Jackson, Madison and Freedom publish yearly totals only in their annual town reports.
 
+## New Hampshire state sources
+- Election results and party counts: https://www.multistate.us/elections/state/new-hampshire
+- State House news: https://www.nhpr.org/nh-news (NHPR), https://www.newsfromthestates.com/ (New Hampshire Bulletin stories), https://www.bostonglobe.com/metro/new-hampshire/ (headlines and facts only; skip paywalled text)
+- State budget: https://nhfpi.org/resource/the-state-budget-for-fiscal-years-2026-and-2027/ (enacted budget), https://nasbo.connectedcommunity.org/mainsite/resources/newhampshire-budget (budget calendar)
+- Cost of living: the same sources as the towns (step 6c): EIA weekly heating fuel table, AAA state averages, New Hampshire Association of Realtors figures as reported, New Hampshire Housing's yearly rent report as reported, Eversource default rate notices
+- Known gaps (Dec 9, 2026): the Legislature's own website (gc.nh.gov) could not be read, so bill numbers, hearing dates and roll calls come from news reports; Executive Council agendas and minutes; a dollar total for each budget category; electric rates for Unitil, Liberty and the New Hampshire Electric Co-op. Sources differ by one seat on the House count (293 to 106 in a count updated Dec. 8, 292 to 107 in reports from Dec. 1 to 3).
