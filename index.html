@@ -1884,42 +1884,39 @@ a.r7-st:hover span{text-decoration:underline}
 /* ---- Layout 9: talk first (shares Layout 8's menus and its .l8-* pieces) ---- */
 .d9-hero{height:132px}
 @media (max-width:640px){.d9-hero{height:104px}.d9-hero .hero2-txt h1{font-size:21px}.d9-hero .hero2-txt{bottom:12px}}
-.d9-grid{display:grid;grid-template-columns:minmax(0,620px) minmax(0,1fr);gap:32px;align-items:start}
-.d9-col,.d9-aside{display:flex;flex-direction:column;gap:16px;min-width:0}
-@media (max-width:980px){.d9-grid{grid-template-columns:minmax(0,1fr);gap:24px}.d9-col,.d9-aside{max-width:640px}}
-.d9-compose .tkc.compact{margin:0;padding:10px 12px;border-radius:14px}
+.d9-one{display:flex;flex-direction:column;gap:16px;width:100%;max-width:600px;margin:0 auto;min-width:0}
+.d9-one .hero2{margin:0}
+.d9-one .d9-hero .hero2-txt h1{font-size:26px;line-height:1.15}
+.d9-compose .tkc.compact{margin:0;padding:10px 12px;border:0;border-radius:14px}
 .d9-compose .tkc-title{height:42px;padding:0 16px;border:1px solid transparent;border-radius:999px;background:var(--bg);font-weight:500}
 .d9-compose .tkc:focus-within .tkc-title{background:var(--surface);border-color:var(--line);border-radius:10px}
+.d9-one .askcard{box-shadow:none;border:0;border-radius:14px;padding:16px 18px}
+.d9-one .askcard .qhead .muted,.d9-one .askcard .ibar,.d9-one .askcard .qrow>.intb,.d9-one .askcard .qrow>.cmtb{display:none}
 .d9-feedwrap{display:flex;flex-direction:column;gap:14px}
-.d9-feed{display:flex;flex-direction:column;gap:16px}
-.d9-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px;box-shadow:none;border:1px solid var(--line)}
+.d9-feed{display:flex;flex-direction:column;gap:12px}
+.d9-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px 10px;box-shadow:none;border:0;border-radius:14px}
 .d9-card.d9-h{display:none}
 .d9-hd{display:flex;align-items:center;gap:10px;min-width:0}
 .d9-ic{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-soft-ink)}
 .d9-who{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1;line-height:1.25}
 .d9-who b{font-size:14.5px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .d9-who span{font-size:12.5px;color:var(--muted);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.d9-go{flex:none;font-size:12.5px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
-.d9-go:hover{color:var(--accent)}
-.d9-t{font-size:16px;font-weight:600;line-height:1.4;color:var(--ink);text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.d9-t{font-size:16.5px;font-weight:600;line-height:1.4;color:var(--ink);text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .d9-t:hover{color:var(--accent)}
-.d9-d{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.d9-last{display:flex;align-items:baseline;gap:6px;width:100%;padding:8px 12px;border:0;border-radius:10px;background:var(--soft);color:var(--ink2);font:inherit;font-size:13.5px;text-align:left;cursor:pointer}
+.d9-last{display:flex;align-items:baseline;gap:6px;width:100%;padding:8px 12px;border:0;border-radius:10px;background:var(--bg);color:var(--ink2);font:inherit;font-size:13.5px;text-align:left;cursor:pointer}
 .d9-last b{flex:none;color:var(--ink)}
 .d9-lt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .d9-n{flex:none;font-size:12.5px;color:var(--muted)}
-.d9-act{display:flex;align-items:center;gap:6px}
-.d9-say{flex:1;min-width:0;display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);font:inherit;font-size:14px;text-align:left;cursor:pointer}
-.d9-say span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.d9-qs{display:none}
-.d9-say:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--ink2)}
+.d9-act{display:flex;align-items:center;gap:4px;margin:0 -8px;padding-top:6px;border-top:1px solid var(--line)}
+.d9-say{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.d9-say:hover{background:var(--soft);color:var(--ink)}
 .d9-say svg{flex:none;width:16px;height:16px}
+.d9-act .intb{height:34px;padding:0 10px;font-size:13.5px}
+.d9-go{margin-left:auto;padding:0 10px;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+.d9-go:hover{color:var(--accent)}
 .d9-post .tk{border:0;padding:0;box-shadow:none}
 .d9-morebtn{align-self:center}
-.d9-else{align-self:center;font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none}
-.d9-else:hover{color:var(--accent)}
-.d9-aside>.card{box-shadow:none;border:1px solid var(--line)}
-.d9-latest{display:flex;flex-direction:column;gap:6px}
+.d9-latest{display:flex;flex-direction:column;gap:6px;box-shadow:none;border:0;border-radius:14px}
 .d9-latest h2{margin:0 0 2px;font-size:15px}
 .d9-ll{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .d9-ll li{border-top:1px solid var(--line)}
@@ -1928,12 +1925,8 @@ a.r7-st:hover span{text-decoration:underline}
 .d9-ll a .d9-lt{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .d9-lw{font-size:12px;color:var(--muted)}
 .d9-ll a:hover .d9-lt{color:var(--accent)}
-.d9-mailc{display:flex;flex-direction:column;gap:6px;padding:14px 16px}
-.d9-mailc b{font-size:14.5px}
-.d9-mailc .muted{font-weight:500}
-.d9-mailc .btn{align-self:flex-start;margin-top:4px}
-.d9-mailc svg{vertical-align:-2px}
-@media (max-width:640px){.d9-go{display:none}.d9-ql{display:none}.d9-qs{display:inline}}
+.d9-mail{display:flex;justify-content:center;font-size:13px}
+.d9-mail .mailline{padding:0}
 @media (max-width:640px){.d9-card{padding:14px}.d9-fh h2{font-size:20px}.d9-t{font-size:16px}}
 /* ---- State pages and the zoom button (Dec 9, 2026) ---- */
 .zoombtn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 13px 0 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;flex-shrink:0;cursor:pointer}
@@ -4901,7 +4894,7 @@ function sub8(h){const k=t8(h);const g=k==='dec'?{name:'Decisions',pages:DEC8()}
  return `<nav class="l8-sub" aria-label="${esc(g.name)}">${g.pages.map(p=>`<a href="#${p[0]}"${p[0]===h?' class="on" aria-current="page"':''}>${esc(p[1])}</a>`).join('')}</nav>`;}
 function nav8(h,L,TIP,I){const p=p8(h),tp=t8(h);const svg=k=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]||I8[k]||''}</svg>`;
  return L.map(l=>`<a href="#${l[0]}" class="${p===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${esc(TIP[l[0]]||'')}"${p===l[0]?' aria-current="page"':''}>${svg(l[0])}<span class="lbl">${l[1]}</span></a>`).join('')
- +`<div class="navrec lbl"><span class="navrec-h">Topics</span>${X8().map(x=>`<a href="#${x.pages[0][0]}" class="${tp===x.id?'on':''}">${esc(x.name)}</a>`).join('')}</div>`
+ +(LAYOUT()==='9'?'':`<div class="navrec lbl"><span class="navrec-h">Topics</span>${X8().map(x=>`<a href="#${x.pages[0][0]}" class="${tp===x.id?'on':''}">${esc(x.name)}</a>`).join('')}</div>`)
  +`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button>`;}
 
 /* ================= New construction =================
@@ -5031,9 +5024,10 @@ function pageExplore(){const card=(href,ic,name,d,pages)=>`<section class="card 
  <div class="ex8">${X8().map(x=>card(x.pages[0][0],x.ic,x.name,x.d,x.pages)).join('')}${card('issues','issues','Decisions',`What the ${CW()} ${CWIS()} deciding now, every meeting and vote, and what is happening around town`,DEC8())}</div>
  ${foot()}`;}
 /* ================= Layout 9: talk first =================
-   A variation of Layout 8 (same four places and topics). Home is one quiet feed, newest first: a box to say something,
-   then one card per topic. A card has five parts and no more: who it is from and when, the headline, a line of detail
-   when the headline needs one, the latest comment when there is one, and a single row to comment or follow. Topics come
+   A variation of Layout 8 (same four places; the sidebar lists only those four, and the topics live under Explore).
+   Home is one quiet column, newest first: a box to say something, the question of the day, then one card per topic. A
+   card has four parts and no more: who it is from and when, the headline, the latest comment when there is one, and a
+   single row to comment, follow or open the source. Topics come
    from the public record (notices, board agendas and decisions, the governing body's decisions) and from residents' own
    ideas and questions. No ranking by likes or comment counts. */
 const D9_SKIP=/event|arts|library|volunteer|holiday|election|closure/i;
@@ -5064,25 +5058,21 @@ function d9Items(){if(!LX||!D)return [];const from=addDays(TODAY,-21),ahead=addD
  out.sort((a,b)=>String(b.day).localeCompare(String(a.day))||String(a.soon).localeCompare(String(b.soon)));return out.slice(0,18);}
 function d9Card(it){if(it.src==='post')return `<article class="card d9-card d9-post">${tkRow(it.x)}</article>`;
  const list=tkFor(it.ref.t,it.ref.id).slice().sort((a,b)=>b.at.localeCompare(a.at));const n=list.reduce((s,x)=>s+1+tkReplies(x.key).length,0);const last=list[0];const R=esc(JSON.stringify(it.ref));
- const count=/^\d+ (item|decision)s?\b/.test(it.line||'')&&it.line.length<40;const desc=count?'':it.line;
+ const count=/^\d+ (item|decision)s?\b/.test(it.line||'')&&it.line.length<40;
  const meta=[it.when||(it.posted?'Posted '+d9Day(it.posted):''),count?it.line:'',it.cmt?'new comment '+ago(it.cmt):''].filter(Boolean).join(' · ');
  const ext=it.ext?' target="_blank" rel="noopener"':'';
  return `<article class="card d9-card">
-  <div class="d9-hd"><span class="d9-ic">${ic8(it.src==='notice'?(D9_IC[it.tag]||'local'):'issues',18)}</span><div class="d9-who"><b>${esc(it.tag)}${isNewDate(it.day)?' '+NEWDOT:''}</b>${meta?`<span>${esc(meta)}</span>`:''}</div><a class="d9-go" href="${esc(it.href)}"${ext}>${esc(D9_GO[it.go]||it.go)}</a></div>
-  <a class="d9-t" href="${esc(it.href)}"${ext}>${esc(it.title)}</a>${desc?`<p class="d9-d">${esc(desc)}</p>`:''}
-  ${last?`<button type="button" class="d9-last" data-tkthread="${R}"><b>${esc(tkWho(last))}</b><span class="d9-lt">${esc(String(last.title||last.body||'').slice(0,160))}</span><span class="d9-n">${n>1?n+' comments':ago(last.at)}</span></button>`:''}
-  <div class="d9-act"><button type="button" class="d9-say" data-d9say="${esc(JSON.stringify({ref:it.ref,s:''}))}" aria-label="${esc('Comment on '+it.title)}">${BUBBLE}<span class="d9-ql">${esc(it.q)}</span><span class="d9-qs">What do you think?</span></button>${intBtn(it.ref,{sm:true})}</div></article>`;}
+  <div class="d9-hd"><span class="d9-ic">${ic8(it.src==='notice'?(D9_IC[it.tag]||'local'):'issues',18)}</span><div class="d9-who"><b>${esc(it.tag)}${isNewDate(it.day)?' '+NEWDOT:''}</b>${meta?`<span>${esc(meta)}</span>`:''}</div></div>
+  <a class="d9-t" href="${esc(it.href)}"${ext}>${esc(it.title)}</a>
+  ${last?`<button type="button" class="d9-last" data-tkthread="${R}"><b>${esc(tkWho(last))}</b><span class="d9-lt">${esc(String(last.title||last.body||'').slice(0,160))}</span><span class="d9-n">${ago(last.at)}</span></button>`:''}
+  <div class="d9-act"><button type="button" class="d9-say" data-d9say="${esc(JSON.stringify({ref:it.ref,s:'',q:it.q}))}" aria-label="${esc('Comment on '+it.title)}">${BUBBLE}<span>${n?n+' comment'+(n===1?'':'s'):'Comment'}</span></button>${intBtn(it.ref)}<a class="d9-go" href="${esc(it.href)}"${ext}>${esc(D9_GO[it.go]||it.go)}</a></div></article>`;}
 /* the comment row opens the item's thread with the composer ready (posting checks the address, then the house rules) */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-d9say]');if(!b)return;e.preventDefault();let r;try{r=JSON.parse(b.dataset.d9say);}catch(x){return;}openThread(r.ref);
- const t=$('sheet').querySelector('.tkc-body');if(t){t.value=r.s||'';t.focus();try{t.setSelectionRange(t.value.length,t.value.length);}catch(x){}}});
+ const t=$('sheet').querySelector('.tkc-body');if(t){t.value=r.s||'';if(r.q)t.placeholder=r.q;t.focus();try{t.setSelectionRange(t.value.length,t.value.length);}catch(x){}}});
 let D9_MORE=false;document.addEventListener('click',e=>{const b=e.target.closest('[data-d9more]');if(!b)return;D9_MORE=true;document.querySelectorAll('.d9-card.d9-h').forEach(c=>c.classList.remove('d9-h'));b.remove();});
-/* What the chips above the feed can narrow it to. A chip shows only when something in the feed matches it. */
-let D9_F='all';const D9_FS=[['all','All',()=>true],['up','Coming up',it=>it.src!=='post'&&(!!it.up||/^(Meets|On) /.test(it.when||''))],['done','Decided',it=>/^Decided/.test(it.when||'')],['res','From residents',it=>it.src==='post'||!!it.cmt]];
-document.addEventListener('click',e=>{const b=e.target.closest('[data-d9f]');if(!b)return;D9_F=b.dataset.d9f;D9_MORE=false;rerender();});
 function d9Compose(){return `<section class="d9-sec d9-compose" aria-label="Say something">${tkComposer({id:'d9',kinds:['idea'],kind:'idea',compact:true,showRef:false}).replace(/placeholder="[^"]*"/,'placeholder="'+esc('Share an idea or a question about '+TN())+'"')}</section>`;}
-function d9Feed(){const all=d9Items();const F=D9_FS.filter(f=>f[0]==='all'||all.some(f[2]));if(!F.some(f=>f[0]===D9_F))D9_F='all';const items=all.filter(D9_FS.find(f=>f[0]===D9_F)[2]);const SHOW=D9_MORE?99:5;
+function d9Feed(){const items=d9Items();const SHOW=D9_MORE?99:5;
  return `<section class="d9-sec d9-feedwrap" aria-labelledby="d9f-h"><h2 id="d9f-h" class="sr">New in ${esc(TN())}, newest first</h2>
- ${F.length>2?`<div class="chips d9-chips" role="group" aria-label="Show">${F.map(f=>`<button type="button" data-d9f="${f[0]}" class="${D9_F===f[0]?'on':''}" aria-pressed="${D9_F===f[0]}">${f[1]}</button>`).join('')}</div>`:''}
  ${items.length?`<div class="d9-feed">${items.map((it,i)=>d9Card(it).replace('class="card d9-card',`class="card d9-card${i>=SHOW?' d9-h':''}`)).join('')}</div>${items.length>SHOW?`<button type="button" class="btn d9-morebtn" data-d9more>Show ${items.length-SHOW} more</button>`:''}`
   :`<div class="card"><p class="muted" style="margin:0">Nothing new in the public record in the last three weeks. Start a conversation with the box on this page, or see <a href="#issues">what is being decided</a>.</p></div>`}</section>`;}
 /* Shown only once residents have said something: an empty list is one more box to read past. */
@@ -5090,17 +5080,14 @@ function d9Latest(){const all=(window.TALK&&TALK.ready)?tkVisible().filter(x=>(x
  return `<section class="card d9-sec d9-latest" aria-labelledby="d9l-h"><h2 id="d9l-h">Latest comments</h2>
  <ul class="d9-ll">${L.map(x=>{const p=x.parent?tkFind(x.parent):null;const c=tkCtx((p||x).ref);return `<li><a href="#talk-${esc((p||x).key)}"><span class="d9-lw">${esc(tkWho(x))} · ${ago(x.at)}${c&&c.label?' · on '+esc(c.label):''}</span><span class="d9-lt">${esc(String(x.title||x.body||'').slice(0,140))}</span></a></li>`;}).join('')}</ul>
  <a class="l8-all" href="#talk">All of Talk ›</a></section>`;}
-function d9Mail(){if(mailOn())return `<section class="card d9-sec d9-mailc">${mailLine()}</section>`;
- return `<section class="card d9-sec d9-mailc" aria-labelledby="d9m-h"><b id="d9m-h">Get an email when something changes</b><span class="muted">Tap ${STAR} on anything to follow it. At most two emails a day.</span><button type="button" class="btn sm" data-mail="ask">Turn on email updates</button></section>`;}
+function d9Mail(){return `<section class="d9-sec d9-mail" aria-label="Email updates">${mailOn()?mailLine():`<div class="mailline">${MAIL_IC}<button type="button" class="linkish" data-mail="ask">Get an email when something you follow changes</button></div>`}</section>`;}
 function d9Head(){const P=TOWN&&TOWN.photo;const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const t=`What's new in ${TN()}`;
  if(!P||!P.src)return `<section class="between hhead"><div class="stack" style="gap:2px"><h1>${esc(t)}</h1><span class="muted">${d}</span></div></section>`;const u=w=>P.src.replace('{w}',w);
  return `<section class="hero2 d9-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(t)}</h1><span>${d}</span></div>${P.credit===false?'':`<a class="hero2-cr" href="${esc(P.page)}" target="_blank" rel="noopener">Photo: ${esc(P.author)}, ${esc(P.license)}</a>`}</section>`;}
 function pageHome9(){if(!WX.ok||WX.town!==TOWN.id)loadWX();
- /* the box to say something sits at the top of the feed, so the question card drops its own copy of it */
+ /* the box to say something sits at the top of the column, so the question card drops its own copy of it */
  const ask=askCard().replace(/<form class="tkc[\s\S]*?<\/form>/,'');
- return `${d9Head()}${subPicker()}${featuredBlock()}
- <div class="d9-grid"><div class="d9-col">${d9Compose()}${d9Feed()}<a class="d9-else" href="#explore">Everything else in ${esc(TN())} ›</a></div><aside class="d9-aside">${ask}${d9Latest()}${d9Mail()}</aside></div>
- ${foot({noDigest:true})}`;}
+ return `<div class="d9-one">${d9Head()}${subPicker()}${featuredBlock()}${d9Compose()}${ask}${d9Feed()}${d9Latest()}${d9Mail()}</div>${foot({noDigest:true})}`;}
 /* Buy and sell lives under Local: the next few sales and auctions, with the full list at #market */
 function marketLocal(){const M=LX&&LX.market;if(!M)return '';const up=(M.sales||[]).filter(x=>!x.date||x.date>=TODAY).sort((a,b)=>String(a.date||'').localeCompare(String(b.date||'')));
  return `<div class="sec" id="local-market"><h2>Buy and sell</h2><a href="#market">${up.length?'All '+up.length+' sales and auctions':'Surplus, estate sales, auctions'} ›</a></div>
