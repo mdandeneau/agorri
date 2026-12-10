@@ -82,6 +82,20 @@ for (const t of units) {
   if (B) { for (const k of ['people', 'levels', 'ward_reps']) if (!B[k]) errs.push(`${id}: beyond missing ${k}`);
     Object.values(B.ward_reps || {}).flat().forEach(k => { if (!B.people[k]) errs.push(`${id}: ward_reps names unknown person ${k}`); });
     (B.levels || []).forEach(l => (l.people || []).forEach(k => { if (!B.people[k]) errs.push(`${id}: level ${l.id} names unknown person ${k}`); })); }
+  // Meet your representatives: who is in office, who is elected and waiting, who is leaving, and the record each profile links
+  if (B) { const src = z => !!(z && /^https?:\/\//.test(z.url || '')); const CDx = (() => { try { return f.candidates ? JSON.parse(fs.readFileSync(new URL(f.candidates, root), 'utf8')) : null; } catch (e) { return null; } })();
+    const cids = new Set((CDx ? CDx.races || [] : []).flatMap(r => (r.candidates || []).map(c => c.id)));
+    (B.levels || []).forEach(l => (l.leaving || []).forEach(k => { if (!B.people[k]) errs.push(`${id}: level ${l.title} lists unknown person ${k} as leaving`); else if (!B.people[k].until && !B.people[k].leaving) errs.push(`${id}: beyond person ${k} is listed as leaving but has no until or leaving`); }));
+    Object.entries(B.people || {}).forEach(([k, x]) => {
+      if (x.cand && !cids.has(x.cand)) errs.push(`${id}: beyond person ${k} links candidate ${x.cand}, which is not in candidates.json`);
+      if (x.elect && x.since) errs.push(`${id}: beyond person ${k} is marked elect but has a since year`);
+      if ((x.elect || x.until || x.leaving || x.cand || x.profile) && !src(x.statusSrc)) errs.push(`${id}: beyond person ${k} needs statusSrc.url for the result it states`);
+      if (x.filing && B.money && !B.money[x.filing]) errs.push(`${id}: beyond person ${k} has filing "${x.filing}" with no entry in money`);
+      if (x.photo && (!/^https:\/\//.test(x.photo.src || '') || !x.photo.credit)) errs.push(`${id}: beyond person ${k} photo needs an https src and a credit`); });
+    Object.entries(B.money || {}).forEach(([k, m]) => (k === 'netWorth' ? [m] : [m.disclosure, m.campaign].filter(Boolean)).forEach(r => { if (!r.text || !src(r.source)) errs.push(`${id}: beyond money.${k} needs text and source.url`); }));
+    (B.notYet || []).forEach(y => { if (!y.label || !y.text) errs.push(`${id}: beyond notYet rows need label and text`); });
+    // once the file has been checked after the election, nothing in it may still call the election upcoming
+    const ed = CDx && CDx.election && CDx.election.date; if (ed && ed < today && /on the Nov\.? 3 ballot|Results are not in yet/.test(JSON.stringify(B))) (B.handover ? errs : warns).push(`${id}: beyond still describes the ${ed} election as upcoming; the winners have not been entered`); }
   if (F) (F.sources || []).forEach(s => { if (!['rss', 'atom', 'bluesky', 'links', 'x'].includes(s.type)) errs.push(`${id}: feeds bad type ${s.id}`); if (s.type !== 'bluesky' && s.type !== 'x' && !s.url) errs.push(`${id}: feed ${s.id} needs url`); if (s.type === 'links') { try { if (new RegExp(s.match).source.split('(').length < 4) errs.push(`${id}: feed ${s.id} match needs year, month and day groups`); } catch (e) { errs.push(`${id}: feed ${s.id} match is not a valid pattern`); } } });
   const opt = k => { const f = t.files && t.files[k]; if (!f) return null; try { return JSON.parse(fs.readFileSync(new URL(f, root), 'utf8')); } catch (e) { errs.push(`${id}: ${k} is not valid JSON`); return null; } };
   const PK = opt('parks'), BZ = opt('business'), CD = opt('candidates');

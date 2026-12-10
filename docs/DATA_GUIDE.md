@@ -37,6 +37,14 @@ Every live town has four files in `data/<town>/`. All towns use the same page (`
 ## beyond.json
 County, state and federal officials with sourced positions: as_of, note, ballot_note, ward_reps {ward: [person keys]}, levels[{id, title, blurb, people[]}], people {key: {name, party, office, level federal|state|house|county, since, status, statusSrc?, positions[[issue, stance, quote, where/when]], caveat?, src{label,url}, contact?}}. Update after every election from official results.
 
+This file feeds the Meet your representatives page (`#beyond`), which lists the local governing body from `record.json` first and then these people. Fields added Dec 2026:
+- A person can be in office (`since`, a year), elected and waiting (`elect: true`, with `takes` when the date is sourced, like "Jan. 6, 2027"; no `since`), or on the way out (`until`, a date label, or `leaving: true` when the end date is not sourced). `status` states the election result in a sentence and `statusSrc` (and `statusSrc2`) is where that result was read. A level lists the people on the way out under `leaving[]`; they show under Leaving office until they are removed.
+- `cand` is the person's id in `candidates.json`. The profile then shows the record gathered for the election: the AI summary, background, experience, education, votes on record and positions by topic. A state's file has no `candidates.json`, so it carries the same record inline as `profile`. Keep `candidates.json` in the town's files for as long as any `cand` points at it; before removing it, copy each linked record into this file as `profile`.
+- `filing` (legislature, state, county, federal or local) picks the Money and disclosures text from `money`: `money.<filing>.disclosure` and `.campaign` are each {text, source}, and `money.netWorth` is the one line on why no net worth is shown. Write only what the law or the filing office's page says.
+- `photo` {src (https), alt, credit, page} is optional. Add one only when the official or their office supplied it or its license is clear; without it the profile shows initials.
+- `handover` {kicker, title, text} is the note at the top of the page between an election and the day the winners take office. `electedOn` is the short date used on the "Elected" tag. `notYet` [{label, text}] is the Not shown, and why box.
+- No field holds a political label, a score or a net worth figure. Party is the one the person ran under, from the source.
+
 ## feeds.json
 Official sources for the live feed: [{id, who, platform, type rss|atom|bluesky, url | actor, person?, tag?}]. `tag: "safety"` routes police and fire feeds to the Police and fire page instead of Social. Only add accounts the office itself lists.
 

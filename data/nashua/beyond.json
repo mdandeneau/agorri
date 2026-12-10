@@ -1,7 +1,7 @@
 {
- "as_of": "2026-10-28",
- "note": "Officeholders and districts as listed by Citizens Count, the NH General Court (RSA 662:5), the NH Secretary of State, the NH Executive Council, Ballotpedia, BallotReady and news coverage, checked Oct 28, 2026. Positions are the officials' own survey answers or quoted statements, with the year. Nothing here is characterized or scored.",
- "ballot_note": "All Hillsborough County offices, the Executive Council, the State Senate and every State House seat are on the Tuesday, Nov 3, 2026 ballot, along with Governor, US Senate and US House. Results will replace the names below.",
+ "as_of": "2026-12-09",
+ "note": "Officeholders after the Nov. 3, 2026 election, checked Dec. 9, 2026. State House, State Senate, Executive Council, Governor and congressional results are from Citizens Count's general election results pages and MultiState's New Hampshire results. County results are countywide totals from the results site run by the NH House Republican caucus, which says its data is from the Secretary of State; they have not been checked against the Secretary of State's own files. The General Court's own roster still listed the previous members on Dec. 9. Votes and positions are each person's own recorded votes, survey answers or quoted statements, with the year. Nothing here is characterized or scored.",
+ "ballot_note": "The state representatives and senators elected Nov. 3 took their seats when the Legislature organized on Dec. 2. The five Executive Councilors elected Nov. 3 are sworn in Jan. 6, 2027, and the new members of Congress take office in January. Until then the outgoing officials still hold those seats and are listed under Leaving office.",
  "ward_reps": {
   "1": [
    "elberger",
@@ -9,43 +9,44 @@
    "swanson"
   ],
   "2": [
-   "rnewman",
-   "snewman",
-   "ryan"
+   "ryan",
+   "pattison",
+   "lias"
   ],
   "3": [
+   "buckley",
    "kluger",
-   "spier"
+   "thompson"
   ],
   "4": [
-   "beauchemin",
-   "davis",
-   "plamondon"
+   "beaulieu",
+   "joseph",
+   "davis"
   ],
   "5": [
-   "dolan",
-   "manohar",
-   "salvi"
+   "salvi",
+   "green",
+   "manohar"
   ],
   "6": [
    "booras",
-   "lloyd",
-   "scully"
+   "nutterupham",
+   "lloyd"
   ],
   "7": [
-   "gregg",
+   "mahoney",
    "juris",
-   "sofikitis"
+   "pedersen"
   ],
   "8": [
    "chourasia",
    "darby",
-   "telerski"
+   "shams"
   ],
   "9": [
-   "harriottgathright",
+   "oloughlin",
    "jack",
-   "ohm"
+   "harriottgathright"
   ]
  },
  "levels": [
@@ -54,9 +55,12 @@
    "title": "Federal",
    "blurb": "Two senators and one representative. Nashua is in New Hampshire's 2nd Congressional District.",
    "people": [
-    "shaheen",
     "hassan",
+    "pappas",
     "goodlander"
+   ],
+   "leaving": [
+    "shaheen"
    ]
   },
   {
@@ -65,51 +69,62 @@
    "blurb": "The Governor, your Executive Councilor (all of Nashua is in District 5) and your State Senator: Wards 1, 2 and 5 are in Senate District 12; Wards 3, 4, 6, 7, 8 and 9 are in District 13.",
    "people": [
     "ayotte",
-    "wheeler",
-    "avard",
-    "rosenwald"
+    "levesque",
+    "roy",
+    "telerski"
+   ],
+   "leaving": [
+    "wheeler"
    ]
   },
   {
    "id": "house",
    "title": "State House",
-   "blurb": "Nashua has 27 State House seats: each of its nine wards is its own three-seat district (Hillsborough 3 to 11), and no floterial district includes a Nashua ward. One Ward 3 seat has been vacant since Suzanne Vail resigned on June 15, 2026, so 26 members are listed.",
+   "blurb": "Nashua has 27 State House seats: each of its nine wards is its own three-seat district (Hillsborough 3 to 11), and no floterial district includes a Nashua ward. All 27 were filled on Nov. 3, 2026.",
    "people": [
     "elberger",
     "raymond",
     "swanson",
-    "rnewman",
-    "snewman",
     "ryan",
+    "pattison",
+    "lias",
+    "buckley",
     "kluger",
-    "spier",
-    "beauchemin",
+    "thompson",
+    "beaulieu",
+    "joseph",
     "davis",
-    "plamondon",
-    "dolan",
-    "manohar",
     "salvi",
+    "green",
+    "manohar",
     "booras",
+    "nutterupham",
     "lloyd",
-    "scully",
-    "gregg",
+    "mahoney",
     "juris",
-    "sofikitis",
+    "pedersen",
     "chourasia",
     "darby",
-    "telerski",
-    "harriottgathright",
+    "shams",
+    "oloughlin",
     "jack",
-    "ohm"
+    "harriottgathright"
    ]
   },
   {
    "id": "county",
    "title": "Hillsborough County",
-   "blurb": "The three county commissioners are the county's executive board, in charge of county finances, buildings and staff; the sheriff, registry of deeds and county attorney's office also sit under the county. Nashua is in Commissioner District 2 with Hudson, Litchfield and Pelham. Every county office is on the Nov 3 ballot.",
+   "blurb": "The three county commissioners are the county's executive board, in charge of county finances, buildings and staff; the sheriff, registry of deeds and county attorney's office also sit under the county. Nashua is in Commissioner District 2 with Hudson, Litchfield and Pelham. Every county office was on the Nov. 3, 2026 ballot.",
    "people": [
-    "soucy",
+    "dutzy",
     "newcomb",
+    "bennett",
+    "cotton",
+    "crowell",
+    "trisciani"
+   ],
+   "leaving": [
+    "soucy",
     "coughlin",
     "hogan",
     "maidment",
@@ -118,469 +133,17 @@
   }
  ],
  "people": {
-  "elberger": {
-   "name": "Susan A. Elberger",
-   "party": "D",
-   "office": "State Representative, Hillsborough 5 (Ward 1)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 1 is Hillsborough District 5, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/susan-elberger/serving/nh-house-2024-2026"
-   }
-  },
-  "raymond": {
-   "name": "Heather Raymond",
-   "party": "D",
-   "office": "State Representative, Hillsborough 5 (Ward 1)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 1 is Hillsborough District 5, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/heather-raymond/serving/nh-house-2024-2026"
-   }
-  },
-  "swanson": {
-   "name": "Dale Swanson",
-   "party": "D",
-   "office": "State Representative, Hillsborough 5 (Ward 1)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 1 is Hillsborough District 5, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/dale-swanson/serving/nh-house-2024-2026"
-   }
-  },
-  "rnewman": {
-   "name": "Ray Newman",
-   "party": "D",
-   "office": "State Representative, Hillsborough 4 (Ward 2)",
-   "level": "house",
-   "since": "2018",
-   "status": "Ward 2 is Hillsborough District 4, which elects three representatives. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/ray-newman/serving/nh-house-2024-2026"
-   }
-  },
-  "snewman": {
-   "name": "Sue A. Newman",
-   "party": "D",
-   "office": "State Representative, Hillsborough 4 (Ward 2)",
-   "level": "house",
-   "since": "2016",
-   "status": "Ward 2 is Hillsborough District 4, which elects three representatives. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/sue-newman/serving/nh-house-2024-2026"
-   }
-  },
-  "ryan": {
-   "name": "Linda V. Ryan",
-   "party": "D",
-   "office": "State Representative, Hillsborough 4 (Ward 2)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 2 is Hillsborough District 4, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/linda-v-ryan/serving/nh-house-2024-2026"
-   }
-  },
-  "kluger": {
-   "name": "Lee Ann Kluger",
-   "party": "D",
-   "office": "State Representative, Hillsborough 6 (Ward 3)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 3 is Hillsborough District 6, which elects three representatives; its third seat has been vacant since Suzanne Vail resigned on June 15, 2026. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/lee-ann-kluger/serving/nh-house-2024-2026"
-   },
-   "statusSrc": {
-    "label": "Ballotpedia, Suzanne Vail",
-    "url": "https://ballotpedia.org/Suzanne_Vail"
-   }
-  },
-  "spier": {
-   "name": "Carry Spier",
-   "party": "D",
-   "office": "State Representative, Hillsborough 6 (Ward 3)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 3 is Hillsborough District 6, which elects three representatives; its third seat has been vacant since Suzanne Vail resigned on June 15, 2026. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/carry-spier/serving/nh-house-2024-2026"
-   },
-   "statusSrc": {
-    "label": "Ballotpedia, Suzanne Vail",
-    "url": "https://ballotpedia.org/Suzanne_Vail"
-   }
-  },
-  "beauchemin": {
-   "name": "Paige Beauchemin",
-   "party": "D",
-   "office": "State Representative, Hillsborough 3 (Ward 4)",
-   "level": "house",
-   "since": "2023",
-   "status": "Ward 4 is Hillsborough District 3, which elects three representatives. Won a Nov 7, 2023 special election for this seat. Ran in the Sep 8, 2026 Democratic primary for U.S. House (NH-2), which Maggie Goodlander won; not on the Nov 3 ballot for this seat.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/paige-beauchemin/serving/nh-house-2024-2026"
-   },
-   "statusSrc": {
-    "label": "NHPR, Jun 8, 2026",
-    "url": "https://www.nhpr.org/nh-news/2026-06-08/candidate-filing-period-nh-2026-elections-midterms-newhampshire-politics"
-   }
-  },
-  "davis": {
-   "name": "Fred E. Davis, Jr.",
-   "party": "D",
-   "office": "State Representative, Hillsborough 3 (Ward 4)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 4 is Hillsborough District 3, which elects three representatives. Also served 2018 to 2020. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/fred-e-davis-jr/serving/nh-house-2024-2026"
-   }
-  },
-  "plamondon": {
-   "name": "Marc W. Plamondon",
-   "party": "D",
-   "office": "State Representative, Hillsborough 3 (Ward 4)",
-   "level": "house",
-   "since": "2023",
-   "status": "Ward 4 is Hillsborough District 3, which elects three representatives. Won a May 16, 2023 special election for this seat. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/marc-w-plamondon/serving/nh-house-2024-2026"
-   },
-   "statusSrc": {
-    "label": "Ballotpedia, Hillsborough 3",
-    "url": "https://ballotpedia.org/New_Hampshire_House_of_Representatives_Hillsborough_3"
-   }
-  },
-  "dolan": {
-   "name": "William Dolan",
-   "party": "D",
-   "office": "State Representative, Hillsborough 9 (Ward 5)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 5 is Hillsborough District 9, which elects three representatives. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/william-dolan/serving/nh-house-2024-2026"
-   }
-  },
-  "manohar": {
-   "name": "Sanjeev K. Manohar",
-   "party": "D",
-   "office": "State Representative, Hillsborough 9 (Ward 5)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 5 is Hillsborough District 9, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/sanjeev-k-manohar/serving/nh-house-2024-2026"
-   }
-  },
-  "salvi": {
-   "name": "Santosh Salvi",
-   "party": "D",
-   "office": "State Representative, Hillsborough 9 (Ward 5)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 5 is Hillsborough District 9, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/santosh-salvi/serving/nh-house-2024-2026"
-   }
-  },
-  "booras": {
-   "name": "Efstathia Booras",
-   "party": "D",
-   "office": "State Representative, Hillsborough 8 (Ward 6)",
-   "level": "house",
-   "since": "2020",
-   "status": "Ward 6 is Hillsborough District 8, which elects three representatives. Also served 2012 to 2016. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/efstathia-booras/serving/nh-house-2024-2026"
-   }
-  },
-  "lloyd": {
-   "name": "Christal Lloyd",
-   "party": "D",
-   "office": "State Representative, Hillsborough 8 (Ward 6)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 6 is Hillsborough District 8, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/christal-lloyd/serving/nh-house-2024-2026"
-   }
-  },
-  "scully": {
-   "name": "Kevin Scully",
-   "party": "R",
-   "office": "State Representative, Hillsborough 8 (Ward 6)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 6 is Hillsborough District 8, which elects three representatives. Also served 2016 to 2018. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/kevin-scully/serving/nh-house-2024-2026"
-   }
-  },
-  "gregg": {
-   "name": "Alicia Gregg",
-   "party": "D",
-   "office": "State Representative, Hillsborough 7 (Ward 7)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 7 is Hillsborough District 7, which elects three representatives. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/alicia-gregg/serving/nh-house-2024-2026"
-   }
-  },
-  "juris": {
-   "name": "Louis C. Juris",
-   "party": "D",
-   "office": "State Representative, Hillsborough 7 (Ward 7)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 7 is Hillsborough District 7, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/louis-c-juris/serving/nh-house-2024-2026"
-   }
-  },
-  "sofikitis": {
-   "name": "Catherine M. Sofikitis",
-   "party": "D",
-   "office": "State Representative, Hillsborough 7 (Ward 7)",
-   "level": "house",
-   "since": "2016",
-   "status": "Ward 7 is Hillsborough District 7, which elects three representatives. Not on the Nov 3 ballot; Citizens Count lists \"Not currently running for a NH office.\"",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/catherine-sofikitis/serving/nh-house-2024-2026"
-   }
-  },
-  "chourasia": {
-   "name": "Manoj Chourasia",
-   "party": "D",
-   "office": "State Representative, Hillsborough 11 (Ward 8)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 8 is Hillsborough District 11, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/manoj-chourasia/serving/nh-house-2024-2026"
-   }
-  },
-  "darby": {
-   "name": "William \"Will\" Darby",
-   "party": "D",
-   "office": "State Representative, Hillsborough 11 (Ward 8)",
-   "level": "house",
-   "since": "2022",
-   "status": "Ward 8 is Hillsborough District 11, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/william-will-darby/serving/nh-house-2024-2026"
-   }
-  },
-  "telerski": {
-   "name": "Laura Telerski",
-   "party": "D",
-   "office": "State Representative, Hillsborough 11 (Ward 8)",
-   "level": "house",
-   "since": "2018",
-   "status": "Ward 8 is Hillsborough District 11, which elects three representatives. Not running for this seat; she is the Democratic nominee for State Senate, District 13 on Nov 3.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/laura-damphousse-telerski/serving/nh-house-2024-2026"
-   },
-   "statusSrc": {
-    "label": "Citizens Count, 2026 NH Senate race",
-    "url": "https://www.citizenscount.org/candidate/laura-damphousse-telerski/running/2026-general-nh-senate"
-   }
-  },
-  "harriottgathright": {
-   "name": "Linda Harriott-Gathright",
-   "party": "D",
-   "office": "State Representative, Hillsborough 10 (Ward 9)",
-   "level": "house",
-   "since": "2018",
-   "status": "Ward 9 is Hillsborough District 10, which elects three representatives. Also served 2012 to 2014. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/linda-harriott-gathright/serving/nh-house-2024-2026"
-   }
-  },
-  "jack": {
-   "name": "Martin \"Marty\" Jack",
-   "party": "D",
-   "office": "State Representative, Hillsborough 10 (Ward 9)",
-   "level": "house",
-   "since": "2012",
-   "status": "Ward 9 is Hillsborough District 10, which elects three representatives. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/martin-marty-jack/serving/nh-house-2024-2026"
-   }
-  },
-  "ohm": {
-   "name": "Bill Ohm",
-   "party": "R",
-   "office": "State Representative, Hillsborough 10 (Ward 9)",
-   "level": "house",
-   "since": "2024",
-   "status": "Ward 9 is Hillsborough District 10, which elects three representatives. Also served 2010 to 2012 and 2014 to 2018. Two-year term, on the Nov 3 ballot for reelection.",
-   "positions": [],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/bill-ohm/serving/nh-house-2024-2026"
-   }
-  },
-  "goodlander": {
-   "name": "Maggie Goodlander",
-   "party": "D",
-   "office": "U.S. Representative, NH District 2",
-   "level": "federal",
-   "since": "2025",
-   "status": "NH-2 includes all of Nashua. Two-year term, on the Nov 3 ballot with Lily Tang Williams (R) and Robbie Mahrou (Independent/Other).",
-   "statusSrc": {
-    "label": "Citizens Count, Nashua Ward 3 ballot",
-    "url": "https://citizenscount.org/nh/hillsborough/nashua-ward-3"
-   },
-   "positions": [
-    [
-     "Campaign finance",
-     "For an amendment limiting outside funding",
-     "\"For 15 years, the Supreme Court's dead-wrong decision in Citizens United has unleashed chaos and corruption across America.\"",
-     "Campaign website, 2026"
-    ],
-    [
-     "Proof of citizenship to vote",
-     "Against",
-     "\"The right to vote is the fundamental right from which all of our rights flow.\"",
-     "Campaign website, 2026"
-    ],
-    [
-     "Housing",
-     "For limiting private equity home purchases",
-     "\"Our bipartisan bill takes practical steps to build more homes, reduce needless delays, expand financing options\"",
-     "Campaign website, 2026"
-    ],
-    [
-     "Social Security",
-     "For raising the income cap",
-     "\"the wealthy should pay their fair share into Social Security so we can ensure it's solvency into the future.\"",
-     "Debate at New England College, 2024"
-    ]
-   ],
-   "caveat": "Citizens Count shows \"No Response\" for her 2024 and 2026 Citizens Count survey questions; these quotes come from her website and a debate, as compiled by Citizens Count, and the For/Against labels are Citizens Count's.",
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/maggie-goodlander/serving/us-house-2024-2026"
-   }
-  },
-  "shaheen": {
-   "name": "Jeanne Shaheen",
-   "party": "D",
-   "office": "U.S. Senator",
-   "level": "federal",
-   "since": "2009",
-   "status": "Not seeking reelection. Her term ends in January 2027; the seat is on the Nov 3 ballot.",
-   "statusSrc": {
-    "label": "Her announcement, Mar 12, 2025",
-    "url": "https://www.shaheen.senate.gov/news/press/after-30-years-making-a-difference-jeanne-shaheen-announces-she-will-not-seek-reelection-in-2026"
-   },
-   "positions": [
-    [
-     "Federal minimum wage",
-     "For raising it",
-     "\"would increase wages for nearly thirty eight million Americans\"",
-     "Campaign website, 2015"
-    ],
-    [
-     "Abortion",
-     "Against a federal ban after 24 weeks",
-     "\"A woman needs the freedom to consider every medical option.\"",
-     "Facebook, 2018"
-    ],
-    [
-     "Dreamers",
-     "For a bipartisan plan",
-     "\"Dreamers are children, students and workers who were brought to this country through no fault of their own.\"",
-     "Facebook, 2018"
-    ],
-    [
-     "Tariffs",
-     "Against",
-     "\"Escalating this trade war will be disastrous for NH.\"",
-     "Twitter, 2018"
-    ],
-    [
-     "Border wall",
-     "Against",
-     "\"There are cost-effective ways to improve border security.\"",
-     "Twitter, 2017"
-    ],
-    [
-     "Health coverage",
-     "For keeping essential health benefits",
-     "\"we must preserve & protect all essential health benefits.\"",
-     "Twitter, 2017"
-    ]
-   ],
-   "caveat": "Statements on record date from 2015 to 2019 and may not reflect current views.",
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/jeanne-shaheen/serving/us-senate-2020-2026"
-   }
-  },
   "hassan": {
    "name": "Maggie Hassan",
    "party": "D",
    "office": "U.S. Senator",
    "level": "federal",
    "since": "2017",
-   "status": "Term runs through 2028.",
+   "status": "Not on the 2026 ballot. Her term runs through 2028.",
+   "statusSrc": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/margaret-maggie-hassan/serving/us-senate-2022-2028"
+   },
    "positions": [
     [
      "Term limits",
@@ -628,7 +191,130 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/margaret-maggie-hassan/serving/us-senate-2022-2028"
-   }
+   },
+   "filing": "federal"
+  },
+  "pappas": {
+   "name": "Chris Pappas",
+   "party": "D",
+   "office": "U.S. Senator-elect",
+   "level": "federal",
+   "elect": true,
+   "takes": "January 2027",
+   "status": "Elected to the U.S. Senate on Nov. 3, 2026, 56% to 42% over John E. Sununu (R). He is U.S. Representative for District 1 until the new Congress is seated in January 2027.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 U.S. Senate general election results",
+    "url": "https://www.citizenscount.org/elections/2026-us-senate-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://ballotpedia.org/United_States_Senate_election_in_New_Hampshire,_2026"
+   },
+   "cand": "chris-pappas",
+   "filing": "federal"
+  },
+  "shaheen": {
+   "name": "Jeanne Shaheen",
+   "party": "D",
+   "office": "U.S. Senator",
+   "level": "federal",
+   "since": "2009",
+   "until": "January 2027",
+   "status": "Did not seek reelection. Chris Pappas (D) won the seat on Nov. 3; her term ends in January 2027.",
+   "statusSrc": {
+    "label": "Her announcement, Mar 12, 2025",
+    "url": "https://www.shaheen.senate.gov/news/press/after-30-years-making-a-difference-jeanne-shaheen-announces-she-will-not-seek-reelection-in-2026"
+   },
+   "positions": [
+    [
+     "Federal minimum wage",
+     "For raising it",
+     "\"would increase wages for nearly thirty eight million Americans\"",
+     "Campaign website, 2015"
+    ],
+    [
+     "Abortion",
+     "Against a federal ban after 24 weeks",
+     "\"A woman needs the freedom to consider every medical option.\"",
+     "Facebook, 2018"
+    ],
+    [
+     "Dreamers",
+     "For a bipartisan plan",
+     "\"Dreamers are children, students and workers who were brought to this country through no fault of their own.\"",
+     "Facebook, 2018"
+    ],
+    [
+     "Tariffs",
+     "Against",
+     "\"Escalating this trade war will be disastrous for NH.\"",
+     "Twitter, 2018"
+    ],
+    [
+     "Border wall",
+     "Against",
+     "\"There are cost-effective ways to improve border security.\"",
+     "Twitter, 2017"
+    ],
+    [
+     "Health coverage",
+     "For keeping essential health benefits",
+     "\"we must preserve & protect all essential health benefits.\"",
+     "Twitter, 2017"
+    ]
+   ],
+   "caveat": "Statements on record date from 2015 to 2019 and may not reflect current views.",
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/jeanne-shaheen/serving/us-senate-2020-2026"
+   },
+   "filing": "federal"
+  },
+  "goodlander": {
+   "name": "Maggie Goodlander",
+   "party": "D",
+   "office": "U.S. Representative, NH District 2",
+   "level": "federal",
+   "since": "2025",
+   "status": "Re-elected Nov. 3, 2026, 59% to 39% over Lily Tang Williams (R). District 2 includes all of Nashua.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 U.S. House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-us-house-general-election"
+   },
+   "positions": [
+    [
+     "Campaign finance",
+     "For an amendment limiting outside funding",
+     "\"For 15 years, the Supreme Court's dead-wrong decision in Citizens United has unleashed chaos and corruption across America.\"",
+     "Campaign website, 2026"
+    ],
+    [
+     "Proof of citizenship to vote",
+     "Against",
+     "\"The right to vote is the fundamental right from which all of our rights flow.\"",
+     "Campaign website, 2026"
+    ],
+    [
+     "Housing",
+     "For limiting private equity home purchases",
+     "\"Our bipartisan bill takes practical steps to build more homes, reduce needless delays, expand financing options\"",
+     "Campaign website, 2026"
+    ],
+    [
+     "Social Security",
+     "For raising the income cap",
+     "\"the wealthy should pay their fair share into Social Security so we can ensure it's solvency into the future.\"",
+     "Debate at New England College, 2024"
+    ]
+   ],
+   "caveat": "Citizens Count shows \"No Response\" for her 2024 and 2026 Citizens Count survey questions; these quotes come from her website and a debate, as compiled by Citizens Count, and the For/Against labels are Citizens Count's.",
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/maggie-goodlander/serving/us-house-2024-2026"
+   },
+   "cand": "maggie-goodlander",
+   "filing": "federal"
   },
   "ayotte": {
    "name": "Kelly Ayotte",
@@ -636,7 +322,11 @@
    "office": "Governor of New Hampshire",
    "level": "state",
    "since": "2025",
-   "status": "Two-year term. On the Nov 3 ballot.",
+   "status": "Re-elected Nov. 3, 2026, 51% to 47% over Cinde Warmington (D). Two-year term.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH Governor general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-governor-general-election"
+   },
    "positions": [
     [
      "Education Freedom Accounts",
@@ -690,7 +380,29 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/kelly-ayotte/serving/nh-governor-2024-2026"
-   }
+   },
+   "cand": "kelly-ayotte",
+   "filing": "state"
+  },
+  "levesque": {
+   "name": "Melanie Levesque",
+   "party": "D",
+   "office": "Executive Councilor-elect, District 5",
+   "level": "state",
+   "elect": true,
+   "takes": "Jan. 6, 2027",
+   "status": "Elected Nov. 3, 2026, 54% to 46% over Councilor Dave Wheeler (R). All of Nashua is in District 5. The five-member Executive Council approves state contracts and votes on the governor's nominees.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 Executive Council general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-executive-council-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://ballotpedia.org/Melanie_Levesque"
+   },
+   "cand": "melanie-levesque",
+   "filing": "state"
   },
   "wheeler": {
    "name": "Dave Wheeler",
@@ -698,10 +410,11 @@
    "office": "Executive Council, District 5",
    "level": "state",
    "since": "2021",
-   "status": "The five-member Executive Council approves state contracts over $10,000, confirms judges and commissioners, and reviews pardon requests. All of Nashua is in District 5. Also served on the Council in earlier terms. Two-year term, on the Nov 3 ballot with Melanie Levesque (D).",
+   "until": "Jan. 6, 2027",
+   "status": "Lost his seat on Nov. 3, 2026 to Melanie Levesque (D), 46% to 54%. He serves until the new council is sworn in on Jan. 6, 2027.",
    "statusSrc": {
-    "label": "NH Executive Council, District 5",
-    "url": "https://council.nh.gov/district-5/councilor-wheeler"
+    "label": "Citizens Count, 2026 Executive Council general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-executive-council-general-election"
    },
    "positions": [
     [
@@ -734,109 +447,578 @@
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/dave-wheeler/serving/nh-exec-council-2024-2026"
    },
-   "contact": "523 Mason Road, Milford, NH 03055 (mailing address on the Council site)"
+   "contact": "523 Mason Road, Milford, NH 03055 (mailing address on the Council site)",
+   "filing": "state"
   },
-  "avard": {
-   "name": "Kevin A. Avard",
-   "party": "R",
+  "roy": {
+   "name": "Carryl Roy",
+   "party": "D",
    "office": "State Senator, District 12",
    "level": "state",
-   "since": "2020",
-   "status": "District 12 includes Nashua Wards 1, 2 and 5. Also served in the Senate 2014 to 2018. Two-year term, on the Nov 3 ballot with Carryl L. Roy (D).",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026, 52% to 48% over Sen. Kevin Avard (R). District 12 includes Nashua Wards 1, 2 and 5.",
    "statusSrc": {
-    "label": "Citizens Count, Nashua Ward 1",
-    "url": "https://citizenscount.org/nh/hillsborough/nashua-ward-1"
+    "label": "Citizens Count, 2026 NH Senate general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-senate-general-election"
    },
-   "positions": [
-    [
-     "Housing and zoning",
-     "Protect local control",
-     "\"First and foremost we have to protect local control, each community should decide their future\"",
-     "Citizens Count survey, 2026"
-    ],
-    [
-     "Education Freedom Accounts",
-     "For",
-     "\"Every child deserves an education that meets their needs.\"",
-     "Citizens Count survey, 2026"
-    ],
-    [
-     "Net metering expansion",
-     "For",
-     "\"I am the prime sponsor of that legislation and have been a longtime advocate for an all of the above approach to energy.\"",
-     "Citizens Count survey, 2026"
-    ],
-    [
-     "Nuclear development",
-     "For",
-     "\"I am a cosponsor of a number of pieces of legislation to move this important policy forward.\"",
-     "Citizens Count survey, 2026"
-    ]
-   ],
+   "positions": [],
    "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/kevin-avard/serving/nh-senate-2024-2026"
-   }
+    "label": "Candidate profile",
+    "url": "https://ballotpedia.org/Carryl_Roy"
+   },
+   "cand": "carryl-roy",
+   "filing": "legislature"
   },
-  "rosenwald": {
-   "name": "Cindy Rosenwald",
+  "telerski": {
+   "name": "Laura Telerski",
    "party": "D",
    "office": "State Senator, District 13",
    "level": "state",
-   "since": "2018",
-   "status": "District 13 includes Nashua Wards 3, 4, 6, 7, 8 and 9. Served in the NH House 2004 to 2018. Not seeking reelection; Citizens Count lists \"Not currently running for a NH office.\" The Nov 3 race is Laura Telerski (D) and Daniel J. Paul (R).",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026, 64% to 36% over Daniel J. Paul (R). District 13 includes Nashua Wards 3, 4, 6, 7, 8 and 9. She was a state representative for Ward 8 from 2018.",
    "statusSrc": {
-    "label": "Citizens Count, Nashua Ward 7",
-    "url": "https://citizenscount.org/nh/hillsborough/nashua-ward-7"
-   },
-   "positions": [
-    [
-     "Housing and zoning",
-     "For local zoning changes",
-     "\"We need tens of thousands more housing units.\"",
-     "Citizens Count survey, 2024"
-    ],
-    [
-     "Education Freedom Accounts",
-     "Against",
-     "\"More than 80% of the students receiving vouchers were already attending private schools.\"",
-     "Citizens Count survey, 2024"
-    ],
-    [
-     "School funding",
-     "Other",
-     "\"We are in the middle of two major lawsuits that could have a significant effect on how we fund education and to what extent.\"",
-     "Citizens Count survey, 2024"
-    ],
-    [
-     "Business taxes",
-     "Against further cuts",
-     "\"We have lowered business taxes several times in recent years and should not enact further decreases\"",
-     "Citizens Count survey, 2024"
-    ]
-   ],
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/cindy-rosenwald/serving/nh-senate-2024-2026"
-   }
-  },
-  "soucy": {
-   "name": "Michael Soucy",
-   "party": "R",
-   "office": "Hillsborough County Commissioner, District 2",
-   "level": "county",
-   "since": "",
-   "status": "Of Nashua. District 2 covers Nashua, Hudson, Litchfield and Pelham. Won the seat in 2024; term ends Dec 31, 2026. Not among the Nov 3 candidates: the District 2 race is David G. Fredette (R) and Sherry Dutzy (D).",
-   "statusSrc": {
-    "label": "The Ballot Brief, Hillsborough County 2026",
-    "url": "https://www.theballotbrief.com/state/new-hampshire/hillsborough-county"
+    "label": "Citizens Count, 2026 NH Senate general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-senate-general-election"
    },
    "positions": [],
-   "caveat": "First year in office not confirmed from an opened source.",
    "src": {
-    "label": "BallotReady",
-    "url": "https://www.ballotready.org/people/michael-soucy"
-   }
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/laura-damphousse-telerski/serving/nh-house-2024-2026"
+   },
+   "cand": "laura-telerski",
+   "filing": "legislature"
+  },
+  "elberger": {
+   "name": "Susan A. Elberger",
+   "party": "D",
+   "office": "State Representative, Hillsborough 5 (Ward 1)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 5 seats. Ward 1 is Hillsborough District 5.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/susan-elberger/serving/nh-house-2024-2026"
+   },
+   "cand": "susan-elberger",
+   "filing": "legislature"
+  },
+  "raymond": {
+   "name": "Heather Raymond",
+   "party": "D",
+   "office": "State Representative, Hillsborough 5 (Ward 1)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 5 seats. Ward 1 is Hillsborough District 5.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/heather-raymond/serving/nh-house-2024-2026"
+   },
+   "cand": "heather-raymond",
+   "filing": "legislature"
+  },
+  "swanson": {
+   "name": "Dale Swanson",
+   "party": "D",
+   "office": "State Representative, Hillsborough 5 (Ward 1)",
+   "level": "house",
+   "since": "2024",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 5 seats. Ward 1 is Hillsborough District 5.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/dale-swanson/serving/nh-house-2024-2026"
+   },
+   "cand": "dale-swanson",
+   "filing": "legislature"
+  },
+  "ryan": {
+   "name": "Linda V. Ryan",
+   "party": "D",
+   "office": "State Representative, Hillsborough 4 (Ward 2)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 4 seats. Ward 2 is Hillsborough District 4.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/linda-v-ryan/serving/nh-house-2024-2026"
+   },
+   "cand": "linda-v-ryan",
+   "filing": "legislature"
+  },
+  "pattison": {
+   "name": "Camille Pattison",
+   "party": "D",
+   "office": "State Representative, Hillsborough 4 (Ward 2)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 4 seats. Ward 2 is Hillsborough District 4.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/camille-pattison/running/2026-general-nh-house"
+   },
+   "cand": "camille-pattison",
+   "filing": "legislature"
+  },
+  "lias": {
+   "name": "Renae Lias",
+   "party": "D",
+   "office": "State Representative, Hillsborough 4 (Ward 2)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 4 seats. Ward 2 is Hillsborough District 4.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/renae-lias/running/2026-general-nh-house"
+   },
+   "cand": "renae-lias",
+   "filing": "legislature"
+  },
+  "buckley": {
+   "name": "Michele Roussel Buckley",
+   "party": "D",
+   "office": "State Representative, Hillsborough 6 (Ward 3)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 6 seats. Ward 3 is Hillsborough District 6.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/michele-roussel-buckley/running/2026-general-nh-house"
+   },
+   "cand": "michele-roussel-buckley",
+   "filing": "legislature"
+  },
+  "kluger": {
+   "name": "Lee Ann Kluger",
+   "party": "D",
+   "office": "State Representative, Hillsborough 6 (Ward 3)",
+   "level": "house",
+   "since": "2024",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 6 seats. Ward 3 is Hillsborough District 6.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/lee-ann-kluger/serving/nh-house-2024-2026"
+   },
+   "cand": "lee-ann-kluger",
+   "filing": "legislature"
+  },
+  "thompson": {
+   "name": "Adam R. Thompson",
+   "party": "D",
+   "office": "State Representative, Hillsborough 6 (Ward 3)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 6 seats. Ward 3 is Hillsborough District 6.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/adam-r-thompson/running/2026-general-nh-house"
+   },
+   "cand": "adam-r-thompson",
+   "filing": "legislature"
+  },
+  "beaulieu": {
+   "name": "Suzanne A. Beaulieu",
+   "party": "D",
+   "office": "State Representative, Hillsborough 3 (Ward 4)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 3 seats. Ward 4 is Hillsborough District 3.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/suzanne-beaulieu/running/2026-general-nh-house"
+   },
+   "cand": "suzanne-beaulieu",
+   "filing": "legislature"
+  },
+  "joseph": {
+   "name": "Michael Joseph",
+   "party": "D",
+   "office": "State Representative, Hillsborough 3 (Ward 4)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 3 seats. Ward 4 is Hillsborough District 3.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/michael-joseph/running/2026-general-nh-house"
+   },
+   "cand": "michael-joseph",
+   "filing": "legislature"
+  },
+  "davis": {
+   "name": "Fred E. Davis, Jr.",
+   "party": "D",
+   "office": "State Representative, Hillsborough 3 (Ward 4)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 3 seats. Ward 4 is Hillsborough District 3. Also served 2018 to 2020.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/fred-e-davis-jr/serving/nh-house-2024-2026"
+   },
+   "cand": "fred-e-davis-jr",
+   "filing": "legislature"
+  },
+  "salvi": {
+   "name": "Santosh Salvi",
+   "party": "D",
+   "office": "State Representative, Hillsborough 9 (Ward 5)",
+   "level": "house",
+   "since": "2024",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 9 seats. Ward 5 is Hillsborough District 9.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/santosh-salvi/serving/nh-house-2024-2026"
+   },
+   "cand": "santosh-salvi",
+   "filing": "legislature"
+  },
+  "green": {
+   "name": "Rich Green",
+   "party": "D",
+   "office": "State Representative, Hillsborough 9 (Ward 5)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 9 seats. Ward 5 is Hillsborough District 9.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/rich-green/running/2026-general-nh-house"
+   },
+   "cand": "rich-green",
+   "filing": "legislature"
+  },
+  "manohar": {
+   "name": "Sanjeev K. Manohar",
+   "party": "D",
+   "office": "State Representative, Hillsborough 9 (Ward 5)",
+   "level": "house",
+   "since": "2024",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 9 seats. Ward 5 is Hillsborough District 9.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/sanjeev-k-manohar/serving/nh-house-2024-2026"
+   },
+   "cand": "sanjeev-k-manohar",
+   "filing": "legislature"
+  },
+  "booras": {
+   "name": "Efstathia Booras",
+   "party": "D",
+   "office": "State Representative, Hillsborough 8 (Ward 6)",
+   "level": "house",
+   "since": "2020",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 8 seats. Ward 6 is Hillsborough District 8. Also served 2012 to 2016.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/efstathia-booras/serving/nh-house-2024-2026"
+   },
+   "cand": "efstathia-booras",
+   "filing": "legislature"
+  },
+  "nutterupham": {
+   "name": "Frances E. Nutter-Upham",
+   "party": "D",
+   "office": "State Representative, Hillsborough 8 (Ward 6)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 8 seats. Ward 6 is Hillsborough District 8.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/fran-nutter-upham/running/2026-general-nh-house"
+   },
+   "cand": "fran-nutter-upham",
+   "filing": "legislature"
+  },
+  "lloyd": {
+   "name": "Christal Lloyd",
+   "party": "D",
+   "office": "State Representative, Hillsborough 8 (Ward 6)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 8 seats. Ward 6 is Hillsborough District 8.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/christal-lloyd/serving/nh-house-2024-2026"
+   },
+   "cand": "christal-lloyd",
+   "filing": "legislature"
+  },
+  "mahoney": {
+   "name": "Jim Mahoney",
+   "party": "D",
+   "office": "State Representative, Hillsborough 7 (Ward 7)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 7 seats. Ward 7 is Hillsborough District 7.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/jim-mahoney/running/2026-general-nh-house"
+   },
+   "cand": "jim-mahoney",
+   "filing": "legislature"
+  },
+  "juris": {
+   "name": "Louis C. Juris",
+   "party": "D",
+   "office": "State Representative, Hillsborough 7 (Ward 7)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 7 seats. Ward 7 is Hillsborough District 7.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/louis-c-juris/serving/nh-house-2024-2026"
+   },
+   "cand": "louis-c-juris",
+   "filing": "legislature"
+  },
+  "pedersen": {
+   "name": "Charlene Bangs Pedersen",
+   "party": "D",
+   "office": "State Representative, Hillsborough 7 (Ward 7)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 7 seats. Ward 7 is Hillsborough District 7.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/charlene-bangs-pedersen/running/2026-general-nh-house"
+   },
+   "cand": "charlene-bangs-pedersen",
+   "filing": "legislature"
+  },
+  "chourasia": {
+   "name": "Manoj Chourasia",
+   "party": "D",
+   "office": "State Representative, Hillsborough 11 (Ward 8)",
+   "level": "house",
+   "since": "2024",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 11 seats. Ward 8 is Hillsborough District 11.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/manoj-chourasia/serving/nh-house-2024-2026"
+   },
+   "cand": "manoj-chourasia",
+   "filing": "legislature"
+  },
+  "darby": {
+   "name": "William \"Will\" Darby",
+   "party": "D",
+   "office": "State Representative, Hillsborough 11 (Ward 8)",
+   "level": "house",
+   "since": "2022",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 11 seats. Ward 8 is Hillsborough District 11.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/william-will-darby/serving/nh-house-2024-2026"
+   },
+   "cand": "william-will-darby",
+   "filing": "legislature"
+  },
+  "shams": {
+   "name": "Arya Shams",
+   "party": "D",
+   "office": "State Representative, Hillsborough 11 (Ward 8)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 11 seats. Ward 8 is Hillsborough District 11.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/arya-shams/running/2026-general-nh-house"
+   },
+   "cand": "arya-shams",
+   "filing": "legislature"
+  },
+  "oloughlin": {
+   "name": "Samantha O'Loughlin",
+   "party": "D",
+   "office": "State Representative, Hillsborough 10 (Ward 9)",
+   "level": "house",
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026 to one of the three Hillsborough 10 seats. Ward 9 is Hillsborough District 10.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.citizenscount.org/candidate/samantha-oloughlin/running/2026-general-nh-house"
+   },
+   "cand": "samantha-oloughlin",
+   "filing": "legislature"
+  },
+  "jack": {
+   "name": "Martin \"Marty\" Jack",
+   "party": "D",
+   "office": "State Representative, Hillsborough 10 (Ward 9)",
+   "level": "house",
+   "since": "2012",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 10 seats. Ward 9 is Hillsborough District 10.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/martin-marty-jack/serving/nh-house-2024-2026"
+   },
+   "cand": "martin-marty-jack",
+   "filing": "legislature"
+  },
+  "harriottgathright": {
+   "name": "Linda Harriott-Gathright",
+   "party": "D",
+   "office": "State Representative, Hillsborough 10 (Ward 9)",
+   "level": "house",
+   "since": "2018",
+   "status": "Re-elected Nov. 3, 2026 to one of the three Hillsborough 10 seats. Ward 9 is Hillsborough District 10. Also served 2012 to 2014.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/linda-harriott-gathright/serving/nh-house-2024-2026"
+   },
+   "cand": "linda-harriott-gathright",
+   "filing": "legislature"
+  },
+  "dutzy": {
+   "name": "Sherry Dutzy",
+   "party": "D",
+   "office": "Hillsborough County Commissioner-elect, District 2",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 26,525 votes over County Treasurer David G. Fredette (R). District 2 covers Nashua, Hudson, Litchfield and Pelham.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://www.ballotready.org/people/sherry-dutzy"
+   },
+   "cand": "sherry-dutzy",
+   "filing": "county"
   },
   "newcomb": {
    "name": "Brian Newcomb",
@@ -844,10 +1026,10 @@
    "office": "Hillsborough County Sheriff",
    "level": "county",
    "since": "2025",
-   "status": "A 24-year veteran of the office, chosen by the county's House delegation in March 2025 (63 to 56) after Sheriff Chris Connelly resigned to become Gov. Ayotte's chief of staff. The only filer for sheriff on Nov 3.",
+   "status": "Elected Nov. 3, 2026 with 164,714 votes; no other candidate was on the ballot. The county's House delegation first chose him as sheriff in March 2025.",
    "statusSrc": {
-    "label": "NH Journal via Patch, Mar 6, 2025",
-    "url": "https://patch.com/new-hampshire/nashua/ayotte-scores-win-newcomb-holds-hillsborough-sheriffs-job-gop"
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
    },
    "positions": [
     [
@@ -860,7 +1042,104 @@
    "src": {
     "label": "NHPR via Valley News",
     "url": "https://vnews.com/2025/03/07/hillsborough-delegation-chooses-new-county-sheriff-59859718/"
-   }
+   },
+   "cand": "brian-newcomb",
+   "filing": "county"
+  },
+  "bennett": {
+   "name": "Travis Bennett",
+   "party": "D",
+   "office": "Hillsborough County Attorney-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 91,824 votes over County Attorney John J. Coughlin (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/hillsborough-county/attorney"
+   },
+   "cand": "travis-bennett",
+   "filing": "county"
+  },
+  "cotton": {
+   "name": "Beverly Cotton",
+   "party": "D",
+   "office": "Hillsborough County Treasurer-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 95,255 votes over Christopher Maidment (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/hillsborough-county/treasurer"
+   },
+   "cand": "beverly-cotton",
+   "filing": "county"
+  },
+  "crowell": {
+   "name": "Mary Ann Crowell",
+   "party": "D",
+   "office": "Hillsborough County Register of Deeds-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 93,729 votes over Register Dennis Hogan (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/hillsborough-county/register-of-deeds"
+   },
+   "cand": "mary-ann-crowell",
+   "filing": "county"
+  },
+  "trisciani": {
+   "name": "June Trisciani",
+   "party": "D",
+   "office": "Hillsborough County Register of Probate-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 93,183 votes over Ross W. Terrio (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/hillsborough-county/register-of-probate"
+   },
+   "cand": "june-trisciani",
+   "filing": "county"
+  },
+  "soucy": {
+   "name": "Michael Soucy",
+   "party": "R",
+   "office": "Hillsborough County Commissioner, District 2",
+   "level": "county",
+   "leaving": true,
+   "status": "Was not a candidate on Nov. 3, 2026; his term ends Dec. 31, 2026. Sherry Dutzy (D) won the seat.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
+   },
+   "positions": [],
+   "caveat": "First year in office not confirmed from an opened source.",
+   "src": {
+    "label": "BallotReady",
+    "url": "https://www.ballotready.org/people/michael-soucy"
+   },
+   "filing": "county"
   },
   "coughlin": {
    "name": "John J. Coughlin",
@@ -868,10 +1147,11 @@
    "office": "Hillsborough County Attorney",
    "level": "county",
    "since": "2021",
-   "status": "Sworn in Jan 6, 2021 as the county's chief law enforcement official. On the Nov 3 ballot with Travis Bennett (D).",
+   "leaving": true,
+   "status": "Lost to Travis Bennett (D) on Nov. 3, 2026.",
    "statusSrc": {
-    "label": "The Ballot Brief, Hillsborough County 2026",
-    "url": "https://www.theballotbrief.com/state/new-hampshire/hillsborough-county"
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
    },
    "positions": [
     [
@@ -884,7 +1164,8 @@
    "src": {
     "label": "Manchester Ink Link, Jan 6, 2021",
     "url": "https://manchester.inklink.news/police-working-with-newly-sworn-county-attorney-to-improve-prosecution-sentencing-outcomes/"
-   }
+   },
+   "filing": "county"
   },
   "hogan": {
    "name": "Dennis Hogan",
@@ -892,16 +1173,18 @@
    "office": "Hillsborough County Register of Deeds",
    "level": "county",
    "since": "2025",
-   "status": "Term ends Dec 31, 2026. On the Nov 3 ballot with Mary Ann Crowell (D).",
+   "leaving": true,
+   "status": "Lost to Mary Ann Crowell (D) on Nov. 3, 2026.",
    "statusSrc": {
-    "label": "The Ballot Brief, Hillsborough County 2026",
-    "url": "https://www.theballotbrief.com/state/new-hampshire/hillsborough-county"
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
    },
    "positions": [],
    "src": {
     "label": "BallotReady",
     "url": "https://www.ballotready.org/people/dennis-hogan"
-   }
+   },
+   "filing": "county"
   },
   "maidment": {
    "name": "Christopher Maidment",
@@ -909,16 +1192,18 @@
    "office": "Hillsborough County Register of Probate",
    "level": "county",
    "since": "2025",
-   "status": "Running for County Treasurer on Nov 3 rather than this office. The Register of Probate race is Ross W. Terrio (R) and June Trisciani (D).",
+   "leaving": true,
+   "status": "Ran for County Treasurer on Nov. 3, 2026 and lost to Beverly Cotton (D). June Trisciani (D) won the Register of Probate race.",
    "statusSrc": {
-    "label": "The Ballot Brief, Hillsborough County 2026",
-    "url": "https://www.theballotbrief.com/state/new-hampshire/hillsborough-county"
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
    },
    "positions": [],
    "src": {
     "label": "BallotReady",
     "url": "https://www.ballotready.org/people/christopher-maidment"
-   }
+   },
+   "filing": "county"
   },
   "fredette": {
    "name": "David G. Fredette",
@@ -926,16 +1211,112 @@
    "office": "Hillsborough County Treasurer",
    "level": "county",
    "since": "1999",
-   "status": "Running for County Commissioner, District 2 on Nov 3 with Sherry Dutzy (D) as opponent. The Treasurer race is Christopher Maidment (R) and Beverly Cotton (D).",
+   "leaving": true,
+   "status": "Ran for County Commissioner, District 2 on Nov. 3, 2026 and lost to Sherry Dutzy (D). Beverly Cotton (D) won the Treasurer race.",
    "statusSrc": {
-    "label": "The Ballot Brief, Hillsborough County 2026",
-    "url": "https://www.theballotbrief.com/state/new-hampshire/hillsborough-county"
+    "label": "NH House Republicans results site, Hillsborough County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Hillsborough"
    },
    "positions": [],
    "src": {
     "label": "BallotReady",
     "url": "https://www.ballotready.org/people/david-g-fredette"
+   },
+   "filing": "county"
+  }
+ },
+ "handover": {
+  "kicker": "After the Nov. 3 election",
+  "title": "Who is in office now, and who is on the way",
+  "text": "The state representatives and senators elected Nov. 3 took their seats when the Legislature organized on Dec. 2. The five Executive Councilors elected Nov. 3 are sworn in Jan. 6, 2027, and the new members of Congress take office in January. Until then the outgoing officials still hold those seats and are listed under Leaving office."
+ },
+ "money": {
+  "netWorth": {
+   "text": "Not shown. New Hampshire's disclosure forms ask for sources of income and areas of financial interest, not dollar amounts, assets or debts, so there is no public net worth figure, and Agorri does not estimate one.",
+   "source": {
+    "label": "RSA 14-B:8, NH General Court",
+    "url": "https://gc.nh.gov/rsa/html/I/14-B/14-B-8.htm"
+   },
+   "source2": {
+    "label": "RSA 15-A, NH General Court",
+    "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+   }
+  },
+  "legislature": {
+   "disclosure": {
+    "text": "State representatives and senators file a financial disclosure form with the Legislative Ethics Committee by the third Friday of January in the first year of each two-year session. It lists every employer or other source that paid the legislator or a household member more than $10,000 in the past year, and which of 17 areas (real estate, health care, insurance and so on) they have a financial interest in. It does not ask for amounts.",
+    "source": {
+     "label": "RSA 14-B:8, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/14-B/14-B-8.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
+   }
+  },
+  "state": {
+   "disclosure": {
+    "text": "People elected to state or county office file a statement of financial interests with the Secretary of State by the third Friday of January each year. It lists their main occupation, every business or organization that paid them or a family member more than $10,000 in the past year, and the areas where they have a special interest. It does not ask for amounts. The statements are public.",
+    "source": {
+     "label": "RSA 15-A, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state and county office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
+   }
+  },
+  "federal": {
+   "campaign": {
+    "text": "Candidates for Congress report their campaign money to the Federal Election Commission, which publishes every report.",
+    "source": {
+     "label": "Federal Election Commission, campaign finance data",
+     "url": "https://www.fec.gov/data/"
+    }
+   }
+  },
+  "county": {
+   "disclosure": {
+    "text": "People elected to state or county office file a statement of financial interests with the Secretary of State by the third Friday of January each year. It lists their main occupation, every business or organization that paid them or a family member more than $10,000 in the past year, and the areas where they have a special interest. It does not ask for amounts. The statements are public.",
+    "source": {
+     "label": "RSA 15-A, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state and county office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
    }
   }
- }
+ },
+ "notYet": [
+  {
+   "label": "Photos",
+   "text": "No photos yet. Every profile has a place for one, and Agorri will add a photo when the official or their office supplies it or its license is clear."
+  },
+  {
+   "label": "Net worth",
+   "text": "New Hampshire does not ask its officials to report assets, debts or net worth, so there is no public figure. Agorri does not estimate one."
+  },
+  {
+   "label": "A political label",
+   "text": "Agorri shows the party a person ran under, how they voted and what they have said, in their own words. It does not call anyone liberal, moderate or conservative."
+  },
+  {
+   "label": "Donors, employers and business ties",
+   "text": "These are in the financial disclosure forms and campaign finance reports each profile points to. Those filings are public but have not been read into Agorri yet."
+  }
+ ],
+ "electedOn": "Nov. 3"
 }

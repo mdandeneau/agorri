@@ -1,27 +1,27 @@
 {
- "as_of": "2026-11-03",
- "note": "Officeholders and districts as listed by Citizens Count, the NH Secretary of State roster, Rockingham County and news coverage, checked Oct 23, 2026 and again on Election Day, Nov 3, 2026. Positions are the officials' own survey answers or quoted statements, with the year. Nothing here is characterized or scored.",
- "ballot_note": "All Rockingham County offices, the Executive Council, the State Senate and every State House seat are on today's ballot, Tuesday, Nov 3, 2026, along with Governor, US Senate and US House. Polls are open 8 am to 7 pm. Results are not in yet; winners will replace the names below once the City Clerk and the Secretary of State post them.",
+ "as_of": "2026-12-09",
+ "note": "Officeholders after the Nov. 3, 2026 election, checked Dec. 9, 2026. State House, State Senate, Executive Council, Governor and congressional results are from Citizens Count's general election results pages and MultiState's New Hampshire results. County results are countywide totals from the results site run by the NH House Republican caucus, which says its data is from the Secretary of State; they have not been checked against the Secretary of State's own files. The General Court's own roster still listed the previous members on Dec. 9. Votes and positions are each person's own recorded votes, survey answers or quoted statements, with the year. Nothing here is characterized or scored.",
+ "ballot_note": "The state representatives and senators elected Nov. 3 took their seats when the Legislature organized on Dec. 2. The five Executive Councilors elected Nov. 3 are sworn in Jan. 6, 2027, and the new members of Congress take office in January. Until then the outgoing officials still hold those seats and are listed under Leaving office.",
  "ward_reps": {
   "1": [
-   "mandelbaum",
-   "meuse"
+   "howard",
+   "cook"
   ],
   "2": [
    "sorensen",
-   "raynolds"
+   "bward"
   ],
   "3": [
    "scherr",
-   "raynolds"
+   "bward"
   ],
   "4": [
    "ward",
-   "raynolds"
+   "bward"
   ],
   "5": [
-   "murray",
-   "meuse"
+   "audet",
+   "cook"
   ]
  },
  "levels": [
@@ -30,9 +30,12 @@
    "title": "Federal",
    "blurb": "Two senators and one representative. Portsmouth is in New Hampshire's 1st Congressional District.",
    "people": [
-    "shaheen",
     "hassan",
-    "pappas"
+    "pappas",
+    "sshaheen"
+   ],
+   "leaving": [
+    "shaheen"
    ]
   },
   {
@@ -41,8 +44,11 @@
    "blurb": "The Governor, your Executive Councilor (District 3), your State Senator (District 21), and the State House members for your ward.",
    "people": [
     "ayotte",
-    "stevens",
+    "sheldon",
     "perkinskwoka"
+   ],
+   "leaving": [
+    "stevens"
    ]
   },
   {
@@ -52,74 +58,25 @@
    "people": [
     "massahos",
     "conway",
-    "coyle",
-    "stacey"
+    "kcoyle",
+    "stacey",
+    "marino",
+    "coyle"
    ]
   }
  ],
  "people": {
-  "shaheen": {
-   "name": "Jeanne Shaheen",
-   "party": "D",
-   "office": "U.S. Senator",
-   "level": "federal",
-   "since": "2009",
-   "status": "Not seeking reelection. Her term ends in January 2027; the seat is on the Nov 3 ballot.",
-   "statusSrc": {
-    "label": "Her announcement, Mar 12, 2025",
-    "url": "https://www.shaheen.senate.gov/news/press/after-30-years-making-a-difference-jeanne-shaheen-announces-she-will-not-seek-reelection-in-2026"
-   },
-   "positions": [
-    [
-     "Federal minimum wage",
-     "For raising it",
-     "\"would increase wages for nearly thirty eight million Americans\"",
-     "Campaign website, 2015"
-    ],
-    [
-     "Abortion",
-     "Against a federal ban after 24 weeks",
-     "\"A woman needs the freedom to consider every medical option.\"",
-     "Facebook, 2018"
-    ],
-    [
-     "Dreamers",
-     "For a bipartisan plan",
-     "\"Dreamers are children, students and workers who were brought to this country through no fault of their own.\"",
-     "Facebook, 2018"
-    ],
-    [
-     "Tariffs",
-     "Against",
-     "\"Escalating this trade war will be disastrous for NH.\"",
-     "Twitter, 2018"
-    ],
-    [
-     "Border wall",
-     "Against",
-     "\"There are cost-effective ways to improve border security.\"",
-     "Twitter, 2017"
-    ],
-    [
-     "Health coverage",
-     "For keeping essential health benefits",
-     "\"we must preserve & protect all essential health benefits.\"",
-     "Twitter, 2017"
-    ]
-   ],
-   "caveat": "Statements on record date from 2015 to 2019 and may not reflect current views.",
-   "src": {
-    "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/jeanne-shaheen/serving/us-senate-2020-2026"
-   }
-  },
   "hassan": {
    "name": "Maggie Hassan",
    "party": "D",
    "office": "U.S. Senator",
    "level": "federal",
    "since": "2017",
-   "status": "Term runs through 2028.",
+   "status": "Not on the 2026 ballot. Her term runs through 2028.",
+   "statusSrc": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/margaret-maggie-hassan/serving/us-senate-2022-2028"
+   },
    "positions": [
     [
      "Term limits",
@@ -167,18 +124,20 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/margaret-maggie-hassan/serving/us-senate-2022-2028"
-   }
+   },
+   "filing": "federal"
   },
   "pappas": {
    "name": "Chris Pappas",
    "party": "D",
-   "office": "U.S. Representative, NH District 1",
+   "office": "U.S. Senator-elect",
    "level": "federal",
-   "since": "2019",
-   "status": "Ran in the 2026 Democratic primary for U.S. Senate (Sep 8). The NH-1 House seat is on the Nov 3 ballot.",
+   "elect": true,
+   "takes": "January 2027",
+   "status": "Elected to the U.S. Senate on Nov. 3, 2026, 56% to 42% over John E. Sununu (R). He remains U.S. Representative for District 1, a seat he has held since 2019, until the new Congress is seated in January 2027.",
    "statusSrc": {
-    "label": "Ballotpedia, 2026 NH Senate race",
-    "url": "https://ballotpedia.org/United_States_Senate_election_in_New_Hampshire,_2026"
+    "label": "Citizens Count, 2026 U.S. Senate general election results",
+    "url": "https://www.citizenscount.org/elections/2026-us-senate-general-election"
    },
    "positions": [
     [
@@ -227,7 +186,86 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/christopher-pappas/serving/us-house-2024-2026"
-   }
+   },
+   "cand": "chris-pappas",
+   "filing": "federal"
+  },
+  "shaheen": {
+   "name": "Jeanne Shaheen",
+   "party": "D",
+   "office": "U.S. Senator",
+   "level": "federal",
+   "since": "2009",
+   "until": "January 2027",
+   "status": "Did not seek reelection. Chris Pappas (D) won the seat on Nov. 3; her term ends in January 2027.",
+   "statusSrc": {
+    "label": "Her announcement, Mar 12, 2025",
+    "url": "https://www.shaheen.senate.gov/news/press/after-30-years-making-a-difference-jeanne-shaheen-announces-she-will-not-seek-reelection-in-2026"
+   },
+   "positions": [
+    [
+     "Federal minimum wage",
+     "For raising it",
+     "\"would increase wages for nearly thirty eight million Americans\"",
+     "Campaign website, 2015"
+    ],
+    [
+     "Abortion",
+     "Against a federal ban after 24 weeks",
+     "\"A woman needs the freedom to consider every medical option.\"",
+     "Facebook, 2018"
+    ],
+    [
+     "Dreamers",
+     "For a bipartisan plan",
+     "\"Dreamers are children, students and workers who were brought to this country through no fault of their own.\"",
+     "Facebook, 2018"
+    ],
+    [
+     "Tariffs",
+     "Against",
+     "\"Escalating this trade war will be disastrous for NH.\"",
+     "Twitter, 2018"
+    ],
+    [
+     "Border wall",
+     "Against",
+     "\"There are cost-effective ways to improve border security.\"",
+     "Twitter, 2017"
+    ],
+    [
+     "Health coverage",
+     "For keeping essential health benefits",
+     "\"we must preserve & protect all essential health benefits.\"",
+     "Twitter, 2017"
+    ]
+   ],
+   "caveat": "Statements on record date from 2015 to 2019 and may not reflect current views.",
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/jeanne-shaheen/serving/us-senate-2020-2026"
+   },
+   "filing": "federal"
+  },
+  "sshaheen": {
+   "name": "Stefany Shaheen",
+   "party": "D",
+   "office": "U.S. Representative-elect, NH District 1",
+   "level": "federal",
+   "elect": true,
+   "takes": "January 2027",
+   "status": "Elected Nov. 3, 2026, 57% to 43% over Anthony DiLorenzo (R). District 1 includes Portsmouth.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 U.S. House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-us-house-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/stefany-shaheen"
+   },
+   "cand": "stefany-shaheen",
+   "filing": "federal"
   },
   "ayotte": {
    "name": "Kelly Ayotte",
@@ -235,7 +273,11 @@
    "office": "Governor of New Hampshire",
    "level": "state",
    "since": "2025",
-   "status": "Two-year term. On the Nov 3 ballot.",
+   "status": "Re-elected Nov. 3, 2026, 51% to 47% over Cinde Warmington (D). Two-year term.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH Governor general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-governor-general-election"
+   },
    "positions": [
     [
      "Education Freedom Accounts",
@@ -289,7 +331,29 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/kelly-ayotte/serving/nh-governor-2024-2026"
-   }
+   },
+   "cand": "kelly-ayotte",
+   "filing": "state"
+  },
+  "sheldon": {
+   "name": "Lisa Kennedy Sheldon",
+   "party": "D",
+   "office": "Executive Councilor-elect, District 3",
+   "level": "state",
+   "elect": true,
+   "takes": "Jan. 6, 2027",
+   "status": "Elected Nov. 3, 2026, 52% to 48% over Councilor Janet Stevens (R). The five-member Executive Council approves state contracts and votes on the governor's nominees.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 Executive Council general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-executive-council-general-election"
+   },
+   "positions": [],
+   "src": {
+    "label": "Citizens Count profile",
+    "url": "https://www.citizenscount.org/candidate/lisa-kennedy-sheldon"
+   },
+   "cand": "lisa-kennedy-sheldon",
+   "filing": "state"
   },
   "stevens": {
    "name": "Janet Stevens",
@@ -297,7 +361,12 @@
    "office": "Executive Council, District 3",
    "level": "state",
    "since": "2021",
-   "status": "The five-member Executive Council approves state contracts over $10,000, judicial nominations and agency heads. Two-year term, on the Nov 3 ballot.",
+   "until": "Jan. 6, 2027",
+   "status": "Lost her seat on Nov. 3, 2026 to Lisa Kennedy Sheldon (D), 48% to 52%. She serves until the new council is sworn in on Jan. 6, 2027.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 Executive Council general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-executive-council-general-election"
+   },
    "positions": [
     [
      "Charter school funding",
@@ -340,15 +409,24 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/janet-stevens/serving/nh-exec-council-2024-2026"
-   }
+   },
+   "filing": "state"
   },
   "perkinskwoka": {
    "name": "Rebecca Perkins Kwoka",
    "party": "D",
-   "office": "State Senator, District 21",
+   "office": "State Senator, District 21, and Senate President",
    "level": "state",
-   "since": "2021",
-   "status": "District 21 includes Portsmouth. Two-year term, on the Nov 3 ballot. 22 bills prime-sponsored this term, 3 became law.",
+   "since": "2020",
+   "status": "Re-elected Nov. 3, 2026, 74% to 26% over Jeffrey Berlin (R). District 21 includes Portsmouth. The Senate elected her its president on Dec. 2, 2026.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH Senate general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-senate-general-election"
+   },
+   "statusSrc2": {
+    "label": "NHPR, Dec 2, 2026",
+    "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip"
+   },
    "positions": [
     [
      "Minimum wage",
@@ -379,99 +457,51 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/rebecca-perkins-kwoka/serving/nh-senate-2024-2026"
-   }
+   },
+   "cand": "rebecca-perkins-kwoka",
+   "filing": "legislature"
   },
-  "mandelbaum": {
-   "name": "Jennifer Mandelbaum",
+  "howard": {
+   "name": "Anna Howard",
    "party": "D",
    "office": "State Representative, Rockingham 21 (Ward 1)",
    "level": "house",
-   "since": "2024",
-   "positions": [
-    [
-     "Education Freedom Accounts",
-     "Against",
-     "\"These programs, however, divert much-needed funds from public schools.\"",
-     "Seacoast Online voter guide, 2024"
-    ],
-    [
-     "Abortion",
-     "Against restrictions",
-     "\"Lawmakers shouldn't come between people and their medical providers.\"",
-     "2024 survey"
-    ],
-    [
-     "Housing",
-     "For zoning changes",
-     "\"create more housing through construction of affordable options\"",
-     "2024 survey"
-    ],
-    [
-     "Climate",
-     "For more state action",
-     "Survey answer",
-     "2024 survey"
-    ],
-    [
-     "Income tax",
-     "Against",
-     "Voted for a constitutional amendment banning income taxes",
-     "2026 voting record"
-    ],
-    [
-     "Stricter gun laws",
-     "For",
-     "Survey answer",
-     "2024 survey"
-    ]
-   ],
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026. No other candidate was on the ballot.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
    "src": {
     "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/jennifer-mandelbaum/serving/nh-house-2024-2026"
-   }
+    "url": "https://www.citizenscount.org/candidate/anna-howard"
+   },
+   "cand": "anna-howard",
+   "filing": "legislature"
   },
-  "meuse": {
-   "name": "David Meuse",
+  "cook": {
+   "name": "Kate Cook",
    "party": "D",
    "office": "State Representative, Rockingham 37 floterial (Wards 1 and 5)",
    "level": "house",
-   "since": "2024",
-   "positions": [
-    [
-     "Education Freedom Accounts",
-     "Against",
-     "Survey answer",
-     "2024 survey"
-    ],
-    [
-     "Income tax",
-     "Against",
-     "Survey answer",
-     "2024 survey"
-    ],
-    [
-     "Minimum wage",
-     "For raising",
-     "Survey answer",
-     "2024 survey"
-    ],
-    [
-     "Stricter gun laws",
-     "For",
-     "Survey answer",
-     "2024 survey"
-    ],
-    [
-     "Climate",
-     "For more state action",
-     "Survey answer",
-     "2024 survey"
-    ]
-   ],
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026. No other candidate was on the ballot. She also sits on the Portsmouth City Council, where BallotReady lists her as a member since 2022.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "statusSrc2": {
+    "label": "BallotReady, Kate Cook",
+    "url": "https://www.ballotready.org/people/kate-cook"
+   },
+   "positions": [],
    "src": {
     "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/david-meuse/serving/nh-house-2024-2026"
-   }
+    "url": "https://www.citizenscount.org/candidate/kate-cook"
+   },
+   "cand": "kate-cook",
+   "filing": "legislature"
   },
   "sorensen": {
    "name": "Carrie Sorensen",
@@ -479,6 +509,11 @@
    "office": "State Representative, Rockingham 28 (Ward 2)",
    "level": "house",
    "since": "2024",
+   "status": "Re-elected Nov. 3, 2026. No other candidate was on the ballot.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
    "positions": [
     [
      "Education Freedom Accounts",
@@ -520,7 +555,9 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/carrie-sorensen/serving/nh-house-2024-2026"
-   }
+   },
+   "cand": "carrie-sorensen",
+   "filing": "legislature"
   },
   "scherr": {
    "name": "Buzz Scherr",
@@ -528,7 +565,11 @@
    "office": "State Representative, Rockingham 26 (Ward 3)",
    "level": "house",
    "since": "2024",
-   "status": "Also serves on the Portsmouth Police Commission (2026 to 2029).",
+   "status": "Re-elected Nov. 3, 2026. No other candidate was on the ballot. Also serves on the Portsmouth Police Commission (2026 to 2029).",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
    "positions": [
     [
      "Education Freedom Accounts",
@@ -570,7 +611,9 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/buzz-scherr/serving/nh-house-2024-2026"
-   }
+   },
+   "cand": "buzz-scherr",
+   "filing": "legislature"
   },
   "ward": {
    "name": "Gerry Ward",
@@ -578,6 +621,11 @@
    "office": "State Representative, Rockingham 27 (Ward 4)",
    "level": "house",
    "since": "2024",
+   "status": "Re-elected Nov. 3, 2026. No other candidate was on the ballot.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
    "positions": [
     [
      "Local immigration enforcement",
@@ -619,94 +667,47 @@
    "src": {
     "label": "Citizens Count profile",
     "url": "https://www.citizenscount.org/candidate/gerald-gerry-ward/serving/nh-house-2024-2026"
-   }
+   },
+   "cand": "gerry-ward",
+   "filing": "legislature"
   },
-  "murray": {
-   "name": "Kate Murray",
+  "audet": {
+   "name": "Rebecca Audet",
    "party": "D",
    "office": "State Representative, Rockingham 22 (Ward 5)",
    "level": "house",
-   "since": "2024",
-   "status": "Resigned in August 2026, per Citizens Count. The seat is on the Nov 3 ballot.",
-   "positions": [
-    [
-     "Education Freedom Accounts",
-     "Against",
-     "\"Public tax money should go for public education.\"",
-     "Citizens Count"
-    ],
-    [
-     "Abortion before 24 weeks",
-     "For guaranteeing",
-     "\"a personal and private decision that should be made by the woman\"",
-     "Citizens Count"
-    ],
-    [
-     "Minimum wage",
-     "For raising",
-     "\"All Granite Staters should earn a livable wage.\"",
-     "Citizens Count"
-    ],
-    [
-     "Gun laws",
-     "Safety measures, not stricter control",
-     "\"common sense, responsible gun safety legislation which does not translate to stricter gun control laws in my view\"",
-     "Citizens Count"
-    ],
-    [
-     "Marijuana",
-     "Undecided",
-     "\"the devil is in the details\"",
-     "Citizens Count"
-    ]
-   ],
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026. No other candidate was on the ballot.",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
    "src": {
     "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/kate-murray/serving/nh-house-2024-2026"
-   }
+    "url": "https://www.citizenscount.org/candidate/rebecca-audet"
+   },
+   "cand": "rebecca-audet",
+   "filing": "legislature"
   },
-  "raynolds": {
-   "name": "Ned Raynolds",
+  "bward": {
+   "name": "Barbara M. Ward",
    "party": "D",
    "office": "State Representative, Rockingham 39 floterial (Wards 2, 3 and 4)",
    "level": "house",
-   "since": "2024",
-   "positions": [
-    [
-     "Climate",
-     "For clean energy",
-     "NH's climate stance \"lags well behind every other state not just in New England, but the Northeast U.S.\"",
-     "Campaign website, 2022"
-    ],
-    [
-     "Abortion",
-     "For guaranteeing before 24 weeks",
-     "\"Protect women's right to control their own bodies\"",
-     "Campaign website, 2022"
-    ],
-    [
-     "Gun laws",
-     "For stricter",
-     "\"Insist on reasonable gun control measures.\"",
-     "Campaign website, 2022"
-    ],
-    [
-     "School funding",
-     "Less reliance on property tax",
-     "\"Properly fund and enhance our system of public education\"",
-     "Campaign website, 2022"
-    ],
-    [
-     "Housing",
-     "For local zoning changes",
-     "Shared responsibility among local governments for zoning reform",
-     "Campaign website, 2022"
-    ]
-   ],
+   "since": "2026",
+   "status": "Elected Nov. 3, 2026, 74% to 26% over Sue Polidura (R).",
+   "statusSrc": {
+    "label": "Citizens Count, 2026 NH House general election results",
+    "url": "https://www.citizenscount.org/elections/2026-nh-house-general-election"
+   },
+   "positions": [],
    "src": {
     "label": "Citizens Count profile",
-    "url": "https://www.citizenscount.org/candidate/ned-raynolds/serving/nh-house-2024-2026"
-   }
+    "url": "https://www.citizenscount.org/candidate/barbara-m-ward"
+   },
+   "cand": "barbara-ward",
+   "filing": "legislature"
   },
   "massahos": {
    "name": "Charles (Chuck) Massahos",
@@ -714,7 +715,11 @@
    "office": "Rockingham County Sheriff",
    "level": "county",
    "since": "2019",
-   "status": "Of Salem. First elected 2018, reelected since. The sheriff's office handles court security, prisoner transport, civil process and the county Drug Task Force. On the Nov 3 ballot.",
+   "status": "Re-elected Nov. 3, 2026 with 144,612 votes; no other candidate was on the ballot. Of Salem. First elected in 2018.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
    "positions": [
     [
      "Approach",
@@ -746,15 +751,20 @@
     "label": "Union Leader",
     "url": "https://www.unionleader.com/news/politics/voters/rockingham-county-sheriff-cleared-of-wrongdoing-wins-reelection/article_5e1a4696-4dbf-5230-8ef8-3ff178d29a8e.html"
    },
-   "contact": "(603) 679-9475 · 96 North Road, Brentwood"
+   "contact": "(603) 679-9475 · 96 North Road, Brentwood",
+   "cand": "chuck-massahos",
+   "filing": "county"
   },
   "conway": {
    "name": "Patricia Conway",
-   "party": "",
+   "party": "R",
    "office": "Rockingham County Attorney",
    "level": "county",
-   "since": "",
-   "status": "The county's chief prosecutor. Handles felony cases from Portsmouth and 36 other towns, victim and witness services, and right-to-know requests. On the Nov 3 ballot.",
+   "status": "Re-elected Nov. 3, 2026 with 76,037 votes over Robert Wilson (D). The county's chief prosecutor: handles felony cases from Portsmouth and 36 other towns, victim and witness services, and right-to-know requests.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
    "positions": [
     [
      "Mission",
@@ -774,7 +784,67 @@
     "label": "County Attorney's office",
     "url": "https://www.rockinghamcountyattorney.org/"
    },
-   "contact": "(603) 642-4249 · 100 North Road, Brentwood"
+   "contact": "(603) 642-4249 · 100 North Road, Brentwood",
+   "cand": "patricia-conway",
+   "filing": "county"
+  },
+  "kcoyle": {
+   "name": "Kevin Coyle",
+   "party": "D",
+   "office": "Rockingham County Treasurer-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 77,712 votes over Treasurer Scott Priestley (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/rockingham-county/treasurer"
+   },
+   "cand": "kevin-coyle",
+   "filing": "county"
+  },
+  "stacey": {
+   "name": "Cathy Ann Stacey",
+   "party": "R",
+   "office": "Rockingham County Register of Deeds",
+   "level": "county",
+   "status": "Re-elected Nov. 3, 2026 with 146,417 votes; no other candidate was on the ballot. Records property deeds, mortgages and liens for the county.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
+   "positions": [],
+   "caveat": "Administrative office; no policy positions apply.",
+   "src": {
+    "label": "Rockingham Registry of Deeds",
+    "url": "https://www.nhdeeds.org/rockingham-home/"
+   },
+   "contact": "(603) 642-5526 · 102 North Road, Brentwood",
+   "cand": "cathy-stacey",
+   "filing": "county"
+  },
+  "marino": {
+   "name": "Douglas Marino",
+   "party": "D",
+   "office": "Rockingham County Register of Probate-elect",
+   "level": "county",
+   "elect": true,
+   "status": "Elected Nov. 3, 2026 with 76,857 votes over Jon Stark (R).",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
+   "positions": [],
+   "src": {
+    "label": "Candidate profile",
+    "url": "https://theballotbrief.com/state/new-hampshire/rockingham-county/register-of-probate"
+   },
+   "cand": "douglas-marino",
+   "filing": "county"
   },
   "coyle": {
    "name": "Kate Coyle",
@@ -782,29 +852,123 @@
    "office": "County Commissioner, District 1 (includes Portsmouth)",
    "level": "county",
    "since": "2023",
-   "status": "Chair of the three-member board, which runs county operations, the budget, buildings and personnel. District 1 covers Portsmouth, Rye, New Castle, Greenland, Newington, Exeter, Hampton and seven other towns. On the Nov 3 ballot.",
+   "status": "Re-elected Nov. 3, 2026 with 38,066 votes; no other candidate was on the ballot. One of three commissioners who run county operations, the budget, buildings and personnel. District 1 covers Portsmouth, Rye, New Castle, Greenland, Newington, Exeter, Hampton and seven other towns.",
+   "statusSrc": {
+    "label": "NH House Republicans results site, Rockingham County (Secretary of State data)",
+    "url": "https://elections.nhhouse.gop/county/Rockingham"
+   },
    "positions": [],
    "caveat": "No position statements on record in the sources checked. The board posts its meeting minutes; the county does not publish per-commissioner votes in a structured form.",
    "src": {
     "label": "Rockingham County Commissioners",
     "url": "https://rockinghamcountynh.org/departments/board-of-commissioners/"
    },
-   "contact": "(603) 679-9350 · 94 North Road, Brentwood"
-  },
-  "stacey": {
-   "name": "Cathy Ann Stacey",
-   "party": "",
-   "office": "Register of Deeds",
-   "level": "county",
-   "since": "",
-   "status": "Records property deeds, mortgages and liens for the county. On the Nov 3 ballot.",
-   "positions": [],
-   "caveat": "Administrative office; no policy positions apply.",
-   "src": {
-    "label": "Rockingham Registry of Deeds",
-    "url": "https://www.nhdeeds.org/rockingham-home/"
-   },
-   "contact": "(603) 642-5526 · 102 North Road, Brentwood"
+   "contact": "(603) 679-9350 · 94 North Road, Brentwood",
+   "cand": "kate-coyle",
+   "filing": "county"
   }
- }
+ },
+ "handover": {
+  "kicker": "After the Nov. 3 election",
+  "title": "Who is in office now, and who is on the way",
+  "text": "The state representatives and senators elected Nov. 3 took their seats when the Legislature organized on Dec. 2. The five Executive Councilors elected Nov. 3 are sworn in Jan. 6, 2027, and the new members of Congress take office in January. Until then the outgoing officials still hold those seats and are listed under Leaving office."
+ },
+ "money": {
+  "netWorth": {
+   "text": "Not shown. New Hampshire's disclosure forms ask for sources of income and areas of financial interest, not dollar amounts, assets or debts, so there is no public net worth figure, and Agorri does not estimate one.",
+   "source": {
+    "label": "RSA 14-B:8, NH General Court",
+    "url": "https://gc.nh.gov/rsa/html/I/14-B/14-B-8.htm"
+   },
+   "source2": {
+    "label": "RSA 15-A, NH General Court",
+    "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+   }
+  },
+  "legislature": {
+   "disclosure": {
+    "text": "State representatives and senators file a financial disclosure form with the Legislative Ethics Committee by the third Friday of January in the first year of each two-year session. It lists every employer or other source that paid the legislator or a household member more than $10,000 in the past year, and which of 17 areas (real estate, health care, insurance and so on) they have a financial interest in. It does not ask for amounts.",
+    "source": {
+     "label": "RSA 14-B:8, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/14-B/14-B-8.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
+   }
+  },
+  "state": {
+   "disclosure": {
+    "text": "People elected to state or county office file a statement of financial interests with the Secretary of State by the third Friday of January each year. It lists their main occupation, every business or organization that paid them or a family member more than $10,000 in the past year, and the areas where they have a special interest. It does not ask for amounts. The statements are public.",
+    "source": {
+     "label": "RSA 15-A, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state and county office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
+   }
+  },
+  "federal": {
+   "campaign": {
+    "text": "Candidates for Congress report their campaign money to the Federal Election Commission, which publishes every report.",
+    "source": {
+     "label": "Federal Election Commission, campaign finance data",
+     "url": "https://www.fec.gov/data/"
+    }
+   }
+  },
+  "county": {
+   "disclosure": {
+    "text": "People elected to state or county office file a statement of financial interests with the Secretary of State by the third Friday of January each year. It lists their main occupation, every business or organization that paid them or a family member more than $10,000 in the past year, and the areas where they have a special interest. It does not ask for amounts. The statements are public.",
+    "source": {
+     "label": "RSA 15-A, NH General Court",
+     "url": "https://gc.nh.gov/rsa/html/I/15-A/15-A-mrg.htm"
+    }
+   },
+   "campaign": {
+    "text": "Candidates for state and county office register and report their campaign money with the Secretary of State under RSA 664. The reports can be searched in the state's online campaign finance system.",
+    "source": {
+     "label": "NH Secretary of State, Campaign Finance",
+     "url": "https://sos.nh.gov/elections/campaign-finance"
+    }
+   }
+  },
+  "local": {
+   "disclosure": {
+    "text": "Candidates for City Council, School Board, Police Commission and Fire Commission file election financial disclosures with the City Clerk: a statement seven days before the election, a final report within two weeks after it and a mid-term report. The City Clerk's guide says all of them are public record. They are on paper at the City Clerk's office, so Agorri does not have them yet.",
+    "source": {
+     "label": "Portsmouth City Clerk, Candidates' Guide",
+     "url": "https://www.portsmouthnh.gov/node/724331"
+    }
+   }
+  }
+ },
+ "notYet": [
+  {
+   "label": "Photos",
+   "text": "No photos yet. Every profile has a place for one, and Agorri will add a photo when the official or their office supplies it or its license is clear."
+  },
+  {
+   "label": "Net worth",
+   "text": "New Hampshire does not ask its officials to report assets, debts or net worth, so there is no public figure. Agorri does not estimate one."
+  },
+  {
+   "label": "A political label",
+   "text": "Agorri shows the party a person ran under, how they voted and what they have said, in their own words. It does not call anyone liberal, moderate or conservative."
+  },
+  {
+   "label": "Donors, employers and business ties",
+   "text": "These are in the financial disclosure forms and campaign finance reports each profile points to. Those filings are public but have not been read into Agorri yet."
+  }
+ ],
+ "electedOn": "Nov. 3"
 }
