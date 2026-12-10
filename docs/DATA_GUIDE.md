@@ -107,3 +107,4 @@ A state is a place like a town, with `"kind": "State"` in towns.json and four fi
 - `feeds.json` has an empty `sources` list until the state has official feeds worth merging.
 - `costs.json` is the same file a town has (see above), with statewide figures only. Do not copy a town's figure into it.
 - Party labels are facts from the source, shown in plain gray tags. No color coding by party.
+- Header photo: like a town, a state can carry a `photo` in towns.json (`src` with `{w}` for the width, `alt`, `author`, `license`, `licenseUrl`, `page`, `pos`). The state's Home then opens on that photo with the state name and the date, and credits the photographer. New Hampshire's is the State House dome in Concord, from Wikimedia Commons.

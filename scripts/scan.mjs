@@ -230,6 +230,11 @@ for (const t of states) {
   // what the pages say agrees with the record
   const cmp = await page.evaluate(() => { const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
     const home = go('home'); const n = home.querySelectorAll('.st-l a.st-t[href^="#issue-"]').length - home.querySelectorAll('.st-l .date + .evt a.st-t[href^="#issue-"]').length; if (n !== Math.min(8, D.issues.length)) out.push(`Home lists ${n} things being decided, record has ${D.issues.length}`);
+    { const P = TOWN.photo, im = home.querySelector('.st-hero img'), cr = home.querySelector('.st-hero .hero2-cr');
+      if (P && P.src) { if (!im) out.push('Home has a photo in towns.json but no photo header'); else { if (!im.getAttribute('alt')) out.push('the photo header has no alt text'); if (!im.getAttribute('src').includes('/960px-')) out.push('the photo header does not ask for the 960px size'); }
+        if (P.credit !== false && (!cr || cr.getAttribute('href') !== P.page || !cr.innerText.includes(P.author) || !cr.innerText.includes(P.license))) out.push('the photo header credit does not name the author and license with a link to the photo page');
+        if ((home.querySelector('h1') || {}).innerText !== TOWN.name) out.push('the photo header does not carry the state name as the page heading'); }
+      else if (im) out.push('Home shows a photo header with no photo in towns.json'); }
     const iss = go('issues'); const cards = iss.querySelectorAll('.st-i').length; if (cards !== D.issues.length) out.push(`Being decided shows ${cards} cards, record has ${D.issues.length}`);
     const off = go('officials'); const ppl = (D.state.officials.groups || []).reduce((a, g) => a + (g.people || []).length, 0); const rows = off.querySelectorAll('.st-og .ol').length; if (rows !== ppl) out.push(`State officials shows ${rows} people, record has ${ppl}`);
     const bud = go('budget'); if (!bud.innerText.includes(D.state.budget.totalLabel)) out.push('State budget page does not show the budget total');

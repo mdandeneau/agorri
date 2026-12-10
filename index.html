@@ -2506,10 +2506,13 @@ const stDecRow=x=>`<div class="ol">${dateBox(x.m.date)}<span class="evt"><a clas
 const stNotYetBody=Y=>`<div class="notconn stack" style="gap:8px">${(Y||[]).map(y=>typeof y==='string'?`<span>${esc(y)}</span>`:`<span><b>${esc(y.label)}.</b> ${esc(y.text||'')}</span>`).join('')}</div>`;
 const stNotYet=Y=>(Y||[]).length?`<section class="blk"><div class="sec"><h2>Not shown yet</h2></div>${stNotYetBody(Y)}</section>`:'';
 
-function stHome(){const X=ST(),C=X.control||{},I=D.issues||[],B=X.budget||{};
+/* The state photo header: the same hero a town Home opens on, fed by the place's photo in towns.json. */
+function stHero(){const P=TOWN&&TOWN.photo;if(!P||!P.src)return '';const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const u=w=>P.src.replace('{w}',w);
+ return `<section class="hero2 st-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(TN())}</h1><span>${d}</span></div>${P.credit===false?'':`<a class="hero2-cr" href="${esc(P.page)}" target="_blank" rel="noopener">Photo: ${esc(P.author)}, ${esc(P.license)}</a>`}</section>`;}
+function stHome(){const X=ST(),C=X.control||{},I=D.issues||[],B=X.budget||{};const hero=stHero();
  const dates=(X.dates||[]).filter(d=>d.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date)),dec=stDecided();
  const CT=((LX&&LX.costs&&LX.costs.tiles)||[]).slice(0,3);const pl=stPlaces(),live=pl.filter(t=>t.status==='live'),soon=pl.filter(t=>t.status!=='live');
- return `<section class="stack" style="gap:4px"><span class="is-topic">State</span><h1>${esc(TN())}</h1><p class="lead">${esc(X.lead||'')}${X.as_of?' Checked '+esc(fmtD(X.as_of))+'.':''}</p></section>
+ return `${hero}<section class="stack" style="gap:4px">${hero?'':`<span class="is-topic">State</span><h1>${esc(TN())}</h1>`}<p class="lead">${esc(X.lead||'')}${X.as_of?' Checked '+esc(fmtD(X.as_of))+'.':''}</p></section>
  ${(C.rows||[]).length?`<section class="blk"><div class="sec"><h2>${esc(C.title||'Who holds what')}</h2><a href="#officials">State officials ›</a></div><div class="st-ctl">${C.rows.map(stCtl).join('')}</div>${C.note?`<p class="muted st-note">${esc(C.note)} ${srcLink(C.noteSource)}</p>`:''}</section>`:''}
  <div class="st-g">
   <section class="blk"><div class="sec"><h2>What the state is deciding</h2><a href="#issues">The details ›</a></div><div class="card ols st-l">${I.slice(0,8).map(stIssueRow).join('')}</div>${X.requests?`<p class="muted st-note">${esc(X.requests.text)} ${srcLink(X.requests.source)}</p>`:''}</section>
