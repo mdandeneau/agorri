@@ -29,8 +29,8 @@ const srv = http.createServer((req, res) => {
 
 const places = JSON.parse(fs.readFileSync(path.join(ROOT, 'towns.json'), 'utf8')).towns.filter(t => t.status === 'live');
 const towns = places.filter(t => t.kind !== 'State'), states = places.filter(t => t.kind === 'State');
-const ST_ROUTES = ['home', 'issues', 'budget', 'officials', 'costs'];
-const ST_HANDLED = /^(issue-.+|meeting-.+|decision-.+|issues|budget|officials|costs|home)$/;
+const ST_ROUTES = ['home', 'issues', 'budget', 'officials', 'costs', 'ideas'];
+const ST_HANDLED = /^(issue-.+|meeting-.+|decision-.+|talk-.+|issues|budget|officials|costs|ideas|home)$/;
 const problems = [], notes = [];
 await new Promise(r => srv.listen(PORT, r));
 const browser = await chromium.launch();
@@ -206,12 +206,12 @@ for (const t of states) {
       const all = txt + ' ' + tips; const bad = [];
       for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (all.includes(w)) bad.push(w);
       if (/\u2014/.test(all)) bad.push('em dash');
-      const m = all.match(/[^.\n]*\b(the city|City Hall|Town Hall|City Council|Select Board|verified residents)\b[^.\n]*/i); if (m) bad.push('town wording on a state page: "' + m[0].trim().slice(0, 80) + '"');
+      const m = all.match(/[^.\n]*\b(the city|city or town|City Hall|Town Hall|City Council|Select Board|goes to the Council)\b[^.\n]*/i); if (m) bad.push('town wording on a state page: "' + m[0].trim().slice(0, 80) + '"');
       const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #nav a[href^="#"], #tabbar a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
       const cs = getComputedStyle(app), ar = app.getBoundingClientRect(), tb = document.querySelector('.tb-row'); let frame = 0;
       if (tb) { const ts = getComputedStyle(tb), tr = tb.getBoundingClientRect(); frame = Math.max(Math.abs((ar.left + parseFloat(cs.paddingLeft)) - (tr.left + parseFloat(ts.paddingLeft))), Math.abs((ar.right - parseFloat(cs.paddingRight)) - (tr.right - parseFloat(ts.paddingRight)))); }
       const vis = id => { const e = document.getElementById(id); return !!e && !e.hidden; };
-      return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '', frame: Math.round(frame), wide: document.documentElement.scrollWidth - innerWidth, on: document.querySelectorAll('#tabbar a.on').length, townOnly: ['ideasbtn', 'who', 'lytsel'].filter(vis), l8: document.body.classList.contains('l8') };
+      return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '', frame: Math.round(frame), wide: document.documentElement.scrollWidth - innerWidth, on: document.querySelectorAll('#tabbar a.on').length, townOnly: ['lytsel'].filter(vis), who: vis('who'), ideas: vis('ideasbtn'), l8: document.body.classList.contains('l8') };
     });
     const label = `${t.id}/${r}`;
     if (pageErrors.length) problems.push(`${label}: JS error: ${pageErrors.join(' | ')}`);
@@ -220,7 +220,9 @@ for (const t of states) {
     if (info.frame > 2) problems.push(`${label}: the page column is ${info.frame}px out of line with the top bar`);
     if (info.wide > 0) problems.push(`${label}: the page is ${info.wide}px wider than the screen`);
     if (info.len < 300) problems.push(`${label}: page is nearly empty (${info.len} chars)`);
-    if (info.on !== 1) problems.push(`${label}: ${info.on} tabs lit`);
+    if (info.on !== (r === 'ideas' ? 0 : 1)) problems.push(`${label}: ${info.on} tabs lit`);
+    if (!info.who) problems.push(`${label}: the Verify button is missing on a state page`);
+    if (!info.ideas && r !== 'ideas') problems.push(`${label}: the ideas button is missing on a state page`);
     if (info.townOnly.length) problems.push(`${label}: town-only controls showing on a state page: ${info.townOnly.join(', ')}`);
     if (info.l8) problems.push(`${label}: the Layout 8 menus are on for a state page`);
     if (!ST_ROUTES.includes(r) && !extra.includes(r) && info.h1 !== t.name) problems.push(`${label}: a town-only page did not fall back to the state's Home (shows "${info.h1}")`);
@@ -231,6 +233,14 @@ for (const t of states) {
     const iss = go('issues'); const cards = iss.querySelectorAll('.st-i').length; if (cards !== D.issues.length) out.push(`Being decided shows ${cards} cards, record has ${D.issues.length}`);
     const off = go('officials'); const ppl = (D.state.officials.groups || []).reduce((a, g) => a + (g.people || []).length, 0); const rows = off.querySelectorAll('.st-og .ol').length; if (rows !== ppl) out.push(`State officials shows ${rows} people, record has ${ppl}`);
     const bud = go('budget'); if (!bud.innerText.includes(D.state.budget.totalLabel)) out.push('State budget page does not show the budget total');
+    const K = D.state.budget.categories; if (K && bud.querySelectorAll('#st-cats .st-cat .l').length !== K.rows.length) out.push('State budget page does not list every spending category');
+    // every issue: Support and Oppose, and the bill requests the record has for it
+    for (const i of D.issues) { const pg = go('issue-' + i.id); if (pg.querySelectorAll('#st-stand [data-vote]').length !== 2) out.push(`issue ${i.id}: Support and Oppose buttons missing`); const n = pg.querySelectorAll('#st-requests .st-rq .n').length; if (n !== (i.requests || []).length) out.push(`issue ${i.id}: shows ${n} bill requests, record has ${(i.requests || []).length}`); }
+    if (go('issues').querySelectorAll('.st-i [data-vote]').length !== D.issues.length * 2) out.push('Being decided: not every card has Support and Oppose');
+    // weighing in without an address check opens the check, and the ideas page reads for a state
+    { const keep = S.verified; S.verified = false; const pg = go('issue-' + D.issues[0].id); pg.querySelector('#st-stand [data-vote="s"]').click(); const sheet = document.getElementById('sheet'); if (!/Check your address/.test(sheet.innerText) || !/New Hampshire|Concord/.test(sheet.innerHTML)) out.push('Support without an address check did not open the state address check'); if (typeof closeSheet === 'function') closeSheet(); S.verified = keep; }
+    const idp = go('ideas'); if (!/What should the state do/.test(idp.innerText)) out.push('Ideas page does not ask what the state should do'); if (!idp.querySelector('#newidea, #ideaform')) out.push('Ideas page has no way to post an idea');
+    const off2 = go('officials'); if (D.state.council && off2.querySelectorAll('#st-council .st-rec a').length !== (D.state.council.records || []).length) out.push('State officials does not link every Executive Council record');
     go('home'); return out; });
   cmp.forEach(c => problems.push(`${t.id}: ${c}`));
   // zoom: each live town in the state zooms out to it on the matching page, and the state zooms back in to that town

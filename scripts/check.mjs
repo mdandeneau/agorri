@@ -34,7 +34,13 @@ function checkState(P, id) {
     (B.changes || []).forEach((c, i) => { if (!c.label || !c.text || !c.pct || typeof c.delta !== 'number') errs.push(`${id}: state.budget.changes[${i}] needs label, text, pct and delta`); else if ((c.delta < 0) !== /^-/.test(c.text)) errs.push(`${id}: state.budget.changes "${c.label}" sign of delta and text disagree`); }); }
   const G = (X.officials || {}).groups || []; if (!G.length) errs.push(`${id}: state.officials.groups is empty`);
   G.forEach(g => (g.people || []).forEach((p, i) => { if (!p.name || !p.office || !src(p.source)) errs.push(`${id}: state official ${p.name || g.title + '[' + i + ']'} needs name, office and source.url`); }));
-  (P.issues || []).forEach(x => { if (!(x.sources || []).some(src)) errs.push(`${id}: issue ${x.id} needs a source with a url`); });
+  (P.issues || []).forEach(x => { if (!(x.sources || []).some(src)) errs.push(`${id}: issue ${x.id} needs a source with a url`);
+    // bill requests from the Legislature's list: a request number, a title, a sponsor, and where the list was read
+    const rq = x.requests || []; if (rq.length && !src(x.requestsSource)) errs.push(`${id}: issue ${x.id} has requests but no requestsSource.url`);
+    const seen = new Set(); rq.forEach((r, k) => { if (!/^\d{4}-\d{4}$/.test(r.n || '') || !r.title || !r.sponsor || !/^(HB|SB|HR|SR|CACR|HCR|SCR|HJR|SJR)$/.test(r.type || '')) errs.push(`${id}: issue ${x.id} requests[${k}] needs n (YYYY-NNNN), type, title and sponsor`); if (seen.has(r.n)) errs.push(`${id}: issue ${x.id} lists request ${r.n} twice`); seen.add(r.n); }); });
+  if (X.requests && (!(X.requests.count > 0) || !X.requests.text || !src(X.requests.source))) errs.push(`${id}: state.requests needs count, text and source.url`);
+  if (X.council) { if (!X.council.next || !src(X.council.nextSource)) errs.push(`${id}: state.council needs next and nextSource.url`); (X.council.records || []).forEach((r, k) => { if (!r.label || !/^https:\/\//.test(r.url || '')) errs.push(`${id}: state.council.records[${k}] needs label and an https url`); }); }
+  const K = B && B.categories; if (K) { if (!src(K.source) || !(K.total > 0) || !K.totalLabel || !K.year) errs.push(`${id}: state.budget.categories needs year, total, totalLabel and source.url`); const ks = (K.rows || []).reduce((a, r) => a + (r.amount || 0), 0); (K.rows || []).forEach((r, k) => { if (!r.label || !r.text || typeof r.amount !== 'number') errs.push(`${id}: state.budget.categories.rows[${k}] needs label, text and amount`); }); if (K.total && Math.abs(ks - K.total) > K.total * 0.001) errs.push(`${id}: state.budget.categories adds to ${ks}, not the total ${K.total}`); }
   (P.council_meetings || []).forEach(m => (m.decisions || []).forEach(d => { if (!d.title || !src(d.source)) errs.push(`${id}: decision "${d.title || '?'}" on ${m.date} needs title and source.url`); }));
 }
 
