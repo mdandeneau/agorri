@@ -125,11 +125,23 @@ for (const t of towns) {
       const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout ${lay} ${r}: links to pages that do not exist: ${dead.join(', ')}`);
       if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout ${lay} ${r}: tab bar is ${l8.tabs.join(', ')}`);
       if (l8.on !== 1) problems.push(`${label}/layout ${lay} ${r}: ${l8.on} tabs lit`);
-      if (l8.topics !== 7) problems.push(`${label}/layout ${lay} ${r}: sidebar has ${l8.topics} topics`);
+      // Layout 8 lists the seven topics in the sidebar; Layout 9 keeps the sidebar to the four places and leaves topics to Explore
+      if (l8.topics !== (lay === '9' ? 0 : 7)) problems.push(`${label}/layout ${lay} ${r}: sidebar has ${l8.topics} topics`);
       if (l8.wide > 0) problems.push(`${label}/layout ${lay} ${r}: the page is ${l8.wide}px wider than the screen`);
       if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
       if (l8.l8) problems.push(`${label}/layout ${lay} ${r}: switching back left the Layout 8 menus on`);
     }
+    // Layout 9 Home stays one quiet column: one box to say something, the question of the day, at most five cards before "Show more", four parts to a card
+    { const f9 = await page.evaluate(() => { const out = []; const keep = S.layout, km = D9_MORE; S.layout = '9'; D9_MORE = false; location.hash = '#home'; route(); const app = document.getElementById('app');
+        if (app.querySelectorAll('.d9-compose form.tkc').length !== 1) out.push('the box to say something is missing or doubled');
+        if (app.querySelectorAll('form.tkc').length !== 1) out.push(`${app.querySelectorAll('form.tkc').length} comment forms on Home; the feed should have one`);
+        const cards = [...app.querySelectorAll('.d9-card:not(.d9-h)')]; if (cards.length > 5) out.push(`${cards.length} cards showing before "Show more"`);
+        cards.filter(c => !c.classList.contains('d9-post')).forEach((c, i) => { if (c.children.length > 4) out.push(`card ${i + 1} has ${c.children.length} parts`); if (c.querySelectorAll('.d9-say').length !== 1 || c.querySelectorAll('.intb').length !== 1) out.push(`card ${i + 1} does not have exactly one comment row and one star`); if (!c.querySelector('.d9-t').innerText.trim()) out.push(`card ${i + 1} has no headline`); });
+        if (app.querySelector('.d9-st, .d9-first, .d9-talk, .d9-d, .d9-chips, .d9-aside, .l8-doors, .l8-mail')) out.push('a block the quiet feed dropped is back (starters, empty-comment line, detail line, chips, the side column, the doors grid or the dark email card)');
+        const col = app.querySelector('.d9-one'); if (!col) out.push('Home is not a single column'); else if (col.getBoundingClientRect().width > 601) out.push(`the column is ${Math.round(col.getBoundingClientRect().width)}px wide`);
+        const say = document.querySelector('#app .d9-card:not(.d9-post) .d9-say'); if (say) { say.click(); const sh = document.getElementById('sheet'); if (document.getElementById('scrim').hidden || !sh.querySelector('.tkc-body')) out.push('the comment row does not open the thread with a box to write in'); closeSheet(); }
+        S.layout = keep; D9_MORE = km; route(); return out; });
+      f9.forEach(c => problems.push(`${label}/layout 9 home: ${c}`)); }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
