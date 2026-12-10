@@ -130,6 +130,17 @@ for (const t of towns) {
       if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
       if (l8.l8) problems.push(`${label}/layout ${lay} ${r}: switching back left the Layout 8 menus on`);
     }
+    // Layout 9 Home stays a quiet feed: one box to say something, at most five cards before "Show more", five parts to a card
+    { const f9 = await page.evaluate(() => { const out = []; const keep = S.layout, kf = D9_F, km = D9_MORE; S.layout = '9'; D9_F = 'all'; D9_MORE = false; location.hash = '#home'; route(); const app = document.getElementById('app');
+        if (app.querySelectorAll('.d9-compose form.tkc').length !== 1) out.push('the box to say something is missing or doubled');
+        if (app.querySelectorAll('form.tkc').length !== 1) out.push(`${app.querySelectorAll('form.tkc').length} comment forms on Home; the feed should have one`);
+        const cards = [...app.querySelectorAll('.d9-card:not(.d9-h)')]; if (cards.length > 5) out.push(`${cards.length} cards showing before "Show more"`);
+        cards.filter(c => !c.classList.contains('d9-post')).forEach((c, i) => { if (c.children.length > 5) out.push(`card ${i + 1} has ${c.children.length} parts`); if (c.querySelectorAll('.d9-say').length !== 1 || c.querySelectorAll('.intb').length !== 1) out.push(`card ${i + 1} does not have exactly one comment row and one star`); if (!c.querySelector('.d9-t').innerText.trim()) out.push(`card ${i + 1} has no headline`); });
+        if (app.querySelector('.d9-st, .d9-first, .d9-talk, .l8-doors, .l8-mail')) out.push('a block the quiet feed dropped is back (starters, empty-comment line, the doors grid or the dark email card)');
+        const chips = [...app.querySelectorAll('[data-d9f]')].map(b => b.dataset.d9f); for (const f of chips) { D9_F = f; route(); if (!document.querySelectorAll('#app .d9-card').length) out.push(`the "${f}" chip shows an empty feed`); } D9_F = 'all'; route();
+        const say = document.querySelector('#app .d9-card:not(.d9-post) .d9-say'); if (say) { say.click(); const sh = document.getElementById('sheet'); if (document.getElementById('scrim').hidden || !sh.querySelector('.tkc-body')) out.push('the comment row does not open the thread with a box to write in'); closeSheet(); }
+        S.layout = keep; D9_F = kf; D9_MORE = km; route(); return out; });
+      f9.forEach(c => problems.push(`${label}/layout 9 home: ${c}`)); }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
