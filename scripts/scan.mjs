@@ -187,6 +187,24 @@ for (const t of towns) {
       go('home'); return out;
     });
     cmp.forEach(c => problems.push(`${label}: ${c}`));
+    // Meet your representatives: one card per official, and every profile opens with the record the data holds
+    { const rp = await page.evaluate(() => { const out = []; if (!BX) return out; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
+        const pg = go('beyond'); if ((pg.querySelector('h1') || {}).innerText !== 'Meet your representatives') out.push('the page has the wrong heading');
+        const C = (!ALLMODE() && D.officials && D.officials.council) || []; const lc = pg.querySelectorAll('#rep-local .ccard').length; if (lc !== C.length) out.push(`shows ${lc} of ${C.length} local members`);
+        const keys = [...new Set(beyondLevels().flatMap(L => L.people.concat(L.leaving || [])))]; keys.forEach(k => { if (!pg.querySelector(`a.sl-a[href="#person-${k}"]`)) out.push(`no card for ${k}`); });
+        const ed = (LX && LX.cand && LX.cand.election && LX.cand.election.date) || ''; if (ed && ed < TODAY && BX.as_of > ed && /on the Nov\.? 3 ballot|Results are not in yet|seats are on the ballot/i.test(pg.innerText)) out.push('the page still talks about the election as upcoming');
+        if ((BX.notYet || []).length && !pg.querySelector('#rep-notyet')) out.push('the "Not shown, and why" box is missing');
+        for (const k of Object.keys(BX.people)) { const x = BX.people[k], c = repRec(x); if (x.cand && !c) { out.push(`${k}: linked record ${x.cand} is not in candidates.json`); continue; }
+          CANDF.area = 'All'; CANDF.stance = 'All'; const pp = go('person-' + k); if ((pp.querySelector('h1') || {}).innerText !== x.name) { out.push(`${k}: profile does not open`); continue; }
+          if (pp.querySelectorAll('.rep-g .rep-t').length !== 4) out.push(`${k}: the at-a-glance row is incomplete`);
+          const nv = c ? (c.votes || []).length : 0, np = c ? (c.positions || []).length : 0;
+          if (pp.querySelectorAll('#rep-votes .cp-vote').length !== nv) out.push(`${k}: profile shows ${pp.querySelectorAll('#rep-votes .cp-vote').length} of ${nv} votes`);
+          if (pp.querySelectorAll('#rep-stands .cp-pos').length !== np) out.push(`${k}: profile shows ${pp.querySelectorAll('#rep-stands .cp-pos').length} of ${np} positions`);
+          if (BX.money && BX.money[x.filing] && !pp.querySelector('#rep-money')) out.push(`${k}: no Money and disclosures block`);
+          if (/undefined|NaN|\[object|\u2014/.test(pp.innerText)) out.push(`${k}: profile has a placeholder or an em dash`); }
+        for (const c of C) { const pp = go('official-' + c.last); if (pp.querySelectorAll('.rep-g .rep-t').length < 3) out.push(`official ${c.last}: the at-a-glance row is missing`); }
+        go('home'); return out; });
+      rp.forEach(c => problems.push(`${label}: representatives: ${c}`)); }
     if (!QUIET) console.log(`${label}: ${ROUTES.length} pages checked`);
   }
 }
@@ -196,7 +214,7 @@ for (const t of states) {
   await page.evaluate(async id => { await switchTown(id, true); }, t.id);
   await page.waitForTimeout(900);
   if (pageErrors.length) problems.push(`${t.id}: JS error on load: ${pageErrors.join(' | ')}`);
-  const extra = await page.evaluate(() => [...(D.issues || []).map(i => 'issue-' + i.id), ...(D.council_meetings || []).map((m, k) => 'meeting-' + k), ...stDecided().map(x => 'decision-' + x.slug)]);
+  const extra = await page.evaluate(() => [...(D.issues || []).map(i => 'issue-' + i.id), ...(D.council_meetings || []).map((m, k) => 'meeting-' + k), ...stDecided().map(x => 'decision-' + x.slug), ...(BX && BX.people ? Object.keys(BX.people).map(k => 'person-' + k) : [])]);
   for (const r of [...ST_ROUTES, ...extra, ...ROUTES.filter(x => !ST_ROUTES.includes(x))]) {
     pageErrors.length = 0;
     await page.evaluate(h => { location.hash = '#' + h; route(); }, r);
@@ -215,8 +233,10 @@ for (const t of states) {
     });
     const label = `${t.id}/${r}`;
     if (pageErrors.length) problems.push(`${label}: JS error: ${pageErrors.join(' | ')}`);
-    if (info.bad.length) problems.push(`${label}: ${info.bad.join(', ')}`);
-    const dead = info.links.filter(h => !ST_HANDLED.test(h)); if (dead.length) problems.push(`${label}: links to pages a state does not have: ${dead.join(', ')}`);
+    // a profile quotes a person's own record, which can name a city council; the town-wording check is for the state's own pages
+    const bad = /^person-/.test(r) ? info.bad.filter(b => !b.startsWith('town wording')) : info.bad;
+    if (bad.length) problems.push(`${label}: ${bad.join(', ')}`);
+    const dead = info.links.filter(h => !ST_HANDLED.test(h) && !/^person-.+$/.test(h)); if (dead.length) problems.push(`${label}: links to pages a state does not have: ${dead.join(', ')}`);
     if (info.frame > 2) problems.push(`${label}: the page column is ${info.frame}px out of line with the top bar`);
     if (info.wide > 0) problems.push(`${label}: the page is ${info.wide}px wider than the screen`);
     if (info.len < 300) problems.push(`${label}: page is nearly empty (${info.len} chars)`);
@@ -237,6 +257,8 @@ for (const t of states) {
       else if (im) out.push('Home shows a photo header with no photo in towns.json'); }
     const iss = go('issues'); const cards = iss.querySelectorAll('.st-i').length; if (cards !== D.issues.length) out.push(`Being decided shows ${cards} cards, record has ${D.issues.length}`);
     const off = go('officials'); const ppl = (D.state.officials.groups || []).reduce((a, g) => a + (g.people || []).length, 0); const rows = off.querySelectorAll('.st-og .ol').length; if (rows !== ppl) out.push(`State officials shows ${rows} people, record has ${ppl}`);
+    if (BX && BX.people) { const names = (D.state.officials.groups || []).flatMap(g => (g.people || []).map(p => p.name)); Object.entries(BX.people).forEach(([k, x]) => { if (!names.includes(x.name)) out.push(`profile ${k} (${x.name}) matches nobody on the State officials page`); else if (!off.querySelector(`.st-og a.st-t[href="#person-${k}"]`)) out.push(`State officials does not link ${x.name} to a profile`); });
+      Object.entries(BX.people).forEach(([k, x]) => { CANDF.area = 'All'; CANDF.stance = 'All'; const pp = go('person-' + k), c = repRec(x); if ((pp.querySelector('h1') || {}).innerText !== x.name) out.push(`profile ${k} does not open`); else { const nv = c ? (c.votes || []).length : 0, np = c ? (c.positions || []).length : 0; if (pp.querySelectorAll('#rep-votes .cp-vote').length !== nv) out.push(`profile ${k} does not show its ${nv} votes`); if (pp.querySelectorAll('#rep-stands .cp-pos').length !== np) out.push(`profile ${k} does not show its ${np} positions`); if (!pp.querySelector('#rep-money')) out.push(`profile ${k} has no Money and disclosures block`); } }); }
     const bud = go('budget'); if (!bud.innerText.includes(D.state.budget.totalLabel)) out.push('State budget page does not show the budget total');
     const K = D.state.budget.categories; if (K && bud.querySelectorAll('#st-cats .st-cat .l').length !== K.rows.length) out.push('State budget page does not list every spending category');
     // every issue: Support and Oppose, and the bill requests the record has for it
