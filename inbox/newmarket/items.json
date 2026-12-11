@@ -1,25 +1,101 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "newmarket",
- "updated": "2026-12-09T22:28:43.658Z",
+ "updated": "2026-12-11T00:12:51.684Z",
  "sources": {
   "civicclerk": {
    "ok": true,
    "found": 17,
-   "new": 0,
-   "checked": "2026-12-09T22:28:43.658Z",
-   "ms": 921
+   "new": 4,
+   "checked": "2026-12-11T00:12:51.684Z",
+   "ms": 9174
   },
   "town-feeds": {
    "ok": true,
-   "found": 9,
-   "new": 0,
-   "checked": "2026-12-09T22:28:43.658Z",
-   "ms": 8021
+   "found": 8,
+   "new": 2,
+   "checked": "2026-12-11T00:12:51.684Z",
+   "ms": 7714
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "civicclerk:e4ee8a2a3fbd",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Budget Committee: Budget Committee 12/14/2026",
+   "url": "https://newmarketnh.portal.civicclerk.com/event/3523/overview",
+   "date": "2026-12-10",
+   "body": "Budget Committee",
+   "meeting": true,
+   "files": 2,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "key": "civicclerk:6bf01dc2e554",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Budget Committee 2026-12-10: Budget Committee 12/14/2026",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7911,plainText=false)",
+   "date": "2026-12-10",
+   "body": "Budget Committee",
+   "doc": "agenda",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "text": "inbox/newmarket/docs/cc-7911.txt"
+  },
+  {
+   "key": "civicclerk:885d9395f947",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Budget Committee 2026-12-10: Budget Committee 12/07/2026 Draft Minutes",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7912,plainText=false)",
+   "date": "2026-12-10",
+   "body": "Budget Committee",
+   "doc": "minutes",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "text": "inbox/newmarket/docs/cc-7912.txt"
+  },
+  {
+   "key": "town-feeds:330efcf1d97f",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Riverfront Advisory Committee",
+   "url": "https://www.newmarketnh.gov/Calendar.aspx?EID=1006",
+   "date": "2026-12-10",
+   "detail": "Event date: December 14, 2026 Event Time: 04:00 PM - 11:59 PM Location: 186 Main Street Newmarket, NH 03857",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "key": "town-feeds:991f5c5c4c65",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Conservation Commission Meeting",
+   "url": "https://www.newmarketnh.gov/Calendar.aspx?EID=1162",
+   "date": "2026-12-09",
+   "detail": "Event date: December 10, 2026 Event Time: 07:00 PM - 11:59 PM Location: 186 Main Street Newmarket, NH 03857",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11"
+  },
+  {
+   "key": "civicclerk:07dbd660daeb",
+   "source": "civicclerk",
+   "kind": "meeting-doc",
+   "title": "Budget Committee 2026-12-01: Budget Committee 11/30/2026",
+   "url": "https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7913,plainText=false)",
+   "date": "2026-12-01",
+   "body": "Budget Committee",
+   "doc": "minutes",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "text": "inbox/newmarket/docs/cc-7913.txt"
+  },
   {
    "key": "town-feeds:82aa727eecd5",
    "source": "town-feeds",
@@ -43,7 +119,7 @@
    "meeting": true,
    "files": 0,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:de69ffa2d5be",
@@ -56,7 +132,7 @@
    "meeting": true,
    "files": 2,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:382a34fbe991",
@@ -68,7 +144,7 @@
    "body": "Arts, Culture, & Tourism Commission",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-11",
    "text": "inbox/newmarket/docs/cc-7908.txt"
   },
   {
@@ -81,7 +157,7 @@
    "body": "Arts, Culture, & Tourism Commission",
    "doc": "minutes",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-11",
    "text": "inbox/newmarket/docs/cc-7907.txt"
   },
   {
@@ -107,7 +183,7 @@
    "date": "2026-12-02",
    "detail": "Event dates: December 2, 2026 - December 25, 2026 Event Time: 12:00 AM - 11:59 PM Location: Newmarket, NH 03857 Description: Newmarket Rec is putting together a Merry Map of Holiday Lights! If you decorate your house for the Holidays, show it off! If your family would like to spread holiday cheer to the Newmarket Community, add your merry house to the map! In order to be added to our map, we ask that you submit your address to the Rec Department by December 18th via email, phone call, or in-person at our front desk. We will be releasing the map to the Newmarket Community that day, the 18th, so",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:e06afd0201cd",
@@ -118,9 +194,9 @@
    "date": "2026-12-01",
    "body": "Budget Committee",
    "meeting": true,
-   "files": 1,
+   "files": 2,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:2d309c8e917c",
@@ -132,7 +208,7 @@
    "body": "Budget Committee",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-11",
    "text": "inbox/newmarket/docs/cc-7889.txt"
   },
   {
@@ -146,7 +222,7 @@
    "meeting": true,
    "files": 1,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:e62697026088",
@@ -158,7 +234,7 @@
    "body": "Arts, Culture, & Tourism Commission",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-11",
    "text": "inbox/newmarket/docs/cc-7888.txt"
   },
   {
@@ -171,7 +247,7 @@
    "date": "2026-12-01",
    "detail": "Event dates: December 1, 2026 - December 31, 2026 Event Time: 12:00 AM - 11:59 PM Location: Newmarket, NH 03857 Description: Celebrate the Holidays in Newmarket! Check out the local events and programs hosted by local organizations and businesses below.",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "town-feeds:dd7a389313e5",
@@ -233,7 +309,7 @@
    "date": "2026-10-28",
    "detail": "Event date: December 14, 2026 Event Time: 06:30 PM - 11:59 PM Location: Newmarket, NH 03857",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "town-feeds:f4b05f9bb5fc",
@@ -258,7 +334,7 @@
    "meeting": true,
    "files": 0,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:5d0f8df3905d",
@@ -270,7 +346,7 @@
    "body": "Town Council",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-11",
    "text": "inbox/newmarket/docs/cc-7885.txt"
   },
   {
@@ -284,7 +360,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "town-feeds:1d74af8a5ed9",
@@ -346,7 +422,7 @@
    "date": "2026-11-18",
    "detail": "The Town’s interactive FY2027 Taxpayer Guide lets residents estimate their tax bill and see how every dollar is divided among schools, the Town, the State and the County.",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:74be7adbed53",
@@ -359,7 +435,7 @@
    "meeting": true,
    "files": 0,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "civicclerk:30ad325495c3",
@@ -525,7 +601,7 @@
    "meeting": true,
    "files": 2,
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-11"
   },
   {
    "key": "town-feeds:8fb7f67c4163",
