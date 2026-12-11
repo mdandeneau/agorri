@@ -70,6 +70,12 @@ for (const t of units) {
     (P.issues || []).forEach((x, i) => { for (const k of ['id', 'title', 'topic', 'status', 'summary', 'points', 'keywords', 'sources', 'related']) if (x[k] == null) errs.push(`${id}: issues[${i}] missing ${k}`); });
     for (const key of ['council_meetings', 'board_meetings']) { const d = (P[key] || []).map(m => m.date); if (d.join() !== [...d].sort().reverse().join()) errs.push(`${id}: ${key} must be newest first`); }
     const bg = P.budget || {}; if (!STATE && (!bg.taxRate || !(bg.taxRate.fy27Estimate || bg.taxRate.fy26))) errs.push(`${id}: budget.taxRate needs fy27Estimate or fy26`);
+    // The tax bill estimate: the rate's unit (per $1,000, or per $100 with taxRate.per), and splits that add up
+    { const tr = bg.taxRate || {}, per = tr.per || 1000, rate = tr.fy27Estimate || tr.fy26;
+      if (tr.per != null && ![100, 1000].includes(tr.per)) errs.push(`${id}: budget.taxRate.per must be 100 or 1000`);
+      if (rate && (rate / per < 0.002 || rate / per > 0.05)) errs.push(`${id}: budget.taxRate of ${rate} per $${per.toLocaleString()} is ${(rate / per * 100).toFixed(2)}% of a home's value a year; check the unit (a rate quoted per $100 needs "per": 100)`);
+      const td = bg.taxDollar; if (td && (td.items || []).length) { const sum = td.items.reduce((n, x) => n + (x.pct || 0), 0); if (Math.abs(sum - 100) > 0.6) errs.push(`${id}: budget.taxDollar shares add up to ${sum.toFixed(1)}%, not 100`); if (td.source && !/^https:\/\//.test(td.source)) errs.push(`${id}: budget.taxDollar.source must be an https link`); }
+      (tr.components || []).forEach(c => { if (!c.parts) return; for (const k of ['fy26', 'fy27']) if (c[k] > 0) { const sum = c.parts.reduce((n, x) => n + (x[k] || 0), 0); if (Math.abs(sum - c[k]) > 0.0051) errs.push(`${id}: the parts of tax rate component "${c.name}" add up to ${sum.toFixed(8)}, not ${c[k]} (${k})`); } }); }
     if (STATE) checkState(P, id);
     if (P.about && daysAgo(P.about.as_of) > 10) warns.push(`${id}: record as_of is ${daysAgo(P.about.as_of)} days old`);
   }
