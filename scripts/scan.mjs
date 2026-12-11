@@ -98,7 +98,7 @@ for (const t of towns) {
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
     // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action) and 7 (records first)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections'], ['9', '.d9-sec', 3, 'sections']]) {
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections'], ['9', '.d9-sec', 3, 'sections'], ['10', '.d10-sec', 3, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -109,8 +109,8 @@ for (const t of towns) {
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
     }
-    // Layouts 8 and 9: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
-    for (const [lay, r] of [...['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk'].map(r => ['8', r]), ['9', 'home'], ['9', 'talk']]) {
+    // Layouts 8, 9 and 10: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
+    for (const [lay, r] of [...['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk'].map(r => ['8', r]), ['9', 'home'], ['9', 'talk'], ['10', 'home'], ['10', 'talk']]) {
       pageErrors.length = 0;
       const l8 = await page.evaluate(({ isTown, r, lay }) => { const keep = S.layout; S.layout = lay; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -125,7 +125,7 @@ for (const t of towns) {
       const dead = l8.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout ${lay} ${r}: links to pages that do not exist: ${dead.join(', ')}`);
       if (l8.tabs.join('|') !== 'Today|Decisions|Talk|Explore') problems.push(`${label}/layout ${lay} ${r}: tab bar is ${l8.tabs.join(', ')}`);
       if (l8.on !== 1) problems.push(`${label}/layout ${lay} ${r}: ${l8.on} tabs lit`);
-      // Layout 8 lists the seven topics in the sidebar; Layout 9 keeps the sidebar to the four places and leaves topics to Explore
+      // Layouts 8 and 10 list the seven topics in the sidebar; Layout 9 keeps the sidebar to the four places and leaves topics to Explore
       if (l8.topics !== (lay === '9' ? 0 : 7)) problems.push(`${label}/layout ${lay} ${r}: sidebar has ${l8.topics} topics`);
       if (l8.wide > 0) problems.push(`${label}/layout ${lay} ${r}: the page is ${l8.wide}px wider than the screen`);
       if (l8.len < 300) problems.push(`${label}/layout ${lay} ${r}: page is nearly empty (${l8.len} chars)`);
@@ -142,6 +142,15 @@ for (const t of towns) {
         const say = document.querySelector('#app .d9-card:not(.d9-post) .d9-say'); if (say) { say.click(); const sh = document.getElementById('sheet'); if (document.getElementById('scrim').hidden || !sh.querySelector('.tkc-body')) out.push('the comment row does not open the thread with a box to write in'); closeSheet(); }
         S.layout = keep; D9_MORE = km; route(); return out; });
       f9.forEach(c => problems.push(`${label}/layout 9 home: ${c}`)); }
+    // Layout 10 Home is Layout 9 as it was before it became one column: two columns, and every topic carries its question, three starters and a comment box
+    { const f10 = await page.evaluate(() => { const out = []; const keep = S.layout, km = D10_MORE; S.layout = '10'; D10_MORE = false; location.hash = '#home'; route(); const app = document.getElementById('app');
+        if (!app.querySelector('.l8-grid .l8-main .d10-feedwrap') || !app.querySelector('.l8-grid .l8-side')) out.push('the two columns are missing');
+        if (app.querySelector('.d9-one, .d9-card, .d9-compose')) out.push('a piece of the Layout 9 column is on the page');
+        const cards = [...app.querySelectorAll('.d10-card:not(.d10-h)')]; if (cards.length > 6) out.push(`${cards.length} cards showing before "Show more"`);
+        cards.filter(c => !c.classList.contains('d10-post')).forEach((c, i) => { if (!c.querySelector('.d10-t').innerText.trim()) out.push(`card ${i + 1} has no headline`); if (!c.querySelector('.d10-q').innerText.trim()) out.push(`card ${i + 1} has no question`); if (c.querySelectorAll('.d10-s').length !== 3 || c.querySelectorAll('.d10-say').length !== 1 || c.querySelectorAll('.intb').length !== 1) out.push(`card ${i + 1} does not have three starters, one comment box and one star`); });
+        const st = document.querySelector('#app .d10-card:not(.d10-post) .d10-s'); if (st) { st.click(); const t = document.getElementById('sheet').querySelector('.tkc-body'); if (document.getElementById('scrim').hidden || !t) out.push('a starter does not open the thread with a box to write in'); else if (!t.value) out.push('a starter does not put its opening words in the box'); closeSheet(); }
+        S.layout = keep; D10_MORE = km; route(); return out; });
+      f10.forEach(c => problems.push(`${label}/layout 10 home: ${c}`)); }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
