@@ -15,7 +15,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
 const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|home|home-classic|home-v39|home-v40)$/;
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|records|about|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -142,6 +142,82 @@ for (const t of towns) {
         const say = document.querySelector('#app .d9-card:not(.d9-post) .d9-say'); if (say) { say.click(); const sh = document.getElementById('sheet'); if (document.getElementById('scrim').hidden || !sh.querySelector('.tkc-body')) out.push('the comment row does not open the thread with a box to write in'); closeSheet(); }
         S.layout = keep; D9_MORE = km; route(); return out; });
       f9.forEach(c => problems.push(`${label}/layout 9 home: ${c}`)); }
+    // Layout 11 (front page). One header with five links and the digest button; decisions first, with the poll inside the lead
+    // card after its summary; alerts and dates in the side rail; records and Around Town below. Home shows no empty-state
+    // lines, no box to post in and no count under ten, and no item sits in two lanes. Its pages render clean, and switching
+    // back puts the top bar as it was.
+    { pageErrors.length = 0;
+      const f11 = await page.evaluate(({ isTown }) => { const out = []; const keep = S.layout; S.layout = '11'; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText;
+        const shown = e => !!e && getComputedStyle(e).display !== 'none' && getComputedStyle(e).visibility !== 'hidden' && e.getClientRects().length > 0;
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) out.push('shows ' + w);
+        if (/—/.test(txt)) out.push('em dash');
+        // headlines in Around Town are other people's words; the wording check is for Agorri's own
+        if (isTown) { const own = [...app.querySelectorAll('.fp-main, .fp-recs, .fp-foot')].map(e => e.innerText).join('\n'); const m = own.match(/[^.\n]*\b(the city|City Hall|city's|city (& roads|notices|officials))\b[^.\n]*/i); if (m) out.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        if (!document.body.classList.contains('l11') || !shown(document.getElementById('fphead'))) out.push('the front-page header is not showing');
+        if (shown(document.getElementById('tbar')) || shown(document.getElementById('side'))) out.push('the old top bar or sidebar is still showing');
+        const nav = [...document.querySelectorAll('#fp-nav a.fp-nl')].map(a => a.textContent.trim()); if (nav.join('|') !== 'Issues|Records|Talk|Around Town|Vote') out.push('the header links are ' + nav.join(', '));
+        if (document.querySelectorAll('#fphead [data-fpdigest]').length !== 1) out.push('the Sunday digest button is missing or doubled');
+        const fb = [...document.querySelectorAll('a, button')].filter(e => shown(e) && /^site feedback$/i.test(e.textContent.trim())); if (fb.length !== 1 || !fb[0].closest('.fp-foot')) out.push(fb.length + ' Site feedback links showing; there should be one, in the footer');
+        for (const w of ['No resident input yet', 'in the debate', 'No comments yet', 'Be the first', 'Nothing here yet', '0 comments', '0 responses', 'No responses']) if (txt.includes(w)) out.push('an empty-state line is on Home: "' + w + '"');
+        if (app.querySelector('textarea, form.tkc')) out.push('a box to post in is on Home');
+        if (app.querySelectorAll('.fp-mast h1').length !== 1 || !/built from [\d,]+ .+ documents/i.test((app.querySelector('.fp-proof') || {}).textContent || '')) out.push('the masthead or its document count is missing');
+        const lead = app.querySelectorAll('.fp-lead'); if (lead.length !== 1) out.push(lead.length + ' lead decision cards');
+        else { const L = lead[0], sum = L.querySelector('.fp-sum'), poll = L.querySelector('.fp-poll'); if (!sum || !poll || !(sum.compareDocumentPosition(poll) & Node.DOCUMENT_POSITION_FOLLOWING)) out.push('the poll is not inside the lead card after its summary');
+          const btns = [...L.querySelectorAll('.fp-pb')].map(b => b.textContent.trim()).join('|'); if (!/^(Agree\|Disagree\|Pass|Support(ing)?\|Oppos(e|ing))$/.test(btns)) out.push('the poll buttons are ' + btns); }
+        if (app.querySelectorAll('.fp-poll').length !== 1) out.push(app.querySelectorAll('.fp-poll').length + ' polls on Home; only the lead card has one');
+        if (app.querySelectorAll('.fp-sec').length > 4) out.push(app.querySelectorAll('.fp-sec').length + ' secondary decision cards');
+        const cm = txt.match(/([\d,]+) verified resident responses/i); if (cm && +cm[1].replace(/,/g, '') < 10) out.push('a response count under ten is showing');
+        if ([...app.querySelectorAll('.fp-badge')].some(b => !b.textContent.trim() || b.textContent.trim().length > 30)) out.push('a status badge is empty or runs long');
+        if (app.querySelectorAll('.fp-alerts .fp-list > li').length > 3) out.push('more than three alerts in the side rail');
+        if (app.querySelectorAll('.fp-civic .fp-list > li').length > 5) out.push('more than five civic dates');
+        if (app.querySelectorAll('.fp-row').length > 6) out.push('more than six Around Town rows');
+        if (app.querySelectorAll('.fp-recs .fp-rec').length !== 4) out.push(app.querySelectorAll('.fp-recs .fp-rec').length + ' record cards; the band holds four');
+        const lane = sel => [...app.querySelectorAll(sel)].map(e => e.textContent.trim().toLowerCase()); const seen = new Map();
+        [lane('.fp-lead h2, .fp-sec h3'), lane('.fp-alerts .fp-list b'), lane('.fp-civic .fp-list b'), lane('.fp-row .t')].forEach((L, k) => L.forEach(x => { if (seen.has(x) && seen.get(x) !== k) out.push('the same item is in two lanes: "' + x.slice(0, 60) + '"'); seen.set(x, k); }));
+        if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');
+        const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #fphead a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+        S.layout = keep; route();
+        const row = [...document.querySelector('#tbar .tb-row').children].map(e => e.id).filter(Boolean).join(','); const back = [];
+        if (document.body.classList.contains('l11') || !document.getElementById('fphead').hidden) back.push('switching back left the front-page header on');
+        for (const id of ['townbtn', 'zoombtn', 'gask', 'lytsel', 'bell', 'who']) if (!document.querySelector('#tbar .tb-row > #' + id)) back.push('switching back did not return ' + id + ' to the top bar (' + row + ')');
+        return { out: [...out, ...back], links }; }, { isTown });
+      if (pageErrors.length) problems.push(`${label}/layout 11 home: JS error: ${pageErrors.join(' | ')}`);
+      f11.out.forEach(c => problems.push(`${label}/layout 11 home: ${c}`));
+      { const dead = f11.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout 11 home: links to pages that do not exist: ${dead.join(', ')}`); }
+      for (const r of ['issues', 'records', 'talk', 'local', 'election', 'budget', 'officials', 'record', 'events', 'about']) {
+        pageErrors.length = 0;
+        const p11 = await page.evaluate(({ r }) => { const keep = S.layout; S.layout = '11'; location.hash = '#' + r; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+          for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
+          if (/—/.test(txt)) bad.push('em dash');
+          const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #fphead a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+          const info = { bad, links, on: document.querySelectorAll('#fp-nav a.fp-nl.on').length, wide: document.documentElement.scrollWidth - innerWidth, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '' };
+          S.layout = keep; location.hash = '#home'; route(); return info; }, { r });
+        if (pageErrors.length) problems.push(`${label}/layout 11 ${r}: JS error: ${pageErrors.join(' | ')}`);
+        if (p11.bad.length) problems.push(`${label}/layout 11 ${r}: ${p11.bad.join(', ')}`);
+        const dead = p11.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/layout 11 ${r}: links to pages that do not exist: ${dead.join(', ')}`);
+        if (p11.on !== (r === 'about' ? 0 : 1)) problems.push(`${label}/layout 11 ${r}: ${p11.on} header links lit`);
+        if (p11.wide > 0) problems.push(`${label}/layout 11 ${r}: the page is ${p11.wide}px wider than the screen`);
+        if (p11.len < 300) problems.push(`${label}/layout 11 ${r}: page is nearly empty (${p11.len} chars)`);
+        if (r === 'records' && p11.h1 !== 'Records') problems.push(`${label}/layout 11 records: the Records page did not open (shows "${p11.h1}")`);
+        if (r === 'about' && p11.h1 !== 'About Agorri') problems.push(`${label}/layout 11 about: the About page did not open (shows "${p11.h1}")`);
+      }
+    }
+    // Layout 11 above the fold, on the city the front page was drawn for. On a laptop (1440 by 900): the masthead, the document
+    // count, the lead card with its poll, and the alerts card. On a phone (390 by 844): the masthead, the count, the alerts bar
+    // (closed), and the lead headline with its summary.
+    if (t.id === 'portsmouth' && sub === null) {
+      for (const [w, h, need] of [[1440, 900, ['.fp-mast h1', '.fp-proof', '.fp-lead h2', '.fp-lead .fp-poll', '.fp-alerts']], [390, 844, ['.fp-mast h1', '.fp-proof', '#fp-abar', '.fp-lead h2', '.fp-lead .fp-sum']]]) {
+        await page.setViewportSize({ width: w, height: h });
+        const below = await page.evaluate(async ({ need, w }) => { const keep = S.layout; S.layout = '11'; location.hash = '#home'; route(); scrollTo(0, 0); await document.fonts.ready; await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))); const out = [];
+          const shown = e => !!e && getComputedStyle(e).display !== 'none' && e.getClientRects().length > 0; const alerts = document.querySelectorAll('#app .fp-alerts .fp-list > li').length > 0;
+          for (const s of need) { if ((s === '.fp-alerts' || s === '#fp-abar') && !alerts) continue; const e = document.querySelector('#app ' + s); if (!shown(e)) { out.push(s + ' is not showing'); continue; } const b = Math.round(e.getBoundingClientRect().bottom); if (b > innerHeight) out.push(s + ' ends at ' + b + 'px, below the fold at ' + innerHeight + 'px'); }
+          if (w < 600) { if (!shown(document.querySelector('#fphead .fp-burger'))) out.push('the menu button is not showing'); if (shown(document.getElementById('fp-nav'))) out.push('the header links are open before the menu is'); if (shown(document.getElementById('fp-alist'))) out.push('the alerts bar starts open'); if (shown(document.querySelector('#app .fp-alerts'))) out.push('the alerts card shows as well as the alerts bar'); }
+          if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');
+          S.layout = keep; route(); return out; }, { need, w });
+        below.forEach(c => problems.push(`${label}/layout 11 home at ${w} by ${h}: ${c}`));
+      }
+      await page.setViewportSize({ width: 1280, height: 900 });
+    }
     // every budget line links to its own page, and those pages render clean
     for (const h of blinks) {
       pageErrors.length = 0;
@@ -226,6 +302,8 @@ for (const t of states) {
   await page.evaluate(async id => { await switchTown(id, true); }, t.id);
   await page.waitForTimeout(900);
   if (pageErrors.length) problems.push(`${t.id}: JS error on load: ${pageErrors.join(' | ')}`);
+  // a state page has no front-page layout: choosing Layout 11 leaves its own top bar in place
+  { const s11 = await page.evaluate(() => { const keep = S.layout; S.layout = '11'; location.hash = '#home'; route(); const on = document.body.classList.contains('l11') || !document.getElementById('fphead').hidden; S.layout = keep; route(); return on; }); if (s11) problems.push(`${t.id}: the Layout 11 header is on for a state page`); }
   const extra = await page.evaluate(() => [...(D.issues || []).map(i => 'issue-' + i.id), ...(D.council_meetings || []).map((m, k) => 'meeting-' + k), ...stDecided().map(x => 'decision-' + x.slug), ...(BX && BX.people ? Object.keys(BX.people).map(k => 'person-' + k) : [])]);
   for (const r of [...ST_ROUTES, ...extra, ...ROUTES.filter(x => !ST_ROUTES.includes(x))]) {
     pageErrors.length = 0;

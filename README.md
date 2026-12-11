@@ -74,6 +74,22 @@ The top bar and every page share one column: 1100px wide on a large screen (`--f
 
 Every event view now carries a short preview of what the thing is. The Today and coming up cards and the Local "Going on" rows show an event's `about` line or a notice's `detail`. **Events and calendar** (`#events`) is a grid of cards with two filters: When (today, this weekend, the next 7 or 30 days, each with a count) and What (things to do, meetings and hearings, notices). A meeting's known agenda items sit on that meeting's card instead of one row each, and a notice that repeats an event is left out. A notice sits on its last day (`until`), because `date` is sometimes the day it was posted. Previews are text only: no images are pulled from event pages.
 
+## Layout 11: the front page (Dec 10, 2026)
+
+One more layout in the Home menu, built from a design brief for a restrained civic front page. It changes the frame as well as Home. One 64px header replaces the top bar, the sidebar and the phone tab bar: Agorri, the town button, five links (Issues, Records, Talk, Around Town, Vote), the Sunday digest button, search, then the layout menu, notifications and Verify. Under 1100px the links fold into a menu button. Records opens a menu and has its own page (`#records`); a page inside a group gets a chip row for its siblings. Headlines are set in Newsreader and everything else in Inter, both served from `/fonts` under the SIL Open Font License (license files beside them). Site feedback is only in the footer, next to About Agorri and Methodology (`#about`, new, and it works on every layout).
+
+Home has three lanes, and no item sits in two of them:
+
+- **Decisions** (left). The lead card is the issue today's question is about, and the question sits inside the card after the summary: Agree, Disagree, Pass. Answering asks for the address check first, then offers "Add a short note to the Talk thread". A count shows only at ten or more address-checked answers; under that the card says what the check is for. Up to four more decisions follow, with no poll. When no question is tied to a tracked issue, the first issue leads with Support and Oppose.
+- **Alerts and dates** (right rail; on a phone the alerts are a closed bar above the decisions). At most three road, parking, closure and utility notices plus any weather alert, then the next five public meetings, then the Sunday digest.
+- **Around Town** (bottom, under four record cards). At most six rows from events, community notices and the local paper: only items in the town, no personnel or promotional headlines, at most two rows from one source.
+
+Status badges are read from the record's own `status` and `next` lines and only say what those say plainly. Up for a vote and Public hearing need a named date that has not passed. Adopted, Approved and Defeated (with the tally when the record gives one) need a status that does not mix outcomes. Pilot active, Early study and In review come from the opening words of the status. Anything else keeps the record's own opening words, or In progress when those run long. An issue can set `stage` and `tally` to say it outright (see `docs/DATA_GUIDE.md`).
+
+Nothing on the page is a placeholder: no made-up counts, no empty-state lines, no box to post in. State pages keep their own layout. `scripts/scan.mjs` checks the header, the lanes, every limit above, the pages behind the five links, the fold on Portsmouth at 1440 by 900 and at 390 by 844, and that switching layouts puts the top bar back.
+
+Known gap: the Sunday digest form is the one the footer already had. It marks this browser as subscribed and stores no address, so nothing is sent yet. The digest needs a list, a confirmation email and a weekly send before the button is promoted on the live site.
+
 ## Your tax bill from your own address
 
 The tax bill card on Budget and taxes asks for a street address and uses the city assessor's value for that home (`/api/assessment`). The address typed for the address check does the same automatically. Sources are each town's public assessing database, set in `towns.json` under `assessor`: Portsmouth's Vision Government Solutions site and Nashua's Patriot Properties site. Only the location, assessed value and land use come back (never owner names), the address is not stored, and answers are cached for a day. When several units share an address (condos), the visitor picks theirs. The estimate is assessed value times the tax rate in `record.json`, before exemptions and credits. Test: `node scripts/test-assessment.mjs`.
