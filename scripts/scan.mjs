@@ -142,6 +142,20 @@ for (const t of towns) {
         const say = document.querySelector('#app .d9-card:not(.d9-post) .d9-say'); if (say) { say.click(); const sh = document.getElementById('sheet'); if (document.getElementById('scrim').hidden || !sh.querySelector('.tkc-body')) out.push('the comment row does not open the thread with a box to write in'); closeSheet(); }
         S.layout = keep; D9_MORE = km; route(); return out; });
       f9.forEach(c => problems.push(`${label}/layout 9 home: ${c}`)); }
+    // every budget line links to its own page, and those pages render clean
+    for (const h of blinks) {
+      pageErrors.length = 0;
+      await page.evaluate(x => { location.hash = '#' + x; route(); }, h);
+      await page.waitForTimeout(80);
+      const bi = await page.evaluate(({ isTown }) => { const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (txt.includes(w)) bad.push(w);
+        if (/—/.test(txt)) bad.push('em dash');
+        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        return { bad, h1: (app.querySelector('h1') || {}).innerText || '' }; }, { isTown });
+      if (pageErrors.length) problems.push(`${label}/${h}: JS error: ${pageErrors.join(' | ')}`);
+      if (/^Budget and taxes$/.test(bi.h1)) problems.push(`${label}/${h}: budget line link falls back to the budget page`);
+      if (bi.bad.length) problems.push(`${label}/${h}: ${bi.bad.join(', ')}`);
+    }
     // Budget and taxes: one tax bill block; its lines are in dollars and add up to the estimate, before and after the value changes
     { const tb = await page.evaluate(() => { const out = []; if (typeof ALLMODE === 'function' && ALLMODE()) return out; if (!RATE()) return out; const keepL = S.layout, keepH = JSON.stringify(S.homes || {}); S.layout = '1'; S.homes = {}; location.hash = '#budget'; route();
         const app = document.getElementById('app'), n = t => +String(t).replace(/[^0-9.]/g, ''); const blk = app.querySelector('.txb');
@@ -159,20 +173,6 @@ for (const t of towns) {
           if (!/^Your tax bill/.test(document.getElementById('txb-h').innerText)) out.push('the heading still says "typical home" after a value was entered'); }
         S.layout = keepL; S.homes = JSON.parse(keepH); save(); route(); return out; });
       tb.forEach(c => problems.push(`${label}/budget: ${c}`)); }
-    // every budget line links to its own page, and those pages render clean
-    for (const h of blinks) {
-      pageErrors.length = 0;
-      await page.evaluate(x => { location.hash = '#' + x; route(); }, h);
-      await page.waitForTimeout(80);
-      const bi = await page.evaluate(({ isTown }) => { const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
-        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (txt.includes(w)) bad.push(w);
-        if (/—/.test(txt)) bad.push('em dash');
-        if (isTown) { const m = txt.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
-        return { bad, h1: (app.querySelector('h1') || {}).innerText || '' }; }, { isTown });
-      if (pageErrors.length) problems.push(`${label}/${h}: JS error: ${pageErrors.join(' | ')}`);
-      if (/^Budget and taxes$/.test(bi.h1)) problems.push(`${label}/${h}: budget line link falls back to the budget page`);
-      if (bi.bad.length) problems.push(`${label}/${h}: ${bi.bad.join(', ')}`);
-    }
     // every sidebar section opens with By the numbers, and its figures agree with the page under it
     const nb = await page.evaluate(() => {
       const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
