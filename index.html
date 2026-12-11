@@ -2025,6 +2025,221 @@ a.st-t:hover{color:var(--accent)}
   .tb-row:has(.zoombtn:not([hidden])) #gask{flex:1 1 170px;min-width:0}
   .tb-row:has(.zoombtn:not([hidden])) .lyt{order:4}
 }
+/* ===== Layout 11: Front page (Dec 10, 2026). A restrained civic front page: decisions in the main lane, city alerts and
+   dates in a side rail, records and local items below. It has its own header (five links) in place of the sidebar, so the
+   rules under body.l11 also restyle the page frame on every page while this layout is chosen. ===== */
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/newsreader-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+.fp-h[hidden]{display:none}
+body.l11{--bg:#FAF9F5;--surface:#FFFFFF;--soft:#F3F0E8;--line:#E4DFD4;--ink:#12233B;--ink2:#2B3440;--muted:#636973;--accent:#26466D;--accent-ink:#FFFFFF;--accent-soft:#EEF1F5;--accent-soft-ink:#26466D;--shadow:0 0 0 1px #E4DFD4;
+ --fp-navy:#12233B;--fp-navy-ink:#FFFFFF;--fp-vote:#A93B2C;--fp-adopted:#26466D;--fp-study:#6B5E4C;--fp-badge-ink:#FFFFFF;
+ --fp-serif:'Newsreader','Source Serif 4',Lora,Georgia,'Times New Roman',serif;--fp-sans:'Inter','Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+ --frame:1200px;--sidew:0px;font-family:var(--fp-sans);background:var(--bg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body.l11{--bg:inherit;--surface:inherit;--soft:inherit;--line:inherit;--ink:inherit;--ink2:inherit;--muted:inherit;--accent:inherit;--accent-ink:inherit;--accent-soft:inherit;--accent-soft-ink:inherit;--shadow:inherit;--fp-navy:#E4E6EB;--fp-navy-ink:#18191A;--fp-vote:#E0705F;--fp-adopted:#8FB0DA;--fp-study:#B9AC98;--fp-badge-ink:#18191A}}
+:root[data-theme="dark"] body.l11{--bg:inherit;--surface:inherit;--soft:inherit;--line:inherit;--ink:inherit;--ink2:inherit;--muted:inherit;--accent:inherit;--accent-ink:inherit;--accent-soft:inherit;--accent-soft-ink:inherit;--shadow:inherit;--fp-navy:#E4E6EB;--fp-navy-ink:#18191A;--fp-vote:#E0705F;--fp-adopted:#8FB0DA;--fp-study:#B9AC98;--fp-badge-ink:#18191A}
+body.l11 #side,body.l11 #tbar,body.l11 #tabbar,body.l11 #sitefb{display:none}
+body.l11 .wrap{padding-bottom:56px}
+body.l11 #app h1{font-family:var(--fp-serif);font-weight:600;letter-spacing:-.02em}
+/* header */
+.fp-h{position:sticky;top:0;z-index:25;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);font-family:var(--fp-sans)}
+.fp-h-in{position:relative;max-width:1200px;margin:0 auto;height:64px;padding:0 28px;display:flex;align-items:center;gap:12px}
+.fp-brand{order:1;position:relative;font-family:var(--fp-serif);font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1;color:var(--fp-navy);text-decoration:none;padding-right:9px;flex-shrink:0}
+.fp-brand i{position:absolute;right:0;top:1px;width:6px;height:6px;border-radius:50%;background:var(--fp-adopted)}
+.fp-town{order:2;display:flex;align-items:center;gap:2px;min-width:0;flex:0 1 auto;max-width:250px;margin-right:14px}
+.fp-h .townbtn{height:28px;max-width:100%;min-width:0;padding:0 8px;gap:4px;border:0;border-radius:6px;background:var(--soft);font-size:13px;font-weight:500;color:var(--fp-study)}
+.fp-h .townbtn span{overflow:hidden;text-overflow:ellipsis}
+.fp-h .townbtn svg:first-child{display:none}.fp-h .townbtn svg:last-child{width:11px;height:11px;color:currentColor;opacity:.7}
+.fp-h .townbtn:hover{color:var(--ink)}
+.fp-h .zoombtn{height:28px;width:30px;padding:0;justify-content:center;border:0;border-radius:6px;background:transparent;font-size:13px;font-weight:500;color:var(--muted)}
+.fp-h .zoombtn span{display:none}
+.fp-h .zoombtn svg{width:13px;height:13px;color:currentColor}.fp-h .zoombtn:hover{color:var(--ink);background:var(--soft)}
+.fp-menu{display:contents}
+.fp-nav{order:3;display:flex;align-items:stretch;gap:2px;height:64px;margin:0 auto}
+.fp-nl{display:inline-flex;align-items:center;gap:5px;height:100%;padding:0 13px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;border-top:3px solid transparent;white-space:nowrap}
+.fp-nl:hover{color:var(--ink)}
+.fp-nl.on{color:var(--ink);border-bottom-color:var(--line)}
+.fp-nl svg{width:11px;height:11px;opacity:.7}
+.fp-dd{position:relative;display:flex}
+.fp-ddm{position:absolute;top:calc(100% - 6px);left:0;min-width:230px;display:none;flex-direction:column;padding:6px;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:0 8px 24px rgba(18,35,59,.08);z-index:5}
+.fp-dd:hover .fp-ddm,.fp-dd:focus-within .fp-ddm{display:flex}
+.fp-ddm a{padding:9px 11px;border-radius:6px;font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.fp-ddm a:hover,.fp-ddm a:focus-visible{background:var(--soft);color:var(--ink)}
+.fp-dig{order:4;height:38px;padding:0 17px;border:0;border-radius:9999px;background:var(--fp-navy);color:var(--fp-navy-ink);font:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;flex-shrink:0}
+.fp-dig:hover{opacity:.9}.fp-dig .s{display:none}
+.fp-ic{order:5;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;background:transparent;color:var(--ink2);cursor:pointer;flex-shrink:0}
+.fp-ic:hover{background:var(--soft);color:var(--ink)}
+.fp-burger{display:none;order:5}
+.fp-tools{order:6;display:flex;align-items:center;gap:4px;flex-shrink:0}
+.fp-h .lyt{height:32px;margin:0;border-radius:6px;font-size:12.5px;font-weight:500;color:var(--muted);background-color:transparent;padding:0 24px 0 9px}
+.fp-h .tbicon{width:36px;height:36px;border:0;border-radius:8px;background:transparent}
+.fp-h .tbicon:hover{background:var(--soft)}
+.fp-h .who{height:36px;margin:0;padding:0 6px;border:0;border-radius:6px;background:transparent;font-size:14px;font-weight:500;color:var(--ink2)}
+.fp-h .who:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.fp-h .who.ok{background:transparent;color:var(--ink2)}
+.fp-search{display:none;border-top:1px solid var(--line)}
+.fp-h.search .fp-search{display:block}
+.fp-search .ask{max-width:1144px;width:auto;margin:10px 28px;height:44px;border-radius:8px;background:var(--surface);box-shadow:0 0 0 1px var(--line);padding:0 14px}
+@media (min-width:1257px){.fp-search .ask{margin:10px auto}}
+.fp-search .ask:focus-within{box-shadow:0 0 0 2px var(--fp-navy)}
+@media (max-width:1139px){.fp-nl{padding:0 9px;font-size:14.5px}.fp-h-in{gap:8px}}
+@media (max-width:1099px){
+ .fp-h-in{padding:0 14px;gap:6px}
+ .fp-brand{font-size:27px}
+ .fp-town{margin-right:auto}
+ .fp-ic{order:6;width:36px}
+ .fp-menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px 16px 16px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,35,59,.08);max-height:calc(100vh - 64px);overflow-y:auto}
+ .fp-h.open .fp-menu{display:flex}
+ .fp-nav{flex-direction:column;height:auto;margin:0;gap:0}
+ .fp-nl{height:48px;padding:0 4px;font-size:17px;border:0;border-bottom:1px solid var(--line);justify-content:space-between}
+ .fp-nl.on{border-bottom-color:var(--line);font-weight:600}
+ .fp-dd{flex-direction:column}
+ .fp-ddm{position:static;display:flex;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;background:transparent;padding:4px 0 8px 12px;min-width:0}
+ .fp-ddm a{padding:8px 4px;font-size:15px}
+ .fp-tools{padding-top:14px;gap:10px;flex-wrap:wrap}
+ .fp-h .lyt{height:40px;border:1px solid var(--line);background-color:var(--surface)}
+ .fp-h .who{border:1px solid var(--line);height:40px;padding:0 14px}
+ .fp-burger{display:inline-flex}
+ .fp-dig{height:36px;padding:0 15px}
+ .fp-search .ask{margin:10px 16px}
+}
+@media (max-width:520px){.fp-h-in{padding:0 12px;gap:4px}.fp-brand{font-size:25px}.fp-dig{padding:0 12px}.fp-dig .l{display:none}.fp-dig .s{display:inline}.fp-h .zoombtn{display:none}.fp-h .townbtn svg:last-child{display:none}}
+@media (max-width:359px){.fp-brand{font-size:24px}}
+/* chip row of sibling pages on inner pages */
+.fp-sub{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:-6px 0 0;padding:2px 0}
+.fp-sub::-webkit-scrollbar{display:none}
+.fp-sub a{flex-shrink:0;height:32px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:9999px;font-size:13.5px;font-weight:500;color:var(--ink2);text-decoration:none;background:var(--surface)}
+.fp-sub a:hover{border-color:var(--muted)}
+.fp-sub a.on{background:var(--fp-navy);border-color:var(--fp-navy);color:var(--fp-navy-ink)}
+/* the front page itself */
+.f11{display:flex;flex-direction:column;gap:0;font-family:var(--fp-sans);color:var(--ink2)}
+.f11 a{color:inherit}
+.fp-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);column-gap:32px}
+.fp-left{padding:26px 32px 40px 0;border-right:1px solid var(--line);min-width:0}
+.fp-rail{display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-mast h1{margin:0;font-family:var(--fp-serif);font-size:clamp(2rem,4vw,3rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+.fp-proof{margin:12px 0 0;max-width:none!important;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fp-upd{margin:5px 0 0;font-size:13px;color:var(--muted)}
+.fp-pick{margin-top:18px}
+.fp-k{display:flex;align-items:center;gap:8px;margin:0;font-family:var(--fp-sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.fp-k .dot{width:6px;height:6px;border-radius:2px;background:var(--fp-vote);flex-shrink:0}
+.fp-k svg{width:15px;height:15px;flex-shrink:0}
+.fp-k small{font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.fp-dec{margin-top:30px;display:flex;flex-direction:column;gap:16px}
+.fp-card{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.fp-lead{padding:22px 24px 24px}
+.fp-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:13.5px;color:var(--muted)}
+.fp-badge{display:inline-flex;align-self:flex-start;align-items:center;height:22px;padding:0 10px;border-radius:9999px;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;color:var(--fp-badge-ink);background:var(--fp-study)}
+.fp-badge.b-vote,.fp-badge.b-hearing,.fp-badge.b-pilot{background:var(--fp-vote)}
+.fp-badge.b-adopted,.fp-badge.b-defeated{background:var(--fp-adopted)}
+.fp-badge.b-own{background:transparent;color:var(--fp-study);box-shadow:inset 0 0 0 1px var(--fp-study)}
+.fp-lead h2{margin:12px 0 0;font-family:var(--fp-serif);font-size:clamp(1.6rem,2.7vw,2.15rem);font-weight:600;line-height:1.15;letter-spacing:-.02em;color:var(--ink)}
+.fp-lead h2 a,.fp-sec h3 a,.fp-rec b{text-decoration:none}
+.fp-lead h2 a:hover,.fp-sec h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.fp-sum{margin:10px 0 0;max-width:72ch!important;font-size:16px;line-height:1.5;color:var(--ink2)}
+.fp-poll{margin-top:18px;padding:14px 16px;border-radius:10px;background:var(--soft);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:center}
+.fp-poll-q{grid-column:1/-1;display:flex;flex-direction:column;gap:3px}
+.fp-poll-q b{font-size:14.5px;font-weight:600;color:var(--ink)}
+.fp-poll-q b small{font-size:12.5px;font-weight:400;color:var(--muted);white-space:nowrap}
+.fp-poll-q span{font-size:15px;line-height:1.45;color:var(--ink2)}
+.fp-poll-b{display:flex;flex-wrap:wrap;gap:8px}
+.fp-pb{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.fp-pb svg{width:16px;height:16px;color:var(--muted)}
+.fp-pb:hover{border-color:var(--muted)}
+.fp-pb.on{background:var(--fp-navy);border-color:var(--fp-navy);color:var(--fp-navy-ink)}.fp-pb.on svg{color:currentColor}
+.fp-ctx{font-size:14.5px;font-weight:500;color:var(--ink)!important;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.fp-poll-n{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.fp-note{border:0;background:transparent;padding:0;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.fp-secs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fp-sec{padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.fp-sec h3{margin:4px 0 0;font-family:var(--fp-serif);font-size:1.3rem;font-weight:600;line-height:1.2;letter-spacing:-.015em;color:var(--ink)}
+.fp-sec p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.fp-sf{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font-size:13.5px;color:var(--muted)}
+.fp-sf span{min-width:0;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.fp-more{align-self:flex-start;font-size:14.5px;font-weight:500;color:var(--ink)!important;text-decoration:underline;text-underline-offset:3px}
+/* rail */
+.fp-rc{padding:20px 22px}
+.fp-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+.fp-list li{display:flex;flex-direction:column;gap:2px;min-width:0}
+.fp-list b{font-size:15px;font-weight:600;line-height:1.3;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fp-list b a{text-decoration:none}.fp-list b a:hover{text-decoration:underline;text-underline-offset:3px}
+.fp-list span.d{font-size:14px;line-height:1.4;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fp-list .h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.fp-dt{display:inline-flex;align-items:center;height:22px;padding:0 7px;border:1px solid var(--line);border-radius:5px;background:var(--bg);font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;color:var(--ink2)}
+.fp-rc .fp-more{display:inline-block;margin-top:14px}
+.fp-digest{background:var(--soft)}
+.fp-digest p{margin:10px 0 0;font-size:14.5px;line-height:1.45;color:var(--ink2)}
+.fp-df{display:flex;gap:8px;margin-top:14px}
+.fp-df input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font:inherit;font-size:14.5px;color:var(--ink)}
+.fp-df input:focus{outline:2px solid var(--fp-navy);outline-offset:1px}
+.fp-btn{height:42px;padding:0 16px;border:0;border-radius:6px;background:var(--fp-navy);color:var(--fp-navy-ink);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.fp-btn:hover{opacity:.9}
+.fp-digest .fp-fine{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.fp-alertbar{display:none}
+/* lower bands */
+.fp-band{padding:32px 0 36px;border-top:1px solid var(--line)}
+.fp-recs{margin-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fp-rec{padding:18px 20px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.fp-rec:hover{border-color:var(--muted)}
+.fp-rec b{font-family:var(--fp-serif);font-size:1.25rem;font-weight:600;letter-spacing:-.015em;line-height:1.2;color:var(--ink)}
+.fp-rec span{font-size:14px;line-height:1.45;color:var(--ink2)}
+.fp-rows{margin-top:10px;display:flex;flex-direction:column}
+.fp-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15.5px;font-weight:500;color:var(--ink)!important}
+.fp-row:hover .t{text-decoration:underline;text-underline-offset:3px}
+.fp-row .t{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fp-pill{flex-shrink:0;max-width:44%;height:24px;line-height:24px;display:block;padding:0 9px;border-radius:5px;background:var(--soft);font-size:12.5px;font-weight:500;color:var(--fp-study);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp-band>.fp-more{display:inline-block;margin-top:16px}
+.fp-foot{margin-top:8px;padding:24px 0 8px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-family:var(--fp-sans);font-size:13px;color:var(--muted)}
+.fp-foot .ln{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
+.fp-foot a,.fp-foot button.lk{color:var(--muted);text-decoration:none;border:0;background:transparent;padding:0;font:inherit;cursor:pointer}
+.fp-foot a:hover,.fp-foot button.lk:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.fp-foot p{margin:0;max-width:72ch!important}
+.fp-foot .fp-df{margin:0 0 6px;width:min(420px,100%)}
+/* records hub and about */
+.fp-page{display:flex;flex-direction:column;gap:22px;font-family:var(--fp-sans)}
+.fp-page .lead{margin:6px 0 0;font-size:16px;color:var(--ink2)}
+.fp-page .fp-recs{margin-top:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fp-about{max-width:720px;display:flex;flex-direction:column;gap:22px}
+body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem,3vw,2.2rem);font-weight:600;letter-spacing:-.02em;line-height:1.12;color:var(--ink)}
+.fp-about h2{margin:10px 0 0;font-family:var(--fp-serif);font-size:1.45rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}
+.fp-about p,.fp-about li{font-size:15.5px;line-height:1.55;color:var(--ink2)}
+.fp-about ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+@media (max-width:1023px){
+ .fp-main{grid-template-columns:minmax(0,1fr);column-gap:0}
+ .fp-left{padding:22px 0 28px;border-right:0}
+ .fp-rail{padding:0 0 32px}
+ .fp-rail .fp-alerts{display:none}
+ .fp-alertbar{display:block;margin-top:20px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+ .fp-alertbar>button{width:100%;display:flex;align-items:center;gap:8px;padding:12px 14px;border:0;background:transparent;font:inherit;font-size:14.5px;color:var(--ink2);text-align:left;cursor:pointer}
+ .fp-alertbar>button b{font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+ .fp-alertbar>button u{margin-left:auto;font-weight:500;color:var(--ink);text-underline-offset:3px;white-space:nowrap}
+ .fp-alertbar svg{width:17px;height:17px;flex-shrink:0;color:var(--ink)}
+ .fp-alertbar .fp-list{display:none;margin:0;padding:2px 14px 14px}
+ .fp-alertbar.open .fp-list{display:flex}
+ .fp-alertbar .fp-more{display:none;margin:0 14px 14px}
+ .fp-alertbar.open .fp-more{display:inline-block}
+ .fp-dec{margin-top:22px}
+ .fp-recs,.fp-page .fp-recs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+ body.l11 .fbbtn{font-size:0;gap:0;width:48px;height:48px;min-height:48px;padding:0;justify-content:center;bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.l11 .fbbtn .fbcount{position:absolute;top:-4px;right:-4px;font-size:11px}
+ .fp-mast h1{font-size:clamp(1.55rem,7.5vw,2.4rem)}
+ .fp-proof{font-size:12px;letter-spacing:.05em;margin-top:10px}
+ .fp-left{padding-top:18px}
+ .fp-alertbar{margin-top:16px}
+ .fp-dec{margin-top:18px;gap:14px}
+ .fp-lead{padding:16px 16px 18px}
+ .fp-lead h2{font-size:1.55rem;margin-top:10px}
+ .fp-sum{font-size:15px;margin-top:8px}
+ .fp-poll{grid-template-columns:minmax(0,1fr);padding:12px 14px}
+ .fp-secs{grid-template-columns:minmax(0,1fr)}
+ .fp-recs,.fp-page .fp-recs{gap:10px}
+ .fp-rec{padding:14px}
+ .fp-rec b{font-size:1.1rem}.fp-rec span{font-size:13px}
+ .fp-df{flex-direction:column}.fp-df input{flex:none;width:100%;height:44px}.fp-df .fp-btn{height:44px}
+ .fp-poll-b{gap:6px}.fp-pb{height:40px;padding:0 10px}
+ .fp-band{padding:26px 0 28px}
+ .fp-row{font-size:15px}
+}
 </style>
 
 <aside class="side" id="side" aria-label="Main">
@@ -2043,6 +2258,17 @@ a.st-t:hover{color:var(--accent)}
     <button class="tbicon" id="bell" aria-label="Your notifications" data-tip="Notifications: replies and support on your posts, new comments on things you follow, and when something you weighed in on comes up at a meeting. Only you see them."><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="fbcount" id="bellcount" hidden></span></button>
     <button class="who" id="who"></button>
   </div>
+</header>
+<header class="fp-h" id="fphead" hidden>
+  <div class="fp-h-in">
+    <a class="fp-brand" href="#home" aria-label="Agorri home">Agorri<i aria-hidden="true"></i></a>
+    <div class="fp-town" id="fp-town"></div>
+    <div class="fp-menu" id="fp-menu"><nav class="fp-nav" id="fp-nav" aria-label="Main"></nav><div class="fp-tools" id="fp-tools"></div></div>
+    <button type="button" class="fp-dig" data-fpdigest><span class="l">Sunday digest</span><span class="s">Digest</span></button>
+    <button type="button" class="fp-ic fp-burger" data-fpburger aria-label="Menu" aria-expanded="false" aria-controls="fp-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button type="button" class="fp-ic" data-fpsearch aria-label="Search" aria-expanded="false" aria-controls="fp-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+  </div>
+  <div class="fp-search" id="fp-search"></div>
 </header>
 <main class="wrap" id="app"><div class="stack" style="gap:6px"><h1>Agorri</h1><p class="lead">Government you can see. A voice they can count.</p><div class="sk" aria-hidden="true"><div class="sk-r"><i></i><i></i><i></i></div><b></b><b class="w8"></b><b class="w6"></b></div><p class="sr" role="status">Loading the latest records</p></div></main>
 <nav class="tabbar" id="tabbar"></nav>
@@ -2517,7 +2743,7 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <div class="cols"><div class="main"><section class="stack"><h2>Live issues</h2><div class="list">${D.issues.map(i=>{const c=cnt(i.id),n=c.s+c.o;return `<div class="stack" style="gap:4px"><b>${esc(i.title)}</b><span class="muted">${n?`${Math.round(c.s/n*100)}% support · ${n} verified`:'No resident input yet'} · ${i.related.length} decisions on record · next: ${esc(i.next)}</span></div>`;}).join('')}</div></section>
  <section class="stack"><h2>Record quality</h2><div class="strip" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><span class="big num">${nDec}</span><span class="muted">${esc(GBS().toLowerCase())} decisions captured</span></div><div class="tile"><span class="big num">${rev}</span><span class="muted">flagged where minutes are ambiguous</span></div><div class="tile"><span class="big num">${D.council_meetings.filter(m=>m.ocr).length}</span><span class="muted">meetings read from scanned PDFs</span></div></div><p class="muted">Flags are the places the official record is ambiguous or contradicts itself. The Clerk's office could clear these quickly.</p></section></div>
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
-function foot(o){return `<footer class="pfoot">${(o&&o.noDigest)||['8','9'].includes(LAYOUT())?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+function foot(o){if(L11ON())return fpFoot(o);return `<footer class="pfoot">${(o&&o.noDigest)||['8','9'].includes(LAYOUT())?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
 /* While a place's records are loading, TOWN is already the new place and D is still the old one: do not draw then. */
 let TSW=0;
@@ -2685,7 +2911,7 @@ function stateRoute(h){
 
 /* ================= Router ================= */
 let currentArea='Home';
-function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;let h=(location.hash||'#home').slice(1)||'home';let html,active='home';
+function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=false;let h=(location.hash||'#home').slice(1)||'home';let html,active='home';
  if(!TLIVE()){html=pageSoon();active=['local','issues','social','safety','lookup','friends','neighbors','talk','housing','costs','business','market','parks','election'].includes(h)?h:'home';}
  else if(ISSTATE()){const r=stateRoute(h);html=r.html;active=r.active;}
  else
@@ -2732,9 +2958,12 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;let h=(loca
  else if(h==='home-classic')html=pageHome();
  else if(h==='home-v39')html=pageHome2();
  else if(h==='home-v40')html=pageHome40();
+ else if(h==='about')html=pageAbout();
+ else if(h==='records'&&L11ON())html=pageRecords11();
  else html=pageHomeL();
  currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote',budget:'State budget',officials:'State officials'}[active]||'Home';
  const STP=TLIVE()&&ISSTATE();const L8=['8','9'].includes(LAYOUT())&&!STP;document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
+ const L11=L11ON();document.body.classList.toggle('l11',L11);if(L11&&TLIVE())html=sub11(h)+html;
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
  $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
  const L=STP?[['home','State'],['issues','Deciding'],['budget','Budget'],['officials','Officials'],['costs','Costs']]:L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
@@ -2746,7 +2975,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;let h=(loca
  const I={market:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',social:'<circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/>',home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/>',local:'<path d="M4 4h13v16H4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h4"/>',ideas:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',issues:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',lookup:'<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/>',neighbors:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-.5a5.5 5.5 0 0 1 11 0v.5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21.5 18.5v.5"/>'};
  I.sports='<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>';I.schools='<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9.5v6"/>';I.costs='<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>';I.housing='<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M9.5 21v-6h5v6"/>';I.business='<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 14v7h14v-7"/><path d="M10 21v-4h4v4"/>';I.parks='<path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><path d="M12 20v2"/>';I.election='<path d="M4 11h16v10H4z"/><path d="M8 11V4h8v7"/><path d="M10 7l1.5 1.5L15 5"/>';I.lookup='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';I.friends=I.neighbors;I.explore=I8.explore;I.talk='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>';I.safety='<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>';I.budget='<path d="M3 21h18"/><path d="M6 21V11M11 21V4M16 21v-7M21 21v-4"/>';I.officials=I.neighbors;
  $('nav').innerHTML=L8?nav8(h,L,TIP,I):SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button>${STP?stNavPlaces():'<div class="navrec lbl"><span class="navrec-h">Records</span>'+REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')+'</div>'}`;
- fillTopics(SL,I,REC);layoutPicker();{const ls=$('lytsel');if(ls)ls.hidden=STP;}setZoom();
+ fillTopics(SL,I,REC);layoutPicker();{const ls=$('lytsel');if(ls)ls.hidden=STP;}setZoom();fpChrome(L11,h);
  $('tabbar').innerHTML=L.map(l=>`<a href="#${l[0]}" class="${(L8?p8(h)===l[0]:(active===l[0]||(['social','safety','housing','costs','business','parks','schools','sports','election'].includes(active)&&l[0]==='lookup')))?'on':''}" aria-label="${l[1]}"${L8&&p8(h)===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg>${l[1]}</a>`).join('');
  const w=$('who');w.hidden=false;w.className='who'+(S.verified?' ok':'');w.innerHTML=S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
  w.setAttribute('data-tip',S.verified?'Address checked as @'+S.username+'. Your address stays private.':'Verify your address so your Support and Oppose are counted. Your address is never shown.');
@@ -4245,11 +4474,165 @@ document.addEventListener('change',e=>{const w=e.target.closest('[data-trward]')
 /* ---- Saved Home layouts (picker in the top bar, kept in this browser). Layout 1 is the Home as it was (pageHome3).
    Layout 2 keeps everything above "What X is talking about" and replaces the rest with a block for each section of the
    site: a graphic drawn from that section's own data and a live headline. Add a layout here to put it in the picker. ---- */
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'}];
+/* ===== Layout 11: Front page. Decisions in the main lane, city alerts and civic dates in a side rail, records and local
+   items below. Three lanes that never share an item: decisions come only from the issues Agorri tracks; the rail's alerts
+   are notices about roads, parking, closures and utilities; Around Town is events, community notices and the local paper.
+   The header (five links) replaces the sidebar on every page while this layout is chosen. ===== */
+var FPHOME=false;
+const L11ON=()=>LAYOUT()==='11'&&!(TLIVE()&&ISSTATE());
+const FP_IC={cone:'<path d="M9.3 4h5.4l4 15H5.3z"/><path d="M8 9.5h8M6.8 14.5h10.4M3 20h18"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/>',up:'<path d="M7 11v9H4v-9z"/><path d="M7 11l4-7a2 2 0 0 1 2 2v4h5.5a2 2 0 0 1 2 2.3l-1 6a2 2 0 0 1-2 1.7H7"/>',down:'<path d="M17 13V4h3v9z"/><path d="M17 13l-4 7a2 2 0 0 1-2-2v-4H5.5a2 2 0 0 1-2-2.3l1-6a2 2 0 0 1 2-1.7H17"/>',pass:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/>',caret:'<path d="M6 9l6 6 6-6"/>',warn:'<path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.01"/>'};
+const fpI=k=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${FP_IC[k]||''}</svg>`;
+/* the five places, and the pages under each ([hash, label, pattern for its detail pages]) */
+function FPG(){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);const has=k=>!!(LX&&LX[k]);
+ return {issues:{name:'Issues',href:'issues',pages:[]},
+  records:{name:'Records',href:'records',pages:[['budget','Budget and taxes',/^budget-/],['housing','Housing market'],...(has('construction')?[['construction','New construction']]:[]),['officials',T?'Town officials':'City officials',/^official-/],['record','Meeting record',/^(b?meeting-|decision-)/],['beyond','County, state, federal',/^person-/],['around','Board cases']]},
+  talk:{name:'Talk',href:'talk',pages:[]},
+  town:{name:'Around Town',href:'local',pages:[['local','Local'],['events','Events'],['business','Business'],['parks','Parks and public works'],['schools','Schools'],...(has('sports')?[['sports','Sports']]:[]),['safety','Safety',/^safety-/],...(has('costs')?[['costs','Cost of living']]:[]),...(has('market')?[['market','Buy and sell']]:[]),...(has('faith')?[['faith','Faith']]:[])]},
+  vote:{name:'Vote',href:'election',pages:[['election','Vote',/^(vote|candidates|where|candidate-.+)$/],['town','Voters']]}};}
+function fpGroup(h){if(/^(home|home-.+)$/.test(h))return '';if(/^(issues|issue-.+)$/.test(h))return 'issues';if(/^(talk|talk-.+|ideas|social|neighbors|mod|friends)$/.test(h))return 'talk';if(h==='records')return 'records';const G=FPG();for(const k of ['records','town','vote'])if(G[k].pages.some(p=>p[0]===h||(p[2]&&p[2].test(h))))return k;return '';}
+/* the pages of one place as a chip row at the top of each of them */
+function sub11(h){const g=FPG()[fpGroup(h)];if(!g||g.pages.length<2||h==='records')return '';const cur=g.pages.find(p=>p[0]===h||(p[2]&&p[2].test(h)));if(!cur)return '';
+ return `<nav class="fp-sub" aria-label="${esc(g.name)}">${g.pages.map(p=>`<a href="#${p[0]}"${p[0]===cur[0]?' class="on" aria-current="page"':''}>${esc(p[1])}</a>`).join('')}</nav>`;}
+function fpNavHtml(h){const cur=fpGroup(h),G=FPG();return ['issues','records','talk','town','vote'].map(k=>{const g=G[k],on=cur===k;const a=`<a href="#${g.href}" class="fp-nl${on?' on':''}"${on?' aria-current="page"':''}>${esc(g.name)}${k==='records'?fpI('caret'):''}</a>`;
+  return k==='records'?`<div class="fp-dd">${a}<div class="fp-ddm">${g.pages.filter(p=>p[0]!=='around'&&p[0]!=='construction').map(p=>`<a href="#${p[0]}">${esc(p[1])}</a>`).join('')}</div></div>`:a;}).join('');}
+function fpMenu(open){const hd=$('fphead');if(!hd)return;hd.classList.toggle('open',!!open);const b=hd.querySelector('[data-fpburger]');if(b)b.setAttribute('aria-expanded',open?'true':'false');}
+function fpSearch(open){const hd=$('fphead');if(!hd)return;hd.classList.toggle('search',!!open);const b=hd.querySelector('[data-fpsearch]');if(b)b.setAttribute('aria-expanded',open?'true':'false');if(open){const i=$('gaskq');if(i)i.focus();}}
+/* The header borrows the top bar's own controls (town picker, search, layout menu, notifications, Verify) while this
+   layout is on, and hands them back in their original order when it is off, so each keeps its one set of handlers. */
+function fpChrome(on,h){const hd=$('fphead');if(!hd)return;hd.hidden=!on;const tb=document.querySelector('#tbar .tb-row');const mv=(id,to)=>{const el=$(id);if(el&&to&&el.parentNode!==to)to.appendChild(el);};
+ if(on){mv('townbtn',$('fp-town'));mv('zoombtn',$('fp-town'));mv('gask',$('fp-search'));['lytsel','bell','who'].forEach(i=>mv(i,$('fp-tools')));$('fp-nav').innerHTML=fpNavHtml(h);fpMenu(false);fpSearch(false);}
+ else if(tb&&$('who')&&$('who').parentNode!==tb)['townbtn','zoombtn','gask','lytsel','bell','who'].forEach(i=>mv(i,tb));}
+/* dates named in a line of text ("Dec 14", "Jan. 6, 2027", "2026-12-03") as YYYY-MM-DD. A date with no year is this
+   year's, except across the turn of the year: January to March read in the fall is next year, and October to December read
+   in the winter is last year. */
+function fpTextDates(t){t=String(t||'');const out=[];const MI={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};let m;const iso=/\b(20\d\d)-(\d\d)-(\d\d)\b/g;while((m=iso.exec(t)))out.push(m[0]);
+ const re=/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?!\d)(?:,?\s+(20\d\d))?/g;const ty=+TODAY.slice(0,4),tm=+TODAY.slice(5,7);
+ while((m=re.exec(t))){const mo=MI[m[1].toLowerCase().slice(0,3)];let y=m[3]?+m[3]:ty;if(!m[3]){if(tm>=10&&mo<=2)y=ty+1;else if(tm<=3&&mo>=9)y=ty-1;}out.push(y+'-'+String(mo+1).padStart(2,'0')+'-'+String(+m[2]).padStart(2,'0'));}return out;}
+/* the first n sentences of a summary */
+function fpSent(t,n){t=String(t||'').replace(/\s+/g,' ').trim();const re=/[.!?]["”]?\s+(?=[A-Z"“$0-9])/g;let m,k=0;while((m=re.exec(t))){const w=t.slice(0,m.index+1).split(' ').pop();if(/^(?:Mr|Mrs|Ms|Dr|St|No|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|U\.S|[A-Z])\.$/.test(w))continue;if(++k===n)return t.slice(0,m.index+m[0].trimEnd().length);}return t;}
+/* Where a decision stands, as one of a fixed set of badges. A record can set it outright ("stage" and "tally" on the
+   issue). Otherwise it is read from the record's own lines, and only when they say so plainly:
+   - up for a vote, or public hearing: the next-step line names one with a date that has not passed (or the status says one
+     is set or scheduled for such a date);
+   - adopted, approved or defeated: the status says so and does not mix outcomes (tabled, postponed, first reading, failed);
+   - pilot, early study, in review: the opening words of the status say so.
+   A status that fits none of these keeps its own opening words, or "In progress" when those run long. */
+const FP_ST={vote:'Up for a vote',hearing:'Public hearing',pilot:'Pilot active',study:'Early study',review:'In review',adopted:'Adopted',defeated:'Defeated'};
+const FP_RANK={vote:0,hearing:1,pilot:2,review:3,own:4,study:5,adopted:6,defeated:7};
+function fpStage(i){const s=String(i.status||''),nx=String(i.next||''),head=s.split(/[;:(]/)[0].trim();const fut=t=>fpTextDates(t).some(d=>d>=TODAY);
+ const tm=s.match(/(?:\(|by a |passed |adopted |approved |vote of )([\d,]{1,6})\s*[-–]\s*([\d,]{1,6})(?:\)| vote| on\b|$)/i);const tally=i.tally||(tm&&+tm[1].replace(/,/g,'')<1900?tm[1]+'-'+tm[2]:'');
+ let k=i.stage&&FP_ST[i.stage]?i.stage:'';
+ if(!k){const mixed=/tabled|postponed|pending|remains|first reading|\bfailed\b|\bbut\b|on hold/i.test(s);const sched=/\b(votes?|hearings?) (is |are )?(set|scheduled|expected|planned) (for|on)\b/i;
+  if((/\b(vot(e|es|ing)|second reading|final reading|final passage)\b/i.test(nx)&&!/no vote|not (yet )?(been )?voted|not yet in the record/i.test(nx)&&fut(nx))||(/\bvotes? (is |are )?(set|scheduled|expected|planned) (for|on)\b/i.test(s)&&fut(s)))k='vote';
+  else if((/\bpublic hearings?\b/i.test(nx)&&fut(nx))||(sched.test(s)&&fut(s)))k='hearing';
+  else if(!mixed&&/\b(defeated|rejected|voted down|denied)\b/i.test(s))k='defeated';
+  else if(!mixed&&/\b(adopted|approved|passed|enacted)\b/i.test(s))k='adopted';
+  else if(/\bpilot\b/i.test(head))k='pilot';
+  else if(/^(under study|early study|being studied|feasibility study|study\b)/i.test(head))k='study';
+  else if(/\b(review|in committee|moving through|work sessions?)\b/i.test(head))k='review';
+  else k='own';}
+ if(k==='own')return {k,label:head&&head.length<=28?head:'In progress'};
+ const lb=k==='adopted'&&!i.stage&&/\bapproved\b/i.test(s)&&!/\b(adopted|passed|enacted)\b/i.test(s)?'Approved':FP_ST[k];
+ return {k,label:lb+((k==='adopted'||k==='defeated')&&tally?' '+tally:'')};}
+/* the next step, unless it names only dates that have passed or says there is none; a leading 2026-12-31 reads as Dec 31 */
+function fpNext(i){const nx=String(i.next||'').trim();if(!nx||/^(no (date|timeline|further)|ongoing\b|none\b|tbd\b)|not yet in the record/i.test(nx))return '';const ds=fpTextDates(nx);if(ds.length&&ds.every(d=>d<TODAY))return '';return nx.replace(/\b(20\d\d-\d\d-\d\d)\b/g,d=>fmtD(d)).replace(/\.$/,'');}
+function fpIssues(){return ((D&&D.issues)||[]).map((i,n)=>({i,n,st:fpStage(i)})).sort((a,b)=>FP_RANK[a.st.k]-FP_RANK[b.st.k]||a.n-b.n);}
+const fpBadge=st=>`<span class="fp-badge b-${st.k}">${esc(st.label)}</span>`;
+/* The poll sits inside the decision it is about. It is today's question, on the card of the issue the question belongs
+   to. A tap asks for the address check first, records the answer, then offers a note on the issue's thread. The number of
+   responses shows only from ten up. */
+function fpPoll(i,q){const ctx=`<a class="fp-ctx" href="#issue-${esc(i.id)}">Read context →</a>`;const prompt=`Quick address check verifies ${esc(TN())} residents.`;
+ if(q){const mine=qMine(q.id);if(OWNHOST&&QX.id!==q.id)qLoad(q);const res=QX.id===q.id?QX.res:null;const v=(res&&res.verified)||{};const vn=(v.agree||0)+(v.disagree||0)+(v.pass||0);
+  const count=vn>=10?`${vn.toLocaleString()} verified resident responses`:'';
+  return `<div class="fp-poll" role="group" aria-label="Where do you stand?"><div class="fp-poll-q"><b>Where do you stand? <small>(Address verified voting)</small></b><span>${esc(q.text)}</span></div>
+  <div class="fp-poll-b">${[['agree','Agree','up'],['disagree','Disagree','down'],['pass','Pass','pass']].map(([k,l,ic])=>`<button type="button" class="fp-pb${mine===k?' on':''}" data-fpans="${k}" data-qid="${esc(q.id)}" aria-pressed="${mine===k?'true':'false'}">${fpI(ic)}${l}</button>`).join('')}</div>${ctx}
+  <p class="fp-poll-n">${mine?`<span>Your answer is recorded.${count?' '+count+'.':''}</span><button type="button" class="fp-note" data-fpnote="${esc(i.id)}">Add a short note to the Talk thread</button>`:`<span>${count||prompt}</span>`}</p></div>`;}
+ const v=S.votes[i.id];
+ return `<div class="fp-poll" role="group" aria-label="Where do you stand?"><div class="fp-poll-q"><b>Where do you stand? <small>(Address verified voting)</small></b></div>
+ <div class="fp-poll-b"><button type="button" class="fp-pb${v==='s'?' on':''}" data-vote="s" data-id="${esc(i.id)}">${fpI('up')}${v==='s'?'Supporting':'Support'}</button><button type="button" class="fp-pb${v==='o'?' on':''}" data-vote="o" data-id="${esc(i.id)}">${fpI('down')}${v==='o'?'Opposing':'Oppose'}</button></div>${ctx}
+ <p class="fp-poll-n"><span>${v?'Your answer is recorded.':prompt}</span>${v?`<button type="button" class="fp-note" data-fpnote="${esc(i.id)}">Add a short note to the Talk thread</button>`:''}</p></div>`;}
+/* City and roads: notices in effect or coming up about roads, parking, closures and utilities, and any weather alert.
+   A notice that is itself a meeting or hearing belongs to the civic dates instead. */
+function fpAlerts(){const out=[];if(WX.ok&&WX.town===TOWN.id)(WX.alerts||[]).forEach(a=>out.push({t:a.event,d:a.headline&&a.headline!==a.event?a.headline:'',href:a.url,ext:true,now:1,day:TODAY}));
+ ((LX&&LX.notices)||[]).filter(worksTownOk).forEach(n=>{const w=noticeWhen(n);if(!w||/hearing|meeting/i.test(n.kind||'')||/meeting|hearing|session|forum|workshop/i.test(n.title||''))return;if(!/^(Roads|Utilities|Parking|Closure)$/.test(l8Bucket(n.kind,n.title+' '+(n.detail||''))))return;const url=n.source&&n.source.url;
+  out.push({t:n.strip||n.title,d:n.stripLine||fpSent(n.detail,1),href:url||'#local',ext:!!url,now:typeof w!=='string'||n.date<=TODAY?1:0,day:typeof w==='string'?w:TODAY});});
+ return out.sort((a,b)=>b.now-a.now||a.day.localeCompare(b.day));}
+/* Next civic dates: official public meetings in the next 30 days, soonest first */
+function fpCivic(){const nm=D&&D.next_council_meeting;const mt=[];const tm=s=>{const m=String(s||'').match(/\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b/i);return m?m[1]+(m[2]&&m[2]!=='00'?':'+m[2]:'')+' '+m[3].toUpperCase()+'M':'';};
+ const clean=t=>String(t||'').replace(/\s*\((?:also|runs)[^)]*\)\s*$/i,'').replace(/[,:]?\s*\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)days?\b.*$/i,'').replace(/[,:]?\s*\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\b.*$/,'').trim();
+ const has=(d,t)=>mt.some(m=>wkDup({date:m.date,t:m.t+' '+m.d},{date:d,t}));
+ if(nm&&nm.date&&nm.date>=TODAY)mt.push({date:nm.date,time:tm(nm.time),t:GB(),d:(nm.items||[]).slice(0,2).map(x=>x.item).filter(Boolean).join('; '),href:nm.url||nm.agenda_url||'#issues',ext:!!(nm.url||nm.agenda_url)});
+ upcomingEvents().filter(worksTownOk).filter(e=>/^(civic|meeting|hearing)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,30)).forEach(e=>{if(has(e.date,e.title))return;mt.push({date:e.date,time:tm(e.time),t:clean(e.title)||e.title,d:e.about||e.venue||'',href:e.url||'#events',ext:!!e.url});});
+ ((LX&&LX.notices)||[]).filter(worksTownOk).filter(n=>/meeting|hearing|session|forum|workshop/i.test(n.title||'')&&/hearing|meeting|roads|water|planning|zoning|council|board/i.test(n.kind||'')).forEach(n=>{const w=noticeWhen(n);const d=typeof w==='string'?w:w&&w.open;if(!d||d>addDays(TODAY,30)||has(d,n.title)||mt.some(m=>wkDup({date:'',t:m.t},{date:'',t:clean(n.title)})))return;const url=n.source&&n.source.url;mt.push({date:d,time:tm(n.title),t:clean(n.strip||n.title)||n.title,d:fpSent(n.detail,1),href:url||'#local',ext:!!url});});
+ return mt.sort((a,b)=>a.date.localeCompare(b.date)).slice(0,5);}
+const fpDay=d=>{const x=ld(d);return MON[x.getMonth()].toUpperCase()+' '+x.getDate();};
+/* Around Town: events, community notices and the local paper, six at most. Only items about this place (a headline has to
+   name it; an event held in another town is left out), no personnel or promotional announcements, and nothing that says the
+   same thing as an item already listed. */
+function fpAround(){const out=[],seen=[];const dup=t=>{const A=wkWords(t);if(!A.size)return false;return seen.some(B=>{let n=0;A.forEach(w=>{if(B.has(w))n++;});return n>=2&&n>=0.5*Math.min(A.size,B.size);});};
+ const here=[TOWN.name,...((TOWN.subtowns||[]).map(s=>s.name))].filter(Boolean);const others=(TOWNS||[]).filter(t=>t.id!==TOWN.id&&t.kind!=='State'&&!here.includes(t.name)).map(t=>t.name);
+ const names=(L,s)=>L.some(n=>new RegExp('\\b'+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i').test(s));const away=s=>(names(others,s)||/,\s*(ME|MA|VT|Maine|Massachusetts)\b/.test(s))&&!names(here,s);
+ const promo=/\b(adds?|hires?|names?|appoints?|promotes?|welcomes?|joins?)\b.*\b(providers?|attorneys?|partners?|associates?|staff|team|director|president|officer|manager|ceo|cfo)\b|\blaw (firm|office)|\bgifts? for (clients|teams)/i;
+ const fam=(p,t)=>/librar/i.test(p+' '+t)?'library':String(p).toLowerCase();const add=(t,pill,href,ext)=>{t=String(t||'').trim();const f=fam(pill,t);if(!t||dup(t)||(ext&&out.some(o=>o.href===href))||out.filter(o=>o.f===f).length>=2)return false;seen.push(wkWords(t));out.push({t,pill,href,ext,f});return true;};
+ let n=0;upcomingEvents().filter(worksTownOk).filter(e=>!/^(civic|meeting|hearing|sports?|game)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,14)&&!away((e.venue||'')+' '+(e.title||''))).forEach(e=>{const src=String(e.source||'');if(n<3&&add(e.title,!src||src.length>26||/calendar|patch|schedule|aggregator|projected/i.test(src)?(e.kind||'Event'):src,e.url||'#events',!!e.url))n++;});
+ n=0;((LX&&LX.notices)||[]).filter(worksTownOk).filter(x=>/^(event|library|arts|volunteer|holiday)$/i.test(x.kind||'')&&noticeWhen(x)&&!away(x.title||'')).forEach(x=>{const url=x.source&&x.source.url;if(n<2&&add(x.strip||x.title,/^event$/i.test(x.kind)?(/^city of|^town of/i.test((x.source&&x.source.label)||'')?(ISTOWN()?'Town events':'City events'):'Event'):x.kind,url||'#local',!!url))n++;});
+ const P=LX&&LX.paper;n=0;((P&&P.headlines)||[]).filter(x=>x.url&&x.date>=addDays(TODAY,-21)&&names(here,x.title||'')&&!promo.test(x.title||'')).forEach(x=>{if(n<3&&add(x.title,P.name||'Local news',x.url,true))n++;});
+ return out.slice(0,6);}
+function fpRecCards(all){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);let B=null;try{B=baInfo();}catch(e){}const C=ALLMODE()?[]:((D&&D.officials&&D.officials.council)||[]);const A=(D&&D.about)||{};const has=k=>!!(LX&&LX[k]);
+ const c=[['budget','Budget & Taxes',B?`Where the ${B.yr} budget's ${bgtMoney(B.tot)} goes, line by line, and what you pay.`:'Where the money goes and what you pay.'],
+  ['housing','Housing Market',`Median sale price and recent sales${has('construction')?', and what is being built':''}.`],
+  ['officials',T?'Town Officials':'City Officials',`${C.length?C.length+' '+((D.town&&D.town.members)||'members')+': how':'How'} they vote, attendance and how to reach them.`],
+  ['record','Meeting Record',`Every ${GB()} decision${A.records_from?' since '+fmtDY(A.records_from):''}, each meeting linked to its source.`]];
+ if(all){c.push(['beyond','County, State, Federal',`Who represents ${TN()} beyond ${T?'town hall':'City Hall'}.`]);if(has('construction'))c.push(['construction','New Construction','What is being built, and the permits behind it.']);c.push(['around','Board Cases','Planning, zoning and historic district cases, street by street.']);}
+ return `<div class="fp-recs">${c.map(x=>`<a class="fp-card fp-rec" href="#${x[0]}"><b>${esc(x[1])}</b><span>${esc(x[2])}</span></a>`).join('')}</div>`;}
+function fpDigest(){return S.digest?`<p><b>Subscribed.</b> Next: ${nextSunday()}.</p>`:`<form id="dform" class="fp-df"><input id="demail" type="email" required autocomplete="email" placeholder="Enter your email address" aria-label="Email address"><button class="fp-btn" type="submit">Subscribe</button></form>`;}
+function fpFoot(o){const st=TOWN?townLabel(TOWN):'';return `<footer class="fp-foot">${FPHOME||(o&&o.noDigest)?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<span><b>Sunday digest.</b> One email a week.</span>${fpDigest()}`}
+ <div class="ln"><button type="button" class="lk" data-sitefb>Site feedback</button><a href="#about">About Agorri</a><a href="#about" data-fpjump="fp-method">Methodology</a>${unsureLink().replace(/^ · /,'')}<a href="#embed">Add to your site</a><a href="#staff">For ${ISTOWN()?'town':'city'} staff</a></div>
+ <p>Independent, not affiliated with any city or town government. Summaries are AI-written and every item links to its source.</p><p>© ${TODAY.slice(0,4)} Agorri${st?' · '+esc(st):''}</p></footer>`;}
+function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=(D&&D.about)||{};const tn=TN();
+ const ISS=fpIssues();const q=todaysQ();let lead=q?ISS.find(x=>x.i.id===q.issue):null;const useQ=!!lead;if(!lead)lead=ISS[0];const rest=ISS.filter(x=>x!==lead).slice(0,4);
+ const AL=fpAlerts(),CV=fpCivic(),AT=fpAround();const CW=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
+ const alist=AL.slice(0,3).map(a=>`<li><b><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}>${esc(a.t)}</a></b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</li>`).join('');const amore=`<a class="fp-more" href="#local">${AL.length>3?`View all ${AL.length} alerts`:`All ${CW.toLowerCase()} notices`} →</a>`;
+ const mast=`<header class="fp-mast"><h1>Government you can see.<br>A voice they can count.</h1><p class="fp-proof">${esc(TOWN?townLabel(TOWN):tn)}${A.documents_used?` · Built from ${Number(A.documents_used).toLocaleString()} ${esc(tn)} documents`:''} · Independent civic reporting</p>${A.as_of?`<p class="fp-upd">Updated ${fmtDY(A.as_of)}</p>`:''}</header>`;
+ const abar=AL.length?`<div class="fp-alertbar" id="fp-abar"><button type="button" data-fpalerts aria-expanded="false" aria-controls="fp-alist">${fpI('warn')}<span><b>${CW} &amp; roads:</b> ${AL.length} active alert${AL.length===1?'':'s'}</span><u>View →</u></button><ul class="fp-list" id="fp-alist">${alist}</ul>${amore}</div>`:'';
+ const dec=lead?`<section class="fp-dec" aria-labelledby="fp-dh"><h2 class="fp-k" id="fp-dh"><span class="dot"></span>Active ${esc(tn)} decisions</h2>
+  <article class="fp-card fp-lead"><div class="fp-meta">${fpBadge(lead.st)}${fpNext(lead.i)?`<span>${esc(fpNext(lead.i))}</span>`:''}</div><h2><a href="#issue-${esc(lead.i.id)}">${esc(lead.i.title)}</a></h2><p class="fp-sum">${esc(fpSent(lead.i.summary,3))}</p>${fpPoll(lead.i,useQ?q:null)}</article>
+  ${rest.length?`<div class="fp-secs">${rest.map(x=>{const nx=fpNext(x.i);const ln=x.st.k==='own'||x.st.k==='adopted'||x.st.k==='defeated'?(nx||(x.st.k==='own'?'':x.i.status)):(nx||x.i.status);return `<article class="fp-card fp-sec">${fpBadge(x.st)}<h3><a href="#issue-${esc(x.i.id)}">${esc(x.i.title)}</a></h3><p>${esc(fpSent(x.i.summary,2))}</p><div class="fp-sf">${ln?`<span>${esc(ln)}</span>`:''}<a class="fp-more" href="#issue-${esc(x.i.id)}">Read context →</a></div></article>`;}).join('')}</div>`:''}
+  ${ISS.length>rest.length+1?`<a class="fp-more" href="#issues">All ${ISS.length} decisions →</a>`:''}</section>`:'';
+ const rail=`<aside class="fp-rail" aria-label="${CW} notices and dates">
+  ${AL.length?`<section class="fp-card fp-rc fp-alerts"><h2 class="fp-k">${fpI('cone')}${CW} &amp; roads</h2><ul class="fp-list">${alist}</ul>${amore}</section>`:''}
+  ${CV.length?`<section class="fp-card fp-rc fp-civic"><h2 class="fp-k">${fpI('cal')}Next civic dates</h2><ul class="fp-list">${CV.map(m=>`<li><span class="h"><span class="fp-dt">${fpDay(m.date)}${m.time?' · '+m.time:''}</span><b><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}>${esc(m.t)}</a></b></span>${m.d?`<span class="d">${esc(m.d)}</span>`:''}</li>`).join('')}</ul><a class="fp-more" href="#events">All meetings and events →</a></section>`:''}
+  <section class="fp-card fp-rc fp-digest" id="fp-digest"><h2 class="fp-k">${fpI('mail')}Sunday digest</h2><p>${esc(tn)}'s decisions in plain English, every Sunday morning.</p>${fpDigest()}${S.digest?'':'<p class="fp-fine">One email a week. No spam.</p>'}</section></aside>`;
+ return `<div class="f11"><div class="fp-main"><div class="fp-left">${mast}${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
+ <section class="fp-band" aria-labelledby="fp-rh"><h2 class="fp-k" id="fp-rh"><span class="dot"></span>Evergreen records</h2>${fpRecCards(false)}</section>
+ ${AT.length?`<section class="fp-band" aria-labelledby="fp-ah"><h2 class="fp-k" id="fp-ah"><span class="dot"></span>Around Town <small>Local news, openings &amp; events</small></h2><div class="fp-rows">${AT.map(x=>`<a class="fp-row" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="t">${esc(x.t)}</span><span class="fp-pill">${esc(x.pill)}</span></a>`).join('')}</div><a class="fp-more" href="#local">View all community news →</a></section>`:''}
+ ${fpFoot()}</div>`;}
+function pageRecords11(){return `<div class="fp-page"><section><h1>Records</h1><p class="lead">${esc(TN())}'s public record. Every item links to its source.</p></section>${fpRecCards(true)}${foot()}</div>`;}
+function pageAbout(){const A=(D&&TLIVE()&&D.about)||null;const tn=TN();const un=TLIVE()&&D?unsureItems().length:0;
+ return `<div class="fp-page"><div class="fp-about"><section><h1>About Agorri</h1><p class="lead">Government you can see. A voice they can count.</p></section>
+ <section class="stack" style="gap:10px"><p>Agorri puts a place's public record in plain English: what is being decided, what was decided, where the money goes and who represents you. It is independent and is not affiliated with any city or town government.</p></section>
+ <section class="stack" style="gap:10px" id="fp-method"><h2>How it is built</h2><ul>
+  ${A?`<li>${esc(tn)}'s pages are built from ${Number(A.documents_used).toLocaleString()} public documents as of ${fmtDY(A.as_of)}${A.records_from?`, with records back to ${fmtDY(A.records_from)}`:''}.</li>`:''}
+  <li>Summaries are written by AI from the official documents. Every item links to its source, so you can check it.</li>
+  <li>Where the official record is unclear or contradicts itself, the item is listed${un?` under <a href="#unsure">What we're unsure of (${un})</a>`:' as unsure'} instead of being smoothed over.</li>
+  <li>Support, Oppose and poll answers are feedback from residents, not binding votes. An address check confirms the address is real and inside ${esc(tn)}. The address is never shown.</li></ul></section>
+ <section class="stack" style="gap:10px"><h2>Tell us what is wrong</h2><p>If something is missing, out of date or confusing, say so.</p><div><button type="button" class="fp-btn" data-sitefb style="background:var(--accent);color:var(--accent-ink)">Send feedback</button></div></section></div>${foot({noDigest:true})}</div>`;}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-fpdigest],[data-fpburger],[data-fpsearch],[data-fpans],[data-fpnote],[data-fpalerts],[data-fpjump]');
+ if(!t){const hd=$('fphead');if(hd&&!hd.hidden&&hd.classList.contains('open')&&!e.target.closest('#fphead'))fpMenu(false);return;}
+ const smooth=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+ if(t.dataset.fpburger!==undefined){fpSearch(false);fpMenu(!$('fphead').classList.contains('open'));return;}
+ if(t.dataset.fpsearch!==undefined){fpMenu(false);fpSearch(!$('fphead').classList.contains('search'));return;}
+ if(t.dataset.fpdigest!==undefined){fpMenu(false);const go=()=>{const c=$('fp-digest')||$('dform');if(c)c.scrollIntoView({behavior:smooth,block:'center'});const i=$('demail');if(i)setTimeout(()=>i.focus({preventScroll:true}),350);};if($('fp-digest')||$('dform'))go();else{location.hash='#home';setTimeout(go,120);}return;}
+ if(t.dataset.fpans!==undefined){const q=todaysQ();if(!q||q.id!==t.dataset.qid)return;const c=t.dataset.fpans;needVerify(()=>qAnswer(q,c));return;}
+ if(t.dataset.fpnote!==undefined){const i=((D&&D.issues)||[]).find(x=>x.id===t.dataset.fpnote);if(i)openThread({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id});return;}
+ if(t.dataset.fpalerts!==undefined){const b=$('fp-abar');if(b){const on=b.classList.toggle('open');t.setAttribute('aria-expanded',on?'true':'false');}return;}
+ if(t.dataset.fpjump!==undefined){const id=t.dataset.fpjump;setTimeout(()=>{const el=$(id);if(el)el.scrollIntoView({behavior:smooth,block:'start'});},120);}});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const hd=$('fphead');if(hd&&!hd.hidden){fpMenu(false);fpSearch(false);}});
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'},{id:'11',name:'Layout 11',note:'Front page: decisions first, alerts and dates on the side'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
