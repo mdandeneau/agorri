@@ -176,6 +176,20 @@ for (const t of towns) {
         [lane('.fp-lead h2, .fp-sec h3'), lane('.fp-alerts .fp-list b'), lane('.fp-civic .fp-list b'), lane('.fp-row .t')].forEach((L, k) => L.forEach(x => { if (seen.has(x) && seen.get(x) !== k) out.push('the same item is in two lanes: "' + x.slice(0, 60) + '"'); seen.set(x, k); }));
         if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');
         const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #fphead a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+        // Around Town chips, like the ones on the daily Home's strip: All comes first and starts lit, a chip is only there when it
+        // has rows behind it, every chip shows one to six rows with a link on, and no chip brings in an item from another lane
+        { const chips = [...app.querySelectorAll('.fp-chips button')], names = chips.map(b => b.textContent.trim()); const taken = new Set([...lane('.fp-lead h2, .fp-sec h3'), ...lane('.fp-alerts .fp-list b'), ...lane('.fp-civic .fp-list b')]);
+          if (chips.length) { if (names[0] !== 'All' || !chips[0].classList.contains('on') || chips[0].getAttribute('aria-pressed') !== 'true') out.push('the Around Town chips do not start on All');
+            if (chips.length < 3) out.push('only ' + chips.length + ' Around Town chips; with one kind to show there should be none');
+            const odd = names.filter(n => !['All', 'Today', 'Events', 'Sports', 'Business', 'News', 'Community'].includes(n)); if (odd.length) out.push('unknown Around Town chips: ' + odd.join(', '));
+            for (const b of chips) { const nm = b.textContent.trim(); b.click(); const rows = [...app.querySelectorAll('#fp-around .fp-row .t')].map(e => e.textContent.trim().toLowerCase()); const lit = [...app.querySelectorAll('.fp-chips button.on')].map(x => x.textContent.trim()).join(','); const more = app.querySelector('#fp-around .fp-more');
+              if (rows.length < 1 || rows.length > 6) out.push('the ' + nm + ' chip shows ' + rows.length + ' rows');
+              if (new Set(rows).size !== rows.length) out.push('the ' + nm + ' chip shows the same row twice');
+              if (lit !== nm) out.push('after choosing ' + nm + ' the lit chip is ' + (lit || 'none'));
+              if (!more) out.push('the ' + nm + ' chip has no link on'); else links.push(more.getAttribute('href').slice(1));
+              rows.filter(x => taken.has(x)).forEach(x => out.push('the ' + nm + ' chip repeats an item from another lane: "' + x.slice(0, 60) + '"'));
+              const bt = app.querySelector('#fp-around').innerText; for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', 'null ·', '· null']) if (bt.includes(w)) out.push('the ' + nm + ' chip shows ' + w); if (/—/.test(bt)) out.push('the ' + nm + ' chip shows an em dash'); }
+            chips[0].click(); } }
         S.layout = keep; route();
         const row = [...document.querySelector('#tbar .tb-row').children].map(e => e.id).filter(Boolean).join(','); const back = [];
         if (document.body.classList.contains('l11') || !document.getElementById('fphead').hidden) back.push('switching back left the front-page header on');
