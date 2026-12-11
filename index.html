@@ -2113,9 +2113,12 @@ body.l11 #app h1{font-family:var(--fp-serif);font-weight:600;letter-spacing:-.02
 /* the front page itself */
 .f11{display:flex;flex-direction:column;gap:0;font-family:var(--fp-sans);color:var(--ink2)}
 .f11 a{color:inherit}
-.fp-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);column-gap:32px}
-.fp-left{padding:26px 32px 40px 0;border-right:1px solid var(--line);min-width:0}
-.fp-rail{display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-top{padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.fp-main{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,2fr);column-gap:32px}
+.fp-left{grid-column:2;grid-row:1;padding:28px 0 40px 32px;border-left:1px solid var(--line);min-width:0}
+.fp-rail{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-left>.fp-pick,.fp-left>.fp-dec{margin-top:0}
+.fp-left>.fp-pick~.fp-dec{margin-top:26px}
 .fp-mast h1{margin:0;font-family:var(--fp-serif);font-size:clamp(2rem,4vw,3rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
 .fp-proof{margin:12px 0 0;max-width:none!important;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .fp-upd{margin:5px 0 0;font-size:13px;color:var(--muted)}
@@ -2212,9 +2215,11 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
 .fp-about p,.fp-about li{font-size:15.5px;line-height:1.55;color:var(--ink2)}
 .fp-about ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 @media (max-width:1023px){
+ .fp-top{padding:22px 0 0;border-bottom:0}
  .fp-main{grid-template-columns:minmax(0,1fr);column-gap:0}
- .fp-left{padding:22px 0 28px;border-right:0}
- .fp-rail{padding:0 0 32px}
+ .fp-left{grid-column:auto;grid-row:auto;padding:0 0 28px;border-left:0}
+ .fp-rail{grid-column:auto;grid-row:auto;padding:0 0 32px}
+ .fp-left>.fp-pick{margin-top:18px}.fp-left>.fp-dec,.fp-left>.fp-pick~.fp-dec{margin-top:22px}
  .fp-rail .fp-alerts{display:none}
  .fp-alertbar{display:block;margin-top:20px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
  .fp-alertbar>button{width:100%;display:flex;align-items:center;gap:8px;padding:12px 14px;border:0;background:transparent;font:inherit;font-size:14.5px;color:var(--ink2);text-align:left;cursor:pointer}
@@ -2232,9 +2237,9 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
  body.l11 .fbbtn{font-size:0;gap:0;width:48px;height:48px;min-height:48px;padding:0;justify-content:center;bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.l11 .fbbtn .fbcount{position:absolute;top:-4px;right:-4px;font-size:11px}
  .fp-mast h1{font-size:clamp(1.55rem,7.5vw,2.4rem)}
  .fp-proof{font-size:12px;letter-spacing:.05em;margin-top:10px}
- .fp-left{padding-top:18px}
+ .fp-top{padding-top:18px}
  .fp-alertbar{margin-top:16px}
- .fp-dec{margin-top:18px;gap:14px}
+ .fp-left>.fp-dec,.fp-left>.fp-pick~.fp-dec{margin-top:18px}.fp-dec{gap:14px}
  .fp-lead{padding:16px 16px 18px}
  .fp-lead h2{font-size:1.55rem;margin-top:10px}
  .fp-sum{font-size:15px;margin-top:8px}
@@ -4638,7 +4643,7 @@ function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=
   ${AL.length?`<section class="fp-card fp-rc fp-alerts"><h2 class="fp-k">${fpI('cone')}${CW} &amp; roads</h2><ul class="fp-list">${alist}</ul>${amore}</section>`:''}
   ${CV.length?`<section class="fp-card fp-rc fp-civic"><h2 class="fp-k">${fpI('cal')}Next civic dates</h2><ul class="fp-list">${CV.map(m=>`<li><span class="h"><span class="fp-dt">${fpDay(m.date)}${m.time?' · '+m.time:''}</span><b><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}>${esc(m.t)}</a></b></span>${m.d?`<span class="d">${esc(m.d)}</span>`:''}</li>`).join('')}</ul><a class="fp-more" href="#events">All meetings and events →</a></section>`:''}
   <section class="fp-card fp-rc fp-digest" id="fp-digest"><h2 class="fp-k">${fpI('mail')}Sunday digest</h2><p>${esc(tn)}'s decisions in plain English, every Sunday morning.</p>${fpDigest()}${S.digest?'':'<p class="fp-fine">One email a week. No spam.</p>'}</section></aside>`;
- return `<div class="f11"><div class="fp-main"><div class="fp-left">${mast}${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
+ return `<div class="f11"><div class="fp-top">${mast}</div><div class="fp-main"><div class="fp-left">${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
  <section class="fp-band" aria-labelledby="fp-rh"><h2 class="fp-k" id="fp-rh"><span class="dot"></span>Evergreen records</h2>${fpRecCards(false)}</section>
  ${fpAroundBand()}
  ${fpFoot()}</div>`;}
