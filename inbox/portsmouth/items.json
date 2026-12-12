@@ -1,63 +1,63 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "portsmouth",
- "updated": "2026-12-12T00:32:01.236Z",
+ "updated": "2026-12-12T23:07:07.117Z",
  "sources": {
   "city-news": {
    "ok": true,
    "found": 10,
-   "new": 4,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 242
+   "new": 1,
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 127
   },
   "police-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 1877
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 1519
   },
   "fire-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 1192
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 1499
   },
   "police-logs": {
    "ok": true,
    "found": 14,
-   "new": 1,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 1235
+   "new": 0,
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 1367
   },
   "meetings": {
    "ok": true,
    "found": 18,
-   "new": 9,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 12003
+   "new": 0,
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 4822
   },
   "meetings-archive": {
    "ok": true,
    "found": 46,
    "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 235
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 1567
   },
   "council": {
    "ok": true,
    "found": 32,
-   "new": 1,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 2912
+   "new": 0,
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 2797
   },
   "surplus-sales": {
    "ok": true,
    "found": 1,
    "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 1443
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 1309
   }
  },
  "notes": [],
@@ -178,10 +178,10 @@
    "key": "city-news:399fb6de93ed",
    "source": "city-news",
    "kind": "notice",
-   "title": "Water main break on South Street",
+   "title": "Precautionary Boil Order LIFTED",
    "url": "https://www.portsmouthnh.gov/node/729186",
    "date": "2026-12-11",
-   "detail": "Water main break on South Street mrbohanan Fri, 12/11/2026 - 13:52 Precautionary Boil Order issued for Portsmouth Water customers. See details . Alert Fri, 12/11/2026 - 13:45 Sat, 12/12/2026 - 23:54 City City Wide Notification Off",
+   "detail": "Precautionary Boil Order LIFTED mrbohanan Fri, 12/11/2026 - 13:52 Precautionary Boil Order LIFTED. See details . Alert Fri, 12/11/2026 - 13:45 Sat, 12/12/2026 - 23:54 City City Wide Notification Off",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12"
   },
@@ -193,6 +193,17 @@
    "url": "https://www.portsmouthnh.gov/node/729185",
    "date": "2026-12-11",
    "detail": "12-07-2026 - DRAFT MINUTES - City Council sakellar Fri, 12/11/2026 - 13:09 https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT City Council Minutes and Actions of December 7 2026.pdf CityCouncil Document Type Minutes",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "city-news:7238bbf6f2ba",
+   "source": "city-news",
+   "kind": "notice",
+   "title": "Precautionary Boil Order Notice LIFTED",
+   "url": "https://www.portsmouthnh.gov/city/news/precautionary-boil-order-notice-lifted",
+   "date": "2026-12-11",
+   "detail": "Precautionary Boil Order Notice LIFTED mrbohanan Fri, 12/11/2026 - 15:41 PRECAUTIONARY BOIL ORDER FOR PORTSMOUTH WATER CUSTOMERS HAS BEEN LIFTED As of 6:00 PM December 12, 2026, Portsmouth has lifted the precautionary boil order. Tap water may be consumed normally. Boiling water prior to consumption is no longer needed. There is no evidence that there was bacterial contamination in the water system, so there is no need for flushing plumbing systems or for businesses to dispose of ice prepared during this incident. All of the samples that were collected in the water system on December 11, 2026 ",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12"
   },

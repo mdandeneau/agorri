@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "rye",
- "updated": "2026-12-12T00:32:01.236Z",
+ "updated": "2026-12-12T23:07:07.117Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 6012
+   "found": 16,
+   "new": 1,
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 6200
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
    "new": 0,
-   "checked": "2026-12-12T00:32:01.236Z",
-   "ms": 6356
+   "checked": "2026-12-12T23:07:07.117Z",
+   "ms": 6092
   }
  },
  "notes": [
@@ -24,6 +24,18 @@
   "no text in https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_10192026-783 (scanned image?)"
  ],
  "items": [
+  {
+   "key": "town-feeds:dd532853af14",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "calendar",
+   "title": "Select Board Meeting",
+   "url": "https://www.ryenh.gov/Calendar.aspx?EID=387",
+   "date": "2026-12-11",
+   "detail": "Event date: December 14, 2026 Event Time: 06:30 PM - 11:59 PM Location: 10 Central Rd Rye, NH 03870",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
   {
    "key": "town-feeds:4fac95957fe2",
    "source": "town-feeds",
@@ -34,7 +46,7 @@
    "date": "2026-12-09",
    "detail": "Planning Board Site Walk 12-30-2026 at 1:00PM at 852 Washington Rd",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:1b2e4686eeb6",
@@ -46,7 +58,7 @@
    "date": "2026-12-08",
    "detail": "Conservation Commission Agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:b4ab209f4e18",
@@ -93,7 +105,7 @@
    "date": "2026-11-02",
    "detail": "Event date: December 22, 2026 Event Time: 06:30 PM - 08:30 PM Location: 10 Central Rd Rye, NH 03870",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:4bde3f401f2b",
@@ -165,7 +177,7 @@
    "date": "2026-12-03",
    "detail": "Recreation Commission Meeting",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:726a1934eb36",
@@ -177,7 +189,7 @@
    "date": "2026-12-08",
    "detail": "Event date: December 17, 2026 Event Time: 06:30 PM - 08:30 PM Location: 10 Central Rd Rye, NH 03870",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:3554c4d90e3d",
@@ -189,7 +201,7 @@
    "date": "2026-12-07",
    "detail": "Event date: December 15, 2026 Event Time: 06:00 PM - 08:00 PM Location: Rye Public Library 581 Washington Rd Rye, NH 03870",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:74255d99ee60",
@@ -201,7 +213,7 @@
    "date": "2026-12-02",
    "detail": "Planning Board July 14, 2026 Update: Minutes added or updated",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:d96c72ba8948",
@@ -213,7 +225,7 @@
    "date": "2026-10-14",
    "detail": "Event date: December 16, 2026 Event Time: 09:00 AM - 11:00 AM Location: Rye Public Library 581 Washington Rd Rye, NH 03870",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:cc6c9a533b99",
@@ -308,7 +320,7 @@
    "date": "2026-12-10",
    "detail": "Zoning Board of Adjustment Update: Minutes added or updated",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:a9efd67c7ef7",
@@ -367,7 +379,7 @@
    "url": "https://www.ryenh.gov/CivicAlerts.aspx?aid=55",
    "date": "2026-11-24",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:4bdd8580695d",
@@ -581,7 +593,7 @@
    "date": "2026-12-09",
    "detail": "Planning Board Meeting Update: Minutes added or updated",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:11f7913f8f70",
@@ -961,7 +973,7 @@
    "date": "2026-12-04",
    "detail": "Zoning Board of Adjustment Update: Minutes added or updated",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:9ff2183f28f6",
