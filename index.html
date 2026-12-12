@@ -2113,9 +2113,12 @@ body.l11 #app h1{font-family:var(--fp-serif);font-weight:600;letter-spacing:-.02
 /* the front page itself */
 .f11{display:flex;flex-direction:column;gap:0;font-family:var(--fp-sans);color:var(--ink2)}
 .f11 a{color:inherit}
-.fp-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);column-gap:32px}
-.fp-left{padding:26px 32px 40px 0;border-right:1px solid var(--line);min-width:0}
-.fp-rail{display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-top{padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.fp-main{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,2fr);column-gap:32px}
+.fp-left{grid-column:2;grid-row:1;padding:28px 0 40px 32px;border-left:1px solid var(--line);min-width:0}
+.fp-rail{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-left>.fp-pick,.fp-left>.fp-dec{margin-top:0}
+.fp-left>.fp-pick~.fp-dec{margin-top:26px}
 .fp-mast h1{margin:0;font-family:var(--fp-serif);font-size:clamp(2rem,4vw,3rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
 .fp-proof{margin:12px 0 0;max-width:none!important;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .fp-upd{margin:5px 0 0;font-size:13px;color:var(--muted)}
@@ -2185,9 +2188,17 @@ body.l11 #app h1{font-family:var(--fp-serif);font-weight:600;letter-spacing:-.02
 .fp-rows{margin-top:10px;display:flex;flex-direction:column}
 .fp-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15.5px;font-weight:500;color:var(--ink)!important}
 .fp-row:hover .t{text-decoration:underline;text-underline-offset:3px}
+.fp-row .tw{flex:1;min-width:0;display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px}
 .fp-row .t{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fp-row .w{flex-shrink:0;font-size:13px;font-weight:400;color:var(--muted);white-space:nowrap}
+.fp-chips{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:14px 0 2px;padding:2px}
+.fp-chips::-webkit-scrollbar{display:none}
+.fp-chips button{flex-shrink:0;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:9999px;background:var(--surface);font:inherit;font-size:14px;font-weight:500;color:var(--ink2);cursor:pointer}
+.fp-chips button:hover{border-color:var(--muted)}
+.fp-chips button.on{background:var(--fp-navy);border-color:var(--fp-navy);color:var(--fp-navy-ink)}
+.fp-chips button:focus-visible{outline:2px solid var(--fp-navy);outline-offset:2px}
 .fp-pill{flex-shrink:0;max-width:44%;height:24px;line-height:24px;display:block;padding:0 9px;border-radius:5px;background:var(--soft);font-size:12.5px;font-weight:500;color:var(--fp-study);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fp-band>.fp-more{display:inline-block;margin-top:16px}
+.fp-band>.fp-more,#fp-around>.fp-more{display:inline-block;margin-top:16px}
 .fp-foot{margin-top:8px;padding:24px 0 8px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-family:var(--fp-sans);font-size:13px;color:var(--muted)}
 .fp-foot .ln{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
 .fp-foot a,.fp-foot button.lk{color:var(--muted);text-decoration:none;border:0;background:transparent;padding:0;font:inherit;cursor:pointer}
@@ -2204,9 +2215,11 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
 .fp-about p,.fp-about li{font-size:15.5px;line-height:1.55;color:var(--ink2)}
 .fp-about ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 @media (max-width:1023px){
+ .fp-top{padding:22px 0 0;border-bottom:0}
  .fp-main{grid-template-columns:minmax(0,1fr);column-gap:0}
- .fp-left{padding:22px 0 28px;border-right:0}
- .fp-rail{padding:0 0 32px}
+ .fp-left{grid-column:auto;grid-row:auto;padding:0 0 28px;border-left:0}
+ .fp-rail{grid-column:auto;grid-row:auto;padding:0 0 32px}
+ .fp-left>.fp-pick{margin-top:18px}.fp-left>.fp-dec,.fp-left>.fp-pick~.fp-dec{margin-top:22px}
  .fp-rail .fp-alerts{display:none}
  .fp-alertbar{display:block;margin-top:20px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
  .fp-alertbar>button{width:100%;display:flex;align-items:center;gap:8px;padding:12px 14px;border:0;background:transparent;font:inherit;font-size:14.5px;color:var(--ink2);text-align:left;cursor:pointer}
@@ -2224,9 +2237,9 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
  body.l11 .fbbtn{font-size:0;gap:0;width:48px;height:48px;min-height:48px;padding:0;justify-content:center;bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.l11 .fbbtn .fbcount{position:absolute;top:-4px;right:-4px;font-size:11px}
  .fp-mast h1{font-size:clamp(1.55rem,7.5vw,2.4rem)}
  .fp-proof{font-size:12px;letter-spacing:.05em;margin-top:10px}
- .fp-left{padding-top:18px}
+ .fp-top{padding-top:18px}
  .fp-alertbar{margin-top:16px}
- .fp-dec{margin-top:18px;gap:14px}
+ .fp-left>.fp-dec,.fp-left>.fp-pick~.fp-dec{margin-top:18px}.fp-dec{gap:14px}
  .fp-lead{padding:16px 16px 18px}
  .fp-lead h2{font-size:1.55rem;margin-top:10px}
  .fp-sum{font-size:15px;margin-top:8px}
@@ -2238,7 +2251,7 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
  .fp-df{flex-direction:column}.fp-df input{flex:none;width:100%;height:44px}.fp-df .fp-btn{height:44px}
  .fp-poll-b{gap:6px}.fp-pb{height:40px;padding:0 10px}
  .fp-band{padding:26px 0 28px}
- .fp-row{font-size:15px}
+ .fp-row{font-size:15px}.fp-row .tw{flex-direction:column;align-items:flex-start;gap:2px}.fp-chips button{height:40px}
 }
 </style>
 
@@ -4569,15 +4582,42 @@ const fpDay=d=>{const x=ld(d);return MON[x.getMonth()].toUpperCase()+' '+x.getDa
 /* Around Town: events, community notices and the local paper, six at most. Only items about this place (a headline has to
    name it; an event held in another town is left out), no personnel or promotional announcements, and nothing that says the
    same thing as an item already listed. */
-function fpAround(){const out=[],seen=[];const dup=t=>{const A=wkWords(t);if(!A.size)return false;return seen.some(B=>{let n=0;A.forEach(w=>{if(B.has(w))n++;});return n>=2&&n>=0.5*Math.min(A.size,B.size);});};
+var FPF='All';
+const FP_FILTERS=[['All','All'],['Today','Today'],['Events','Events'],['Sports','Sports'],['Business','Business'],['News','News'],['Community','Community']];
+/* Everything that belongs in Around Town, tagged by kind: events and games in the next two weeks, community notices in effect,
+   business openings, closings, sales and news (the same items the daily Home's Business chip shows), and local-paper
+   headlines that name the town. Meetings and hearings belong to the civic dates, not here. */
+function fpPool(){const out=[];if(!LX)return out;
  const here=[TOWN.name,...((TOWN.subtowns||[]).map(s=>s.name))].filter(Boolean);const others=(TOWNS||[]).filter(t=>t.id!==TOWN.id&&t.kind!=='State'&&!here.includes(t.name)).map(t=>t.name);
  const names=(L,s)=>L.some(n=>new RegExp('\\b'+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i').test(s));const away=s=>(names(others,s)||/,\s*(ME|MA|VT|Maine|Massachusetts)\b/.test(s))&&!names(here,s);
  const promo=/\b(adds?|hires?|names?|appoints?|promotes?|welcomes?|joins?)\b.*\b(providers?|attorneys?|partners?|associates?|staff|team|director|president|officer|manager|ceo|cfo)\b|\blaw (firm|office)|\bgifts? for (clients|teams)/i;
- const fam=(p,t)=>/librar/i.test(p+' '+t)?'library':String(p).toLowerCase();const add=(t,pill,href,ext)=>{t=String(t||'').trim();const f=fam(pill,t);if(!t||dup(t)||(ext&&out.some(o=>o.href===href))||out.filter(o=>o.f===f).length>=2)return false;seen.push(wkWords(t));out.push({t,pill,href,ext,f});return true;};
- let n=0;upcomingEvents().filter(worksTownOk).filter(e=>!/^(civic|meeting|hearing|sports?|game)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,14)&&!away((e.venue||'')+' '+(e.title||''))).forEach(e=>{const src=String(e.source||'');if(n<3&&add(e.title,!src||src.length>26||/calendar|patch|schedule|aggregator|projected/i.test(src)?(e.kind||'Event'):src,e.url||'#events',!!e.url))n++;});
- n=0;((LX&&LX.notices)||[]).filter(worksTownOk).filter(x=>/^(event|library|arts|volunteer|holiday)$/i.test(x.kind||'')&&noticeWhen(x)&&!away(x.title||'')).forEach(x=>{const url=x.source&&x.source.url;if(n<2&&add(x.strip||x.title,/^event$/i.test(x.kind)?(/^city of|^town of/i.test((x.source&&x.source.label)||'')?(ISTOWN()?'Town events':'City events'):'Event'):x.kind,url||'#local',!!url))n++;});
- const P=LX&&LX.paper;n=0;((P&&P.headlines)||[]).filter(x=>x.url&&x.date>=addDays(TODAY,-21)&&names(here,x.title||'')&&!promo.test(x.title||'')).forEach(x=>{if(n<3&&add(x.title,P.name||'Local news',x.url,true))n++;});
- return out.slice(0,6);}
+ const sport=k=>/sport|game|athletic/i.test(k||'');const day=d=>d===TODAY?'Today':fmtD(d);
+ upcomingEvents().filter(worksTownOk).filter(e=>!/^(civic|meeting|hearing)$/i.test(e.kind||'')&&e.date<=addDays(TODAY,14)).forEach(e=>{const sp=sport(e.kind);if(!sp&&away((e.venue||'')+' '+(e.title||'')))return;const src=String(e.source||'');
+  out.push({c:sp?'Sports':'Events',t:e.title,pill:!src||src.length>26||/calendar|patch|schedule|aggregator|projected/i.test(src)?(e.kind||'Event'):src,href:e.url||(sp&&LX.sports?'#sports':'#events'),ext:!!e.url,td:e.date===TODAY,w:day(e.date)+(/\d/.test(e.time||'')?' · '+String(e.time).split(/ to | - /)[0]:'')});});
+ (LX.notices||[]).filter(worksTownOk).filter(x=>/^(event|library|arts|volunteer|holiday)$/i.test(x.kind||'')&&noticeWhen(x)&&!away(x.title||'')).forEach(x=>{const url=x.source&&x.source.url;
+  out.push({c:'Community',t:x.strip||x.title,pill:/^event$/i.test(x.kind)?(/^city of|^town of/i.test((x.source&&x.source.label)||'')?(ISTOWN()?'Town events':'City events'):'Event'):x.kind,href:url||'#local',ext:!!url,td:x.date===TODAY,w:''});});
+ let biz=[];try{biz=hcItems(60).filter(x=>x.tone==='biz');}catch(e){}
+ biz.filter(x=>x.t&&!promo.test(x.t)&&!away(x.t)).forEach(x=>{const dated=/^(Opening|Closing|Business notice|Business news)$/.test(x.k);const ln=String(x.line||'');
+  out.push({c:'Business',t:x.t,pill:x.k,href:x.href||'#business',ext:!!x.ext,td:dated&&(x.when||x.date)===TODAY,w:/^(Opening|Closing|Changed hands)$/.test(x.k)&&ln.length<=24?ln:''});});
+ const P=LX.paper;((P&&P.headlines)||[]).filter(x=>x.url&&x.date>=addDays(TODAY,-21)&&names(here,x.title||'')&&!promo.test(x.title||'')).forEach(x=>out.push({c:'News',t:x.title,pill:P.name||'Local news',href:x.url,ext:true,td:x.date===TODAY,w:day(x.date)}));
+ return out.map(x=>({...x,t:String(x.t||'').trim()})).filter(x=>x.t);}
+/* The rows for one chip, never the same thing twice. All is a mix: at most three events, two community notices and three
+   headlines, and at most two rows from one source, so one busy calendar cannot fill the band. A chip shows up to six of
+   its own kind; Today shows what is on today. */
+function fpAround(f,P){f=f||'All';P=P||fpPool();const out=[],seen=[];
+ const dup=t=>{const A=wkWords(t);if(!A.size)return false;return seen.some(B=>{let n=0;A.forEach(w=>{if(B.has(w))n++;});return n>=2&&n>=0.5*Math.min(A.size,B.size);});};
+ const fam=(p,t)=>/librar/i.test(p+' '+t)?'library':String(p).toLowerCase();
+ const add=(x,cap)=>{const fm=fam(x.pill,x.t);if(dup(x.t)||(x.ext&&out.some(o=>o.href===x.href))||(cap&&out.filter(o=>o.f===fm).length>=cap))return false;seen.push(wkWords(x.t));out.push({...x,f:fm});return true;};
+ if(f==='All'){[['Events',3],['Community',2],['News',3]].forEach(([c,max])=>{let n=0;P.filter(x=>x.c===c).forEach(x=>{if(n<max&&out.length<6&&add(x,2))n++;});});if(!out.length)P.forEach(x=>{if(out.length<6)add(x,2);});return out;}
+ P.filter(x=>f==='Today'?x.td:x.c===f).forEach(x=>{if(out.length<6)add(x,0);});return out;}
+/* The chips, the way the Today and coming up strip on the daily Home has them: a chip shows only when it has something behind it */
+function fpAroundChips(P){P=P||fpPool();return FP_FILTERS.filter(([k])=>k==='All'||fpAround(k,P).length>0);}
+function fpAroundBody(P){P=P||fpPool();const rows=fpAround(FPF,P);const more=FPF==='Today'||FPF==='Events'?['#events','All events']:FPF==='Sports'?(LX&&LX.sports?['#sports','All sports']:['#events','All events']):FPF==='Business'?['#business','All business news']:['#local','View all community news'];
+ return `<div class="fp-rows">${rows.map(x=>`<a class="fp-row" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="tw"><span class="t">${esc(x.t)}</span>${x.w?`<span class="w">${esc(x.w)}</span>`:''}</span><span class="fp-pill">${esc(x.pill)}</span></a>`).join('')}</div><a class="fp-more" href="${more[0]}">${more[1]} →</a>`;}
+function fpAroundBand(){const P=fpPool();const ch=fpAroundChips(P);if(!ch.some(([k])=>k===FPF))FPF='All';if(!fpAround('All',P).length)return '';
+ return `<section class="fp-band" aria-labelledby="fp-ah"><h2 class="fp-k" id="fp-ah"><span class="dot"></span>Around Town <small>Local news, openings &amp; events</small></h2>
+ ${ch.length>2?`<div class="fp-chips" role="group" aria-label="Show">${ch.map(([k,l])=>`<button type="button" data-fpf="${k}" class="${FPF===k?'on':''}" aria-pressed="${FPF===k}">${l}</button>`).join('')}</div>`:''}<div id="fp-around" aria-live="polite">${fpAroundBody(P)}</div></section>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fpf]');if(!b)return;FPF=b.dataset.fpf;document.querySelectorAll('[data-fpf]').forEach(x=>{const on=x.dataset.fpf===FPF;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});const host=document.getElementById('fp-around');if(host)host.innerHTML=fpAroundBody();});
 function fpRecCards(all){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);let B=null;try{B=baInfo();}catch(e){}const C=ALLMODE()?[]:((D&&D.officials&&D.officials.council)||[]);const A=(D&&D.about)||{};const has=k=>!!(LX&&LX[k]);
  const c=[['budget','Budget & Taxes',B?`Where the ${B.yr} budget's ${bgtMoney(B.tot)} goes, line by line, and what you pay.`:'Where the money goes and what you pay.'],
   ['housing','Housing Market',`Median sale price and recent sales${has('construction')?', and what is being built':''}.`],
@@ -4591,7 +4631,7 @@ function fpFoot(o){const st=TOWN?townLabel(TOWN):'';return `<footer class="fp-fo
  <p>Independent, not affiliated with any city or town government. Summaries are AI-written and every item links to its source.</p><p>© ${TODAY.slice(0,4)} Agorri${st?' · '+esc(st):''}</p></footer>`;}
 function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=(D&&D.about)||{};const tn=TN();
  const ISS=fpIssues();const q=todaysQ();let lead=q?ISS.find(x=>x.i.id===q.issue):null;const useQ=!!lead;if(!lead)lead=ISS[0];const rest=ISS.filter(x=>x!==lead).slice(0,4);
- const AL=fpAlerts(),CV=fpCivic(),AT=fpAround();const CW=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
+ const AL=fpAlerts(),CV=fpCivic();const CW=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
  const alist=AL.slice(0,3).map(a=>`<li><b><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}>${esc(a.t)}</a></b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</li>`).join('');const amore=`<a class="fp-more" href="#local">${AL.length>3?`View all ${AL.length} alerts`:`All ${CW.toLowerCase()} notices`} →</a>`;
  const mast=`<header class="fp-mast"><h1>Government you can see.<br>A voice they can count.</h1><p class="fp-proof">${esc(TOWN?townLabel(TOWN):tn)}${A.documents_used?` · Built from ${Number(A.documents_used).toLocaleString()} ${esc(tn)} documents`:''} · Independent civic reporting</p>${A.as_of?`<p class="fp-upd">Updated ${fmtDY(A.as_of)}</p>`:''}</header>`;
  const abar=AL.length?`<div class="fp-alertbar" id="fp-abar"><button type="button" data-fpalerts aria-expanded="false" aria-controls="fp-alist">${fpI('warn')}<span><b>${CW} &amp; roads:</b> ${AL.length} active alert${AL.length===1?'':'s'}</span><u>View →</u></button><ul class="fp-list" id="fp-alist">${alist}</ul>${amore}</div>`:'';
@@ -4603,9 +4643,9 @@ function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=
   ${AL.length?`<section class="fp-card fp-rc fp-alerts"><h2 class="fp-k">${fpI('cone')}${CW} &amp; roads</h2><ul class="fp-list">${alist}</ul>${amore}</section>`:''}
   ${CV.length?`<section class="fp-card fp-rc fp-civic"><h2 class="fp-k">${fpI('cal')}Next civic dates</h2><ul class="fp-list">${CV.map(m=>`<li><span class="h"><span class="fp-dt">${fpDay(m.date)}${m.time?' · '+m.time:''}</span><b><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}>${esc(m.t)}</a></b></span>${m.d?`<span class="d">${esc(m.d)}</span>`:''}</li>`).join('')}</ul><a class="fp-more" href="#events">All meetings and events →</a></section>`:''}
   <section class="fp-card fp-rc fp-digest" id="fp-digest"><h2 class="fp-k">${fpI('mail')}Sunday digest</h2><p>${esc(tn)}'s decisions in plain English, every Sunday morning.</p>${fpDigest()}${S.digest?'':'<p class="fp-fine">One email a week. No spam.</p>'}</section></aside>`;
- return `<div class="f11"><div class="fp-main"><div class="fp-left">${mast}${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
+ return `<div class="f11"><div class="fp-top">${mast}</div><div class="fp-main"><div class="fp-left">${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
  <section class="fp-band" aria-labelledby="fp-rh"><h2 class="fp-k" id="fp-rh"><span class="dot"></span>Evergreen records</h2>${fpRecCards(false)}</section>
- ${AT.length?`<section class="fp-band" aria-labelledby="fp-ah"><h2 class="fp-k" id="fp-ah"><span class="dot"></span>Around Town <small>Local news, openings &amp; events</small></h2><div class="fp-rows">${AT.map(x=>`<a class="fp-row" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="t">${esc(x.t)}</span><span class="fp-pill">${esc(x.pill)}</span></a>`).join('')}</div><a class="fp-more" href="#local">View all community news →</a></section>`:''}
+ ${fpAroundBand()}
  ${fpFoot()}</div>`;}
 function pageRecords11(){return `<div class="fp-page"><section><h1>Records</h1><p class="lead">${esc(TN())}'s public record. Every item links to its source.</p></section>${fpRecCards(true)}${foot()}</div>`;}
 function pageAbout(){const A=(D&&TLIVE()&&D.about)||null;const tn=TN();const un=TLIVE()&&D?unsureItems().length:0;
