@@ -232,6 +232,23 @@ for (const t of towns) {
       if (/^Budget and taxes$/.test(bi.h1)) problems.push(`${label}/${h}: budget line link falls back to the budget page`);
       if (bi.bad.length) problems.push(`${label}/${h}: ${bi.bad.join(', ')}`);
     }
+    // Budget and taxes: one tax bill block; its lines are in dollars and add up to the estimate, before and after the value changes
+    { const tb = await page.evaluate(() => { const out = []; if (typeof ALLMODE === 'function' && ALLMODE()) return out; if (!RATE()) return out; const keepL = S.layout, keepH = JSON.stringify(S.homes || {}); S.layout = '1'; S.homes = {}; location.hash = '#budget'; route();
+        const app = document.getElementById('app'), n = t => +String(t).replace(/[^0-9.]/g, ''); const blk = app.querySelector('.txb');
+        if (!blk) out.push('the tax bill block is missing'); else {
+          const check = why => { const bill = n(document.getElementById('hb-bill').innerText), rows = [...blk.querySelectorAll('.txb-row b')].map(x => n(x.innerText)), sum = rows.reduce((a, x) => a + x, 0), parts = [...blk.querySelectorAll('[data-tbp]')].map(x => n(x.innerText));
+            if (!rows.length) out.push(`${why}: the bill is not broken down`); else if (sum !== bill) out.push(`${why}: the lines add up to $${sum}, the bill is $${bill}`);
+            if (parts.length && parts.reduce((a, x) => a + x, 0) !== bill) out.push(`${why}: the parts of the bill do not add up to it`);
+            const v = +document.getElementById('hv').value, pc = bill / v * 100; if (!(pc > 0.2 && pc < 5)) out.push(`${why}: a $${bill} bill on a $${v} home is ${pc.toFixed(2)}% of its value; check the rate's unit`);
+            if (n(document.getElementById('txb-amt').innerText) !== bill) out.push(`${why}: the heading shows a different amount than the bill`); };
+          check('typical home');
+          if (app.querySelectorAll('#hv').length !== 1 || app.querySelectorAll('#hvr').length !== 1) out.push('there should be one value box and one slider');
+          if (app.querySelector('.donut')) out.push('the cents-per-dollar chart is back beside the dollar breakdown');
+          const box = document.getElementById('hv'); box.value = 435000; box.dispatchEvent(new Event('input', { bubbles: true })); check('after typing a value'); if (+document.getElementById('hvr').value !== 435000) out.push('the slider does not follow the box');
+          const sl = document.getElementById('hvr'); sl.value = 615000; sl.dispatchEvent(new Event('input', { bubbles: true })); check('after moving the slider'); if (+document.getElementById('hv').value !== 615000) out.push('the box does not follow the slider');
+          if (!/^Your tax bill/.test(document.getElementById('txb-h').innerText)) out.push('the heading still says "typical home" after a value was entered'); }
+        S.layout = keepL; S.homes = JSON.parse(keepH); save(); route(); return out; });
+      tb.forEach(c => problems.push(`${label}/budget: ${c}`)); }
     // every sidebar section opens with By the numbers, and its figures agree with the page under it
     const nb = await page.evaluate(() => {
       const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
