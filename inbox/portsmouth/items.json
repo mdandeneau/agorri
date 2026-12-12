@@ -1,67 +1,235 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "portsmouth",
- "updated": "2026-12-11T00:12:51.684Z",
+ "updated": "2026-12-12T00:32:01.236Z",
  "sources": {
   "city-news": {
    "ok": true,
    "found": 10,
-   "new": 1,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 216
+   "new": 4,
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 242
   },
   "police-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 1800
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 1877
   },
   "fire-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 1352
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 1192
   },
   "police-logs": {
    "ok": true,
    "found": 14,
    "new": 1,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 1192
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 1235
   },
   "meetings": {
    "ok": true,
-   "found": 14,
-   "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 4954
+   "found": 18,
+   "new": 9,
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 12003
   },
   "meetings-archive": {
    "ok": true,
-   "found": 53,
-   "new": 17,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 1393
+   "found": 46,
+   "new": 0,
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 235
   },
   "council": {
    "ok": true,
    "found": 32,
-   "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 2677
+   "new": 1,
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 2912
   },
   "surplus-sales": {
    "ok": true,
    "found": 1,
    "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 1820
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 1443
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "meetings:008b02315253",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Agenda: 12-17-2026 PB AG.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/12-17-2026+PB+AG.pdf",
+   "date": "2026-12-17",
+   "doc": "agenda",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/008b02315253.txt"
+  },
+  {
+   "key": "meetings:c7b78a56749c",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Staff Memo",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/12-17-2026_staff_memo.pdf",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "meetings:a7aede7f818d",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "FY28-33 CIP",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/FY28-33+CIP+for+Work+Session.pdf",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "meetings:dee92000ca67",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "175 Fleet St - Extension",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/FleetSt_175_pb_12172026_Extension-SPR.pdf",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "meetings:5d20f4a914d6",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Agenda: Agenda 12-16-26 - Trustees Meeting.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Trustees%20of%20the%20Trust%20Funds/Agenda%2012-16-26%20-%20Trustees%20Meeting.pdf",
+   "date": "2026-12-16",
+   "doc": "agenda",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/5d20f4a914d6.txt"
+  },
+  {
+   "key": "meetings:d5bb20964dec",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Agenda: Agenda 12.16.26.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Audit%20Committee/Agenda%2012.16.26.pdf",
+   "date": "2026-12-16",
+   "doc": "agenda",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/d5bb20964dec.txt"
+  },
+  {
+   "key": "meetings:cd58e85e1917",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Agenda: PARC Agenda 12.16.26.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Public%20Art%20Review%20Committee/PARC%20Agenda%2012.16.26.pdf",
+   "date": "2026-12-16",
+   "doc": "agenda",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/cd58e85e1917.txt"
+  },
+  {
+   "key": "meetings:fb548884c0bb",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Agenda: 12-14-26 Agenda.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Seacoast%20Shuttle%20Loop/12-14-26%20Agenda.pdf",
+   "date": "2026-12-14",
+   "doc": "agenda",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/fb548884c0bb.txt"
+  },
+  {
+   "key": "city-news:4b8407cf0e0f",
+   "source": "city-news",
+   "kind": "notice",
+   "title": "Precautionary Boil Order Notice for Portsmouth Water Customers",
+   "url": "https://www.portsmouthnh.gov/city/news/precautionary-boil-order-notice-portsmouth-water-customers",
+   "date": "2026-12-11",
+   "detail": "Precautionary Boil Order Notice for Portsmouth Water Customers mrbohanan Fri, 12/11/2026 - 15:41 PRECAUTIONARY BOIL ORDER NOTICE DUE TO LOW PRESSURE INCIDENT BOIL YOUR WATER BEFORE USING Public Water System Name: Portsmouth Water System PWS ID: 1951010 The following situation occurred: ☐ Loss of power and/or pressure for an extended period. ☐ The failure of a disinfection process. ☒ A significant water main break. ☐ Flooding of a wellhead or pump house. ☐ Other situation: A water main break caused by a contractor resulted in a significant loss of pressure throughout the Portsmouth Water System",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "city-news:d17ccfdb2f57",
+   "source": "city-news",
+   "kind": "notice",
+   "title": "Public Works Hosts Public Information Meeting for the Russell and Market Street Intersection",
+   "url": "https://www.portsmouthnh.gov/city/news/public-works-hosts-public-information-meeting-russell-and-market-street-intersection",
+   "date": "2026-12-11",
+   "detail": "Public Works Hosts Public Information Meeting for the Russell and Market Street Intersection bmmurphy Fri, 12/11/2026 - 14:00 Portsmouth, N.H. – The City of Portsmouth Department of Public Works will host a public information session on proposed changes to the Russell and Market Street intersection. The meeting will take place on Wednesday, December 16, at 6:30 pm in the Eileen Dondero Foley Council Chambers at City Hall, 1 Junkins Avenue. The City encourages the public to attend and share feedback. The Market Street and Russell Street intersection improvement project is included in both the C",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "city-news:399fb6de93ed",
+   "source": "city-news",
+   "kind": "notice",
+   "title": "Water main break on South Street",
+   "url": "https://www.portsmouthnh.gov/node/729186",
+   "date": "2026-12-11",
+   "detail": "Water main break on South Street mrbohanan Fri, 12/11/2026 - 13:52 Precautionary Boil Order issued for Portsmouth Water customers. See details . Alert Fri, 12/11/2026 - 13:45 Sat, 12/12/2026 - 23:54 City City Wide Notification Off",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "city-news:fb20c9589a07",
+   "source": "city-news",
+   "kind": "notice",
+   "title": "12-07-2026 - DRAFT MINUTES - City Council",
+   "url": "https://www.portsmouthnh.gov/node/729185",
+   "date": "2026-12-11",
+   "detail": "12-07-2026 - DRAFT MINUTES - City Council sakellar Fri, 12/11/2026 - 13:09 https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT City Council Minutes and Actions of December 7 2026.pdf CityCouncil Document Type Minutes",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "police-logs:999c991f91de",
+   "source": "police-logs",
+   "kind": "police-log",
+   "title": "December 9-10",
+   "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%209-10.pdf",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "key": "council:215a2dc83629",
+   "source": "council",
+   "kind": "meeting-doc",
+   "title": "12-07-2026 - DRAFT MINUTES - City Council",
+   "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT%20City%20Council%20Minutes%20and%20Actions%20of%20December%207%202026.pdf",
+   "date": "2026-12-07",
+   "doc": "minutes",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/215a2dc83629.txt"
+  },
+  {
+   "key": "meetings:b9c3c6d9156e",
+   "source": "meetings",
+   "kind": "meeting-doc",
+   "title": "Draft Minutes 11.18.2026",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Trustees%20of%20the%20Trust%20Funds/11-18-26%20Minutes%20-Trustees%20of%20Trust%20Funds%20Draft.pdf",
+   "date": "2026-11-18",
+   "doc": "minutes",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "text": "inbox/portsmouth/docs/b9c3c6d9156e.txt"
+  },
   {
    "key": "meetings-archive:056a11709a2a",
    "source": "meetings-archive",
@@ -70,7 +238,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/PB+Notice+of+Quorum_12092026_McIntyre.pdf",
    "date": "2026-12-17",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "city-news:5ad74d465ce1",
@@ -81,7 +249,7 @@
    "date": "2026-12-10",
    "detail": "Market Russel Intersection bmmurphy Thu, 12/10/2026 - 14:31 Department City The Market Street and Russell Street intersection improvement project has long been included in both the City’s Capital Improvement Plan and the NHDOT Ten-Year Plan. Recently completed and ongoing development nearby is expected to significantly increase traffic at this key gateway to downtown in the coming years. The project will proceed through four phases: Engineering Study, Preliminary Design, Final Design, and Construction. The City recently retained BETA Group, Inc. to commence the Engineering Study phase and iden",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:29fef951bd92",
@@ -92,7 +260,7 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/29fef951bd92.txt"
   },
   {
@@ -104,7 +272,7 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/d341f64821e8.txt"
   },
   {
@@ -115,7 +283,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Housing+Committee/December+10%2C+2026/Portsmouth+Draft+Ordinance+79-E+WorkingDraft_121026.pdf",
    "date": "2026-12-10",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:d5fbc4247fc4",
@@ -126,7 +294,7 @@
    "date": "2026-12-10",
    "packet": true,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:cb3959ea758c",
@@ -137,7 +305,7 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/cb3959ea758c.txt"
   },
   {
@@ -149,7 +317,7 @@
    "date": "2026-12-09",
    "doc": "agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/6937d807c95e.txt"
   },
   {
@@ -160,7 +328,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/DanielSt_62_HDC_WS_120926.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:483d1465e91f",
@@ -170,7 +338,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/Admin_Approvals_HDC_120926.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:17d431ef933c",
@@ -180,7 +348,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/BowSt_117_Unit203_HDC_PH_120226.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:be78b46ebaec",
@@ -190,7 +358,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/FleetSt_12_HDC_PH_120226.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:d8d162dab270",
@@ -201,7 +369,7 @@
    "date": "2026-12-09",
    "packet": true,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:ce188b54bc7f",
@@ -212,7 +380,7 @@
    "date": "2026-12-09",
    "packet": true,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:e21a75bfab4a",
@@ -222,7 +390,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/PublicComment_HDC_120926.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:8c6b0954b04c",
@@ -232,7 +400,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/December/12-9-26_CC_as.pdf",
    "date": "2026-12-09",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:36a701aea18a",
@@ -243,7 +411,7 @@
    "date": "2026-12-09",
    "doc": "minutes",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/36a701aea18a.txt"
   },
   {
@@ -254,7 +422,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%208-9.pdf",
    "date": "2026-12-08",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:96664da378b7",
@@ -266,7 +434,7 @@
    "doc": "minutes",
    "packet": true,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:a701764e94bb",
@@ -277,7 +445,7 @@
    "date": "2027-01-14",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/a701764e94bb.txt"
   },
   {
@@ -289,7 +457,7 @@
    "date": "2026-12-22",
    "doc": "legal notice",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/0078ae1da70c.txt"
   },
   {
@@ -300,7 +468,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Fire%20Commission/Meeting%20Notice%2012.15.26.pdf",
    "date": "2026-12-15",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:94125f35e2cf",
@@ -311,7 +479,7 @@
    "date": "2026-12-15",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/94125f35e2cf.txt"
   },
   {
@@ -323,7 +491,7 @@
    "date": "2026-12-15",
    "packet": true,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "city-news:e184f26667a8",
@@ -334,7 +502,7 @@
    "date": "2026-12-09",
    "detail": "City Attorney McCourt Contract (12/01/2026-12/01/20231) kpwood Wed, 12/09/2026 - 15:20 https://files.portsmouthnh.gov/hr/contracts/Municipal/CityAttorneyMcCourt.pdf HR Document Type .pdf",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:e21a75bfab4a",
@@ -355,7 +523,7 @@
    "date": "2026-12-09",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/34ad0277a631.txt"
   },
   {
@@ -368,7 +536,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "city-news:1083e8ff70be",
@@ -379,7 +547,7 @@
    "date": "2026-12-08",
    "detail": "City of Portsmouth NH Property Tax Rate Set at $11.96 per $1,000 bmmurphy Tue, 12/08/2026 - 14:36 Portsmouth, N.H. – The New Hampshire Department of Revenue Administration has set the City of Portsmouth, NH property tax rate at $11.96 per $1,000 of valuation for Fiscal Year 2027. The new tax rate is $.09 per thousand lower than the rate estimated in the FY27 Adopted Budget due to greater than expected property growth. Over $240 million in new property development this year has strengthened the City’s tax base, offsetting the overall tax impact by 25 cents per $1,000 of valuation and cutting th",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "fire-news:3a713d5d90c5",
@@ -389,7 +557,7 @@
    "url": "https://www.portsmouthnh.gov/city/events/fire-commission-0",
    "date": "2026-12-08",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:99d810379f6d",
@@ -401,7 +569,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:2fc93a6117ba",
@@ -411,7 +579,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%207-8.pdf",
    "date": "2026-12-07",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:982a9bfb5fe7",
@@ -421,7 +589,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%206-7.pdf",
    "date": "2026-12-06",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:0623a95e0e78",
@@ -431,7 +599,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-02-26_HDC_as.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:906c2f178cf6",
@@ -441,7 +609,7 @@
    "url": "https://files.portsmouthnh.gov/minutes/2026/FIRE%202026%20/Fire%20Meeting%20Notice%2011.24.26.pdf",
    "date": "2026-11-24",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:7b5fa2ba7ec6",
@@ -452,7 +620,7 @@
    "date": null,
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/7b5fa2ba7ec6.txt"
   },
   {
@@ -463,7 +631,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/December/400+Little+Harbor+Road+NHDES.pdf",
    "date": null,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:c942013f47c4",
@@ -473,7 +641,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/December/150+Brackett+Road+WS.pdf",
    "date": null,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:19a0deca1130",
@@ -484,7 +652,7 @@
    "date": null,
    "packet": true,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:f6e0134c9ab6",
@@ -494,7 +662,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/PB+Notice+of+Quorum_12072026_CIP_Council-Public+Hearing.pdf",
    "date": "2026-12-07",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:02ae06834c83",
@@ -506,7 +674,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:c08fa8e0deb7",
@@ -517,7 +685,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/c08fa8e0deb7.txt"
   },
   {
@@ -529,7 +697,7 @@
    "date": "2026-12-07",
    "packet": true,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:a1933753359f",
@@ -540,7 +708,7 @@
    "date": "2026-12-03",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/a1933753359f.txt"
   },
   {
@@ -552,7 +720,7 @@
    "date": "2026-11-16",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/fa7b00e95312.txt"
   },
   {
@@ -585,7 +753,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%205-6.pdf",
    "date": "2026-12-05",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:3953ed6355e9",
@@ -595,7 +763,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%204-5.pdf",
    "date": "2026-12-04",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:44728ec01829",
@@ -605,7 +773,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%203-4.pdf",
    "date": "2026-12-03",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:96664da378b7",
@@ -773,7 +941,7 @@
    "date": "2026-12-07",
    "doc": "agenda",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/3d55cca4afb9.txt"
   },
   {
@@ -785,7 +953,7 @@
    "date": "2026-12-04",
    "detail": "12-7-2026 - AGENDA - City Council sakellar Fri, 12/04/2026 - 13:15 https://files.portsmouthnh.gov/agendas/2026/City Council/City Council Meeting - December 07, 2026 - Agenda.pdf CityCouncil Document Type Agenda",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "city-news:e528a4a61390",
@@ -796,7 +964,7 @@
    "date": "2026-12-04",
    "detail": "12-07-2026 - MEETING PACKET - City Council sakellar Fri, 12/04/2026 - 13:09 https://files.portsmouthnh.gov/agendas/2026/City Council/City Council Meeting - December 07, 2026 - Agenda Packet - Pdf.pdf CityCouncil Document Type Council Packet",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "city-news:ba04a9f7cdef",
@@ -849,7 +1017,7 @@
    "date": "2026-12-17",
    "doc": "legal notice",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/6ec16eb8daa3.txt"
   },
   {
@@ -952,7 +1120,7 @@
    "date": "2026-12-04",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/eae300739357.txt"
   },
   {
@@ -965,7 +1133,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:3d54caafe287",
@@ -976,7 +1144,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/3d54caafe287.txt"
   },
   {
@@ -988,7 +1156,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/5d7da3788b61.txt"
   },
   {
@@ -999,7 +1167,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%202-3.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:a663d63e7cc5",
@@ -1009,7 +1177,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-12/December%201-2.pdf",
    "date": "2026-12-01",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:da859a4ef7e8",
@@ -1021,7 +1189,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:f0a41806d7c3",
@@ -1032,7 +1200,7 @@
    "date": "2026-12-15",
    "doc": "legal notice",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/f0a41806d7c3.txt"
   },
   {
@@ -1078,7 +1246,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/e287b1ab0e1d.txt"
   },
   {
@@ -1090,7 +1258,7 @@
    "date": "2026-12-02",
    "doc": "legal notice",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/dc8724ae5a7f.txt"
   },
   {
@@ -1102,7 +1270,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/f99d4dd811ba.txt"
   },
   {
@@ -1113,7 +1281,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/StateSt_129_HDC_PH_120226.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:35624e1d2ed9",
@@ -1123,7 +1291,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/PleasantSt_134_HDC_PH_120226.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:68e265ea9ba5",
@@ -1133,7 +1301,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/BowSt_117_Unit203_HDC_PH_120226.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:635c216a0c45",
@@ -1143,7 +1311,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/GatesSt_85_HDC_PH_120226.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:88c6ed84bdcd",
@@ -1153,7 +1321,7 @@
    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/FleetSt_12_HDC_PH_120226.pdf",
    "date": "2026-12-02",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:21fcd7c8e166",
@@ -1164,7 +1332,7 @@
    "date": "2026-12-02",
    "packet": true,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:44e8d4e2fa03",
@@ -1175,7 +1343,7 @@
    "date": "2026-12-02",
    "packet": true,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:75c1e53174b5",
@@ -1208,7 +1376,7 @@
    "date": null,
    "packet": true,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:3d54caafe287",
@@ -1679,7 +1847,7 @@
    "url": "https://www.portsmouthnh.gov/police/events/canceled-special-police-commission-meeting-non-public-session",
    "date": "2026-11-20",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:fe9e63549365",
@@ -1955,7 +2123,7 @@
    "date": "2026-10-26",
    "doc": "minutes",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/bcf660d44e2a.txt"
   },
   {
@@ -2305,7 +2473,7 @@
    "date": "2026-10-26",
    "doc": "minutes",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/8a1a60228f03.txt"
   },
   {
@@ -2529,7 +2697,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/363e0402a01c.txt"
   },
   {
@@ -2541,7 +2709,7 @@
    "date": "2026-11-16",
    "doc": "agenda",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/de474e119ee9.txt"
   },
   {
@@ -2855,7 +3023,7 @@
    "date": "2026-11-12",
    "doc": "agenda",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/2f8ab639aedb.txt"
   },
   {
@@ -2918,7 +3086,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-11/November%205-6.pdf",
    "date": "2026-11-05",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:027cef369be7",
@@ -3066,7 +3234,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-11/November%204-5.pdf",
    "date": "2026-11-04",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:f35a0e128149",
@@ -3076,7 +3244,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-11/November%203-4.pdf",
    "date": "2026-11-03",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:a00746fa7863",
@@ -3364,7 +3532,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-11/November%202-3.pdf",
    "date": "2026-11-02",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-logs:a91ea5d29422",
@@ -3374,7 +3542,7 @@
    "url": "https://www.portsmouthnh.gov/sites/default/files/2026-11/November%201-2.pdf",
    "date": "2026-11-01",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:17dea1260d11",
@@ -3419,7 +3587,7 @@
    "date": null,
    "doc": "legal notice",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings:04d4c1fcc0c6",
@@ -3939,7 +4107,7 @@
    "date": "2026-10-26",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/7bf0b03c798e.txt"
   },
   {
@@ -4363,7 +4531,7 @@
    "date": "2026-10-13",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/3c36c5e6c824.txt"
   },
   {
@@ -4375,7 +4543,7 @@
    "date": "2026-10-13",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/bba8d9f47cea.txt"
   },
   {
@@ -4519,7 +4687,7 @@
    "date": "2026-09-28",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/984674f67c14.txt"
   },
   {
@@ -4531,7 +4699,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/21c82464a34f.txt"
   },
   {
@@ -4542,7 +4710,7 @@
    "url": "https://www.portsmouthnh.gov/police/press-releases/jewelry-theft",
    "date": "2026-09-24",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "meetings-archive:41439de0fa94",
@@ -4587,7 +4755,7 @@
    "date": "2026-09-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/9b73d908a9bf.txt"
   },
   {
@@ -4599,7 +4767,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/portsmouth/docs/c12736192fa2.txt"
   },
   {
@@ -4612,7 +4780,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "council:17332aaaafec",
@@ -4623,7 +4791,7 @@
    "date": "2026-08-17",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "police-news:d5da07375472",

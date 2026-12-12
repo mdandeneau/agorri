@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "durham",
- "updated": "2026-12-11T00:12:51.684Z",
+ "updated": "2026-12-12T00:32:01.236Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 9031
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 9014
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 2,
-   "checked": "2026-12-11T00:12:51.684Z",
-   "ms": 4773
+   "new": 0,
+   "checked": "2026-12-12T00:32:01.236Z",
+   "ms": 2133
   }
  },
  "notes": [],
@@ -29,7 +29,7 @@
    "date": "2026-12-14",
    "doc": "agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/3ddabb347640.txt"
   },
   {
@@ -41,7 +41,7 @@
    "date": "2026-12-01",
    "doc": "minutes",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/c78441afd28c.txt"
   },
   {
@@ -53,7 +53,7 @@
    "date": "2026-12-17",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/ec4323d7f4ad.txt"
   },
   {
@@ -65,7 +65,7 @@
    "date": "2026-12-15",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/d256eda45b2d.txt"
   },
   {
@@ -89,7 +89,7 @@
    "date": "2026-12-02",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/7b5022f82e72.txt"
   },
   {
@@ -101,7 +101,7 @@
    "date": "2026-11-03",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/383db7dd59b2.txt"
   },
   {
@@ -113,7 +113,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:419dea94be4c",
@@ -124,7 +124,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/419dea94be4c.txt"
   },
   {
@@ -136,7 +136,7 @@
    "date": "2026-11-18",
    "doc": "minutes",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/f8ab7b966630.txt"
   },
   {
@@ -148,7 +148,7 @@
    "date": "2026-12-01",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/d6ad99398afb.txt"
   },
   {
@@ -160,7 +160,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/0eef96810473.txt"
   },
   {
@@ -172,7 +172,7 @@
    "date": "2026-11-23",
    "doc": "minutes",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/680675964c78.txt"
   },
   {
@@ -208,7 +208,7 @@
    "date": "2026-10-26",
    "doc": "minutes",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/1053f2c65e1f.txt"
   },
   {
@@ -232,7 +232,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/bca1d3577b9c.txt"
   },
   {
@@ -244,7 +244,7 @@
    "date": "2026-11-23",
    "doc": "agenda",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/9a9a5665fbcd.txt"
   },
   {
@@ -302,7 +302,7 @@
    "date": "2026-11-18",
    "doc": "agenda",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/570f82f2f94a.txt"
   },
   {
@@ -314,7 +314,7 @@
    "date": "2026-11-04",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/92eff82f2a7a.txt"
   },
   {
@@ -326,7 +326,7 @@
    "date": "2026-11-05",
    "doc": "minutes",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/b0aacb49915e.txt"
   },
   {
@@ -362,7 +362,7 @@
    "date": "2026-11-05",
    "doc": "minutes",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/a8d8ea17d127.txt"
   },
   {
@@ -374,7 +374,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/36d9ee169452.txt"
   },
   {
@@ -386,7 +386,7 @@
    "date": "2026-10-06",
    "doc": "agenda",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/241a050dadc8.txt"
   },
   {
@@ -398,7 +398,7 @@
    "date": "2026-10-06",
    "doc": "minutes",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/2e624494b5ba.txt"
   },
   {
@@ -410,7 +410,7 @@
    "date": "2026-11-09",
    "doc": "agenda",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/f817c8dd2650.txt"
   },
   {
@@ -422,7 +422,7 @@
    "date": "2026-11-04",
    "doc": "agenda",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/1b92e2ccba53.txt"
   },
   {
@@ -468,7 +468,7 @@
    "date": "2026-11-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/5f93c53326bf.txt"
   },
   {
@@ -481,7 +481,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:5516824fe5da",
@@ -492,7 +492,7 @@
    "date": "2026-11-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/5516824fe5da.txt"
   },
   {
@@ -515,7 +515,7 @@
    "date": "2026-11-03",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/73a5cf9cd788.txt"
   },
   {
@@ -595,7 +595,7 @@
    "date": "2026-10-26",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/515eb495b750.txt"
   },
   {
@@ -608,7 +608,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:405662f84080",
@@ -619,7 +619,7 @@
    "date": "2026-10-21",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/405662f84080.txt"
   },
   {
@@ -631,7 +631,7 @@
    "date": "2026-10-21",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/e08fd1334fa8.txt"
   },
   {
@@ -676,7 +676,7 @@
    "date": "2026-10-07",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/80a13f506924.txt"
   },
   {
@@ -688,7 +688,7 @@
    "date": "2026-10-07",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "town-feeds:e6f5b860220b",
@@ -743,7 +743,7 @@
    "date": "2026-10-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/ff63abd5f12d.txt"
   },
   {
@@ -755,7 +755,7 @@
    "date": "2026-10-01",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/1484715310bc.txt"
   },
   {
@@ -767,7 +767,7 @@
    "date": "2026-09-29",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/fc9d1ad7c6ba.txt"
   },
   {
@@ -779,7 +779,7 @@
    "date": "2026-09-29",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/3fc7fa1de372.txt"
   },
   {
@@ -803,7 +803,7 @@
    "date": "2026-09-28",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/a799c5d8f04c.txt"
   },
   {
@@ -839,7 +839,7 @@
    "date": "2026-09-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/ed1195606bce.txt"
   },
   {
@@ -861,7 +861,7 @@
    "date": "2026-09-03",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/725dc9db90d8.txt"
   },
   {
@@ -873,7 +873,7 @@
    "date": "2026-09-03",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "text": "inbox/durham/docs/04effc6a4ba7.txt"
   },
   {
@@ -886,7 +886,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:9ed5d0c79bb7",
@@ -921,7 +921,7 @@
    "date": "2026-09-01",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:1e4da465bb45",
@@ -932,7 +932,7 @@
    "date": "2026-09-01",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:7cd5be03255d",
@@ -943,7 +943,7 @@
    "date": "2026-08-26",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:333f1872fb6e",
@@ -954,7 +954,7 @@
    "date": "2026-08-24",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:7c8042bdae5c",
@@ -965,7 +965,7 @@
    "date": "2026-08-24",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "key": "agenda-center:34f2dc2dc5e4",
