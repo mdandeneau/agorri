@@ -63,3 +63,10 @@ CREATE TABLE IF NOT EXISTS borrow_items (id INTEGER PRIMARY KEY AUTOINCREMENT, t
 CREATE INDEX IF NOT EXISTS borrow_town ON borrow_items (town, status, created);
 CREATE TABLE IF NOT EXISTS borrow_log (id INTEGER PRIMARY KEY AUTOINCREMENT, item_id INTEGER, author TEXT, ip TEXT, kind TEXT NOT NULL, token TEXT, reason TEXT, at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS borrow_blocks (sub_id INTEGER NOT NULL, author TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (sub_id, author));
+-- The school carpool (also created automatically by /api/carpool)
+CREATE TABLE IF NOT EXISTS pool_members (id INTEGER PRIMARY KEY AUTOINCREMENT, town TEXT NOT NULL, school TEXT NOT NULL, author TEXT NOT NULL, sub_id INTEGER NOT NULL, first TEXT NOT NULL, initial TEXT NOT NULL, area TEXT, status TEXT NOT NULL DEFAULT 'pending', attested TEXT NOT NULL, created TEXT NOT NULL, approved TEXT, approved_by TEXT, reports INTEGER NOT NULL DEFAULT 0, ip TEXT, UNIQUE (town, school, author));
+CREATE TABLE IF NOT EXISTS pool_vouches (member_id INTEGER NOT NULL, by_id INTEGER NOT NULL, at TEXT NOT NULL, PRIMARY KEY (member_id, by_id));
+CREATE TABLE IF NOT EXISTS pool_reports (member_id INTEGER NOT NULL, by_id INTEGER NOT NULL, reason TEXT, at TEXT NOT NULL, PRIMARY KEY (member_id, by_id));
+CREATE TABLE IF NOT EXISTS pool_rides (id INTEGER PRIMARY KEY AUTOINCREMENT, town TEXT NOT NULL, school TEXT NOT NULL, member_id INTEGER NOT NULL, kind TEXT NOT NULL, dir TEXT NOT NULL, days TEXT NOT NULL, time TEXT, area TEXT, seats INTEGER, note TEXT, status TEXT NOT NULL DEFAULT 'open', created TEXT NOT NULL, closed TEXT);
+CREATE TABLE IF NOT EXISTS pool_log (id INTEGER PRIMARY KEY AUTOINCREMENT, member_id INTEGER, ride_id INTEGER, author TEXT, ip TEXT, kind TEXT NOT NULL, token TEXT, at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS pool_blocks (member_id INTEGER NOT NULL, author TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (member_id, author));

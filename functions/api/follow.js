@@ -1,8 +1,8 @@
 // /api/follow : email updates on starred items (see lib/follow.js for what triggers an email).
 // POST {action, key, ...} from the page. `key` is a random secret the browser keeps; it ties that browser to one email.
 //   start    {email, town, refs[], purpose?}  turn on email updates: saves the stars and sends a confirmation email (nothing
-//                                   else is ever sent to an address until its owner taps the link). purpose 'borrow' words
-//                                   the email for the borrow board, which uses the same confirmed address for replies
+//                                   else is ever sent to an address until its owner taps the link). purpose 'borrow' or
+//                                   'carpool' words the email for those boards, which use the same confirmed address for replies
 //   follow   {town, ref}            add one star          unfollow {town, ref}   remove one star
 //   status   {}                     none | pending | on   resend  {}             send the confirmation again
 //   stop     {}                     stop all emails to this address and forget its stars
@@ -70,6 +70,7 @@ export async function onRequest(context) {
     await env.DB.prepare('UPDATE mail_devices SET pending = NULL WHERE key_hash = ?').bind(d.key_hash).run();
     const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM mail_follows WHERE sub_id = ?').bind(d.sub_id).first();
     const tw = clean(url.searchParams.get('town'), 60).replace(/[^a-z0-9-]/g, '');
+    if (url.searchParams.get('for') === 'carpool') return page('Your email is confirmed', '<p>Go back to the school carpool to finish joining. Members reach each other by email through Agorri, and your address stays hidden until you reply to someone.</p>', home + (tw ? tw + '#carpool' : ''));
     if (url.searchParams.get('for') === 'borrow') return page('Your email is confirmed', '<p>You can post on the borrow board and message neighbors about theirs. They answer by email through Agorri, and your address stays hidden until you reply to someone.</p>', home + (tw ? tw + '#borrow' : ''));
     return page('Email updates are on', `<p>You’ll get an email when something you starred changes, and a reminder before dated events. ${n && n.n ? `You’re following ${n.n} thing${n.n === 1 ? '' : 's'}.` : ''} Star more on Agorri and they’re added automatically.</p>`, home);
   }
