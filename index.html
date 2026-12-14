@@ -1111,6 +1111,31 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 .bw-empty{margin:0;padding:14px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px}
 .bw-rules{display:grid;grid-template-columns:1fr 1fr;gap:18px}.bw-rules>div{display:flex;flex-direction:column;gap:8px}.bw-rules h3{margin:0}
 .bw-rules ol,.bw-rules ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink2)}
+ /* Layout 12: Headlines */
+.f12{display:flex;flex-direction:column;gap:24px}
+.f12-mast{border-bottom:3px solid var(--ink);padding-bottom:14px;display:flex;flex-direction:column;gap:6px}
+.f12-mast h1{font-family:var(--l2f,inherit);font-size:44px;font-weight:900;letter-spacing:-.03em;margin:0;line-height:1.02}
+.f12-date{font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+.f12-mast p{margin:0;color:var(--ink2);font-size:15px}
+.f12-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:32px;align-items:start}.f12-one{grid-template-columns:1fr}
+.f12-col{display:flex;flex-direction:column;min-width:0}
+.f12-h{font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:var(--ink);margin:0;padding:0 0 9px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.f12-h a,.f12-hn{font-size:12.5px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--muted);text-decoration:none}.f12-h a:hover{text-decoration:underline}
+.f12-lead{display:block;text-decoration:none;color:var(--ink);padding:0 0 20px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.f12-lead h2{font-family:var(--l2f,inherit);font-size:32px;line-height:1.14;font-weight:850;letter-spacing:-.02em;margin:8px 0 8px}
+.f12-lead:hover h2{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.f12-lead p{margin:0;color:var(--ink2);font-size:16px;line-height:1.5}
+.f12-src{font-size:12.5px;font-weight:800;color:var(--accent-soft-ink);text-transform:uppercase;letter-spacing:.05em}
+.f12-row,.f12-tk{display:flex;flex-direction:column;gap:4px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.f12-row b{font-size:16.5px;line-height:1.32;font-weight:700}.f12-row:hover b,.f12-tk:hover .f12-tt{text-decoration:underline;text-underline-offset:3px}
+.f12-m,.f12-heat{font-size:12.5px;color:var(--muted);line-height:1.4}.f12-heat b{color:var(--ink);font-weight:700}
+.f12-tt{font-size:15px;line-height:1.42;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.f12-note{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+.f12-wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.f12-mt{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.f12-mt:hover{border-color:var(--accent)}.f12-mt .mh{font-size:16px;font-weight:700;line-height:1.32}
+.f12-say p{margin:0;font-size:15px;color:var(--ink2)}
+@media (max-width:900px){.f12-grid{grid-template-columns:1fr}.f12-wk{grid-template-columns:1fr}.f12-mast h1{font-size:34px}.f12-lead h2{font-size:25px}}
 /* School carpool (Schools) */
 .cp-card,.cp-s{display:flex;flex-direction:column;gap:10px}
 .cp-s h2{margin:0}.cp-s h3{margin:8px 0 0;font-size:16px}
@@ -4800,11 +4825,11 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-fpdigest],
  if(t.dataset.fpalerts!==undefined){const b=$('fp-abar');if(b){const on=b.classList.toggle('open');t.setAttribute('aria-expanded',on?'true':'false');}return;}
  if(t.dataset.fpjump!==undefined){const id=t.dataset.fpjump;setTimeout(()=>{const el=$(id);if(el)el.scrollIntoView({behavior:smooth,block:'start'});},120);}});
 document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const hd=$('fphead');if(hd&&!hd.hidden){fpMenu(false);fpSearch(false);}});
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'},{id:'11',name:'Layout 11',note:'Front page: decisions first, alerts and dates on the side'}];
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'},{id:'11',name:'Layout 11',note:'Front page: decisions first, alerts and dates on the side'},{id:'12',name:'Layout 12',note:'Headlines: the news and what people are talking about'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():l==='12'?pageHome12():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
@@ -4902,6 +4927,48 @@ function hxRecord(){const M=(D.council_meetings||[]).slice(0,5).reverse();if(!M.
 function hxIdeas(){const R=allRequests();const n=R.length;const top=R.slice().sort((a,b)=>reqVotes(b)-reqVotes(a))[0];
  const g=HX_ART.ideas+(top?`<span class="hx-badge wide">${esc(top.title)}</span>`:'');
  return {tone:'ideas',k:'Community Feedback',href:'#ideas',h:`Ideas for ${TN()}`,s:n?`${n} idea${n===1?'':'s'} so far. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`:`Post one. At ${Number(REQ_T).toLocaleString()} verified supporters the ${CW1()} has 30 days to answer.`,go:'Add an idea',g};}
+/* ===== Layout 12: Headlines. The news and what people are talking about, on the front page.
+   Headlines come from local news sites (live from /api/feed, sources tagged news; the curated list in local.json until
+   they load). "Talked about" is Reddit's top posts of the week and Bluesky posts that mention the town (sources tagged
+   social), ranked by upvotes or likes plus comments: the only place on Agorri ranked by engagement, because "trending"
+   means exactly that, and none of it is Agorri's own content. Then what is at stake at this week's meetings, and the
+   newest from the city. Every item links to its source. ===== */
+const f12Ago=iso=>{if(!iso)return '';const d=String(iso).slice(0,10);return d===TODAY||Date.now()-new Date(iso).getTime()<864e5?ago(iso):fmtD(d).replace(/, \d{4}$/,'');};
+function f12News(){const N=LX&&LX.paper;const live=((N&&N.live)||[]).filter(p=>p.when&&p.when.slice(0,10)>=addDays(TODAY,-14)).map(p=>({t:p.quote,url:p.url,who:p.who,at:p.when,gist:p.gist||''}));
+ const cur=((N&&N.headlines)||[]).map(h=>({t:h.title,url:h.url,who:N.name,at:h.date?h.date+'T12:00:00Z':'',gist:''}));const out=[],seen=new Set();
+ [...live,...cur].sort((a,b)=>String(b.at).localeCompare(String(a.at))).forEach(x=>{if(!x.t||!x.url)return;const k=String(x.url).split('?')[0].replace(/^https?:\/\//,'');const W=wkWords(x.t);if(seen.has(k)||out.some(o=>{const A=wkWords(o.t);let n=0;W.forEach(v=>{if(A.has(v))n++;});return n>=3&&n>=0.6*Math.min(A.size,W.size);}))return;seen.add(k);out.push(x);});
+ return out;}
+/* counted posts by upvotes or likes plus comments; posts read from Reddit's feed (no counts) keep Reddit's own top order,
+   taking turns between sources */
+function f12Talked(){const cut=new Date(Date.now()-7*864e5).toISOString();const seen=new Set();
+ const L=((LX&&LX.socialLive)||[]).filter(x=>x.url&&x.when>=cut&&!seen.has(x.url)&&seen.add(x.url));
+ const C=L.filter(x=>x.score!=null).map(x=>({...x,heat:(x.score||0)+2*(x.comments||0)})).sort((a,b)=>b.heat-a.heat);
+ const by={};L.filter(x=>x.score==null).sort((a,b)=>(a.rank||99)-(b.rank||99)).forEach(x=>{(by[x.source||x.who]=by[x.source||x.who]||[]).push(x);});
+ const q=Object.values(by),U=[];for(let i=0;q.some(l=>i<l.length);i++)q.forEach(l=>{if(l[i])U.push(l[i]);});
+ return C.concat(U).slice(0,8);}
+const f12N=(n,one,many)=>`<b>${fmtN(n||0)}</b> ${n===1?one:many}`;
+function f12Tk(x){const rd=x.platform==='Reddit';const n=x.score!=null?`${rd?f12N(x.score,'upvote','upvotes'):f12N(x.score,'like','likes')} · ${rd?f12N(x.comments,'comment','comments'):f12N(x.comments,'reply','replies')}`:'Top this week';
+ return `<a class="f12-tk" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="f12-tt">${esc(x.quote)}</span><span class="f12-heat">${n} · ${esc(rd?x.who:'Bluesky, '+x.who)} · ${esc(f12Ago(x.when))} ↗</span></a>`;}
+function f12Row(x){return `<a class="f12-row" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.t)}</b><span class="f12-m">${esc(x.who||'')}${x.at?' · '+esc(f12Ago(x.at)):''} ↗</span></a>`;}
+function pageHome12(){if(!WX.ok||WX.town!==TOWN.id)loadWX();const tn=TN();const H=f12News();const lead=H[0];const rest=H.slice(1,9);const T=f12Talked();
+ const M=upMeets(7).filter(m=>m.hook&&m.hook.kind!=='text').sort((a,b)=>b.hook.w-a.hook.w).slice(0,3).sort((a,b)=>a.date.localeCompare(b.date));
+ const city=((LX&&LX.posts)||[]).filter(p=>p.level==='City'||/^(City|Town) of/.test(p.who||'')).slice(0,4);
+ const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+ const cityCol=city.length?`<section class="f12-col" aria-labelledby="f12c-h"><h2 class="f12-h" id="f12c-h">From the ${esc(CW1())}<a href="#social">All ›</a></h2>${city.map(p=>`<a class="f12-row" href="${esc(p.url)}" target="_blank" rel="noopener"><b>${esc(p.quote)}</b><span class="f12-m">${esc(p.platform||'')} · ${esc(f12Ago(p.when))} ↗</span></a>`).join('')}</section>`:'';
+ const talk=T.length?`<section class="f12-col" aria-labelledby="f12t-h"><h2 class="f12-h" id="f12t-h">Talked about this week<span class="f12-hn">Reddit and Bluesky</span></h2>${T.map(f12Tk).join('')}<p class="f12-note">${T.some(x=>x.score!=null)?'Ranked by upvotes, likes and comments. ':'In Reddit\u2019s top-of-the-week order. '}Posts are from Reddit and Bluesky, not checked by Agorri.</p></section>`
+  :LIVE.on||LIVE.tried?cityCol:`<section class="f12-col" aria-labelledby="f12t-h"><h2 class="f12-h" id="f12t-h">Talked about this week</h2><p class="f12-note">Loading what people are posting about ${esc(tn)}.</p></section>`;
+ return `<div class="f12">
+ <section class="f12-sec f12-mast"><span class="f12-date">${esc(d)}</span><h1>${esc(tn)} headlines</h1><p>The news and what people are talking about, updated every few minutes. Every item links to its source.</p></section>
+ ${subPicker()}
+ <section class="f12-sec f12-grid">
+  <div class="f12-col" aria-label="Top headlines">${lead?`<a class="f12-lead" href="${esc(lead.url)}" target="_blank" rel="noopener"><span class="f12-src">${esc(lead.who||'')}${lead.at?' · '+esc(f12Ago(lead.at)):''}</span><h2>${esc(lead.t)}</h2>${lead.gist?`<p>${esc(mhShort(lead.gist,220))}</p>`:''}</a>`:''}
+   ${rest.length?`<h2 class="f12-h">More headlines</h2>${rest.map(f12Row).join('')}`:''}${!lead?`<p class="f12-note">No headlines from ${esc(tn)}’s news sites yet. <a href="#local">See Local ›</a></p>`:''}</div>
+  ${talk}
+ </section>
+ ${M.length?`<section class="f12-sec" aria-labelledby="f12w-h"><h2 class="f12-h" id="f12w-h">At this week’s meetings<a href="#issues">What is being decided ›</a></h2><div class="f12-wk">${M.map(m=>`<a class="f12-mt" href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}><span class="f12-m">${esc(CAP(mhWhen(m.date)))}${m.time?', '+esc(m.time):''} · ${esc(m.short)}</span>${mhHtml(m.hook,{bare:1})}</a>`).join('')}</div></section>`:''}
+ ${T.length&&cityCol?`<section class="f12-sec f12-grid f12-one">${cityCol}</section>`:''}
+ <section class="f12-sec f12-say"><p>Something to add? <a href="#talk">Talk about it with ${esc(tn)} residents ›</a></p></section>
+ </div>${foot()}`;}
 /* ===== Layout 7: Records first. The tagline's two promises shown with the town's own records. Every record can be saved
    (star), commented on or shared by link; filters by kind and date; the two feedback routes explained side by side. ===== */
 var R7F='Decisions',R7D=30,R7N=0;const r7Page=()=>(typeof innerWidth==='number'&&innerWidth<=640)?5:9;
@@ -5901,7 +5968,7 @@ async function fetchBlueskyLive(s){const r=await fetch('https://public.api.bsky.
 async function loadLiveFeed(){if(!TLIVE()||!LX)return;let items=null,updated=null;
  try{const r=await fetch('/api/feed?town='+encodeURIComponent(TOWN.id),{cache:'no-store'});if(r.ok&&(r.headers.get('content-type')||'').includes('json')){const j=await r.json();if(j&&Array.isArray(j.items)&&j.items.length){items=j.items;updated=j.updated;}}}catch(e){}
  if(!items){try{const r=await fetch((TOWN.files&&TOWN.files.feeds)||'feeds.json');if(r.ok){const cfg=await r.json();const got=await Promise.all((cfg.sources||[]).filter(s=>s.type==='bluesky').map(s=>fetchBlueskyLive(s).catch(()=>[])));const live=got.flat();if(live.length){items=(LX.posts||[]).filter(p=>p.platform!=='Bluesky').concat(live);updated=new Date().toISOString();}}}catch(e){}}
- if(!items)return;items.forEach(p=>{if(p)for(const k in p){if(typeof p[k]==='string'&&k!=='url'&&k!=='when'&&p[k].indexOf('\u2014')>=0)p[k]=noEm(p[k]);}});const ss=items.filter(p=>p.tag==='safety');if(LX.safety&&ss.length)LX.safety.live=ss;const ns=items.filter(p=>p.tag==='news');if(LX.paper&&ns.length)LX.paper.live=ns;const bs=items.filter(p=>p.tag==='business');if(bs.length)LX.bizLive=bs;const ps=items.filter(p=>p.tag==='parks');if(ps.length)LX.parksLive=ps;items=items.filter(p=>!p.tag||p.tag==='official');let nc=0;if(SEEN.urls){items.forEach(p=>{if(!SEEN.urls.has(p.url)){SEEN.fresh.add(p.url);nc++;}});}SEEN.urls=new Set(items.map(p=>p.url));LX.posts=items;LX.postsAsOf=updated;LIVE.on=true;LIVE.updated=updated;LIVE.checked=new Date().toISOString();const h=(location.hash||'#home').slice(1)||'home';if(h==='social'){if(!refreshLiveDom(nc)&&$('scrim').hidden&&!tkTyping())rerender();}else if((h==='home'||h==='safety')&&$('scrim').hidden&&!tkTyping()&&(nc||!LIVE.drawn)){LIVE.drawn=true;rerender();}}
+ LIVE.tried=true;if(!items){if(!LIVE.drawn12&&(location.hash||'#home')==='#home'&&LAYOUT()==='12'&&$('scrim').hidden){LIVE.drawn12=true;rerender();}return;}items.forEach(p=>{if(p)for(const k in p){if(typeof p[k]==='string'&&k!=='url'&&k!=='when'&&p[k].indexOf('\u2014')>=0)p[k]=noEm(p[k]);}});const ss=items.filter(p=>p.tag==='safety');if(LX.safety&&ss.length)LX.safety.live=ss;const ns=items.filter(p=>p.tag==='news');if(LX.paper&&ns.length)LX.paper.live=ns;const bs=items.filter(p=>p.tag==='business');if(bs.length)LX.bizLive=bs;const ps=items.filter(p=>p.tag==='parks');if(ps.length)LX.parksLive=ps;const so=items.filter(p=>p.tag==='social');if(so.length)LX.socialLive=so;items=items.filter(p=>!p.tag||p.tag==='official');let nc=0;if(SEEN.urls){items.forEach(p=>{if(!SEEN.urls.has(p.url)){SEEN.fresh.add(p.url);nc++;}});}SEEN.urls=new Set(items.map(p=>p.url));LX.posts=items;LX.postsAsOf=updated;LIVE.on=true;LIVE.updated=updated;LIVE.checked=new Date().toISOString();const h=(location.hash||'#home').slice(1)||'home';if(h==='social'){if(!refreshLiveDom(nc)&&$('scrim').hidden&&!tkTyping())rerender();}else if((h==='home'||h==='safety')&&$('scrim').hidden&&!tkTyping()&&(nc||!LIVE.drawn)){LIVE.drawn=true;rerender();}}
 function startLive(){clearInterval(LIVE.timer);LIVE.on=false;loadLiveFeed();LIVE.timer=setInterval(()=>{if(document.visibilityState==='visible')loadLiveFeed();},60*1000);}
 
 /* ================= Towns ================= */

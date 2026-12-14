@@ -365,6 +365,53 @@
    "level": "State",
    "kind": "candidate",
    "person": "buzz-scherr"
+  },
+  {
+   "id": "news-portsmouth-patch",
+   "who": "Portsmouth Patch",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://patch.com/feeds/aol/new-hampshire/portsmouth-nh",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "news-seacoast-current",
+   "who": "Seacoast Current",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://seacoastcurrent.com/feed/",
+   "tag": "news",
+   "level": "Other",
+   "only": "Portsmouth",
+   "max": 12
+  },
+  {
+   "id": "social-r-portsmouthnh",
+   "who": "r/PortsmouthNH",
+   "platform": "Reddit",
+   "type": "reddit",
+   "sub": "PortsmouthNH",
+   "tag": "social"
+  },
+  {
+   "id": "social-r-newhampshire-portsmouth",
+   "who": "r/newhampshire",
+   "platform": "Reddit",
+   "type": "reddit",
+   "sub": "newhampshire",
+   "only": "Portsmouth|Pease|Seacoast",
+   "tag": "social"
+  },
+  {
+   "id": "social-bsky-portsmouth",
+   "who": "Bluesky",
+   "platform": "Bluesky",
+   "type": "bsky-search",
+   "q": "Portsmouth NH",
+   "only": "Portsmouth,? *(NH|N\\.H\\.|New Hampshire)",
+   "tag": "social"
   }
  ]
 }

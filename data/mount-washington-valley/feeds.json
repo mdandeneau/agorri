@@ -87,6 +87,33 @@
    "person": "ayotte",
    "kind": "official",
    "level": "State"
+  },
+  {
+   "id": "news-conway-daily-sun",
+   "who": "The Conway Daily Sun",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://www.conwaydailysun.com/search/?f=rss&t=article&c=news/local&l=30&s=start_time&sd=desc",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "social-r-newhampshire-valley",
+   "who": "r/newhampshire",
+   "platform": "Reddit",
+   "type": "reddit",
+   "sub": "newhampshire",
+   "only": "Conway|Bartlett|Jackson|Madison|Tamworth|Mount Washington|Mt\\.? Washington|Cranmore|Kancamagus|White Mountains",
+   "tag": "social"
+  },
+  {
+   "id": "social-bsky-north-conway",
+   "who": "Bluesky",
+   "platform": "Bluesky",
+   "type": "bsky-search",
+   "q": "North Conway",
+   "tag": "social"
   }
  ]
 }

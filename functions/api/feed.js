@@ -1,12 +1,15 @@
 // GET /api/feed?town=<id> : merges the official sources in that town's feeds file (towns.json files.feeds) into one feed.
-// Source types: rss, atom, bluesky, links (a homepage), x (X accounts via a scheduled Apify task; see README).
+// Source types: rss, atom, bluesky, links (a homepage), x (X accounts via a scheduled Apify task; see README),
+// reddit (a subreddit's top posts of the week) and bsky-search (Bluesky posts that mention the town), both tagged "social"
+// with score and comment counts for Layout 12's "Talked about" column. `only` (a pattern) keeps items that match it.
 // Sources tagged "safety" (police and fire), "news" (the local paper), "business" or "parks" keep the tag so the page can show them in the right place.
 // Each source also passes along its level (City, County, State, Federal) and kind (official or candidate), and is capped at `max`
 // items (default 6 for official accounts, 12 for tagged news-style sources) so a chatty account on one platform cannot crowd out the rest.
 // Cached for 1 minute per town at Cloudflare's edge so each upstream site sees at most ~60 requests an hour.
 const TTL = 60;
 const CAP = src => Math.max(1, Math.min(15, src.max || (src.tag ? 12 : 6)));
-const meta = (src, items) => items.map(i => ({ ...i, ...(src.tag ? { tag: src.tag } : {}), ...(src.level ? { level: src.level } : {}), ...(src.kind ? { kind: src.kind } : {}), ...(src.person ? { person: src.person } : {}), ...(src.need ? { need: src.need } : {}) }));
+const onlyRe = src => { try { return src.only ? new RegExp(src.only, 'i') : null; } catch (e) { return null; } };
+const meta = (src, items) => items.filter(i => { const re = onlyRe(src); return !re || re.test((i.quote || '') + ' ' + (i.gist || '')); }).map(i => ({ ...i, ...(src.tag ? { tag: src.tag } : {}), ...(src.level ? { level: src.level } : {}), ...(src.kind ? { kind: src.kind } : {}), ...(src.person ? { person: src.person } : {}), ...(src.need ? { need: src.need } : {}) }));
 
 const decode = s => String(s || '')
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -86,7 +89,67 @@ export function parseX(items, src) {
     .map(x => ({ who: src.who, platform: 'X', when: x.when, quote: decode(x.text).replace(/\s*https:\/\/t\.co\/\w+$/, '').slice(0, 500), gist: '', url: x.url, images: x.images, source: src.id }));
 }
 
+// type "reddit": a subreddit's top posts of the past week: title, score and comment count, linked to the post on Reddit.
+// With REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET set it uses Reddit's API (an app-only token); otherwise the public JSON.
+// Adult, pinned and removed posts are left out.
+const UA = 'web:agorri-civic-feed:1.0 (agorri.com)';
+const SOCIAL_SKIP = /\b(fuck|shit|cunt|bitch|nigg|fag|retard|whore|slut)/i;
+let rdTok = { t: '', exp: 0 };
+async function redditToken(env) {
+  if (!env || !env.REDDIT_CLIENT_ID || !env.REDDIT_CLIENT_SECRET) return '';
+  if (rdTok.t && Date.now() < rdTok.exp) return rdTok.t;
+  const r = await fetch('https://www.reddit.com/api/v1/access_token', { method: 'POST', headers: { authorization: 'Basic ' + btoa(env.REDDIT_CLIENT_ID + ':' + env.REDDIT_CLIENT_SECRET), 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA }, body: 'grant_type=client_credentials' });
+  if (!r.ok) throw new Error('reddit token ' + r.status);
+  const j = await r.json(); rdTok = { t: j.access_token || '', exp: Date.now() + ((j.expires_in || 3600) - 60) * 1000 }; return rdTok.t;
+}
+export function parseReddit(json, src) {
+  return (((json && json.data && json.data.children) || []).map(c => c && c.data)).filter(d => d && d.title && d.permalink && !d.over_18 && !d.stickied && !d.removed_by_category && !SOCIAL_SKIP.test(d.title))
+    .map(d => ({ who: 'r/' + (d.subreddit || src.sub), platform: 'Reddit', when: new Date((d.created_utc || 0) * 1000).toISOString(), quote: decode(d.title).slice(0, 300), gist: '', url: 'https://www.reddit.com' + d.permalink, score: d.score || 0, comments: d.num_comments || 0, source: src.id }))
+    .filter(x => x.when > '2000').slice(0, Math.max(CAP(src), 25));
+}
+// Reddit's Atom feed: titles and links in Reddit's top order, without counts (rank keeps that order)
+export function parseRedditFeed(xml, src) {
+  return [...xml.matchAll(/<entry[\s>][\s\S]*?<\/entry>/gi)].map((m, i) => {
+    const b = m[0]; const href = (b.match(/<link[^>]*href="([^"]+)"/i) || [])[1] || '';
+    return { who: 'r/' + src.sub, platform: 'Reddit', when: iso(strip(tag(b, 'published')) || strip(tag(b, 'updated'))), quote: strip(tag(b, 'title')).slice(0, 300), gist: '', url: decode(href), score: null, comments: null, rank: i + 1, source: src.id };
+  }).filter(x => x.when && x.quote && /^https:\/\/www\.reddit\.com\//.test(x.url) && !SOCIAL_SKIP.test(x.quote)).slice(0, 25);
+}
+// type "bsky-search": the most-liked Bluesky posts of the past week that match src.q. With BSKY_HANDLE and BSKY_APP_PASSWORD
+// set it searches as that account (Bluesky can require a signed-in search); otherwise the public endpoint.
+let bsTok = { t: '', exp: 0 };
+async function bskyToken(env) {
+  if (!env || !env.BSKY_HANDLE || !env.BSKY_APP_PASSWORD) return '';
+  if (bsTok.t && Date.now() < bsTok.exp) return bsTok.t;
+  const r = await fetch('https://bsky.social/xrpc/com.atproto.server.createSession', { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': UA }, body: JSON.stringify({ identifier: env.BSKY_HANDLE, password: env.BSKY_APP_PASSWORD }) });
+  if (!r.ok) throw new Error('bluesky session ' + r.status);
+  const j = await r.json(); bsTok = { t: j.accessJwt || '', exp: Date.now() + 50 * 60e3 }; return bsTok.t;
+}
+export function parseBskySearch(json, src) {
+  return (json.posts || []).filter(p => p && p.record && p.record.text && p.uri && !SOCIAL_SKIP.test(p.record.text) && !(p.labels || []).some(l => /porn|sexual|nudity|gore/.test(l.val || ''))).map(p => ({
+    who: (p.author && (p.author.displayName || p.author.handle)) || 'Bluesky', platform: 'Bluesky', when: iso(p.record.createdAt || p.indexedAt), quote: String(p.record.text).slice(0, 500), gist: '',
+    url: 'https://bsky.app/profile/' + ((p.author && p.author.handle) || '') + '/post/' + String(p.uri).split('/').pop(), score: (p.likeCount || 0) + (p.repostCount || 0), comments: p.replyCount || 0, source: src.id })).filter(x => x.when).slice(0, Math.max(CAP(src), 25));
+}
+
 async function fetchSource(src, env) {
+  if (src.type === 'reddit') {
+    const tok = await redditToken(env).catch(() => '');
+    const u = (tok ? 'https://oauth.reddit.com/r/' : 'https://www.reddit.com/r/') + encodeURIComponent(src.sub) + (tok ? '/top' : '/top.json') + '?t=week&limit=50&raw_json=1';
+    const r = await fetch(u, { headers: { 'user-agent': UA, accept: 'application/json', ...(tok ? { authorization: 'Bearer ' + tok } : {}) }, cf: { cacheTtl: 900, cacheEverything: true } });
+    if (r.ok) return parseReddit(await r.json(), src);
+    if (tok) throw new Error(src.id + ' ' + r.status);
+    // without an app key Reddit may refuse the JSON; its top-of-the-week feed still lists the posts in Reddit's own order
+    const f = await fetch('https://www.reddit.com/r/' + encodeURIComponent(src.sub) + '/top/.rss?t=week&limit=25', { headers: { 'user-agent': UA }, cf: { cacheTtl: 900, cacheEverything: true } });
+    if (!f.ok) throw new Error(src.id + ' ' + r.status + '/' + f.status);
+    return parseRedditFeed(await f.text(), src);
+  }
+  if (src.type === 'bsky-search') {
+    const tok = await bskyToken(env).catch(() => '');
+    const since = new Date(Date.now() - 7 * 864e5).toISOString();
+    const u = (tok ? 'https://bsky.social' : 'https://public.api.bsky.app') + '/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&lang=en&since=' + encodeURIComponent(since) + '&q=' + encodeURIComponent(src.q);
+    const r = await fetch(u, { headers: { 'user-agent': UA, ...(tok ? { authorization: 'Bearer ' + tok } : {}) }, cf: { cacheTtl: 900, cacheEverything: true } });
+    if (!r.ok) throw new Error(src.id + ' ' + r.status);
+    return parseBskySearch(await r.json(), src);
+  }
   if (src.type === 'x') return parseX(await apifyX(env), src);
   const init = { headers: { 'user-agent': 'Agorri civic feed (agorri.com)' }, cf: { cacheTtl: TTL, cacheEverything: true } };
   if (src.type === 'bluesky') {
@@ -116,9 +179,13 @@ export async function onRequest(context) {
   if (cache) { const hit = await cache.match(key); if (hit) return hit; }
   const cfg = await (await env.ASSETS.fetch(new URL(feedsPath, request.url))).json();
   const results = await Promise.allSettled((cfg.sources || []).map(s => fetchSource(s, env).then(items => meta(s, items))));
-  const items = results.flatMap(r => r.status === 'fulfilled' ? r.value : []).sort((a, b) => b.when.localeCompare(a.when)).slice(0, 160);
+  const all = results.flatMap(r => r.status === 'fulfilled' ? r.value : []).sort((a, b) => b.when.localeCompare(a.when));
+  // social posts ride outside the cap, so a busy week of officials' posts can't push out what people are talking about
+  const items = all.filter(i => i.tag !== 'social').slice(0, 160).concat(all.filter(i => i.tag === 'social').slice(0, 80)).sort((a, b) => b.when.localeCompare(a.when));
   const errors = results.map((r, i) => r.status === 'rejected' ? (cfg.sources[i].id) : null).filter(Boolean);
-  const res = new Response(JSON.stringify({ town, updated: new Date().toISOString(), items, errors }), {
+  // why each failed source failed (an upstream status like "social-r-nashua 403/403"), for fixing feeds
+  const why = Object.fromEntries(results.map((r, i) => r.status === 'rejected' ? [cfg.sources[i].id, String((r.reason && r.reason.message) || r.reason).slice(0, 120)] : null).filter(Boolean));
+  const res = new Response(JSON.stringify({ town, updated: new Date().toISOString(), items, errors, why }), {
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=' + TTL } });
   if (cache) context.waitUntil(cache.put(key, res.clone()));
   return res;
