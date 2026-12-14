@@ -183,7 +183,9 @@ export async function onRequest(context) {
   // social posts ride outside the cap, so a busy week of officials' posts can't push out what people are talking about
   const items = all.filter(i => i.tag !== 'social').slice(0, 160).concat(all.filter(i => i.tag === 'social').slice(0, 80)).sort((a, b) => b.when.localeCompare(a.when));
   const errors = results.map((r, i) => r.status === 'rejected' ? (cfg.sources[i].id) : null).filter(Boolean);
-  const res = new Response(JSON.stringify({ town, updated: new Date().toISOString(), items, errors }), {
+  // why each failed source failed (an upstream status like "social-r-nashua 403/403"), for fixing feeds
+  const why = Object.fromEntries(results.map((r, i) => r.status === 'rejected' ? [cfg.sources[i].id, String((r.reason && r.reason.message) || r.reason).slice(0, 120)] : null).filter(Boolean));
+  const res = new Response(JSON.stringify({ town, updated: new Date().toISOString(), items, errors, why }), {
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=' + TTL } });
   if (cache) context.waitUntil(cache.put(key, res.clone()));
   return res;
