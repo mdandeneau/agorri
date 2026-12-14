@@ -5,6 +5,188 @@
   "url": "https://geocoding.geo.census.gov/geocoder/"
  },
  "note": "Street addresses on the site, matched to map points by the Census Bureau geocoder. Written by scripts/geocode.mjs.",
- "points": {},
- "missed": {}
+ "points": {
+  "10 black mountain rd|jackson": [
+   44.146705,
+   -71.18065
+  ],
+  "123 oxbow ln|albany": [
+   43.989815,
+   -71.133103
+  ],
+  "124 goldfinch ln|center conway": [
+   44.004002,
+   -71.042959
+  ],
+  "124 old bartlett rd|conway": [
+   44.059493,
+   -71.112743
+  ],
+  "125 main st|jackson": [
+   44.147103,
+   -71.190142
+  ],
+  "131 kearsarge rd|north conway": [
+   44.053206,
+   -71.122423
+  ],
+  "1313 route 302|bartlett": [
+   44.078126,
+   -71.281417
+  ],
+  "140 mountain view dr|conway": [
+   43.964707,
+   -71.138294
+  ],
+  "153 main st|jackson": [
+   44.147118,
+   -71.189634
+  ],
+  "160 main st|conway": [
+   43.978727,
+   -71.124569
+  ],
+  "176 main st|conway": [
+   43.97873,
+   -71.124725
+  ],
+  "1808 east main st|center conway": [
+   43.993425,
+   -71.053063
+  ],
+  "183 mill st|center conway": [
+   43.990351,
+   -71.056294
+  ],
+  "1881 brownfield rd|center conway": [
+   43.958933,
+   -71.000078
+  ],
+  "19 saco st|center conway": [
+   43.989527,
+   -71.084178
+  ],
+  "2 common ct|north conway": [
+   44.022257,
+   -71.112506
+  ],
+  "2069 village rd|madison": [
+   43.897302,
+   -71.150271
+  ],
+  "2699 west side rd|north conway": [
+   44.047333,
+   -71.1506
+  ],
+  "30 moat brook dr|conway": [
+   44.005807,
+   -71.122678
+  ],
+  "31 highlands dr|conway": [
+   43.931008,
+   -71.108166
+  ],
+  "331 lamplighter dr|conway": [
+   43.991092,
+   -71.100067
+  ],
+  "34 charles rd|center conway": [
+   44.002276,
+   -71.025008
+  ],
+  "35 east conway rd|center conway": [
+   44.025638,
+   -71.003234
+  ],
+  "35 jack frost ln|conway": [
+   43.971667,
+   -71.120377
+  ],
+  "36 eagle ledge loop|center conway": [
+   44.007299,
+   -71.042581
+  ],
+  "414 mill st|center conway": [
+   43.985404,
+   -71.052187
+  ],
+  "43 tamworth rd|tamworth": [
+   43.858923,
+   -71.26223
+  ],
+  "44 kearsarge rd|bartlett": [
+   44.075084,
+   -71.284041
+  ],
+  "49 merrill dr|north conway": [
+   44.038056,
+   -71.145599
+  ],
+  "509 old mill rd|center conway": [
+   43.985047,
+   -71.046105
+  ],
+  "535 grandview rd|conway": [
+   44.003744,
+   -71.146277
+  ],
+  "54 main st|jackson": [
+   44.141846,
+   -71.185472
+  ],
+  "67 east side rd|conway": [
+   43.982565,
+   -71.117669
+  ],
+  "68 echo lake rd|north conway": [
+   44.053685,
+   -71.155367
+  ],
+  "70 norcross circle|north conway": [
+   44.051156,
+   -71.1279
+  ],
+  "78 norcross circle|north conway": [
+   44.051207,
+   -71.127537
+  ],
+  "81 echo acres rd|north conway": [
+   44.03159,
+   -71.125987
+  ],
+  "83 dinsmore rd|intervale": [
+   44.071844,
+   -71.135565
+  ],
+  "85 main st|tamworth": [
+   43.859769,
+   -71.265292
+  ],
+  "87 loon mountain ln|center conway": [
+   44.010373,
+   -71.041947
+  ],
+  "881 tamworth rd|tamworth": [
+   43.836759,
+   -71.265424
+  ],
+  "94 main st|jackson": [
+   44.142055,
+   -71.184987
+  ]
+ },
+ "missed": {
+  "00 richardi ln|conway": "2026-12-14",
+  "102 thom|conway": "2026-12-14",
+  "243 skimobile rd|conway": "2026-12-14",
+  "244 river rd|north conway": "2026-12-14",
+  "3872 west side rd|bartlett": "2026-12-14",
+  "409 eagles way|north conway": "2026-12-14",
+  "47 fox hill ln|conway": "2026-12-14",
+  "515 intervale crossroad|conway": "2026-12-14",
+  "56 northbrook cir|conway": "2026-12-14",
+  "579 cathedral ledge rd|bartlett": "2026-12-14",
+  "65 garmish rd|conway": "2026-12-14",
+  "77 northbrook cir|conway": "2026-12-14"
+ }
 }
