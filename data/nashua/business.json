@@ -531,5 +531,36 @@
    "icon": "news"
   }
  ],
- "methodology": "Compiled Oct 29, 2026 from pages fetched this session: nashuanh.gov (Economic Development, Tax Incentives, Revolving Loan Fund, Outdoor Dining, Help for Entrepreneurs, Community Development directory, Building Safety, Planning, news flash, Nashua on the Move October 2026 newsletter), The Nashua Independent (site and RSS), Greater Nashua Chamber of Commerce (homepage and member news), Downtown Nashua Association, Manchester Ink Link, NH Business Review, Nashua Telegraph homepage headlines, Patch and WOKQ. Not covered: Nashua Telegraph articles (paywalled), the Nashua City Clerk page (fetch failed), the Chamber's ChamberMate news releases and ribbon cutting listings (fetch blocked), Nashua Ink Link (no working feed found), WMUR (fetch blocked). No city page stating a food service license process, sign permit process, vendor or peddler license, or official business counts was found. No 2026 closures in Nashua were verified from readable sources."
+ "methodology": "Compiled Oct 29, 2026 from pages fetched this session: nashuanh.gov (Economic Development, Tax Incentives, Revolving Loan Fund, Outdoor Dining, Help for Entrepreneurs, Community Development directory, Building Safety, Planning, news flash, Nashua on the Move October 2026 newsletter), The Nashua Independent (site and RSS), Greater Nashua Chamber of Commerce (homepage and member news), Downtown Nashua Association, Manchester Ink Link, NH Business Review, Nashua Telegraph homepage headlines, Patch and WOKQ. Not covered: Nashua Telegraph articles (paywalled), the Nashua City Clerk page (fetch failed), the Chamber's ChamberMate news releases and ribbon cutting listings (fetch blocked), Nashua Ink Link (no working feed found), WMUR (fetch blocked). No city page stating a food service license process, sign permit process, vendor or peddler license, or official business counts was found. No 2026 closures in Nashua were verified from readable sources.",
+ "jobs": {
+  "as_of": "2026-12-14",
+  "note": "Openings at public employers, from each employer's own hiring site or the state's municipal job board. Counts are not shown yet: follow the links for what is open now. Private employers are not listed yet.",
+  "employers": [
+   {
+    "id": "nashua-schools",
+    "name": "Nashua School District",
+    "kind": "Schools",
+    "open": null,
+    "as_of": "2026-12-14",
+    "url": "https://www.applitrack.com/nashuasd/onlineapp/default.aspx",
+    "source": {
+     "label": "Nashua School District, Frontline Recruitment",
+     "url": "https://www.applitrack.com/nashuasd/onlineapp/default.aspx"
+    }
+   }
+  ],
+  "postings": [],
+  "links": [
+   {
+    "name": "Town and city jobs in New Hampshire",
+    "url": "https://www.nhmunicipal.org/classifieds",
+    "what": "The New Hampshire Municipal Association's listings from cities and towns across the state"
+   },
+   {
+    "name": "NH Works job search",
+    "url": "https://www.nhes.nh.gov/services/job-seekers/",
+    "what": "New Hampshire Employment Security's job bank, with private and public employers across the state"
+   }
+  ]
+ }
 }
