@@ -31,6 +31,52 @@
    }
   ]
  },
+ "meetings_ahead": [
+  {
+   "date": "2026-12-14",
+   "time": "3:30 PM",
+   "body": "Seacoast Shuttle Loop and Transit Working Group",
+   "short": "Transit working group",
+   "title": "The choices: a downtown shuttle pilot built around parking and workers' hours, later evening COAST trips, evening or summer Wildcat trips, or a study. The city already pays about $970,000 a year for COAST bus service.",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Seacoast%20Shuttle%20Loop/12-14-26%20Agenda.pdf",
+   "posted": "2026-12-12",
+   "stakes": {
+    "dollars": 50000,
+    "hook": "{$} for transit is on the table {when}",
+    "verb": "discuss"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "6:00 PM",
+   "body": "Fire Commission",
+   "title": "The City Manager and the Deputy City Manager for Finance present the FY28 budget, with proposed fire fees and emergency services rates. Also an interim fire chief and the November response report.",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Fire%20Commission/Fire%20Meeting%20Agenda%2012.15.2026..pdf",
+   "posted": "2026-12-09",
+   "stakes": {
+    "dollars": 12914260,
+    "hook": "{$} fire budget this year: next year's budget and proposed fees come up {when}",
+    "verb": "present",
+    "src": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf",
+    "note": "Fire Department, FY27 adopted budget"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "4:00 PM",
+   "body": "Audit Committee",
+   "title": "The city's auditors present preliminary results of the FY26 audit, with draft versions of the annual financial report and management letter.",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Audit%20Committee/Agenda%2012.16.26.pdf",
+   "posted": "2026-12-12",
+   "stakes": {
+    "dollars": 150294940,
+    "hook": "{$} city budget last year: the first audit results come out {when}",
+    "verb": "present",
+    "src": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf",
+    "note": "FY26 General Fund budget"
+   }
+  }
+ ],
  "issues": [
   {
    "id": "parking",
@@ -8891,9 +8937,10 @@
   {
    "body": "Planning Board",
    "date": "2026-12-17",
-   "record_url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/12-17-2026_pb_ln.pdf",
+   "record_url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/12-17-2026+PB+AG.pdf",
    "record_type": "agenda only",
-   "headline": "Legal notice for Dec 17: 27 apartments instead of 24 at 134 Pleasant Street, a new 300-foot public road between Borthwick Avenue and Coakley Road, three houses at 94 Langdon Street and 98 Cornwall Street, and taller fencing at the high school fields.",
+   "posted": "2026-12-12",
+   "headline": "Agenda for Dec 17: a recommendation on the six-year Capital Improvement Plan, 27 apartments instead of 24 at 134 Pleasant Street, three houses at 94 Langdon Street and 98 Cornwall Street, a new 300-foot public road between Borthwick Avenue and Coakley Road, and taller fencing at the high school fields.",
    "items": [
     {
      "address": "134 Pleasant St",
@@ -8973,7 +9020,36 @@
      "review_note": null
     }
    ],
-   "policy_items": []
+   "policy_items": [
+    {
+     "title": "Recommendation on the FY2028-FY2032 Capital Improvement Plan",
+     "detail": "A City Council referral. The draft plan posted with the agenda lists $49,710,437 in capital projects for fiscal 2028 (July 2027 to June 2028), including $44,279,000 in bonds and leases and $1,665,000 from the General Fund, and $358,057,886 over fiscal 2028 to 2033.",
+     "topic": "Budget & taxes",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "175 Fleet Street: one-year extension",
+     "detail": "A request to extend the site plan approval granted January 22, 2026 by one year.",
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Workforce housing zoning amendments",
+     "detail": "Board discussion of zoning amendments to expand workforce housing options, and a zoning map amendment referred by the Board of Adjustment.",
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "stakes": {
+    "dollars": 49710437,
+    "hook": "{$} in city projects for next year: the Planning Board votes its recommendation {when}",
+    "verb": "vote",
+    "src": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/FY28-33+CIP+for+Work+Session.pdf",
+    "note": "Draft Capital Improvement Plan, summary on page 33"
+   }
   },
   {
    "body": "Zoning Board of Adjustment",

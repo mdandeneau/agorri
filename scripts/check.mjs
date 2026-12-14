@@ -67,6 +67,16 @@ for (const t of units) {
     const lasts = (P.officials && P.officials.council || []).map(c => c.last); if (new Set(lasts).size !== lasts.length) errs.push(`${id}: two officials share a "last" key; use "F. Last"`);
     (P.council_meetings || []).forEach((m, i) => { if (!m.date || !m.minutes_url) errs.push(`${id}: council_meetings[${i}] needs date and minutes_url`); if (!m.attendance) errs.push(`${id}: council_meetings[${i}] needs attendance`); });
     (P.board_meetings || []).forEach((m, i) => { if (!m.date || !m.record_url || !m.body) errs.push(`${id}: board_meetings[${i}] needs body, date and record_url`); });
+    // what is at stake at a meeting (the hook on every Home layout): a figure needs {$} in its wording, and the wording needs the day
+    const stakes = (s, where) => { if (!s) return; if (s.dollars != null && !(typeof s.dollars === 'number' && s.dollars > 0)) errs.push(`${id}: ${where}.stakes.dollars must be a positive number`);
+      if (s.hook != null) { if (typeof s.hook !== 'string' || !/\{when\}|\{When\}/.test(s.hook)) errs.push(`${id}: ${where}.stakes.hook needs {when} or {When} for the day`); if (s.dollars && !s.hook.includes('{$}')) errs.push(`${id}: ${where}.stakes.hook needs {$} for the figure`); if (/[–—]/.test(s.hook)) errs.push(`${id}: ${where}.stakes.hook has a dash`); }
+      if (s.verb != null && !['vote', 'discuss', 'present', 'hear'].includes(s.verb)) errs.push(`${id}: ${where}.stakes.verb must be vote, discuss, present or hear`);
+      if (!s.dollars && !s.hook) errs.push(`${id}: ${where}.stakes needs dollars or a hook`); };
+    (P.board_meetings || []).forEach((m, i) => stakes(m.stakes, `board_meetings[${i}]`));
+    if (P.next_council_meeting) stakes(P.next_council_meeting.stakes, 'next_council_meeting');
+    if (P.meetings_ahead != null) { if (!Array.isArray(P.meetings_ahead)) errs.push(`${id}: meetings_ahead must be a list`);
+      else { P.meetings_ahead.forEach((m, i) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(m.date || '') || !m.body || !m.title || !/^https:\/\//.test(m.url || '')) errs.push(`${id}: meetings_ahead[${i}] needs date, body, title and an https url to the agenda`); stakes(m.stakes, `meetings_ahead[${i}]`); });
+        const d = P.meetings_ahead.map(m => m.date); if (d.join() !== [...d].sort().join()) errs.push(`${id}: meetings_ahead must be soonest first`); } }
     (P.issues || []).forEach((x, i) => { for (const k of ['id', 'title', 'topic', 'status', 'summary', 'points', 'keywords', 'sources', 'related']) if (x[k] == null) errs.push(`${id}: issues[${i}] missing ${k}`); });
     for (const key of ['council_meetings', 'board_meetings']) { const d = (P[key] || []).map(m => m.date); if (d.join() !== [...d].sort().reverse().join()) errs.push(`${id}: ${key} must be newest first`); }
     const bg = P.budget || {}; if (!STATE && (!bg.taxRate || !(bg.taxRate.fy27Estimate || bg.taxRate.fy26))) errs.push(`${id}: budget.taxRate needs fy27Estimate or fy26`);
