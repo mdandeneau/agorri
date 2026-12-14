@@ -1090,5 +1090,37 @@
     }
    }
   ]
+ },
+ "jobs": {
+  "as_of": "2026-12-14",
+  "note": "Openings at public employers, from each employer's own hiring site. Counts are not shown yet: follow the links for what is open now. Private employers are not listed yet.",
+  "employers": [
+   {
+    "id": "ccsf",
+    "name": "City and County of San Francisco",
+    "kind": "City",
+    "open": null,
+    "as_of": "2026-12-14",
+    "url": "https://careers.sf.gov/",
+    "source": {
+     "label": "City and County of San Francisco, Careers",
+     "url": "https://careers.sf.gov/"
+    }
+   },
+   {
+    "id": "sfusd",
+    "name": "San Francisco Unified School District",
+    "kind": "Schools",
+    "open": null,
+    "as_of": "2026-12-14",
+    "url": "https://www.sfusd.edu/join-sfusd",
+    "source": {
+     "label": "SFUSD, Join SFUSD",
+     "url": "https://www.sfusd.edu/join-sfusd"
+    }
+   }
+  ],
+  "postings": [],
+  "links": []
  }
 }

@@ -2937,6 +2937,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  else if(h==='events'){html=pageEvents();active='local';}
  else if(h==='social'){html=pageSocial2();active='talk';}
  else if(h==='business'){html=pageBusiness();active='business';}
+ else if(h==='jobs'){html=pageBusiness();active='business';if(!window.__rr)setTimeout(()=>{const t=document.getElementById('jobs');if(t)t.scrollIntoView({block:'start'});},0);}
  else if(h==='market'){html=pageMarket();active='local';}
  else if(h==='parks'){html=pageParks();active='parks';}
  else if(h==='schools'){html=pageSchools();active='schools';}
@@ -2981,7 +2982,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  w.setAttribute('data-tip',S.verified?'Address checked as @'+S.username+'. Your address stays private.':'Verify your address so your Support and Oppose are counted. Your address is never shown.');
  const ib=$('ideasbtn');if(ib){ib.setAttribute('data-tip','Community Feedback: residents\' ideas for the '+CW1()+'. At '+fmtN(REQ_T)+' verified supporters the '+CW1()+' owes a public answer.');ib.hidden=(h==='ideas');const n=allRequests().filter(d=>!d.mine).length;$('ideascount').textContent=n;$('ideascount').hidden=!n;const sc=$('sideforumcount');if(sc)sc.textContent=n;}}
 let panel=null;
-function rerender(){const y=window.scrollY;route();window.scrollTo(0,y);if(panel==='ideas'&&!$('scrim').hidden){const sy=$('sheet').scrollTop;$('sheet').innerHTML=ideasPanel();$('sheet').scrollTop=sy;}}
+function rerender(){const y=window.scrollY;window.__rr=1;try{route();}finally{window.__rr=0;}window.scrollTo(0,y);if(panel==='ideas'&&!$('scrim').hidden){const sy=$('sheet').scrollTop;$('sheet').innerHTML=ideasPanel();$('sheet').scrollTop=sy;}}
 function ideasPanel(){return `<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><h2>Community Feedback</h2><p class="muted">Ideas for ${TN()}. Support what you'd like the ${CW1()} to do. ${fmtN(REQ_T)} verified residents and the ${CW1()} has 30 days to answer. <a href="#ideas">How it works ›</a></p></div><button class="x" data-close aria-label="Close" data-tip="Close">×</button></div>${ideasView(!!S.draft)}`;}
 function openIdeasPanel(){panel='ideas';openSheet(ideasPanel());$('sheet').classList.add('wide');}
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0);});
@@ -3931,14 +3932,15 @@ function bizNews(){const B=LX&&LX.biz;const kw=(B&&B.keywords||[]).map(k=>k.toLo
 function pageBusiness(){if(!LX)return `<section class="stack"><h1>Business</h1><p class="muted">The local file did not load.</p></section>${foot()}`;const B=LX.biz||{};const bz=LX.business||{};const news=bizNews();const cases=pipeline(BIZ_RX,120);const chg=(B.changedHands||[]).filter(spTownOk).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));const ops=(B.openings||bz.openings||[]),cls=(B.closures||bz.closures||[]),fsl=(B.forSale||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))),fsLinks=B.forSaleLinks||[];const orgs=B.organizations||[],offices=B.cityOffices||[],how=B.howTo||[],progs=B.programs||[],notes=(B.notices||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  return `<section class="stack" style="gap:4px"><h1>Business</h1><p class="lead">The local economy, who is hiring, business news, what is opening and closing, what is before the ${CWP()} boards, and who to call to start or grow a business in ${esc(TN())}. Home prices and recent sales are on <a href="#housing">Housing</a>.</p>${B.note?`<p class="muted">${esc(B.note)}</p>`:''}</section>
  <div class="cols"><div class="main">
+  ${bizJump(B,fsl)}
   ${bizNumbers(B.stats||[])}
   ${econBlock(B.economy)}
   ${jobsBlock(B.jobs)}
-  <div class="sec"><h2>Business news</h2><span class="muted">${LX.bizLive&&LX.bizLive.length?'Live':'From the local paper'}</span></div>
+  <div class="sec" id="biz-news"><h2>Business news</h2><span class="muted">${LX.bizLive&&LX.bizLive.length?'Live':'From the local paper'}</span></div>
   ${news.length?`<div class="nh-rows">${news.map(h=>`<div class="nhw"><a class="nh" href="${esc(h.url)}" target="_blank" rel="noopener"><span class="nh-t">${esc(h.title)}${typeof isNewDate==='function'&&isNewDate(h.at||h.date)?' '+NEWDOT:''}</span><small class="num">${esc(h.who||'')}${h.when?' · '+dayLbl(String(h.when).slice(0,10)):''}</small></a>${itemBar({t:'news',id:h.url,label:h.title,url:h.url},{sm:true})}</div>`).join('')}</div>`:`<div class="notconn"><b>No business stories in the current headlines.</b> Business news shows here as the local paper and the sources below publish it.</div>`}
-  <div class="sec"><h2>Opening, closing and changing hands</h2><span class="muted">From local news coverage and brokers' records</span></div>
+  <div class="sec" id="biz-open"><h2>Opening, closing and changing hands</h2><span class="muted">From local news coverage and brokers' records</span></div>
   <div class="feed">${ops.map(b=>bizCard(b,'Opening')).join('')}${cls.map(b=>bizCard(b,'Closing')).join('')}${chg.map(b=>bizCard(b,'Changed hands')).join('')}${!ops.length&&!cls.length&&!chg.length?`<div class="notconn">${esc(bz.note||'No verified openings or closures in recent coverage.')}</div>`:''}</div>
-  <div class="sec"><h2>Businesses for sale</h2><span class="muted">${esc(TN())} and surrounding towns, from local news and town notices</span></div>
+  <div class="sec" id="biz-sale"><h2>Businesses for sale</h2><span class="muted">${esc(TN())} and surrounding towns, from local news and town notices</span></div>
   <div class="feed">${fsl.map(b=>bizCard(b,'For sale')).join('')}${!fsl.length?`<div class="notconn"><b>No businesses reported for sale right now.</b> When the paper or a town reports one listed in ${esc(TN())} or nearby, it shows here with the asking price when published.</div>`:''}</div>
   ${fsLinks.length?`<div class="sch-grid" style="margin-top:10px">${fsLinks.map(x=>`<a class="card sch" href="${esc(x.url)}" target="_blank" rel="noopener nofollow"><span class="sch-l">Listings</span><b>${esc(x.name)} ↗</b>${x.what?`<span class="muted">${esc(x.what)}</span>`:''}</a>`).join('')}</div>${B.forSaleNote?`<p class="muted" style="font-size:12px;margin-top:6px">${esc(B.forSaleNote)}</p>`:''}`:''}
   ${!ops.length&&bz.note?`<p class="muted">${esc(bz.note)}</p>`:''}
@@ -3985,7 +3987,11 @@ function pageCosts(){const C=LX&&LX.costs;if(!C)return `<section class="stack"><
   ${C.note?`<p class="muted" style="font-size:13px;margin-top:10px">${esc(C.note)}</p>`:''}
  </div>${foot()}`;}
 /* ---- Jobs on the Business page (Dec 5, 2026): business.json jobs. Counts and postings from public employers' own hiring pages. ---- */
-function jobsBlock(J){if(!J)return '';const E=J.employers||[],P=J.postings||[],K=J.links||[];if(!E.length&&!P.length)return '';const tot=E.reduce((a,e)=>a+(e.open||0),0);
+/* the row of shortcuts at the top of Business: Jobs first (with its count when one is known), then the long sections */
+function bizJob(J){return !!(J&&((J.employers||[]).length||(J.postings||[]).length||(J.links||[]).length));}
+function bizJump(B,fsl){const J=B.jobs;const tot=J?(J.employers||[]).reduce((a,e)=>a+(e.open||0),0):0;const L=[bizJob(J)?['jobs','Jobs'+(tot?' · '+fmtN(tot)+' open':'')]:null,['biz-news','Business news'],['biz-open','Opening and closing'],(fsl||[]).length?['biz-sale','For sale']:null].filter(Boolean);
+ return `<div class="hs-jump" role="navigation" aria-label="On this page">${L.map(([id,l])=>`<button type="button" data-jump="${id}">${esc(l)}</button>`).join('')}</div>`;}
+function jobsBlock(J){if(!J)return '';const E=J.employers||[],P=J.postings||[],K=J.links||[];if(!E.length&&!P.length&&!K.length)return '';const tot=E.reduce((a,e)=>a+(e.open||0),0);
  return `<div class="sec" id="jobs"><h2>Jobs</h2><span class="muted">${tot?fmtN(tot)+' openings counted at public employers':'Public employers'}${J.as_of?', '+esc(fmtD(J.as_of)):''}</span></div>
  ${E.length?`<div class="ec-t">${E.map(e=>`<div class="card ec-tile"><span class="muted">${esc(e.name)}</span><b class="num">${e.open!=null?fmtN(e.open)+' open':'See listings'}</b>${(e.breakdown||[]).length?`<span class="ec-s">${esc(e.breakdown.slice(0,5).map(b=>b.n+' '+lc1(b.label)).join(', '))}</span>`:''}${e.note?`<span class="ec-s">${esc(e.note)}</span>`:''}${e.url?`<span class="srcline"><a href="${esc(e.url)}" target="_blank" rel="noopener">${e.open!=null?'See the openings':'Go to the listings'} ↗</a>${e.as_of?', checked '+esc(fmtD(e.as_of)):''}</span>`:''}</div>`).join('')}</div>`:''}
  ${P.length?`<div class="ols">${P.map(p=>`<div class="ol"><span class="evt"><a href="${esc(p.url)}" target="_blank" rel="noopener" style="font-weight:600;text-decoration:none;color:var(--ink)">${esc(p.title)}</a><span class="muted" style="font-weight:400">${esc([p.employer,p.hours,p.pay].filter(Boolean).join(' · '))}${p.seen?' · checked '+esc(fmtD(p.seen)):''}</span></span>${itemBar({t:'notice',id:'job:'+p.id,label:p.title+', '+p.employer,href:'#business'},{sm:true})}</div>`).join('')}</div>`:''}
@@ -5356,7 +5362,7 @@ const NB={
    T.registeredVoters?{v:T.registeredVoters,l:'Registered voters',n:T.turnout2025&&T.turnout2025.pct?Math.round(T.turnout2025.pct)+'% voted in 2025':'',g:T.turnout2025&&T.turnout2025.pct?nbMeter(T.turnout2025.pct):'',href:'#town',hl:'Voters'}:null];}
 };
 const NB_SUB={local:()=>'This week in '+TN(),market:()=>LX.market&&LX.market.area||TN(),parks:()=>TN()+' parks and public works',schools:()=>TN()+' schools',sports:()=>'This season',issues:()=>'Before the '+GB(),talk:()=>'What residents are saying',safety:()=>"From the departments' own figures",election:()=>TN()+' ballot'};
-function numInject(){const h=(location.hash||'#home').slice(1);const key=h==='vote'||h==='candidates'?'election':/^safety/.test(h)?'safety':h;const f=NB[key];if(!f||!LX||!D||!TLIVE())return;const app=$('app');if(!app||app.querySelector('.nband'))return;
+function numInject(){const h=(location.hash||'#home').slice(1);const key=h==='vote'||h==='candidates'?'election':/^safety/.test(h)?'safety':h==='jobs'?'business':h;const f=NB[key];if(!f||!LX||!D||!TLIVE())return;const app=$('app');if(!app||app.querySelector('.nband'))return;
  let html='';try{html=numBand(f(),(NB_SUB[key]||(()=>''))());}catch(e){return;}if(!html)return;
  let at=[...app.children].find(el=>el.querySelector&&el.querySelector('h1'));if(!at)return;while(at.nextElementSibling&&/\b(subpick|sos)\b/.test(at.nextElementSibling.className||''))at=at.nextElementSibling;
  at.insertAdjacentHTML('afterend',html);}
@@ -5372,7 +5378,7 @@ function X8(){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);const has=k=>!!(LX&&LX[k
   {id:'schools',name:'Schools',ic:'schools',d:'The school board, the school budget, each school and what is being decided',pages:[['schools','Schools']]},
   {id:'money',name:'Money and taxes',ic:'costs',d:`The ${CW1()} budget, what your tax bill pays for, and what heat, fuel, power and housing cost`,pages:[['budget','Budget and taxes',/^budget-/],...(has('costs')?[['costs','Cost of living']]:[])]},
   {id:'safety',name:'Safety',ic:'safety',d:"Police and fire activity from the departments' own logs and releases",pages:[['safety','Police and fire',/^safety-/]]},
-  {id:'housing',name:'Housing and business',ic:'housing',d:has('construction')?'Home prices and sales, what is being built, and businesses opening and closing':'Home prices and sales, and businesses opening and closing',pages:[['housing','Housing'],...(has('construction')?[['construction','New construction']]:[]),['business','Business']]},
+  {id:'housing',name:'Housing and business',ic:'housing',d:has('construction')?'Home prices and sales, what is being built, jobs, and businesses opening and closing':'Home prices and sales, jobs, and businesses opening and closing',pages:[['housing','Housing'],...(has('construction')?[['construction','New construction']]:[]),['business','Business'],...(LX&&LX.biz&&bizJob(LX.biz.jobs)?[['jobs','Jobs']]:[])]},
   {id:'parks',name:'Parks and roads',ic:'parks',d:'Parks, fields and programs, plus roads, trash and water',pages:[['parks','Parks and public works']]},
   {id:'life',name:'Events and local life',ic:'local',d:'Events, local news and notices, sports, and sales and auctions',pages:[['local','Local'],['events','Events'],...(has('sports')?[['sports','Sports']]:[]),...(has('market')?[['market','Buy and sell']]:[]),...(has('faith')?[['faith','Faith']]:[])]},
   {id:'gov',name:'Officials and elections',ic:'election',d:'Who represents you at every level, voters, and what is on the ballot',pages:[['officials',T?'Town officials':'City officials',/^official-/],['beyond','Your representatives',/^person-/],['town','Voters'],['election','Vote',/^(vote|candidates|where|candidate-.+)$/]]}];}
