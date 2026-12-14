@@ -84,6 +84,10 @@ const cnB = findItem({ t: 'project', id: 'cn:main' }, fakeC, '2026-12-21')?.obj;
 t('after its hearing a project waits on the recorded decision', !!cnB && cnB.status === 'Waiting on a decision' && cnB.next === 'None scheduled' && !cnB.date && /^No decision recorded \(Planning Board/.test(cnB.outcome));
 t('a project limited to its own requests skips other hearings at the address', findItem({ t: 'project', id: 'cn:elm' }, fakeC, '2026-12-08')?.obj.status === 'Approved');
 t('an unknown project is not found', findItem({ t: 'project', id: 'cn:nope' }, fakeC, '2026-12-08') === null);
+// a public meeting with a posted agenda (record.json meetings_ahead) is starred as an event, by its agenda link
+const fakeM = { records: [{ meetings_ahead: [{ date: '2026-12-16', time: '4:00 PM', body: 'Audit Committee', title: 'First audit results', url: 'https://example.org/audit.pdf' }] }] };
+const ma = findItem({ t: 'event', id: 'https://example.org/audit.pdf' }, fakeM);
+t('a meeting ahead resolves by its agenda link, with its date for the reminder', !!ma && ma.date === '2026-12-16' && /^Audit Committee: First audit results$/.test(ma.obj.title));
 t('every Portsmouth construction project resolves for email updates', (port.construction.projects || []).length > 0 && port.construction.projects.every(p => !!findItem({ t: 'project', id: 'cn:' + p.id }, port)?.obj.title));
 const mwv = await loadTownData(async p => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8')); } catch (e) { return null; } }, 'mount-washington-valley', ['conway', 'bartlett', 'tamworth', 'madison', 'jackson']);
 t('a valley project is read from its own town record', (x => !!x && x.status !== 'Not on a recent agenda')(findItem({ t: 'project', id: 'cn:' + mwv.construction.projects[0].id }, mwv)?.obj));
