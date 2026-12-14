@@ -1,0 +1,37 @@
+name: Geocode addresses
+
+# Matches the street addresses on the site (board cases, new construction, home sales, schools, parks, police and fire
+# stations, event venues) to map points with the U.S. Census Bureau's batch geocoder, and commits data/<town>/geo.json.
+# Only new addresses are looked up. Runs every morning after the source fetch, and can be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: '41 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geocode
+  cancel-in-progress: false
+
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Geocode
+        run: node scripts/geocode.mjs
+      - name: Commit results
+        run: |
+          git config user.name "agorri-geocoder"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/*/geo.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -q -m "Geocode $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
