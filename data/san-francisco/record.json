@@ -7960,13 +7960,36 @@
   "taxRate": {
    "fy27Estimate": null,
    "fy26": 1.18268325,
-   "rateLabel": "percent of assessed value (dollars per $100)",
+   "per": 100,
+   "rateLabel": "FY2025-26",
    "note": "California limits the base property tax to 1% of assessed value; voter-approved debt (City, school district, community college and BART bonds) is added on top. The FY2025-26 combined secured rate is $1.18268325 per $100 of assessed value (Resolution 447-25, adopted Sep 30, 2025, 11 ayes). The FY2026-27 rate resolution was not in the documents opened.",
    "components": [
     {
-     "name": "City and County (general fund, library, children's fund, open space and City bonds)",
+     "name": "City and County of San Francisco",
      "fy26": 1.00969325,
-     "fy27": null
+     "fy27": null,
+     "parts": [
+      {
+       "name": "City General Fund",
+       "fy26": 0.80918319
+      },
+      {
+       "name": "City general obligation bonds",
+       "fy26": 0.11051006
+      },
+      {
+       "name": "San Francisco Children's Fund",
+       "fy26": 0.04
+      },
+      {
+       "name": "Library Preservation Fund",
+       "fy26": 0.025
+      },
+      {
+       "name": "Open Space Fund",
+       "fy26": 0.025
+      }
+     ]
     },
     {
      "name": "San Francisco Unified School District",
@@ -7994,16 +8017,14 @@
      "fy27": null
     }
    ],
-   "componentsNote": "Components as listed by agency in Resolution 447-25. The City's line includes $0.11051006 for City general obligation bonds. The resolution splits the 1% base levy among agencies, so the 1% is not a separate line.",
+   "componentsNote": "Read from Resolution 447-25 on Dec 10, 2026; the six agency rates add up to the combined $1.18268325. The resolution splits the 1% base levy among agencies and funds, so the 1% is not a separate line. The school district's rate is $0.07698857 for general operations plus $0.04004005 for bond debt; the community college's is $0.01444422 plus $0.01693314; BART's is $0.00632528 plus $0.01520000.",
    "history": [
     {
      "fy": "FY26",
      "rate": 1.18268325
     }
    ],
-   "medianHome": null,
-   "needs_review": true,
-   "review_note": "Component rates were read from the resolution PDF by a summarizing tool; confirm the split before publishing."
+   "medianHome": null
   },
   "taxDollar": null,
   "enterprise": null,

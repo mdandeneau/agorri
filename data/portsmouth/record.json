@@ -15792,50 +15792,64 @@
   },
   "taxDollar": {
    "label": "Where a median home's FY25 tax bill ($8,632) went",
+   "source": "https://files.portsmouthnh.gov/finance/FY25/PAFR25.pdf",
+   "sourceLabel": "the city's FY25 annual report to residents, page 5",
+   "checked": "2026-12-10",
    "items": [
     {
      "name": "Schools",
-     "pct": 44.2
+     "pct": 44.2,
+     "note": "Teaching programs and support services"
     },
     {
-     "name": "Debt, county tax, insurance and other non-operating",
-     "pct": 18.2
+     "name": "Capital projects and debt, county tax, other non-operating",
+     "pct": 18.2,
+     "note": "Capital projects paid in cash or through debt, IT equipment and software, the county tax and similar costs"
     },
     {
      "name": "Police",
-     "pct": 10.1
+     "pct": 10.1,
+     "note": "Crime prevention, community safety and emergency communications"
     },
     {
      "name": "Fire",
-     "pct": 8.6
+     "pct": 8.6,
+     "note": "Fire protection, emergency medical services and emergency management"
     },
     {
      "name": "Public Works",
-     "pct": 5.5
+     "pct": 5.5,
+     "note": "Trash pickup, snow removal, parks and greenery, street and sidewalk maintenance"
     },
     {
      "name": "Administration and finance",
-     "pct": 5.3
+     "pct": 5.3,
+     "note": "City Manager, Finance, Legal, Clerk, Human Resources and Information Technology"
     },
     {
-     "name": "Community services (library, recreation, health)",
-     "pct": 3.2
+     "name": "Community services (library, recreation, senior center, welfare)",
+     "pct": 3.2,
+     "note": "City Library, recreation programs, senior center services and welfare outreach"
     },
     {
      "name": "Benefits",
-     "pct": 1.9
+     "pct": 1.9,
+     "note": "Health, dental, life, disability and workers compensation for general government employees"
     },
     {
-     "name": "Regulatory services (planning, inspections)",
-     "pct": 1.6
+     "name": "Regulatory services (planning, inspection, health)",
+     "pct": 1.6,
+     "note": "The Planning and Sustainability, Inspection and Health departments"
     },
     {
      "name": "General administration",
-     "pct": 0.8
+     "pct": 0.8,
+     "note": "Telephones, printing, postage, leave paid at termination, government access, athletic and street lights, parades"
     },
     {
      "name": "Transfers",
-     "pct": 0.6
+     "pct": 0.6,
+     "note": "Money moved to the Indoor Pool, Prescott Park and the Community Campus"
     }
    ]
   },
