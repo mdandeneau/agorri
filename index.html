@@ -4938,18 +4938,24 @@ function f12News(){const N=LX&&LX.paper;const live=((N&&N.live)||[]).filter(p=>p
  const cur=((N&&N.headlines)||[]).map(h=>({t:h.title,url:h.url,who:N.name,at:h.date?h.date+'T12:00:00Z':'',gist:''}));const out=[],seen=new Set();
  [...live,...cur].sort((a,b)=>String(b.at).localeCompare(String(a.at))).forEach(x=>{if(!x.t||!x.url)return;const k=String(x.url).split('?')[0].replace(/^https?:\/\//,'');const W=wkWords(x.t);if(seen.has(k)||out.some(o=>{const A=wkWords(o.t);let n=0;W.forEach(v=>{if(A.has(v))n++;});return n>=3&&n>=0.6*Math.min(A.size,W.size);}))return;seen.add(k);out.push(x);});
  return out;}
+/* counted posts by upvotes or likes plus comments; posts read from Reddit's feed (no counts) keep Reddit's own top order,
+   taking turns between sources */
 function f12Talked(){const cut=new Date(Date.now()-7*864e5).toISOString();const seen=new Set();
- return ((LX&&LX.socialLive)||[]).filter(x=>x.url&&x.when>=cut&&!seen.has(x.url)&&seen.add(x.url)).map(x=>({...x,heat:(x.score||0)+2*(x.comments||0)})).sort((a,b)=>b.heat-a.heat).slice(0,8);}
+ const L=((LX&&LX.socialLive)||[]).filter(x=>x.url&&x.when>=cut&&!seen.has(x.url)&&seen.add(x.url));
+ const C=L.filter(x=>x.score!=null).map(x=>({...x,heat:(x.score||0)+2*(x.comments||0)})).sort((a,b)=>b.heat-a.heat);
+ const by={};L.filter(x=>x.score==null).sort((a,b)=>(a.rank||99)-(b.rank||99)).forEach(x=>{(by[x.source||x.who]=by[x.source||x.who]||[]).push(x);});
+ const q=Object.values(by),U=[];for(let i=0;q.some(l=>i<l.length);i++)q.forEach(l=>{if(l[i])U.push(l[i]);});
+ return C.concat(U).slice(0,8);}
 const f12N=(n,one,many)=>`<b>${fmtN(n||0)}</b> ${n===1?one:many}`;
-function f12Tk(x){const rd=x.platform==='Reddit';
- return `<a class="f12-tk" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="f12-tt">${esc(x.quote)}</span><span class="f12-heat">${rd?f12N(x.score,'upvote','upvotes'):f12N(x.score,'like','likes')} · ${rd?f12N(x.comments,'comment','comments'):f12N(x.comments,'reply','replies')} · ${esc(rd?x.who:'Bluesky, '+x.who)} · ${esc(f12Ago(x.when))} ↗</span></a>`;}
+function f12Tk(x){const rd=x.platform==='Reddit';const n=x.score!=null?`${rd?f12N(x.score,'upvote','upvotes'):f12N(x.score,'like','likes')} · ${rd?f12N(x.comments,'comment','comments'):f12N(x.comments,'reply','replies')}`:'Top this week';
+ return `<a class="f12-tk" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="f12-tt">${esc(x.quote)}</span><span class="f12-heat">${n} · ${esc(rd?x.who:'Bluesky, '+x.who)} · ${esc(f12Ago(x.when))} ↗</span></a>`;}
 function f12Row(x){return `<a class="f12-row" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.t)}</b><span class="f12-m">${esc(x.who||'')}${x.at?' · '+esc(f12Ago(x.at)):''} ↗</span></a>`;}
 function pageHome12(){if(!WX.ok||WX.town!==TOWN.id)loadWX();const tn=TN();const H=f12News();const lead=H[0];const rest=H.slice(1,9);const T=f12Talked();
  const M=upMeets(7).filter(m=>m.hook&&m.hook.kind!=='text').sort((a,b)=>b.hook.w-a.hook.w).slice(0,3).sort((a,b)=>a.date.localeCompare(b.date));
  const city=((LX&&LX.posts)||[]).filter(p=>p.level==='City'||/^(City|Town) of/.test(p.who||'')).slice(0,4);
  const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
  const cityCol=city.length?`<section class="f12-col" aria-labelledby="f12c-h"><h2 class="f12-h" id="f12c-h">From the ${esc(CW1())}<a href="#social">All ›</a></h2>${city.map(p=>`<a class="f12-row" href="${esc(p.url)}" target="_blank" rel="noopener"><b>${esc(p.quote)}</b><span class="f12-m">${esc(p.platform||'')} · ${esc(f12Ago(p.when))} ↗</span></a>`).join('')}</section>`:'';
- const talk=T.length?`<section class="f12-col" aria-labelledby="f12t-h"><h2 class="f12-h" id="f12t-h">Talked about this week<span class="f12-hn">Reddit and Bluesky</span></h2>${T.map(f12Tk).join('')}<p class="f12-note">Ranked by upvotes, likes and comments. Posts are from Reddit and Bluesky, not checked by Agorri.</p></section>`
+ const talk=T.length?`<section class="f12-col" aria-labelledby="f12t-h"><h2 class="f12-h" id="f12t-h">Talked about this week<span class="f12-hn">Reddit and Bluesky</span></h2>${T.map(f12Tk).join('')}<p class="f12-note">${T.some(x=>x.score!=null)?'Ranked by upvotes, likes and comments. ':'In Reddit\u2019s top-of-the-week order. '}Posts are from Reddit and Bluesky, not checked by Agorri.</p></section>`
   :LIVE.on||LIVE.tried?cityCol:`<section class="f12-col" aria-labelledby="f12t-h"><h2 class="f12-h" id="f12t-h">Talked about this week</h2><p class="f12-note">Loading what people are posting about ${esc(tn)}.</p></section>`;
  return `<div class="f12">
  <section class="f12-sec f12-mast"><span class="f12-date">${esc(d)}</span><h1>${esc(tn)} headlines</h1><p>The news and what people are talking about, updated every few minutes. Every item links to its source.</p></section>

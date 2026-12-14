@@ -107,6 +107,13 @@ export function parseReddit(json, src) {
     .map(d => ({ who: 'r/' + (d.subreddit || src.sub), platform: 'Reddit', when: new Date((d.created_utc || 0) * 1000).toISOString(), quote: decode(d.title).slice(0, 300), gist: '', url: 'https://www.reddit.com' + d.permalink, score: d.score || 0, comments: d.num_comments || 0, source: src.id }))
     .filter(x => x.when > '2000').slice(0, Math.max(CAP(src), 25));
 }
+// Reddit's Atom feed: titles and links in Reddit's top order, without counts (rank keeps that order)
+export function parseRedditFeed(xml, src) {
+  return [...xml.matchAll(/<entry[\s>][\s\S]*?<\/entry>/gi)].map((m, i) => {
+    const b = m[0]; const href = (b.match(/<link[^>]*href="([^"]+)"/i) || [])[1] || '';
+    return { who: 'r/' + src.sub, platform: 'Reddit', when: iso(strip(tag(b, 'published')) || strip(tag(b, 'updated'))), quote: strip(tag(b, 'title')).slice(0, 300), gist: '', url: decode(href), score: null, comments: null, rank: i + 1, source: src.id };
+  }).filter(x => x.when && x.quote && /^https:\/\/www\.reddit\.com\//.test(x.url) && !SOCIAL_SKIP.test(x.quote)).slice(0, 25);
+}
 // type "bsky-search": the most-liked Bluesky posts of the past week that match src.q. With BSKY_HANDLE and BSKY_APP_PASSWORD
 // set it searches as that account (Bluesky can require a signed-in search); otherwise the public endpoint.
 let bsTok = { t: '', exp: 0 };
@@ -128,8 +135,12 @@ async function fetchSource(src, env) {
     const tok = await redditToken(env).catch(() => '');
     const u = (tok ? 'https://oauth.reddit.com/r/' : 'https://www.reddit.com/r/') + encodeURIComponent(src.sub) + (tok ? '/top' : '/top.json') + '?t=week&limit=50&raw_json=1';
     const r = await fetch(u, { headers: { 'user-agent': UA, accept: 'application/json', ...(tok ? { authorization: 'Bearer ' + tok } : {}) }, cf: { cacheTtl: 900, cacheEverything: true } });
-    if (!r.ok) throw new Error(src.id + ' ' + r.status);
-    return parseReddit(await r.json(), src);
+    if (r.ok) return parseReddit(await r.json(), src);
+    if (tok) throw new Error(src.id + ' ' + r.status);
+    // without an app key Reddit may refuse the JSON; its top-of-the-week feed still lists the posts in Reddit's own order
+    const f = await fetch('https://www.reddit.com/r/' + encodeURIComponent(src.sub) + '/top/.rss?t=week&limit=25', { headers: { 'user-agent': UA }, cf: { cacheTtl: 900, cacheEverything: true } });
+    if (!f.ok) throw new Error(src.id + ' ' + r.status + '/' + f.status);
+    return parseRedditFeed(await f.text(), src);
   }
   if (src.type === 'bsky-search') {
     const tok = await bskyToken(env).catch(() => '');

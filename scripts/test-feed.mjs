@@ -1,5 +1,5 @@
 // Offline test of functions/api/feed.js with sample upstream responses. Run: node scripts/test-feed.mjs
-import { onRequest, parseRSS, parseAtom, parseBluesky, parseLinks, parseX, parseReddit, parseBskySearch } from '../functions/api/feed.js';
+import { onRequest, parseRSS, parseAtom, parseBluesky, parseLinks, parseX, parseReddit, parseBskySearch, parseRedditFeed } from '../functions/api/feed.js';
 const RSS = `<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>City of Portsmouth</title>
 <item><title>Water main break on South Street</title><link>https://www.portsmouthnh.gov/node/728878</link><description>&lt;p&gt;Expect delays &amp;amp; detours near &lt;b&gt;South St&lt;/b&gt;.&lt;/p&gt;</description><pubDate>Mon, 19 Oct 2026 16:59:42 +0000</pubDate></item>
 <item><title><![CDATA[City of Portsmouth, NH DPW Launches Automated Collection Program]]></title><link>https://www.portsmouthnh.gov/city/news/x</link><description></description><pubDate>Thu, 22 Oct 2026 12:04:53 +0000</pubDate></item>
@@ -73,6 +73,9 @@ t('x: own posts only, no replies or retweets', X.length === 1 && X[0].platform =
 t('x: trailing t.co link trimmed, date parsed', X[0].quote === 'Road closure on Main St tonight' && X[0].when === '2026-10-29T18:00:00.000Z');
 const XF = parseX(XITEMS, { id: 'x-fire', who: 'Nashua Fire', handle: 'NashuaFire' });
 t('x: other field names and handle case work', XF.length === 1 && XF[0].url === 'https://x.com/nashuafire/status/4');
+const RFEED = `<feed xmlns="http://www.w3.org/2005/Atom"><entry><author><name>/u/a</name></author><link href="https://www.reddit.com/r/PortsmouthNH/comments/b1/x/" /><published>2026-12-12T15:00:00+00:00</published><title>Ice skating at Puddle Dock?</title></entry><entry><link href="https://www.reddit.com/r/PortsmouthNH/comments/b2/y/" /><updated>2026-12-11T15:00:00+00:00</updated><title>Snow ban tonight</title></entry></feed>`;
+const rf = parseRedditFeed(RFEED, { id: 'rf', sub: 'PortsmouthNH' });
+t('reddit feed: posts in Reddit\'s top order, without counts', rf.length === 2 && rf[0].rank === 1 && rf[0].score === null && rf[1].quote === 'Snow ban tonight' && rf[0].who === 'r/PortsmouthNH');
 // social: Reddit's top of the week and Bluesky search, with engagement counts
 const RD = { data: { children: [
   { data: { title: 'Market Square &amp; the new crosswalk', permalink: '/r/PortsmouthNH/comments/a1/x/', subreddit: 'PortsmouthNH', score: 312, num_comments: 88, created_utc: 1765700000 } },
