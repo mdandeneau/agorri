@@ -152,7 +152,7 @@ for (const t of towns) {
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) out.push('shows ' + w);
         if (/—/.test(txt)) out.push('em dash');
         // headlines in Around Town are other people's words; the wording check is for Agorri's own
-        if (isTown) { const own = [...app.querySelectorAll('.fp-main, .fp-recs, .fp-foot')].map(e => e.innerText).join('\n'); const m = own.match(/[^.\n]*\b(the city|City Hall|city's|city (& roads|notices|officials))\b[^.\n]*/i); if (m) out.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
+        if (isTown) { const own = [...app.querySelectorAll('.fp-top, .fp-main, .fp-recs, .fp-foot')].map(e => e.innerText).join('\n'); const m = own.match(/[^.\n]*\b(the city|City Hall|city's|city (& roads|notices|officials))\b[^.\n]*/i); if (m) out.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
         if (!document.body.classList.contains('l11') || !shown(document.getElementById('fphead'))) out.push('the front-page header is not showing');
         if (shown(document.getElementById('tbar')) || shown(document.getElementById('side'))) out.push('the old top bar or sidebar is still showing');
         const nav = [...document.querySelectorAll('#fp-nav a.fp-nl')].map(a => a.textContent.trim()); if (nav.join('|') !== 'Issues|Records|Talk|Around Town|Vote') out.push('the header links are ' + nav.join(', '));
@@ -176,6 +176,24 @@ for (const t of towns) {
         [lane('.fp-lead h2, .fp-sec h3'), lane('.fp-alerts .fp-list b'), lane('.fp-civic .fp-list b'), lane('.fp-row .t')].forEach((L, k) => L.forEach(x => { if (seen.has(x) && seen.get(x) !== k) out.push('the same item is in two lanes: "' + x.slice(0, 60) + '"'); seen.set(x, k); }));
         if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');
         const links = [...new Set([...document.querySelectorAll('#app a[href^="#"], #fphead a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
+        // on a wide screen the masthead runs across the top, with the side rail on the left of the decisions under it
+        { const rl = app.querySelector('.fp-rail'), lf = app.querySelector('.fp-left'), ms = app.querySelector('.fp-top .fp-mast');
+          if (!rl || !lf || !ms) out.push('the masthead, the decisions column or the side rail is missing');
+          else { const a = rl.getBoundingClientRect(), b = lf.getBoundingClientRect(), m = ms.getBoundingClientRect(); if (a.right > b.left + 1) out.push('the side rail is not on the left of the decisions'); if (m.bottom > Math.min(a.top, b.top) + 1) out.push('the masthead does not sit above both columns'); if (b.width < a.width * 1.5) out.push('the decisions column is not the wide one'); } }
+        // Around Town chips, like the ones on the daily Home's strip: All comes first and starts lit, a chip is only there when it
+        // has rows behind it, every chip shows one to six rows with a link on, and no chip brings in an item from another lane
+        { const chips = [...app.querySelectorAll('.fp-chips button')], names = chips.map(b => b.textContent.trim()); const taken = new Set([...lane('.fp-lead h2, .fp-sec h3'), ...lane('.fp-alerts .fp-list b'), ...lane('.fp-civic .fp-list b')]);
+          if (chips.length) { if (names[0] !== 'All' || !chips[0].classList.contains('on') || chips[0].getAttribute('aria-pressed') !== 'true') out.push('the Around Town chips do not start on All');
+            if (chips.length < 3) out.push('only ' + chips.length + ' Around Town chips; with one kind to show there should be none');
+            const odd = names.filter(n => !['All', 'Today', 'Events', 'Sports', 'Business', 'News', 'Community'].includes(n)); if (odd.length) out.push('unknown Around Town chips: ' + odd.join(', '));
+            for (const b of chips) { const nm = b.textContent.trim(); b.click(); const rows = [...app.querySelectorAll('#fp-around .fp-row .t')].map(e => e.textContent.trim().toLowerCase()); const lit = [...app.querySelectorAll('.fp-chips button.on')].map(x => x.textContent.trim()).join(','); const more = app.querySelector('#fp-around .fp-more');
+              if (rows.length < 1 || rows.length > 6) out.push('the ' + nm + ' chip shows ' + rows.length + ' rows');
+              if (new Set(rows).size !== rows.length) out.push('the ' + nm + ' chip shows the same row twice');
+              if (lit !== nm) out.push('after choosing ' + nm + ' the lit chip is ' + (lit || 'none'));
+              if (!more) out.push('the ' + nm + ' chip has no link on'); else links.push(more.getAttribute('href').slice(1));
+              rows.filter(x => taken.has(x)).forEach(x => out.push('the ' + nm + ' chip repeats an item from another lane: "' + x.slice(0, 60) + '"'));
+              const bt = app.querySelector('#fp-around').innerText; for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', 'null ·', '· null']) if (bt.includes(w)) out.push('the ' + nm + ' chip shows ' + w); if (/—/.test(bt)) out.push('the ' + nm + ' chip shows an em dash'); }
+            chips[0].click(); } }
         S.layout = keep; route();
         const row = [...document.querySelector('#tbar .tb-row').children].map(e => e.id).filter(Boolean).join(','); const back = [];
         if (document.body.classList.contains('l11') || !document.getElementById('fphead').hidden) back.push('switching back left the front-page header on');
@@ -211,7 +229,7 @@ for (const t of towns) {
         const below = await page.evaluate(async ({ need, w }) => { const keep = S.layout; S.layout = '11'; location.hash = '#home'; route(); scrollTo(0, 0); await document.fonts.ready; await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))); const out = [];
           const shown = e => !!e && getComputedStyle(e).display !== 'none' && e.getClientRects().length > 0; const alerts = document.querySelectorAll('#app .fp-alerts .fp-list > li').length > 0;
           for (const s of need) { if ((s === '.fp-alerts' || s === '#fp-abar') && !alerts) continue; const e = document.querySelector('#app ' + s); if (!shown(e)) { out.push(s + ' is not showing'); continue; } const b = Math.round(e.getBoundingClientRect().bottom); if (b > innerHeight) out.push(s + ' ends at ' + b + 'px, below the fold at ' + innerHeight + 'px'); }
-          if (w < 600) { if (!shown(document.querySelector('#fphead .fp-burger'))) out.push('the menu button is not showing'); if (shown(document.getElementById('fp-nav'))) out.push('the header links are open before the menu is'); if (shown(document.getElementById('fp-alist'))) out.push('the alerts bar starts open'); if (shown(document.querySelector('#app .fp-alerts'))) out.push('the alerts card shows as well as the alerts bar'); }
+          if (w < 600) { if (!shown(document.querySelector('#fphead .fp-burger'))) out.push('the menu button is not showing'); if (shown(document.getElementById('fp-nav'))) out.push('the header links are open before the menu is'); if (shown(document.getElementById('fp-alist'))) out.push('the alerts bar starts open'); if (shown(document.querySelector('#app .fp-alerts'))) out.push('the alerts card shows as well as the alerts bar'); const rl = document.querySelector('#app .fp-rail'), lf = document.querySelector('#app .fp-left'); if (rl && lf && rl.getBoundingClientRect().top < lf.getBoundingClientRect().bottom - 1) out.push('on a phone the dates and the digest come before the decisions'); }
           if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');
           S.layout = keep; route(); return out; }, { need, w });
         below.forEach(c => problems.push(`${label}/layout 11 home at ${w} by ${h}: ${c}`));
