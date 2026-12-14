@@ -1,7 +1,8 @@
 // /api/follow : email updates on starred items (see lib/follow.js for what triggers an email).
 // POST {action, key, ...} from the page. `key` is a random secret the browser keeps; it ties that browser to one email.
-//   start    {email, town, refs[]}  turn on email updates: saves the stars and sends a confirmation email (nothing else
-//                                   is ever sent to an address until its owner taps the link)
+//   start    {email, town, refs[], purpose?}  turn on email updates: saves the stars and sends a confirmation email (nothing
+//                                   else is ever sent to an address until its owner taps the link). purpose 'borrow' words
+//                                   the email for the borrow board, which uses the same confirmed address for replies
 //   follow   {town, ref}            add one star          unfollow {town, ref}   remove one star
 //   status   {}                     none | pending | on   resend  {}             send the confirmation again
 //   stop     {}                     stop all emails to this address and forget its stars
@@ -10,7 +11,7 @@
 // Needs the DB binding and, to send, RESEND_API_KEY. NOTIFY_FROM sets the sender (a verified domain in Resend, for
 // example "Agorri <updates@agorri.com>"); without a verified domain Resend only delivers to the Resend account's owner.
 import { getSalt } from '../../lib/salt.js';
-import { ensureSchema, clean, esc, hash, randomToken, validEmail, maskEmail, cleanRef, confirmEmail, sendMail, page } from '../../lib/follow.js';
+import { ensureSchema, clean, esc, hash, randomToken, validEmail, maskEmail, cleanRef, confirmEmail, sendMail, page, PURPOSES } from '../../lib/follow.js';
 
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const MAX_FOLLOWS = 300;
@@ -37,12 +38,13 @@ async function stash(env, d, town, ref, add) {
   await env.DB.prepare('UPDATE mail_devices SET pending = ? WHERE key_hash = ?').bind(JSON.stringify(p), d.key_hash).run();
 }
 
-async function sendConfirm(env, request, d, label) {
+async function sendConfirm(env, request, d, label, purpose, town) {
   const dayAgo = new Date(Date.now() - 864e5).toISOString();
   const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM mail_log WHERE sub_id = ? AND kind = 'confirm' AND at > ?").bind(d.sub_id, dayAgo).first();
   if (n && n.n >= 3) return { error: 'We already sent a few confirmation emails today. Check your inbox and spam folder.' };
   const site = new URL(request.url).origin;
-  const r = await sendMail(env, d.email, confirmEmail(site, `${site}/api/follow?confirm=${d.confirm_token}`, label));
+  const extra = PURPOSES[purpose] ? `&for=${purpose}${town ? '&town=' + encodeURIComponent(town) : ''}` : '';
+  const r = await sendMail(env, d.email, confirmEmail(site, `${site}/api/follow?confirm=${d.confirm_token}${extra}`, label, purpose));
   if (r !== true) return { error: 'We couldn’t send the email just now. Try again later.', why: r.error };
   await env.DB.prepare("INSERT INTO mail_log (sub_id, kind, at) VALUES (?, 'confirm', ?)").bind(d.sub_id, new Date().toISOString()).run();
   return { ok: true };
@@ -67,6 +69,8 @@ export async function onRequest(context) {
     for (const x of p) { const r = cleanRef(x); if (r && x.town) await addFollow(env, d.sub_id, x.town, r); }
     await env.DB.prepare('UPDATE mail_devices SET pending = NULL WHERE key_hash = ?').bind(d.key_hash).run();
     const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM mail_follows WHERE sub_id = ?').bind(d.sub_id).first();
+    const tw = clean(url.searchParams.get('town'), 60).replace(/[^a-z0-9-]/g, '');
+    if (url.searchParams.get('for') === 'borrow') return page('Your email is confirmed', '<p>You can post on the borrow board and message neighbors about theirs. They answer by email through Agorri, and your address stays hidden until you reply to someone.</p>', home + (tw ? tw + '#borrow' : ''));
     return page('Email updates are on', `<p>You’ll get an email when something you starred changes, and a reminder before dated events. ${n && n.n ? `You’re following ${n.n} thing${n.n === 1 ? '' : 's'}.` : ''} Star more on Agorri and they’re added automatically.</p>`, home);
   }
   const ut = url.searchParams.get('u');
@@ -132,7 +136,7 @@ export async function onRequest(context) {
     }
     if (live) return json({ ok: true, status: 'on', email: maskEmail(email) });
     if (d.status === 'stopped') await env.DB.prepare("UPDATE mail_subscribers SET status = 'pending' WHERE id = ?").bind(s.id).run();
-    const sent = await sendConfirm(env, request, d, refs[0] && refs[0].label);
+    const sent = await sendConfirm(env, request, d, refs[0] && refs[0].label, clean(b.purpose, 20), town);
     if (sent.error) return json({ ok: false, status: 'pending', email: maskEmail(email), error: sent.error, ...(sent.why ? { why: sent.why } : {}) }, sent.why ? 502 : 429);
     return json({ ok: true, status: 'pending', email: maskEmail(email) });
   }
@@ -149,7 +153,7 @@ export async function onRequest(context) {
   }
   if (act === 'resend') {
     if (d.confirmed) return json({ ok: true, status: 'on', email: maskEmail(d.email) });
-    const sent = await sendConfirm(env, request, d);
+    const sent = await sendConfirm(env, request, d, '', clean(b.purpose, 20), town);
     return json({ ok: !sent.error, status: 'pending', email: maskEmail(d.email), ...(sent.error ? { error: sent.error } : {}) }, sent.error ? 429 : 200);
   }
   if (act === 'stop') {

@@ -1078,6 +1078,38 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 /* meeting hooks: what is at stake, the figure in bold */
 .mh-f{color:var(--accent-soft-ink);font-weight:800}
 .mh-lead{margin:2px 0 0;font-size:18px;font-weight:650;line-height:1.35;color:var(--ink)}
+/* Borrow your neighbor's ___ (Local) */
+.bw{display:flex;flex-direction:column;gap:12px}
+.bw-beta{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-soft-ink);background:var(--accent-soft);border-radius:999px;padding:2px 8px}
+.bw-blank{display:inline-block;width:2.4em;border-bottom:3px solid currentColor;transform:translateY(-.14em);margin-left:.06em}
+.bw-all{white-space:nowrap;text-decoration:none}
+.bw-lede{margin:0;color:var(--ink2)}
+.bw-f{display:flex;flex-direction:column;gap:10px}
+.bw-seg{display:inline-flex;align-self:flex-start;background:var(--soft);border-radius:999px;padding:3px;gap:2px}
+.bw-seg button{border:0;background:none;padding:6px 14px;border-radius:999px;font:inherit;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer;min-height:34px}
+.bw-seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.bw-q{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-family:var(--l2f,inherit);font-size:24px;font-weight:800;letter-spacing:-.015em;color:var(--ink);line-height:1.25}
+.bw-q input{flex:1;min-width:150px;font:inherit;font-weight:700;border:0;border-bottom:2px solid var(--line);border-radius:0;background:transparent;padding:2px 2px 4px;height:auto;color:var(--accent-soft-ink);box-shadow:none}
+.bw-q input:focus{outline:none;border-bottom-color:var(--accent)}
+.bw-q input::placeholder{color:var(--muted);font-weight:600}
+.bw-more{display:grid;grid-template-columns:3fr 2fr;gap:8px}
+.bw-go{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bw-go .muted{font-size:13px;flex:1;min-width:200px;line-height:1.4}
+.bw-list{display:flex;flex-direction:column}
+.bw-i{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.bw-ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.bw-ic svg{width:18px;height:18px}
+.bw-ic.ask{background:var(--accent-soft);color:var(--accent-soft-ink)}
+.bw-ic.offer{background:color-mix(in srgb,#2E8B57 16%,var(--surface));color:color-mix(in srgb,#2E8B57 72%,var(--ink))}
+.bw-b{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.bw-t{margin:0;font-size:15.5px;color:var(--ink);overflow-wrap:anywhere}
+.bw-n{margin:0;font-size:14px;color:var(--ink2);overflow-wrap:anywhere}
+.bw-m{font-size:13px;color:var(--muted)}
+.bw-a{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none}
+.bw-rep{font-size:12.5px;color:var(--muted)}
+.bw-empty{margin:0;padding:14px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px}
+.bw-rules{display:grid;grid-template-columns:1fr 1fr;gap:18px}.bw-rules>div{display:flex;flex-direction:column;gap:8px}.bw-rules h3{margin:0}
+.bw-rules ol,.bw-rules ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink2)}
+@media (max-width:640px){.bw-more{grid-template-columns:1fr}.bw-q{font-size:20px}.bw-rules{grid-template-columns:1fr}.bw-i{flex-wrap:wrap}.bw-a{flex-direction:row;align-items:center;width:100%;padding-left:48px}}
 .hc-l{font-size:13px;color:var(--muted);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .hc-s{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .hc.t-weather,.hc.t-road{--tone:var(--amber);--tone-soft:var(--amber-soft);--tone-ink:var(--amber-ink)}
@@ -2979,6 +3011,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  else if(h==='town'){html=pageTown();active='lookup';}
  else if(h==='safety'||h==='safety-log'||h==='safety-latest'){html=pageSafety();active='safety';}
  else if(h==='local'){html=pageLocal();active='local';}
+ else if(h==='borrow'){html=pageBorrow();active='local';}
  else if(h==='events'){html=pageEvents();active='local';}
  else if(h==='social'){html=pageSocial2();active='talk';}
  else if(h==='business'){html=pageBusiness();active='business';}
@@ -3203,6 +3236,7 @@ function pageLocal(){if(!LX)return `<section class="stack"><h1>Local</h1><p clas
  return `<section class="stack" style="gap:4px"><h1>Local</h1><p class="muted">Events, ${CW1()} notices, estate sales and auctions, and Election Day. Every item links to its source. Business and housing, police and fire, and parks each have their own tab.</p></section>
  <div class="cols"><div class="main">
   ${electionCard()}
+  ${bwSection()}
   <div class="sec"><h2>Going on</h2><span class="muted">${upcomingEvents().length} events</span></div>
   <div class="ols">${moreList(upcomingEvents().map(evRow),5,'','','events')}</div>
   <p class="muted">${esc(LX.eventsNote||'')}</p>
@@ -3214,6 +3248,70 @@ function pageLocal(){if(!LX)return `<section class="stack"><h1>Local</h1><p clas
   <div class="notconn stack" style="gap:6px">${LX.notHere.map(n=>`<span><b>${esc(n.title)}.</b> ${esc(n.text)}${n.url?` <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.label||'source')} ↗</a>`:''}</span>`).join('')}<span><b>Obituaries and letters.</b> Out of scope on purpose.</span></div>`:''}
   <p class="muted">Sources: ${LX.newsSources.filter(s=>s.status==='used').map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}. Updated ${fmtD(LX.as_of)}.</p>
  </div></div>${foot()}`;}
+/* ================= Borrow your neighbor's ___ (Local, beta) =================
+   A lending board for residents: ask to borrow something, or offer something to lend. Free, between neighbors: no
+   money, sales or services. Posting and messaging need an address check and a confirmed email. Neighbors answer by
+   email through Agorri (functions/api/borrow.js, lib/relay.js), so no email address or phone number is on the page. */
+var BW={town:'',items:null,busy:false,kind:'ask',f:'all'};
+const BW_EX=['ladder','tile saw','pressure washer','kayak','folding tables','carpet cleaner','snowblower','stroller','air mattress','post hole digger','leaf blower','camping tent'];
+const BW_I={ask:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',offer:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 22V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg>'};
+const bwEx=()=>BW_EX[new Date().getDate()%BW_EX.length];
+const bwList=()=>(BW.town===TOWN.id&&BW.items)||[];
+async function bwLoad(force){if(ISSTATE())return;if(!OWNHOST){if(BW.town!==TOWN.id){BW.town=TOWN.id;BW.items=[];}return;}if(BW.busy||(!force&&BW.town===TOWN.id&&BW.items))return;BW.busy=true;BW.town=TOWN.id;
+ try{const r=await fetch('/api/borrow?town='+encodeURIComponent(TOWN.id),{headers:{'x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},cache:'no-store'});const j=await r.json().catch(()=>({}));BW.items=r.ok?(j.items||[]):[];}catch(e){BW.items=[];}
+ BW.busy=false;const h=(location.hash||'#home').slice(1);if(h==='local'||h==='borrow')rerender();}
+async function bwApi(body){try{const r=await fetch('/api/borrow',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,key:mailKey(),...body})});const j=await r.json().catch(()=>({}));return {...j,ok:r.ok&&j.ok!==false,status:r.status};}catch(e){return {ok:false,error:'Could not reach Agorri. Try again in a minute.'};}}
+function bwRow(x){const ask=x.kind==='ask';
+ return `<article class="bw-i"><span class="bw-ic ${ask?'ask':'offer'}" aria-hidden="true">${ask?BW_I.ask:BW_I.offer}</span><div class="bw-b"><p class="bw-t">${ask?`Can I borrow your <b>${esc(x.item)}</b>?`:`You can borrow my <b>${esc(x.item)}</b>`}</p>${x.note?`<p class="bw-n">${esc(x.note)}</p>`:''}<span class="bw-m">${esc(x.by)}${x.area?' · '+esc(x.area):''} · ${ago(x.at)}</span></div>
+ <div class="bw-a">${x.mine?`<span class="muted">Yours</span><button type="button" class="btn sm" data-bwclose="${x.id}">Close</button>`:`<button type="button" class="btn sm primary" data-bwmsg="${x.id}">${ask?'I can lend one':'Ask to borrow'}</button><button type="button" class="linkish bw-rep" data-bwrep="${x.id}">Report</button>`}</div></article>`;}
+function bwForm(){const ask=BW.kind==='ask';
+ return `<form class="bw-f" id="bwform" novalidate><p class="bw-lede">A ladder for a weekend, a tile saw for one job. Ask to borrow, or offer what you can lend.</p><div class="bw-seg" role="group" aria-label="Borrow or lend"><button type="button" data-bwk="ask" class="${ask?'on':''}" aria-pressed="${ask}">I want to borrow</button><button type="button" data-bwk="offer" class="${ask?'':'on'}" aria-pressed="${!ask}">I can lend</button></div>
+ <label class="bw-q" for="bw-item"><span id="bw-lead">${ask?'Borrow your neighbor’s':'Lend your'}</span><input id="bw-item" name="item" maxlength="60" autocomplete="off" placeholder="${esc(bwEx())}"></label>
+ <div class="bw-more"><label class="sr" for="bw-note">Details</label><input id="bw-note" name="note" maxlength="300" placeholder="${ask?'When and for how long, like: this Saturday morning':'Anything to know, like: weekends only'}"><label class="sr" for="bw-area">Neighborhood</label><input id="bw-area" name="area" maxlength="40" placeholder="Neighborhood, not your address (optional)"></div>
+ <div class="bw-go"><button class="btn primary" type="submit" id="bw-send">${ask?'Ask neighbors':'Offer it'}</button><span class="muted">Neighbors answer by email through Agorri, and your email stays hidden until you reply to one.</span></div><p id="bw-err" class="tkc-err" hidden></p></form>`;}
+function bwEmpty(){return `<p class="bw-empty">Nothing listed in ${esc(TN())} yet. Be the first: ask for something you need for a weekend, or offer something that sits in your garage.</p>`;}
+/* the Local page's section: the form and the three newest listings */
+function bwSection(){if(ISSTATE())return '';bwLoad();const L=bwList();
+ return `<section class="card bw" id="borrow-sec" aria-labelledby="bw-h"><h2 class="sr" id="bw-h">Borrow your neighbor’s anything</h2><div class="between" style="flex-wrap:nowrap;align-items:center"><span class="bw-beta">Beta · Free, between residents</span><a class="muted bw-all" href="#borrow">${L.length?'All '+L.length:'How it works'} ›</a></div>
+ ${bwForm()}${L.length?`<div class="bw-list">${L.slice(0,3).map(bwRow).join('')}</div>${L.length>3?`<a class="ac-more" href="#borrow">See all ${L.length} ›</a>`:''}`:bwEmpty()}</section>`;}
+function pageBorrow(){if(ISSTATE())return pageLocal();bwLoad();const L=bwList();const F=BW.f;const show=L.filter(x=>F==='all'||x.kind===F);
+ return `<section class="stack" style="gap:6px"><a href="#local" class="muted" style="text-decoration:none">‹ Local</a><h1 class="sr">Borrow your neighbor’s anything</h1></section>
+ <div class="cols"><div class="main">
+  <section class="card bw"><span class="bw-beta">Beta · Free, between residents</span>${bwForm()}</section>
+  <div class="sec"><h2>Listed now</h2><span class="muted">${L.length} open</span></div>
+  ${L.length?`<div class="chips" role="group" aria-label="Show">${[['all','All'],['ask','Wants to borrow'],['offer','Can lend']].map(([k,l])=>`<button type="button" data-bwf="${k}" class="${F===k?'on':''}" aria-pressed="${F===k}">${l}</button>`).join('')}</div>`:''}
+  ${show.length?`<div class="bw-list">${show.map(bwRow).join('')}</div>`:bwEmpty()}
+  <section class="card bw-rules"><div><h3>How it works</h3><ol><li>Check your address and confirm your email, once.</li><li>Post what you need, or what you can lend.</li><li>Neighbors answer by email through Agorri. Your email stays hidden until you reply to someone.</li><li>A listing closes after 30 days, or when you close it.</li></ol></div>
+  <div><h3>House rules</h3><ul><li>Lending only, and free: no money, sales, rentals or services. To sell something, use Buy, sell, free in <a href="#neighbors">Talk</a>.</li><li>No phone numbers, emails or links in listings.</li><li>Meet on a porch or in a public place, and look the item over together.</li><li>Return things on time, as you found them.</li><li>Report anything that is not a lending post. Three reports hide it until a person looks.</li></ul></div></section>
+ </div></div>${foot()}`;}
+function bwErr(m){const e=$('bw-err');if(e){e.hidden=!m;e.textContent=m||'';}}
+async function bwPost(d){if(!S.verified){needVerify(()=>bwPost(d));return;}
+ const b=$('bw-send');if(b)b.disabled=true;const r=await bwApi({action:'post',...d});if(b)b.disabled=false;
+ if(r.need==='verify'){needVerify(()=>bwPost(d));return;}if(r.need==='email'){bwEmail(()=>bwPost(d));return;}
+ if(!r.ok){bwErr(r.error||'Could not post that. Try again in a minute.');return;}
+ BW.items=[r.item,...bwList()];BW.town=TOWN.id;toast('Posted. Neighbors can answer by email.');rerender();}
+/* neighbors answer by email, so a poster or sender confirms an email first (the same one email updates use) */
+function bwEmail(next){const st=S.mail&&S.mail.status;
+ openSheet(`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>${st==='pending'?'Check your inbox':'Confirm your email'}</h2><button class="x" data-close aria-label="Close">×</button></div>
+ ${st==='pending'?`<p>We sent a link to <b>${esc(S.mail.email||'your email')}</b>. Tap it, then come back and try again.</p><div class="row" style="gap:8px"><button class="btn primary" data-bwretry>I tapped the link</button><button type="button" class="btn" data-mail="resend">Send it again</button></div>`
+ :`<p>Neighbors answer by email through Agorri. We send a link to confirm your email. It is never shown on the page, and a neighbor sees it only if you reply to them.</p><form id="bwmail" class="row" style="gap:8px;flex-wrap:wrap"><label for="bwm-e" class="sr">Email address</label><input id="bwm-e" type="email" required autocomplete="email" placeholder="you@example.com" style="height:44px;max-width:300px"><button class="btn primary" type="submit">Send the link</button></form><p id="bwm-err" class="tkc-err" hidden></p>`}`);
+ BW.next=next;}
+document.addEventListener('click',e=>{const k=e.target.closest('[data-bwk]');if(k){BW.kind=k.dataset.bwk;const ask=BW.kind==='ask';document.querySelectorAll('[data-bwk]').forEach(x=>{const on=x.dataset.bwk===BW.kind;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});const l=$('bw-lead');if(l)l.textContent=ask?'Borrow your neighbor’s':'Lend your';const n=$('bw-note');if(n)n.placeholder=ask?'When and for how long, like: this Saturday morning':'Anything to know, like: weekends only';const b=$('bw-send');if(b)b.textContent=ask?'Ask neighbors':'Offer it';return;}
+ const f=e.target.closest('[data-bwf]');if(f){BW.f=f.dataset.bwf;rerender();return;}
+ if(e.target.closest('[data-bwretry]')){closeSheet();mailApi({action:'status'}).then(()=>{const n=BW.next;BW.next=null;if(n)n();});return;}
+ const c=e.target.closest('[data-bwclose]');if(c){const id=+c.dataset.bwclose;bwApi({action:'close',id}).then(r=>{if(r.ok){BW.items=bwList().filter(x=>x.id!==id);toast('Closed. No more messages will come for it.');rerender();}else toast(r.error||'Could not close it. Try again.');});return;}
+ const m=e.target.closest('[data-bwmsg]');if(m){const x=bwList().find(y=>y.id===+m.dataset.bwmsg);if(!x)return;const go=()=>bwMsg(x);if(!S.verified){needVerify(go);return;}go();return;}
+ const rp=e.target.closest('[data-bwrep]');if(rp){const id=+rp.dataset.bwrep;openSheet(`<div class="between" style="flex-wrap:nowrap"><h2>Report this listing</h2><button class="x" data-close aria-label="Close">×</button></div><form id="bwrep" data-id="${id}" class="stack" style="gap:8px">${['Not a lending post','Selling or advertising','Harassment','Personal information','Something else'].map((r,i)=>`<label class="row" style="gap:8px"><input type="radio" name="r" value="${r}"${i?'':' checked'}> ${r}</label>`).join('')}<div><button class="btn primary" type="submit">Report</button></div></form>`);}});
+function bwMsg(x){const ask=x.kind==='ask';
+ openSheet(`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>${ask?`Lend your ${esc(x.item)}`:`Ask to borrow the ${esc(x.item)}`}</h2><button class="x" data-close aria-label="Close">×</button></div>
+ <p class="muted">To ${esc(x.by)}${x.area?', '+esc(x.area):''}. Your message goes to them by email. If they reply, it comes to your email, and only then do they see your email address.</p>
+ <form id="bwmsg" data-id="${x.id}" class="stack" style="gap:8px"><label for="bwm-t" class="sr">Message</label><textarea id="bwm-t" rows="4" maxlength="800" placeholder="${ask?'What you have and when it works, like: Mine is a 24-foot ladder. Saturday morning works.':'When you would like it and for how long, like: Could I borrow it Saturday for two hours?'}"></textarea><p id="bwm-err" class="tkc-err" hidden></p><div><button class="btn primary" type="submit">Send</button></div></form>`);
+ setTimeout(()=>{const t=$('bwm-t');if(t)t.focus();},30);}
+document.addEventListener('submit',async e=>{const f=e.target;if(!f||!f.id||!/^bw/.test(f.id))return;e.preventDefault();
+ if(f.id==='bwform'){const item=($('bw-item').value||'').trim();if(item.length<2){bwErr('Fill in the blank: what do you want to '+(BW.kind==='ask'?'borrow':'lend')+'?');$('bw-item').focus();return;}bwErr('');bwPost({kind:BW.kind,item,note:($('bw-note').value||'').trim(),area:($('bw-area').value||'').trim()});return;}
+ if(f.id==='bwmail'){const em=($('bwm-e').value||'').trim();const er=$('bwm-err');const r=await mailApi({action:'start',email:em,refs:[],purpose:'borrow'});if(r.error){if(er){er.hidden=false;er.textContent=r.error;}return;}if(S.mail.status==='on'){closeSheet();const n=BW.next;BW.next=null;if(n)n();return;}bwEmail(BW.next);return;}
+ if(f.id==='bwmsg'){const text=($('bwm-t').value||'').trim();const er=$('bwm-err');const id=+f.dataset.id;const r=await bwApi({action:'message',id,text});if(r.need==='verify'){closeSheet();needVerify(()=>bwMsg(bwList().find(x=>x.id===id)));return;}if(r.need==='email'){bwEmail(()=>{const x=bwList().find(y=>y.id===id);if(x)bwMsg(x);});return;}if(!r.ok){if(er){er.hidden=false;er.textContent=r.error||'Could not send that. Try again in a minute.';}return;}closeSheet();toast('Sent. Their reply will come to your email.');return;}
+ if(f.id==='bwrep'){const id=+f.dataset.id;const reason=(new FormData(f).get('r')||'Something else').toString();await bwApi({action:'report',id,reason});closeSheet();toast('Thanks. Three reports hide a listing until a person looks at it.');}});
 const PLAT={Facebook:'fb',X:'px',Instagram:'ig',YouTube:'yt',Bluesky:'bs',Web:'web',Email:'email',Alerts:'alerts'};
 function acctChips(list){return `<div class="acct">${list.map(a=>`<a class="${PLAT[a.platform]||'web'}" href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.name)}"><i></i>${esc(a.platform)}${a.platform==='Web'||a.platform==='Email'||a.platform==='Alerts'?': '+esc(a.name):''}</a>`).join('')}</div>`;}
 const SOC={sort:'who',dir:1,plat:'All',level:'City',type:'Official'};
@@ -5428,7 +5526,7 @@ function X8(){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);const has=k=>!!(LX&&LX[k
   {id:'safety',name:'Safety',ic:'safety',d:"Police and fire activity from the departments' own logs and releases",pages:[['safety','Police and fire',/^safety-/]]},
   {id:'housing',name:'Housing and business',ic:'housing',d:has('construction')?'Home prices and sales, what is being built, jobs, and businesses opening and closing':'Home prices and sales, jobs, and businesses opening and closing',pages:[['housing','Housing'],...(has('construction')?[['construction','New construction']]:[]),['business','Business'],...(LX&&LX.biz&&bizJob(LX.biz.jobs)?[['jobs','Jobs']]:[])]},
   {id:'parks',name:'Parks and roads',ic:'parks',d:'Parks, fields and programs, plus roads, trash and water',pages:[['parks','Parks and public works']]},
-  {id:'life',name:'Events and local life',ic:'local',d:'Events, local news and notices, sports, and sales and auctions',pages:[['local','Local'],['events','Events'],...(has('sports')?[['sports','Sports']]:[]),...(has('market')?[['market','Buy and sell']]:[]),...(has('faith')?[['faith','Faith']]:[])]},
+  {id:'life',name:'Events and local life',ic:'local',d:ISSTATE()?'Events, local news and notices, sports, and sales and auctions':'Events, local news and notices, borrowing from neighbors, sports, and sales and auctions',pages:[['local','Local'],...(ISSTATE()?[]:[['borrow','Borrow from a neighbor']]),['events','Events'],...(has('sports')?[['sports','Sports']]:[]),...(has('market')?[['market','Buy and sell']]:[]),...(has('faith')?[['faith','Faith']]:[])]},
   {id:'gov',name:'Officials and elections',ic:'election',d:'Who represents you at every level, voters, and what is on the ballot',pages:[['officials',T?'Town officials':'City officials',/^official-/],['beyond','Your representatives',/^person-/],['town','Voters'],['election','Vote',/^(vote|candidates|where|candidate-.+)$/]]}];}
 const DEC8=()=>[['issues','Being decided'],['record','Meeting record'],['around','Around town']];
 function t8(h){if(/^(issues|issue-.+|record|around|b?meeting-.+|decision-.+)$/.test(h))return 'dec';const x=X8().find(x=>x.pages.some(p=>p[0]===h||(p[2]&&p[2].test(h))));return x?x.id:'';}

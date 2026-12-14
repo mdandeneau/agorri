@@ -58,3 +58,8 @@ CREATE TABLE IF NOT EXISTS mail_follows (id INTEGER PRIMARY KEY AUTOINCREMENT, s
 CREATE TABLE IF NOT EXISTS mail_log (id INTEGER PRIMARY KEY AUTOINCREMENT, sub_id INTEGER, ip TEXT, kind TEXT NOT NULL, at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS view_counts (town TEXT NOT NULL, ref_t TEXT NOT NULL, ref_id TEXT NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (town, ref_t, ref_id, day));
 CREATE TABLE IF NOT EXISTS view_seen (author TEXT NOT NULL, town TEXT NOT NULL, ref_t TEXT NOT NULL, ref_id TEXT NOT NULL, day TEXT NOT NULL, ip TEXT, PRIMARY KEY (author, town, ref_t, ref_id, day));
+-- The borrow board (also created automatically by /api/borrow)
+CREATE TABLE IF NOT EXISTS borrow_items (id INTEGER PRIMARY KEY AUTOINCREMENT, town TEXT NOT NULL, author TEXT NOT NULL, sub_id INTEGER NOT NULL, kind TEXT NOT NULL, item TEXT NOT NULL, note TEXT, area TEXT, status TEXT NOT NULL DEFAULT 'open', hidden INTEGER NOT NULL DEFAULT 0, reports INTEGER NOT NULL DEFAULT 0, msgs INTEGER NOT NULL DEFAULT 0, token TEXT NOT NULL UNIQUE, ip TEXT, created TEXT NOT NULL, closed TEXT);
+CREATE INDEX IF NOT EXISTS borrow_town ON borrow_items (town, status, created);
+CREATE TABLE IF NOT EXISTS borrow_log (id INTEGER PRIMARY KEY AUTOINCREMENT, item_id INTEGER, author TEXT, ip TEXT, kind TEXT NOT NULL, token TEXT, reason TEXT, at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS borrow_blocks (sub_id INTEGER NOT NULL, author TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (sub_id, author));
