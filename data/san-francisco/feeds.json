@@ -38,6 +38,34 @@
    "tag": "safety",
    "level": "City",
    "kind": "official"
+  },
+  {
+   "id": "news-mission-local",
+   "who": "Mission Local",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://missionlocal.org/feed/",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "news-sf-standard",
+   "who": "The San Francisco Standard",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://sfstandard.com/feed/",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "social-r-sanfrancisco",
+   "who": "r/sanfrancisco",
+   "platform": "Reddit",
+   "type": "reddit",
+   "sub": "sanfrancisco",
+   "tag": "social"
   }
  ]
 }

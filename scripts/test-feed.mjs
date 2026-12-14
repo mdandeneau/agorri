@@ -1,5 +1,5 @@
 // Offline test of functions/api/feed.js with sample upstream responses. Run: node scripts/test-feed.mjs
-import { onRequest, parseRSS, parseAtom, parseBluesky, parseLinks, parseX } from '../functions/api/feed.js';
+import { onRequest, parseRSS, parseAtom, parseBluesky, parseLinks, parseX, parseReddit, parseBskySearch } from '../functions/api/feed.js';
 const RSS = `<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>City of Portsmouth</title>
 <item><title>Water main break on South Street</title><link>https://www.portsmouthnh.gov/node/728878</link><description>&lt;p&gt;Expect delays &amp;amp; detours near &lt;b&gt;South St&lt;/b&gt;.&lt;/p&gt;</description><pubDate>Mon, 19 Oct 2026 16:59:42 +0000</pubDate></item>
 <item><title><![CDATA[City of Portsmouth, NH DPW Launches Automated Collection Program]]></title><link>https://www.portsmouthnh.gov/city/news/x</link><description></description><pubDate>Thu, 22 Oct 2026 12:04:53 +0000</pubDate></item>
@@ -73,4 +73,18 @@ t('x: own posts only, no replies or retweets', X.length === 1 && X[0].platform =
 t('x: trailing t.co link trimmed, date parsed', X[0].quote === 'Road closure on Main St tonight' && X[0].when === '2026-10-29T18:00:00.000Z');
 const XF = parseX(XITEMS, { id: 'x-fire', who: 'Nashua Fire', handle: 'NashuaFire' });
 t('x: other field names and handle case work', XF.length === 1 && XF[0].url === 'https://x.com/nashuafire/status/4');
+// social: Reddit's top of the week and Bluesky search, with engagement counts
+const RD = { data: { children: [
+  { data: { title: 'Market Square &amp; the new crosswalk', permalink: '/r/PortsmouthNH/comments/a1/x/', subreddit: 'PortsmouthNH', score: 312, num_comments: 88, created_utc: 1765700000 } },
+  { data: { title: 'Pinned: rules', permalink: '/r/PortsmouthNH/comments/a2/x/', subreddit: 'PortsmouthNH', stickied: true, score: 5, num_comments: 0, created_utc: 1765700000 } },
+  { data: { title: 'NSFW thing', permalink: '/r/PortsmouthNH/comments/a3/x/', subreddit: 'PortsmouthNH', over_18: true, score: 50, num_comments: 3, created_utc: 1765700000 } },
+  { data: { title: 'Removed post', permalink: '/r/PortsmouthNH/comments/a4/x/', subreddit: 'PortsmouthNH', removed_by_category: 'moderator', score: 2, num_comments: 1, created_utc: 1765700000 } }] } };
+const rd = parseReddit(RD, { id: 'rd', sub: 'PortsmouthNH' });
+t('reddit: pinned, adult and removed posts left out', rd.length === 1);
+t('reddit: title decoded, score and comments kept, linked to Reddit', rd[0].quote === 'Market Square & the new crosswalk' && rd[0].score === 312 && rd[0].comments === 88 && rd[0].url === 'https://www.reddit.com/r/PortsmouthNH/comments/a1/x/' && rd[0].who === 'r/PortsmouthNH');
+const BS = { posts: [
+  { uri: 'at://did:plc:a/app.bsky.feed.post/3k1', author: { handle: 'sam.bsky.social', displayName: 'Sam' }, record: { text: 'Prescott Park lights tonight in Portsmouth NH', createdAt: '2026-12-13T20:00:00Z' }, likeCount: 40, repostCount: 5, replyCount: 7 },
+  { uri: 'at://did:plc:b/app.bsky.feed.post/3k2', author: { handle: 'x.bsky.social' }, record: { text: 'something', createdAt: '2026-12-13T21:00:00Z' }, labels: [{ val: 'porn' }] }] };
+const bs = parseBskySearch(BS, { id: 'bs', q: 'Portsmouth NH' });
+t('bluesky search: labeled adult posts left out; likes and reposts make the score', bs.length === 1 && bs[0].score === 45 && bs[0].comments === 7 && bs[0].url === 'https://bsky.app/profile/sam.bsky.social/post/3k1' && bs[0].who === 'Sam');
 console.log(`\n${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);

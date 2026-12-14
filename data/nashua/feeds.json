@@ -460,6 +460,33 @@
    "level": "State",
    "kind": "candidate",
    "person": "laura-telerski"
+  },
+  {
+   "id": "news-nashua-patch",
+   "who": "Nashua Patch",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://patch.com/feeds/aol/new-hampshire/nashua",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "social-r-nashua",
+   "who": "r/nashua",
+   "platform": "Reddit",
+   "type": "reddit",
+   "sub": "nashua",
+   "tag": "social"
+  },
+  {
+   "id": "social-bsky-nashua",
+   "who": "Bluesky",
+   "platform": "Bluesky",
+   "type": "bsky-search",
+   "q": "Nashua NH",
+   "only": "Nashua",
+   "tag": "social"
   }
  ]
 }
