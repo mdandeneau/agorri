@@ -4957,7 +4957,9 @@ const geoCity=(a,def)=>{const p=String(a||'').replace(/\([^)]*\)/g,'').split(','
 function geoAt(a,city){const G=LX&&LX.geo&&LX.geo.points;if(!G||!a)return null;return G[cnNorm(geoStreet(a))+'|'+cnNorm(geoCity(a,city||TN()))]||null;}
 const MP_VENUE=/(\d+[A-Za-z]?\s+(?:[A-Z][\w'.-]*\s+){0,4}(?:St|Street|Ave|Avenue|Rd|Road|Dr|Drive|Ln|Lane|Way|Pl|Place|Ct|Court|Blvd|Sq|Square|Hwy|Highway|Pkwy|Ter|Terrace|Cir|Circle|Pike|Plaza|Row)\b\.?)/;
 const MP_L=[['up','Before the boards','issues'],['build','New construction','housing'],['events','Events','local'],['sales','Home sales','costs'],['schools','Schools','schools'],['parks','Parks','parks'],['safety','Police and fire','safety'],['decided','Decided lately','issues']];
-var MP={on:new Set(['up','build','events','sales','schools','parks','safety']),maps:[],L:null,loading:null};
+const MP_DEF=['up','build','events','sales','schools','parks','safety'];
+const MP_SAY={up:['before the boards','before the boards'],build:['construction','construction'],events:['event','events'],sales:['home sale','home sales'],schools:['school','schools'],parks:['park','parks'],safety:['police and fire','police and fire'],decided:['decided','decided']};
+var MP={on:new Set(MP_DEF),maps:[],L:null,loading:null};
 function mapPoints(scope){if(!LX||!LX.geo||!D)return {pts:[],miss:[]};const pts=[],miss=[];const city0=(D.town&&D.town.name)||TN();const wk=scope==='week';
  const put=(a,city,o)=>{if(!a)return;const p=geoAt(a,city);if(p)pts.push({...o,lat:p[0],lon:p[1]});else if(/^\d/.test(geoStreet(a)))miss.push({...o,addr:geoStreet(a)});};
  let P=[];try{P=cnProjects();}catch(e){}const pa=new Set();
@@ -4972,28 +4974,33 @@ function mapPoints(scope){if(!LX||!LX.geo||!D)return {pts:[],miss:[]};const pts=
   (((LX.parks||{}).facilities)||[]).forEach(x=>put(x.address,x.town||city0,{layer:'parks',title:x.name,sub:x.kind||'',href:'#parks'}));
   const SF=LX.safety||{};[['police','Police'],['fire','Fire']].forEach(([k,lab])=>{const d=SF[k];if(!d)return;put(d.address,city0,{layer:'safety',title:d.name||lab,sub:lab+' department',href:'#safety'});(d.stations||[]).forEach(st=>put(st.address,city0,{layer:'safety',title:st.name,sub:lab+' station',href:'#safety'}));});}
  return {pts,miss};}
+/* the points a map frames: all of them, less a lone pin far past the rest (an event in the next town stays on the map, off the first view) */
+function mapCore(pts){if(pts.length<8)return pts;const med=a=>{const s=[...a].sort((x,y)=>x-y);return s[s.length>>1];};const la=med(pts.map(p=>p.lat)),lo=med(pts.map(p=>p.lon)),k=Math.cos(la*Math.PI/180);
+ const d=pts.map(p=>Math.hypot((p.lat-la)*111,(p.lon-lo)*111*k));const s=[...d].sort((x,y)=>x-y);let cut=Infinity;
+ for(let i=Math.max(0,Math.floor(s.length*.95)-1);i<s.length-1;i++){if(s[i+1]>1.8*s[i]&&s[i+1]-s[i]>4){cut=s[i];break;}}
+ return cut===Infinity?pts:pts.filter((p,i)=>d[i]<=cut);}
 function mapLeaflet(){if(window.L&&window.L.map)return Promise.resolve(window.L);if(MP.loading)return MP.loading;
  MP.loading=new Promise((ok,no)=>{const c=document.createElement('link');c.rel='stylesheet';c.href='/vendor/leaflet/leaflet.css';document.head.appendChild(c);const j=document.createElement('script');j.src='/vendor/leaflet/leaflet.js';j.onload=()=>ok(window.L);j.onerror=no;document.head.appendChild(j);});return MP.loading;}
 function mapPin(L,layer){const l=MP_L.find(x=>x[0]===layer)||MP_L[0];return L.divIcon({className:'mp-pin mp-'+layer,html:`<span>${ic8(l[2],14)}</span>`,iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});}
-function mapDraw(el){mapLeaflet().then(L=>{if(!el.isConnected||el._mp)return;el._mp=1;const big=el.dataset.mp==='big';const R=mapPoints(big?'all':'week');const pts=R.pts.filter(p=>!big||MP.on.has(p.layer));
+function mapDraw(el){mapLeaflet().then(L=>{if(!el.isConnected||el._mp)return;el._mp=1;const sc=el.dataset.mp,big=sc==='big';const R=mapPoints(sc==='card'?'week':'all');const pts=big?R.pts.filter(p=>MP.on.has(p.layer)):mapCore(sc==='card'?R.pts:R.pts.filter(p=>MP_DEF.includes(p.layer)));
  const m=L.map(el,{zoomControl:big,dragging:big,scrollWheelZoom:false,doubleClickZoom:big,boxZoom:big,keyboard:big,touchZoom:big,tap:false,attributionControl:true});
  m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}).addTo(m);
  pts.forEach(p=>{const mk=L.marker([p.lat,p.lon],{icon:mapPin(L,p.layer),keyboard:big,title:p.title});if(big)mk.bindPopup(`<b>${esc(p.title)}</b>${p.sub?`<br><span>${esc(p.sub)}</span>`:''}<br><a href="${esc(p.href)}"${p.ext?' target="_blank" rel="noopener"':''}>${p.ext?'Source ↗':'Details ›'}</a>`);mk.addTo(m);});
- const all=(pts.length?pts:R.pts);if(all.length){const b=L.latLngBounds(all.map(p=>[p.lat,p.lon]));m.fitBounds(b,{padding:[28,28],maxZoom:15});}else{const G=Object.values((LX.geo&&LX.geo.points)||{});if(G.length)m.fitBounds(L.latLngBounds(G),{padding:[20,20]});}
+ const all=mapCore(pts.length?pts:R.pts);if(all.length){const b=L.latLngBounds(all.map(p=>[p.lat,p.lon]));m.fitBounds(b,{padding:[28,28],maxZoom:15});}else{const G=Object.values((LX.geo&&LX.geo.points)||{});if(G.length)m.fitBounds(L.latLngBounds(G),{padding:[20,20]});}
  MP.maps.push(m);}).catch(()=>{el.innerHTML='<p class="muted" style="padding:14px">The map could not load. The list below has every place.</p>';});}
 /* after each page draw: maps start when they scroll into view */
 function mapSync(){MP.maps.forEach(m=>{try{if(!m.getContainer().isConnected)m.remove();}catch(e){}});MP.maps=MP.maps.filter(m=>{try{return m.getContainer().isConnected;}catch(e){return false;}});
  const els=[...document.querySelectorAll('.mp-map[data-mp]')].filter(e=>!e._mp);if(!els.length)return;
  if(!('IntersectionObserver' in window)){els.forEach(mapDraw);return;}const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);mapDraw(x.target);}}),{rootMargin:'200px'});els.forEach(e=>io.observe(e));}
 /* Home, every layout: this week's places on a small map */
-function mapCard(){if(ISSTATE()||!LX||!LX.geo)return '';const R=mapPoints('week');if(!R.pts.length)return '';const n={};R.pts.forEach(p=>{n[p.layer]=(n[p.layer]||0)+1;});
- const say=MP_L.filter(l=>n[l[0]]).map(l=>`<span class="mp-k"><i class="mp-dot mp-${l[0]}"></i>${n[l[0]]} ${esc(l[0]==='up'?'before the boards':l[0]==='build'?'construction':'event'+(n[l[0]]===1?'':'s'))}</span>`).join('');
- return `<section class="card mp-card" aria-labelledby="mpc-h"><div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2 id="mpc-h">This week on the map</h2><a class="muted" href="#map" style="white-space:nowrap;text-decoration:none">Open the map ›</a></div>
- <a class="mp-cardmap" href="#map" aria-label="Open the map of ${esc(TN())}"><div class="mp-map" data-mp="card" aria-hidden="true"></div></a><div class="mp-say">${say}</div></section>`;}
+function mapCard(){if(ISSTATE()||!LX||!LX.geo)return '';let sc='card',P=mapCore(mapPoints('week').pts);if(!P.length){sc='card-all';P=mapCore(mapPoints('all').pts.filter(p=>MP_DEF.includes(p.layer)));}if(!P.length)return '';const n={};P.forEach(p=>{n[p.layer]=(n[p.layer]||0)+1;});
+ const say=MP_L.filter(l=>n[l[0]]).map(l=>`<span class="mp-k"><i class="mp-dot mp-${l[0]}"></i>${n[l[0]]} ${esc(MP_SAY[l[0]][n[l[0]]===1?0:1])}</span>`).join('');
+ return `<section class="card mp-card" aria-labelledby="mpc-h"><div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2 id="mpc-h">${sc==='card'?'This week on the map':esc(TN())+' on the map'}</h2><a class="muted" href="#map" style="white-space:nowrap;text-decoration:none">Open the map ›</a></div>
+ <a class="mp-cardmap" href="#map" aria-label="Open the map of ${esc(TN())}"><div class="mp-map" data-mp="${sc}" aria-hidden="true"></div></a><div class="mp-say">${say}</div></section>`;}
 function pageMap(){if(ISSTATE()||!LX)return pageLocal();const R=mapPoints('all');const G=LX.geo;const n={};R.pts.forEach(p=>{n[p.layer]=(n[p.layer]||0)+1;});const show=R.pts.filter(p=>MP.on.has(p.layer));
  const rows=MP_L.filter(l=>MP.on.has(l[0])&&n[l[0]]).map(l=>`<section class="mp-grp"><h3><i class="mp-dot mp-${l[0]}"></i>${esc(l[1])} <span class="muted">${n[l[0]]}</span></h3><ul>${show.filter(p=>p.layer===l[0]).sort((a,b)=>a.title.localeCompare(b.title)).map(p=>`<li><a href="${esc(p.href)}"${p.ext?' target="_blank" rel="noopener"':''}><b>${esc(p.title)}</b>${p.sub?`<span>${esc(p.sub)}</span>`:''}</a></li>`).join('')}</ul></section>`).join('');
- return `<section class="stack" style="gap:4px"><h1>Map</h1><p class="lead">Everything on Agorri with a street address in ${esc(TN())}: cases before the boards, new construction, home sales, schools, parks, police and fire, and this week’s events.</p></section>
+ return `<section class="stack" style="gap:4px"><h1>Map</h1><p class="lead">Everything on Agorri for ${esc(TN())} that has a street address: cases before the boards, new construction, home sales, schools, parks, police and fire, and events in the next two weeks.</p></section>
  <div class="chips mp-chips" role="group" aria-label="Show on the map">${MP_L.filter(l=>n[l[0]]).map(l=>`<button type="button" data-mpl="${l[0]}" class="${MP.on.has(l[0])?'on':''}" aria-pressed="${MP.on.has(l[0])}"><i class="mp-dot mp-${l[0]}"></i>${esc(l[1])} <span class="muted">${n[l[0]]}</span></button>`).join('')}</div>
  ${R.pts.length?`<div class="mp-map mp-big" data-mp="big" role="region" aria-label="Map of ${esc(TN())}"></div>`:`<p class="bw-empty">${G&&Object.keys(G.points||{}).length?'Nothing to show for these filters.':'The map fills in once the addresses on the site are matched to map points. That runs every morning.'}</p>`}
  <p class="srcline">Places: ${esc((G&&G.source&&G.source.label)||'U.S. Census Bureau Geocoder')}${G&&G.as_of?', '+esc(fmtD(G.as_of)):''}. Map: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
