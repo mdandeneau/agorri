@@ -1,51 +1,33 @@
 {
  "about": {
   "town": "Portsmouth, NH",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-15",
   "records_from": "2025-10-28",
-  "documents_used": 599,
+  "documents_used": 613,
   "note": "Plain-English summaries written by AI from official city PDFs; every meeting carries its source URL. Items with needs_review=true are where the official record is ambiguous or self-contradictory."
  },
  "next_council_meeting": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "items": [
    {
-    "item": "Public hearing on the Capital Improvement Plan, with the Planning Board present (notice of quorum)",
-    "from": "Planning Board notice of quorum"
+    "item": "Continued public hearing on the FY28 to FY33 Capital Improvement Plan",
+    "from": "2026-12-07 minutes"
    },
    {
-    "item": "Solid Waste work session at 6 pm before the regular meeting: Public Works update on the trash and recycling program, with questions from councilors and residents",
-    "from": "City press release, Dec 2"
+    "item": "Public hearing on a $50,000 supplemental appropriation for the Fuel to Learn school meals pilot",
+    "from": "2026-12-07 minutes"
    },
    {
-    "item": "Public hearing and second reading of the new Sewer Use Ordinance",
-    "from": "2026-11-16 minutes"
+    "item": "Third and final reading of the new Sewer Use Ordinance",
+    "from": "2026-12-07 minutes"
    },
    {
-    "item": "Continued public hearing on landscape and pole licenses for 361 Hanover Street, with a staff report on councilors' questions",
-    "from": "2026-11-16 minutes"
-   },
-   {
-    "item": "City Manager report on COAST bus options during the holidays",
-    "from": "2026-11-16 minutes"
+    "item": "Votes on five board appointments introduced Dec 7 (Zoning Board alternate, Planning Board, Sustainability Committee)",
+    "from": "2026-12-07 minutes"
    }
   ]
  },
  "meetings_ahead": [
-  {
-   "date": "2026-12-14",
-   "time": "3:30 PM",
-   "body": "Seacoast Shuttle Loop and Transit Working Group",
-   "short": "Transit working group",
-   "title": "The choices: a downtown shuttle pilot built around parking and workers' hours, later evening COAST trips, evening or summer Wildcat trips, or a study. The city already pays about $970,000 a year for COAST bus service.",
-   "url": "https://files.portsmouthnh.gov/agendas/2026/Seacoast%20Shuttle%20Loop/12-14-26%20Agenda.pdf",
-   "posted": "2026-12-12",
-   "stakes": {
-    "dollars": 50000,
-    "hook": "{$} for transit is on the table {when}",
-    "verb": "discuss"
-   }
-  },
   {
    "date": "2026-12-15",
    "time": "6:00 PM",
@@ -79,6 +61,46 @@
  ],
  "issues": [
   {
+   "id": "school-meals",
+   "title": "Free school meals pilot (Fuel to Learn)",
+   "topic": "Schools",
+   "status": "Approved Dec 7 (8-0), starts Jan 1, 2027",
+   "next": "Dec 21: public hearing on $50,000 from the fund balance to pay for it",
+   "summary": "A pilot that widens subsidized meals in Portsmouth schools from Jan 1, 2027, alongside the federal free and reduced-price meal program. The Council approved it 8-0 on Dec 7 and set a Dec 21 hearing on $50,000 to fund it. The City Manager and School Department report back on participation and costs before the FY28 budget.",
+   "cost": {
+    "value": "$50,000",
+    "note": "Supplemental appropriation from the unassigned fund balance, hearing Dec 21",
+    "source": {
+     "label": "City Council minutes, Dec 7, 2026",
+     "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT%20City%20Council%20Minutes%20and%20Actions%20of%20December%207%202026.pdf"
+    }
+   },
+   "points": [
+    "Nov 16: Councilor Flynn reported that the School Board voted Nov 10 to support a free school meals pilot from January 2027 for families earning up to 260% of the federal poverty level, contingent on City funding.",
+    "Dec 7: more than ten speakers, including the School Board chair, supported the pilot in public comment.",
+    "Dec 7: the Council approved the pilot from Jan 1, 2027 (8-0) and asked for a report back before the FY28 budget is adopted on implementation, outreach, participation and costs.",
+    "Dec 7: the Council set a Dec 21 public hearing on a $50,000 supplemental appropriation from the unassigned fund balance (8-0)."
+   ],
+   "keywords": [
+    "fuel to learn",
+    "school meals",
+    "free meals",
+    "free and reduced"
+   ],
+   "sources": [
+    {
+     "label": "City Council minutes, Dec 7, 2026 (draft)",
+     "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT%20City%20Council%20Minutes%20and%20Actions%20of%20December%207%202026.pdf"
+    },
+    {
+     "label": "City Council minutes, Nov 16, 2026",
+     "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/City%20Council%20Regular%20Meeting%20Nov%2016%202026%20-%20Final%20Minutes.pdf"
+    }
+   ],
+   "scope": "all",
+   "related": []
+  },
+  {
    "id": "parking",
    "title": "Downtown parking and the resident parking pilot",
    "topic": "Parking & transportation",
@@ -93,7 +115,8 @@
     "A Shuttle Loop and Public Transit Working Group reports back by Jan 29, 2027.",
     "Nov 2: the Shuttle Loop and Public Transit Working Group's second meeting agenda covered barriers to riding, a downtown evening circulator, on-demand microtransit (Via) and a possible federal CMAQ grant application by COAST (80 percent federal, 20 percent City match), with a ranked project list to recommend to the Council.",
     "Oct 26: the Council heard the RAPP first-quarter report and adopted staff recommendations on off-peak workweek parking for downtown employees (unanimous), and moved most parking rules from zoning into site plan review (9-0).",
-    "Nov 16: the Council approved, 7-0, three hours of free parking a day at the High Hanover and Foundry Place garages from Dec 14, 2026 through Jan 1, 2027; metered and timed street and surface lot spaces are still enforced. The City Manager reports Dec 7 on COAST bus options for the holidays. An amended RAPP policy, presented for information, added new areas and a $10 option for those who do not qualify for the $3 option."
+    "Nov 16: the Council approved, 7-0, three hours of free parking a day at the High Hanover and Foundry Place garages from Dec 14, 2026 through Jan 1, 2027; metered and timed street and surface lot spaces are still enforced. The City Manager reports Dec 7 on COAST bus options for the holidays. An amended RAPP policy, presented for information, added new areas and a $10 option for those who do not qualify for the $3 option.",
+    "Dec 7: COAST has no sponsor this year for free-fare Saturdays during the holidays; it would accept a $3,000 donation to fund a free-fare event."
    ],
    "keywords": [
     "parking",
@@ -717,12 +740,13 @@
    "title": "City Hall and police station upgrade",
    "topic": "City buildings & facilities",
    "status": "Design chosen Oct 13",
-   "next": "Funding in the FY28 capital plan",
+   "next": "Dec 21: continued public hearing on the FY28 to FY33 capital plan",
    "summary": "On Oct 13 the council unanimously accepted the Municipal Building Blue Ribbon Committee's Final Concept C: a phased renovation of City Hall and the police station, estimated at $58.6 million in total. It is the largest building project in the city's plans.",
    "points": [
     "June 22: the committee described a nine-phase plan. Councilor Bagley said phases 1 to 5 (the police station) are estimated at $42.2 million and the full project at $58.6 million.",
     "Aug 3: the council approved up to $6.485 million in borrowing that includes design of the police facility and municipal complex (unanimous roll call).",
-    "The current capital plan lists $38.3 million for the project; the Oct 13 vote means the next plan (FY28 to FY33) will be updated."
+    "The current capital plan lists $38.3 million for the project; the Oct 13 vote means the next plan (FY28 to FY33) will be updated.",
+    "Dec 7: the Council continued the capital plan public hearing to Dec 21 (8-0)."
    ],
    "keywords": [
     "municipal complex",
@@ -842,7 +866,7 @@
    "title": "Housing Action Plan",
    "topic": "Housing & zoning",
    "status": "Adopted Sept 28 (8-0)",
-   "next": "Dec 10: Housing Blue Ribbon Committee takes up a draft 79-E Housing Opportunity Zone ordinance",
+   "next": "Minutes of the Dec 10 Housing Blue Ribbon Committee meeting on the draft 79-E Housing Opportunity Zone ordinance are not posted yet",
    "summary": "A city plan of zoning changes and incentives meant to add housing. The council adopted it 8-0 on Sept 28 after Planning Board review and two public input sessions. Councilors said more work is needed, citing slow timelines, rents and parking.",
    "points": [
     "Feb 17: the council voted to develop a Housing Action Plan by July 2026 and gave final approval to zoning changes on accessory dwelling units (backyard or in-home apartments).",
@@ -850,7 +874,8 @@
     "Sept 17: the Planning Board recommended the council accept the plan.",
     "Planning Board work continues on pre-approved accessory dwelling unit plans.",
     "Oct 26: final approval, 9-0, to move parking rules for most projects (not one- and two-family homes) from the Zoning Ordinance to site plan review, a Housing Committee goal.",
-    "Nov 19 Planning Board agenda: discussion of draft zoning amendments on child care centers and residential use in commercial districts and on expanding workforce housing options, and a Council referral on pre-approved accessory dwelling unit plans."
+    "Nov 19 Planning Board agenda: discussion of draft zoning amendments on child care centers and residential use in commercial districts and on expanding workforce housing options, and a Council referral on pre-approved accessory dwelling unit plans.",
+    "Dec 10 Housing Blue Ribbon Committee agenda: a presentation, the draft 79-E Housing Opportunity Zone ordinance and the Housing Action Plan."
    ],
    "keywords": [
     "housing action",
@@ -867,6 +892,10 @@
     {
      "label": "Planning Board agenda, Nov 19, 2026",
      "url": "https://files.portsmouthnh.gov/agendas/2026/Planning+Board/11-19-2026+Meeting+/11-19-2026_pb_ag.pdf"
+    },
+    {
+     "label": "Housing Blue Ribbon Committee agenda, Dec 10, 2026",
+     "url": "https://files.portsmouthnh.gov/agendas/2026/Housing+Committee/December+10%2C+2026/12-10-26_Housing_ag.pdf"
     }
    ],
    "scope": "all",
@@ -1274,13 +1303,14 @@
    "title": "McIntyre Federal Building, 62 Daniel Street",
    "topic": "Historic preservation",
    "status": "Informal Historic District review",
-   "next": "Dec 9: joint Planning Board and Historic District Commission work session, 6:30 pm",
+   "next": "Minutes of the Dec 9 joint Planning Board and Historic District Commission work session are not posted yet",
    "summary": "Plans to redevelop the former federal building downtown are in work sessions (informal reviews with no vote) at the Historic District Commission. No approval has been voted on.",
    "points": [
     "Dec 9 agenda: the owner seeks input on renovating the McIntyre Federal Building and building three new multi-story buildings on the 62 Daniel Street site.",
     "Work sessions were continued or postponed on June 3, July 8 and Aug 5.",
     "Oct 14: a joint Planning Board and Historic District Commission work session on the project.",
-    "Nov 4 HDC agenda: the owner asked to postpone the work session to the Dec 2, 2026 meeting."
+    "Nov 4 HDC agenda: the owner asked to postpone the work session to the Dec 2, 2026 meeting.",
+    "Dec 9: the joint Planning Board and Historic District Commission work session was on the agenda; no minutes or action sheet are posted yet."
    ],
    "keywords": [
     "McIntyre",
@@ -1400,7 +1430,8 @@
    "summary": "The council has borrowed for elementary school and playground upgrades this year, and the capital plan schedules a large renovation of the Career and Technical Education Center later in the decade.",
    "points": [
     "Aug 3: up to $6.5 million in borrowing for school facility improvements, elementary upgrades, playgrounds, paving and roofing (unanimous roll call). Little Harbour School's playground was under construction, with New Franklin next.",
-    "Capital plan: $20.1 million for the Career and Technical Education Center and $10.6 million for elementary schools over six years."
+    "Capital plan: $20.1 million for the Career and Technical Education Center and $10.6 million for elementary schools over six years.",
+    "Dec 7: separate from the buildings, the Council approved the Fuel to Learn free school meals pilot from Jan 1, 2027 (8-0)."
    ],
    "keywords": [
     "elementary",
@@ -1641,6 +1672,220 @@
   }
  ],
  "council_meetings": [
+  {
+   "body": "City Council",
+   "date": "2026-12-07",
+   "minutes_url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT%20City%20Council%20Minutes%20and%20Actions%20of%20December%207%202026.pdf",
+   "minutes_status": "draft",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "McEachern",
+     "Cook",
+     "Tabor",
+     "Blalock",
+     "Bagley",
+     "Moreau",
+     "Flynn",
+     "Hopkins"
+    ],
+    "absent": [
+     "Kelley"
+    ]
+   },
+   "headline": "The Council approved the Fuel to Learn free school meals pilot from Jan 1, denied Eversource a transformer license on city land for 361 Hanover Street, passed second reading of the new Sewer Use Ordinance, continued the capital plan hearing to Dec 21, and approved a contract for City Attorney Trevor McCourt.",
+   "decisions": [
+    {
+     "title": "Approved the Fuel to Learn pilot: expanded free school meals from Jan 1, 2027",
+     "detail": "The pilot widens subsidized school meals while keeping the federal free and reduced-price meal program. The City Manager and School Department will report back before the FY28 budget is adopted on how it is carried out, who takes part, and what it costs. More than ten residents spoke in support during public comment.",
+     "outcome": "passed 8-0",
+     "moved_by": "Flynn",
+     "seconded_by": "Moreau",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Set a Dec 21 public hearing on $50,000 to fund the school meals pilot",
+     "detail": "A supplemental appropriation of $50,000 from the unassigned fund balance for the targeted expansion of subsidized student meals in Portsmouth schools.",
+     "outcome": "passed 8-0",
+     "moved_by": "Flynn",
+     "seconded_by": "Moreau",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": 50000,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Denied a license for an Eversource transformer on city land (Lot 4) for 361 Hanover Street",
+     "detail": "The developer had withdrawn its landscape license request. Speakers at the continued public hearing asked the Council to keep the public green space and parking; Councilors Cook and Bagley and the Mayor said the transformer could go on the developer's own property. Councilor Moreau recused herself.",
+     "outcome": "passed 7-0",
+     "moved_by": "Bagley",
+     "seconded_by": "Cook",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Continued the public hearing on the FY28 to FY33 Capital Improvement Plan to Dec 21",
+     "detail": "Speakers raised costs of proposed projects, the New Franklin School, vernal pool updates and land acquisition funding, bicycle and pedestrian items, two-way State Street and high school parking. Councilor Cook said New Franklin School is funded and noted the City's Aaa bond rating.",
+     "outcome": "passed 8-0",
+     "moved_by": "Hopkins",
+     "seconded_by": "Blalock",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Budget & taxes",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Passed second reading of the new Sewer Use Ordinance; third and final reading Dec 21",
+     "detail": "It deletes Chapter 11, Article II and replaces it with Chapter 16, Article III. Staff said six industrial discharge permits are in force and more are not likely.",
+     "outcome": "passed 8-0",
+     "moved_by": "Blalock",
+     "seconded_by": "Bagley",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Infrastructure & utilities",
+     "dollars": null,
+     "ordinance_reading": "second",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Approved the employment contract for City Attorney Trevor McCourt",
+     "detail": "The City Manager said Attorney McCourt is invaluable to staff; several councilors welcomed him.",
+     "outcome": "passed 8-0",
+     "moved_by": "Tabor",
+     "seconded_by": "Hopkins",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Authorized a parking lot use and maintenance agreement with St. John's Masonic",
+     "detail": "The City Manager may negotiate and sign an agreement in a form similar to the one attached to the agenda.",
+     "outcome": "passed 8-0",
+     "moved_by": "Bagley",
+     "seconded_by": "Moreau",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Approved board appointments, including Sarah Foster to the Zoning Board of Adjustment",
+     "detail": "Also reappointed Barbara Sadick to the Parking and Traffic Safety Committee and Andrew Samonas and Rick Chellman to the Planning Board. The Council accepted resignations from the Zoning Board (Thom Rossi) and the Citizens Advisory Committee (Susan Durling), and introduced five more appointments for a later vote.",
+     "outcome": "passed 8-0",
+     "moved_by": "Blalock",
+     "seconded_by": "Moreau",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Accepted grants and donations totaling $63,945",
+     "detail": "A $20,000 Foundation for Seacoast Health grant for the Senior Activity Center, an amended $39,955 FEMA Emergency Management Performance Grant for the Fire Department, and donations: $650 for the Welfare Department, $1,000 for the Senior Activity Center, $1,340 for the Point of Graves cemetery wall, $1,000 for the Sister Cities Committee, and a granite memorial bench.",
+     "outcome": "passed 8-0 (seven votes)",
+     "moved_by": "Tabor",
+     "seconded_by": "Blalock",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Other",
+     "dollars": 63945,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Approved the Parking and Traffic Safety Committee's Nov 5 action sheet",
+     "detail": "",
+     "outcome": "passed 8-0",
+     "moved_by": "Hopkins",
+     "seconded_by": "Blalock",
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Solid waste work session",
+     "detail": "Before the meeting, Public Works presented an update on the trash and recycling program. In public comment, a resident asked for a master plan for solid waste, recycling and the swap shop and raised the size of the trash carts.",
+     "topic": "Infrastructure & utilities"
+    },
+    {
+     "title": "Property tax rate",
+     "detail": "The Deputy City Manager for Finance said tax bills would go out the following week. The state set the FY27 rate at $11.96 per $1,000 on Dec 8.",
+     "topic": "Budget & taxes"
+    },
+    {
+     "title": "COAST free Saturday rides",
+     "detail": "No sponsor has been found to cover free-fare Saturdays during the holidays as in past years. COAST would accept a $3,000 donation from anyone who wants to fund a free-fare event.",
+     "topic": "Parking & transportation"
+    },
+    {
+     "title": "Recognitions",
+     "detail": "The Mayor recognized Planning and Sustainability Director Peter Britz, retiring after 26 years with the City, and four Portsmouth City Soccer Club state champion teams.",
+     "topic": "Other"
+    }
+   ],
+   "public_comment": [
+    {
+     "topic": "Fuel to Learn school meals",
+     "speakers": 10,
+     "gist": "Speakers, including the School Board chair and a state representative, supported the free school meals pilot."
+    },
+    {
+     "topic": "General public comment",
+     "speakers": 5,
+     "gist": "Speakers raised the solid waste program and cart sizes, water bill rates, cherry trees and sustainability items in the capital plan, and the shuttle and microtransit work."
+    },
+    {
+     "topic": "361 Hanover Street",
+     "speakers": 6,
+     "gist": "Every speaker at the continued hearing asked the Council to deny the transformer license on city land."
+    }
+   ],
+   "coming_up": [
+    {
+     "date": "2026-12-16",
+     "item": "Public information meeting on the Market Street and Russell Street intersection, 6:30 pm, Council Chambers"
+    },
+    {
+     "date": "2026-12-21",
+     "item": "Continued public hearing on the FY28 to FY33 capital plan; public hearing on $50,000 for the school meals pilot; third and final reading of the Sewer Use Ordinance"
+    }
+   ]
+  },
   {
    "body": "City Council",
    "date": "2026-11-16",
@@ -15819,9 +16064,9 @@
    ]
   },
   "taxRate": {
-   "fy27Estimate": 12.05,
+   "fy27Estimate": 11.96,
    "fy26": 11.51,
-   "note": "Estimated. The NH Department of Revenue Administration sets the final rate each fall.",
+   "note": "Set by the NH Department of Revenue Administration on Dec 8, 2026: $0.09 below the budget's estimate because of more new property than expected, and 45 cents (3.91%) above last year. Bills go out the week of Dec 14; the first half is due in January 2027, the second in June 2027.",
    "components": [
     {
      "name": "City and schools",
@@ -15856,15 +16101,20 @@
     },
     {
      "fy": "FY27",
-     "rate": 12.05,
-     "note": "Estimate"
+     "rate": 11.96,
+     "note": "Set Dec 8, 2026"
     }
    ],
    "medianHome": {
     "value": 777200,
-    "fy27Increase": 419.69,
-    "note": "Calculated: $0.54 per $1,000 on the $777,200 median single-family value the city cites. The City Manager's estimate at the proposed $12.07 rate was $435.24."
-   }
+    "fy27Increase": 349.74,
+    "note": "Calculated: $0.45 per $1,000 on the $777,200 median single-family value the city cites."
+   },
+   "setSource": {
+    "label": "City press release, Dec 8, 2026",
+    "url": "https://www.portsmouthnh.gov/city/news/city-portsmouth-nh-property-tax-rate-set-1196-1000"
+   },
+   "componentsNote": "Shares shown are from the budget's estimate; the city's announcement of the final rate did not break it down."
   },
   "taxDollar": {
    "label": "Where a median home's FY25 tax bill ($8,632) went",
@@ -16092,40 +16342,40 @@
  },
  "attendance": {
   "McEachern": {
-   "present": 20,
-   "total": 20
+   "present": 21,
+   "total": 21
   },
   "Kelley": {
    "present": 16,
-   "total": 20
+   "total": 21
   },
   "Cook": {
-   "present": 20,
-   "total": 20
+   "present": 21,
+   "total": 21
   },
   "Tabor": {
-   "present": 18,
-   "total": 20
+   "present": 19,
+   "total": 21
   },
   "Blalock": {
-   "present": 19,
-   "total": 20
+   "present": 20,
+   "total": 21
   },
   "Bagley": {
-   "present": 16,
-   "total": 20
+   "present": 17,
+   "total": 21
   },
   "Moreau": {
-   "present": 20,
-   "total": 20
+   "present": 21,
+   "total": 21
   },
   "Flynn": {
-   "present": 20,
-   "total": 20
+   "present": 21,
+   "total": 21
   },
   "Hopkins": {
-   "present": 20,
-   "total": 20
+   "present": 21,
+   "total": 21
   }
  },
  "attendance_from": "2026-01-05",

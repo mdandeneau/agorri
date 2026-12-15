@@ -49,18 +49,18 @@
    }
   },
   {
-   "value": "$12.05",
-   "label": "Estimated tax rate, FY27",
-   "note": "Per $1,000 of assessed value, from the adopted budget. The state sets the final rate each fall. Last year the city announced it on Dec. 18.",
-   "as_of": "2026-06-08",
+   "value": "$11.96",
+   "label": "Property tax rate, FY27",
+   "note": "Per $1,000 of assessed value, set by the state on Dec. 8. First-half bills go out the week of Dec. 14, due in January.",
+   "as_of": "2026-12-08",
    "source": {
-    "label": "City of Portsmouth, FY27 adopted budget",
-    "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+    "label": "City of Portsmouth, tax rate announcement (Dec. 8, 2026)",
+    "url": "https://www.portsmouthnh.gov/city/news/city-portsmouth-nh-property-tax-rate-set-1196-1000"
    },
    "icon": "money",
    "delta": {
     "dir": "up",
-    "text": "54¢ on FY26"
+    "text": "45¢ on FY26"
    }
   },
   {
@@ -284,30 +284,30 @@
    "rows": [
     {
      "id": "tax-rate",
-     "label": "Property tax rate, FY27 estimate",
-     "value": "$12.05",
+     "label": "Property tax rate, FY27",
+     "value": "$11.96",
      "unit": "per $1,000 of assessed value",
      "period": "Fiscal year 2027",
-     "change": "Up 54 cents (4.67%) from $11.51 in FY26.",
-     "note": "An estimate from the adopted budget. The NH Department of Revenue Administration sets the final rate each fall.",
-     "as_of": "2026-06-08",
+     "change": "Up 45 cents (3.91%) from $11.51 in FY26.",
+     "note": "Set by the NH Department of Revenue Administration, 9 cents below the budget's estimate because of more new property than expected.",
+     "as_of": "2026-12-08",
      "source": {
-      "label": "City of Portsmouth, FY27 adopted budget",
-      "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+      "label": "City of Portsmouth, tax rate announcement (Dec. 8, 2026)",
+      "url": "https://www.portsmouthnh.gov/city/news/city-portsmouth-nh-property-tax-rate-set-1196-1000"
      }
     },
     {
      "id": "tax-median",
      "label": "Tax on the median single-family home",
-     "value": "$9,365",
+     "value": "$9,295",
      "unit": "a year",
-     "period": "At the FY27 estimate",
-     "change": "About $420 more than at the FY26 rate.",
-     "note": "Calculated: the $777,200 median single-family value the city cites, times the estimated rate.",
-     "as_of": "2026-06-08",
+     "period": "At the FY27 rate",
+     "change": "About $350 more than at the FY26 rate.",
+     "note": "Calculated: the $777,200 median single-family value the city cites, times the $11.96 rate.",
+     "as_of": "2026-12-08",
      "source": {
-      "label": "City of Portsmouth, FY27 adopted budget",
-      "url": "https://files.portsmouthnh.gov/finance/fy27/AdoptedBudget6082026%20FINAL.pdf"
+      "label": "City of Portsmouth, tax rate announcement (Dec. 8, 2026)",
+      "url": "https://www.portsmouthnh.gov/city/news/city-portsmouth-nh-property-tax-rate-set-1196-1000"
      }
     },
     {
@@ -329,16 +329,12 @@
  ],
  "coming": [
   {
-   "when": "Not yet announced",
-   "title": "Final FY27 tax rate and first-half tax bills",
-   "text": "The state sets the final rate each fall. Last year the city announced the rate on Dec. 18 and made first-half bills available Dec. 24, due Jan. 29.",
+   "when": "January 2027",
+   "title": "First-half property tax bills due",
+   "text": "Bills at the new $11.96 rate go out the week of Dec. 14. The first half is due in January 2027 and the second half in June 2027.",
    "source": {
-    "label": "City of Portsmouth, FY26 tax rate announcement (Dec. 18, 2025)",
-    "url": "https://www.portsmouthnh.gov/node/726107"
-   },
-   "source2": {
-    "label": "City of Portsmouth, Tax Collector",
-    "url": "https://www.portsmouthnh.gov/tax-collector"
+    "label": "City of Portsmouth, tax rate announcement (Dec. 8, 2026)",
+    "url": "https://www.portsmouthnh.gov/city/news/city-portsmouth-nh-property-tax-rate-set-1196-1000"
    }
   },
   {
