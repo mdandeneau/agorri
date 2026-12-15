@@ -1,0 +1,846 @@
+{
+ "as_of": "2026-12-15",
+ "note": "Officeholders, districts and Nov 3, 2026 results as listed by the City of Boston's unofficial results page, the Secretary of the Commonwealth's 2026 candidate list (party labels), the Massachusetts Senate member list, Ballotpedia, Wikipedia and news reports (WBUR, Axios, Boston Globe, GBH News, Boston.com), all opened Dec 15, 2026. Vote counts are Boston votes only. Positions are the officials' own quoted words with the source and date. Nothing here is characterized or scored.",
+ "ballot_note": "The Nov 3, 2026 state election filled every office on this page except U.S. Senator Warren's seat and the sheriff. Every Boston incumbent on the ballot was reelected. The one change is the Norfolk and Suffolk Senate seat: Persis Yu beat Sen. Michael Rush in the September primary and takes the seat when the new Legislature opens Jan. 6, 2027.",
+ "ballot_note_src": {
+  "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+  "url": "https://boston.gov/unofficial-results"
+ },
+ "electedOn": "Nov. 3",
+ "handover": {
+  "kicker": "After the Nov. 3 election",
+  "title": "Who is in office now, and who is on the way",
+  "text": "Almost everyone on this page was reelected or was not on the ballot. The one seat changing hands is the Norfolk and Suffolk State Senate seat: the new Legislature (the 195th General Court) opens Jan. 6, 2027, and Persis Yu takes the seat then. Until that day Michael Rush still holds it and is listed under Leaving office."
+ },
+ "ward_reps": {
+  "1": [],
+  "2": [],
+  "3": [],
+  "4": [],
+  "5": [],
+  "6": [],
+  "7": [],
+  "8": [],
+  "9": []
+ },
+ "ward_reps_note": "Boston's nine City Council districts do not line up with its congressional, State Senate or State House districts, and no official source opened in this session lists which of those districts cover each council district (the city's lists are by ward and precinct). So no one is matched to a council district yet; the Legislature's 'Find my legislator' tool or the city's polling place lookup gives yours by address. All of Boston is in U.S. House District 7 or 8: 189 of Boston's 275 precincts voted in District 7 and 86 in District 8 on Nov 3, 2026.",
+ "ward_reps_source": {
+  "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+  "url": "https://boston.gov/unofficial-results"
+ },
+ "needs_review": true,
+ "review_note": "Results are the city's unofficial Nov 4 count; replace with certified figures. ward_reps is empty until a precinct-to-district crosswalk is built. House member contact details and first years in office are missing because malegislature.gov's House list could not be opened.",
+ "levels": [
+  {
+   "id": "federal",
+   "title": "Federal",
+   "blurb": "Two U.S. senators and one representative. Boston is split between Massachusetts's 7th and 8th Congressional Districts; which one is yours depends on your address.",
+   "src": [
+    {
+     "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+     "url": "https://boston.gov/unofficial-results"
+    }
+   ],
+   "people": [
+    "warren",
+    "markey",
+    "pressley",
+    "lynch"
+   ]
+  },
+  {
+   "id": "state",
+   "title": "State",
+   "blurb": "The Governor and the other statewide officers, and your State Senator. Six Senate districts take in part of Boston: First, Second and Third Suffolk, Suffolk and Middlesex, Middlesex and Suffolk, and Norfolk and Suffolk.",
+   "src": [
+    {
+     "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+     "url": "https://boston.gov/unofficial-results"
+    },
+    {
+     "label": "Massachusetts Legislature, Senate members",
+     "url": "https://malegislature.gov/Legislators/Members/Senate"
+    }
+   ],
+   "people": [
+    "healey",
+    "driscoll",
+    "campbell",
+    "galvin",
+    "collins",
+    "miranda",
+    "edwards",
+    "brownsberger",
+    "didomenico",
+    "yu"
+   ],
+   "leaving": [
+    "rush"
+   ]
+  },
+  {
+   "id": "house",
+   "title": "State House",
+   "blurb": "Sixteen State House districts were on Boston ballots on Nov 3, 2026, from the 1st to the 18th Suffolk (the 11th and 16th Suffolk were not on Boston ballots). Vote counts shown are Boston votes only.",
+   "src": [
+    {
+     "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+     "url": "https://boston.gov/unofficial-results"
+    },
+    {
+     "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+     "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+    }
+   ],
+   "people": [
+    "madaro",
+    "ryan",
+    "michlewitz",
+    "biele",
+    "worrell",
+    "holmes",
+    "tyler",
+    "livingstone",
+    "jmoran",
+    "macgregor",
+    "flukerreid",
+    "hunt",
+    "consalvo",
+    "montano",
+    "honan",
+    "mmoran"
+   ]
+  },
+  {
+   "id": "county",
+   "title": "Suffolk County",
+   "blurb": "Countywide offices. The District Attorney, Sheriff and Register of Probate are elected by Suffolk County voters, which include all of Boston.",
+   "src": [
+    {
+     "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+     "url": "https://boston.gov/unofficial-results"
+    }
+   ],
+   "people": [
+    "hayden",
+    "tompkins",
+    "everett"
+   ]
+  }
+ ],
+ "levels_note": "Boston's Mayor and City Council are in the city record. The Governor's Council races on Boston ballots (Districts 3, 4 and 6) are not listed here yet.",
+ "notYet": [
+  {
+   "label": "Your district's legislators",
+   "text": "The page cannot yet show which State House and Senate members cover your City Council district; see ward_reps_note."
+  },
+  {
+   "label": "Governor's Council",
+   "text": "Three Governor's Council districts cover parts of Boston. They are not on this page yet."
+  }
+ ],
+ "people": {
+  "warren": {
+   "name": "Elizabeth Warren",
+   "party": "D",
+   "office": "U.S. Senator",
+   "level": "federal",
+   "since": "2013",
+   "status": "Not on the Nov 3, 2026 ballot. Current term ends Jan. 3, 2031 (Ballotpedia).",
+   "positions": [],
+   "src": {
+    "label": "Ballotpedia, Elizabeth Warren",
+    "url": "https://ballotpedia.org/Elizabeth_Warren"
+   },
+   "caveat": "No position statements gathered in this session."
+  },
+  "markey": {
+   "name": "Ed Markey",
+   "party": "D",
+   "office": "U.S. Senator",
+   "level": "federal",
+   "since": "2013",
+   "status": "Reelected Nov 3, 2026 over John Deaton (R), Joe Tache (Socialism and Liberation) and Shiva Ayyadurai (Independent), per the AP call reported by Axios. In Boston: 142,178 votes (78.19%) to Deaton's 28,471 (15.66%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. He won the Sept. 1 Democratic primary over Rep. Seth Moulton, 65% to 35% with 95% counted (WBUR).",
+   "positions": [],
+   "statusSrc": {
+    "label": "Axios Boston, Healey and Markey win reelection, Nov 4, 2026",
+    "url": "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton"
+   },
+   "statusSrc2": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Ballotpedia, Edward Markey",
+    "url": "https://ballotpedia.org/Edward_Markey"
+   },
+   "caveat": "No 2026 position statements on record in the sources checked (Ballotpedia lists none)."
+  },
+  "pressley": {
+   "name": "Ayanna Pressley",
+   "party": "D",
+   "office": "U.S. Representative, District 7",
+   "level": "federal",
+   "since": "2019",
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 103,232 votes (96.83%), the rest write-ins. Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [
+    [
+     "Housing",
+     "Affordable rent and ownership",
+     "\"affordable rent and home ownership opportunities for people of all income levels\"",
+     "2017 Boston City Council campaign website, quoted by Ballotpedia"
+    ],
+    [
+     "Transit",
+     "Late-night MBTA service",
+     "\"investing in transit infrastructure (including late-night MBTA service)\"",
+     "2017 Boston City Council campaign website, quoted by Ballotpedia"
+    ]
+   ],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "caveat": "Positions quoted are from her 2017 city council campaign, the only issue statements Ballotpedia shows.",
+   "src": {
+    "label": "Ballotpedia, Ayanna Pressley",
+    "url": "https://ballotpedia.org/Ayanna_Pressley"
+   }
+  },
+  "lynch": {
+   "name": "Stephen F. Lynch",
+   "party": "D",
+   "office": "U.S. Representative, District 8",
+   "level": "federal",
+   "since": "2001",
+   "status": "Reelected Nov 3, 2026 over Robert G. Burke (R) and Rasheed Nicholas Walters (Independent). In Boston: 46,743 votes (76.91%) to 10,928 (17.98%) and 2,746 (4.52%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. He won the Sept. 1 Democratic primary over Patrick Roath by about 11 points (WBUR).",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "statusSrc2": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "In the House since Oct. 16, 2001, first for the 9th District; his district was renumbered the 8th in 2013 (Wikipedia). No position statements gathered; Ballotpedia's page could not be opened.",
+   "src": {
+    "label": "Wikipedia, Stephen F. Lynch",
+    "url": "https://en.wikipedia.org/wiki/Stephen_F._Lynch"
+   }
+  },
+  "healey": {
+   "name": "Maura Healey",
+   "party": "D",
+   "office": "Governor of Massachusetts",
+   "level": "state",
+   "since": "2023",
+   "status": "Reelected Nov 3, 2026 to a second four-year term over Mike Minogue (R) and Andrea James (Independent); the AP called the race shortly after 8 p.m. (Axios). In Boston the Healey and Driscoll ticket had 143,019 votes (78.19%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "Axios Boston, Healey and Markey win reelection, Nov 4, 2026",
+    "url": "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton"
+   },
+   "statusSrc2": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "caveat": "No 2026 position statements on record in the sources checked.",
+   "src": {
+    "label": "Ballotpedia, Maura Healey",
+    "url": "https://ballotpedia.org/Maura_Healey"
+   }
+  },
+  "driscoll": {
+   "name": "Kim Driscoll",
+   "party": "D",
+   "office": "Lieutenant Governor of Massachusetts",
+   "level": "state",
+   "since": "2023",
+   "status": "Reelected Nov 3, 2026 on the ticket with Gov. Healey (the Massachusetts ballot pairs governor and lieutenant governor). In Boston: 143,019 votes (78.19%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "caveat": "No position statements gathered in this session.",
+   "src": {
+    "label": "Wikipedia, Kim Driscoll",
+    "url": "https://en.wikipedia.org/wiki/Kim_Driscoll"
+   }
+  },
+  "campbell": {
+   "name": "Andrea Joy Campbell",
+   "party": "D",
+   "office": "Attorney General of Massachusetts",
+   "level": "state",
+   "since": "2023",
+   "status": "Reelected Nov 3, 2026 over Michael C. Walsh (R). In Boston: 146,406 votes (81.44%) to 32,960 (18.34%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "statusSrc2": {
+    "label": "Boston Globe, statewide races, Nov 3, 2026",
+    "url": "https://www.bostonglobe.com/2026/11/03/metro/massachusetts-statewide-dizoglio-goldberg-campbell-galvin/"
+   },
+   "caveat": "Took office Jan. 18, 2023 (Wikipedia). No position statements gathered in this session.",
+   "src": {
+    "label": "Wikipedia, Andrea Campbell",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Campbell"
+   }
+  },
+  "galvin": {
+   "name": "William Francis Galvin",
+   "party": "D",
+   "office": "Secretary of the Commonwealth",
+   "level": "state",
+   "since": "1995",
+   "status": "Reelected Nov 3, 2026 to a ninth term over Anne R. Brensley (R) (Boston Globe, AP projection). In Boston: 153,003 votes (86.15%) to 24,122 (13.58%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "Boston Globe, statewide races, Nov 3, 2026",
+    "url": "https://www.bostonglobe.com/2026/11/03/metro/massachusetts-statewide-dizoglio-goldberg-campbell-galvin/"
+   },
+   "statusSrc2": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "caveat": "No position statements gathered in this session.",
+   "src": {
+    "label": "Wikipedia, William F. Galvin",
+    "url": "https://en.wikipedia.org/wiki/William_F._Galvin"
+   }
+  },
+  "collins": {
+   "name": "Nick Collins",
+   "party": "D",
+   "office": "State Senator, First Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 42,351 votes (97.49%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. In the Sept. 1 Democratic primary he won renomination over Latoya Gayle and Juwan Skeens by more than 2,000 votes (WBUR, AP).",
+   "positions": [
+    [
+     "Property tax relief",
+     "Backs his own Senate bill",
+     "\"put any personal differences you have with me aside and join us in supporting common-sense legislation\"",
+     "Addressed to Mayor Wu, WBUR, July 24, 2026"
+    ]
+   ],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 511-A, State House · (617) 722-1150 · Nick.Collins@masenate.gov",
+   "caveat": "His bill raises property tax exemptions for older homeowners and lets cities and towns use surpluses for homeowner rebates; he voted against adding the Mayor's tax shift plan to the Senate bill in January 2026 (WBUR; GBH News)."
+  },
+  "miranda": {
+   "name": "Liz Miranda",
+   "party": "D",
+   "office": "State Senator, Second Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 39,146 votes (98.53%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 413-C, State House · (617) 722-1673 · Liz.Miranda@masenate.gov",
+   "caveat": "Voted for the amendment to add Mayor Wu's tax shift plan to the Senate property tax bill, Jan. 15, 2026 (GBH News). No quoted statements gathered."
+  },
+  "edwards": {
+   "name": "Lydia Edwards",
+   "party": "D",
+   "office": "State Senator, Third Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 21,079 votes (97.23%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 413-A, State House · (617) 722-1634 · Lydia.Edwards@masenate.gov",
+   "caveat": "Ballot name Lydia Marie Edwards. Voted for the amendment to add Mayor Wu's tax shift plan, Jan. 15, 2026 (GBH News). No quoted statements gathered."
+  },
+  "brownsberger": {
+   "name": "William N. Brownsberger",
+   "party": "D",
+   "office": "State Senator, Suffolk and Middlesex District",
+   "level": "state",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 over Brandon Charles Wood (unenrolled). In Boston: 17,820 votes (90.86%) to 1,537 (7.84%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. The Sept. 1 Democratic primary against Daniel Lander was too close to call the day after (WBUR); Brownsberger was the Democratic nominee in the Nov 3 election.",
+   "positions": [
+    [
+     "Boston tax shift",
+     "Opposed",
+     "\"I have always had strong concerns about this proposal to alter the rules in an ad hoc manner.\"",
+     "Senate floor remarks, Dec. 9, 2024, posted on willbrownsberger.com"
+    ],
+    [
+     "Property tax bills",
+     "Sponsored a bill to smooth spikes",
+     "His bill \"smooths out\" spikes in the second half of a tax year",
+     "GBH News, Jan. 15, 2026 (passed the Senate 37-1)"
+    ]
+   ],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 319, State House · (617) 722-1280 · William.Brownsberger@masenate.gov"
+  },
+  "didomenico": {
+   "name": "Sal DiDomenico",
+   "party": "D",
+   "office": "State Senator, Middlesex and Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 5,541 votes (97.14%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 405, State House · (617) 722-1650 · Sal.DiDomenico@masenate.gov",
+   "caveat": "Lives in Everett; the district takes in part of Boston. Voted for the amendment to add Mayor Wu's tax shift plan, Jan. 15, 2026 (GBH News). No quoted statements gathered."
+  },
+  "yu": {
+   "name": "Persis Yu",
+   "party": "D",
+   "office": "State Senator-elect, Norfolk and Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Elected Nov 3, 2026 without a general election opponent, after beating Sen. Michael Rush in the Sept. 1 Democratic primary (WBUR). In Boston: 24,180 votes (96.23%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. The 195th General Court opens Jan. 6, 2027 (WBUR).",
+   "positions": [],
+   "elect": true,
+   "takes": "Jan. 6, 2027",
+   "statusSrc": {
+    "label": "WBUR, Beacon Hill's incoming class, Nov 23, 2026",
+    "url": "https://www.wbur.org/news/2026/11/23/massachusetts-beacon-hill-incoming-class-senate-house"
+   },
+   "statusSrc2": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "A Hyde Park social worker and attorney, per WBUR. No position statements gathered."
+  },
+  "rush": {
+   "name": "Michael Rush",
+   "party": "D",
+   "office": "State Senator, Norfolk and Suffolk District",
+   "level": "state",
+   "since": null,
+   "status": "Lost the Sept. 1, 2026 Democratic primary to Persis Yu (WBUR). Serves until the new Legislature opens Jan. 6, 2027.",
+   "positions": [
+    [
+     "Boston tax shift",
+     "Voted for adding the Mayor's plan",
+     "\"The tension between rising residential property values and falling commercial values\"",
+     "On Boston tax bills, GBH News, Jan. 15, 2026"
+    ]
+   ],
+   "until": "Jan. 6, 2027",
+   "statusSrc": {
+    "label": "WBUR, Boston primary results, Sep 2, 2026",
+    "url": "https://www.wbur.org/news/2026/09/02/boston-priary-2026-michelle-wu-brownsberger-collins"
+   },
+   "statusSrc2": {
+    "label": "WBUR, Beacon Hill's incoming class, Nov 23, 2026",
+    "url": "https://www.wbur.org/news/2026/11/23/massachusetts-beacon-hill-incoming-class-senate-house"
+   },
+   "src": {
+    "label": "Massachusetts Legislature, Senate members",
+    "url": "https://malegislature.gov/Legislators/Members/Senate"
+   },
+   "contact": "Room 208, State House · (617) 722-1348 · Mike.Rush@masenate.gov"
+  },
+  "madaro": {
+   "name": "Adrian C. Madaro",
+   "party": "D",
+   "office": "State Representative, 1st Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 8,277 votes (97.50%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "ryan": {
+   "name": "Daniel J. Ryan",
+   "party": "D",
+   "office": "State Representative, 2nd Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 6,924 votes (97.41%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "michlewitz": {
+   "name": "Aaron Michlewitz",
+   "party": "D",
+   "office": "State Representative, 3rd Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,478 votes (98.04%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "biele": {
+   "name": "David M. Biele",
+   "party": "D",
+   "office": "State Representative, 4th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026. In Boston: 9,802 votes (77.96%) to Charles J. Delaney (Independent), 2,711 (21.56%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "worrell": {
+   "name": "Christopher J. Worrell",
+   "party": "D",
+   "office": "State Representative, 5th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 7,721 votes (98.44%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "holmes": {
+   "name": "Russell Earl Holmes",
+   "party": "D",
+   "office": "State Representative, 6th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,089 votes (97.84%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "tyler": {
+   "name": "Chynah T. Tyler",
+   "party": "D",
+   "office": "State Representative, 7th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 6,100 votes (98.04%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "livingstone": {
+   "name": "Jay D. Livingstone",
+   "party": "D",
+   "office": "State Representative, 8th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,056 votes (98.30%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "jmoran": {
+   "name": "John Francis Moran",
+   "party": "D",
+   "office": "State Representative, 9th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,960 votes (98.41%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "The candidate list shows the party as \"Demo\". Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "macgregor": {
+   "name": "William F. MacGregor",
+   "party": "D",
+   "office": "State Representative, 10th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026. In Boston: 13,666 votes (89.82%) to Devin Allen Kreinbring (Workers Party), 1,384 (9.10%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "flukerreid": {
+   "name": "Brandy Fluker Reid",
+   "party": "D",
+   "office": "State Representative, 12th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,255 votes (98.48%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "hunt": {
+   "name": "Daniel J. Hunt",
+   "party": "D",
+   "office": "State Representative, 13th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,661 votes (97.56%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "consalvo": {
+   "name": "Rob Consalvo",
+   "party": "D",
+   "office": "State Representative, 14th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 12,920 votes (98.09%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "montano": {
+   "name": "Samantha Montaño",
+   "party": "D",
+   "office": "State Representative, 15th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 13,032 votes (98.72%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "honan": {
+   "name": "Kevin G. Honan",
+   "party": "D",
+   "office": "State Representative, 17th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 9,076 votes (98.25%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "mmoran": {
+   "name": "Michael J. Moran",
+   "party": "D",
+   "office": "State Representative, 18th Suffolk District",
+   "level": "house",
+   "since": null,
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot. In Boston: 6,646 votes (97.84%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Party from the Secretary of the Commonwealth's candidate list. First year in office and contact details not confirmed; the Legislature's House member list could not be opened in this session. No position statements gathered."
+  },
+  "hayden": {
+   "name": "Kevin R. Hayden",
+   "party": "D",
+   "office": "Suffolk County District Attorney",
+   "level": "county",
+   "since": "2022",
+   "status": "Reelected Nov 3, 2026 without an opponent on the ballot; in Boston 146,829 votes (97.51%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026. He won the Sept. 1 Democratic primary over Rachael Rollins and Linda Champion (WBUR).",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "statusSrc2": {
+    "label": "WBUR, Boston primary results, Sep 2, 2026",
+    "url": "https://www.wbur.org/news/2026/09/02/boston-priary-2026-michelle-wu-brownsberger-collins"
+   },
+   "src": {
+    "label": "Ballotpedia, Kevin Hayden",
+    "url": "https://ballotpedia.org/Kevin_Hayden"
+   },
+   "caveat": "Took office Jan. 3, 2022 (Ballotpedia). No position statements gathered."
+  },
+  "tompkins": {
+   "name": "Steven W. Tompkins",
+   "party": "D",
+   "office": "Suffolk County Sheriff",
+   "level": "county",
+   "since": "2013",
+   "status": "Not on the Nov 3, 2026 ballot (no Suffolk sheriff race on the state's candidate list). He stepped away from the job in August 2025 while facing federal charges; a jury acquitted him on Sept. 2, 2026, and he was back on the job by October (Boston.com; Boston Globe).",
+   "positions": [
+    [
+     "Federal charges",
+     "Denied them",
+     "\"What I was accused of, I did not do.\"",
+     "After the verdict, Boston.com, Sept. 3, 2026"
+    ]
+   ],
+   "statusSrc": {
+    "label": "Boston.com, Suffolk Sheriff Tompkins acquitted, Sep 3, 2026",
+    "url": "https://www.boston.com/news/local-news/2026/09/03/suffolk-sheriff-tompkins-acquitted-of-federal-extortion-charges/"
+   },
+   "statusSrc2": {
+    "label": "Boston Globe, The Scrum, Oct 2, 2026",
+    "url": "https://www.bostonglobe.com/2026/10/02/newsletters/steve-tompkins-suffolk-sheriff-leadership-team-the-scrum/"
+   },
+   "src": {
+    "label": "Ballotpedia, Steven Tompkins",
+    "url": "https://ballotpedia.org/Steven_Tompkins"
+   },
+   "caveat": "Appointed in January 2013 and elected in 2014, 2016 and 2022 (Wikipedia). Ballotpedia lists his term as ending Jan. 4, 2027, but no sheriff race was on the 2026 ballot; term end needs confirming.",
+   "needs_review": true,
+   "review_note": "Term end date conflicts between Ballotpedia (Jan. 4, 2027) and the 2026 candidate list (no race). Check with the Secretary of the Commonwealth."
+  },
+  "everett": {
+   "name": "Stephanie L. Everett",
+   "party": "D",
+   "office": "Suffolk County Register of Probate",
+   "level": "county",
+   "since": null,
+   "status": "Elected Nov 3, 2026 without an opponent on the ballot; in Boston 145,015 votes (98.06%). Results are the City of Boston's unofficial count (Boston votes only); the city's deadline to certify was Nov 18, 2026.",
+   "positions": [],
+   "statusSrc": {
+    "label": "City of Boston, Unofficial results, Nov 3, 2026 state election (updated Nov 4, 3:46 a.m.)",
+    "url": "https://boston.gov/unofficial-results"
+   },
+   "src": {
+    "label": "Massachusetts Secretary of the Commonwealth, 2026 state election candidates",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-state-election-candidates.htm"
+   },
+   "caveat": "Whether she held the office before this election was not confirmed in this session. No position statements gathered.",
+   "needs_review": true,
+   "review_note": "Confirm whether she is the incumbent or newly elected (and if new, when she takes office)."
+  }
+ }
+}

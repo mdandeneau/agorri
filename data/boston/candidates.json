@@ -1,0 +1,951 @@
+{
+ "as_of": "2026-12-15",
+ "election": {
+  "date": "2025-11-04",
+  "name": "Boston Municipal Election, Nov 4, 2025"
+ },
+ "note": "These are the results of Boston's municipal election of Tuesday, Nov 4, 2025 (Mayor, four at-large councilors and nine district councilors), from the Boston Election Department's official results by race. Winners took office in January 2026. The next city election is in November 2027, with a preliminary in September 2027 if needed; the Election Department will post the date.",
+ "races": [
+  {
+   "id": "mayor",
+   "office": "Mayor",
+   "district": "Citywide",
+   "level": "County",
+   "wards": "all",
+   "seats": 1,
+   "term": "2026 to 2029",
+   "what": "The mayor runs city departments, proposes the city budget and appoints department heads and many board members.",
+   "candidates": [
+    {
+     "id": "michelle-wu",
+     "name": "Michelle Wu",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, Mayor, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-Mayor.pdf"
+     },
+     "result": {
+      "votes": 78997,
+      "pct": 93.24,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, Mayor, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-Mayor.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, Mayor, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-Mayor.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 84722,
+   "note": "Michelle Wu was the only name printed on the November ballot. Josh Kraft, who also advanced from the Sept 9, 2025 preliminary, suspended his campaign on Sept 11, 2025 (CBS News Boston). The official count also lists write-in votes: Josh Kraft 1,128, Domingos DaRosa 114, Robert Cappucci 57, others under 2 each, and 4,424 other write-ins. Percent is of the 84,722 votes cast; 96,405 ballots were cast and 11,683 left the race blank.",
+   "call_sources": [
+    {
+     "label": "CBS News Boston, Josh Kraft drops out of Boston mayor's race, Sept 11, 2025",
+     "url": "https://www.cbsnews.com/boston/news/josh-kraft-drops-out-boston-mayor-race"
+    }
+   ]
+  },
+  {
+   "id": "council-at-large",
+   "office": "City Councilor At-Large",
+   "district": "Citywide",
+   "level": "County",
+   "wards": "all",
+   "seats": 4,
+   "term": "2026 to 2027",
+   "what": "Four at-large councilors are elected citywide to the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "erin-j-murphy",
+     "name": "Erin J. Murphy",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 46709,
+      "pct": 16.37,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "will-onuoha",
+     "name": "Will Onuoha",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 17540,
+      "pct": 6.15,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "henry-a-santana",
+     "name": "Henry A. Santana",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 44206,
+      "pct": 15.49,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "marvin-dee-mathelier",
+     "name": "Marvin Dee Mathelier",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 21101,
+      "pct": 7.39,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "alexandra-e-valdez",
+     "name": "Alexandra E. Valdez",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 23468,
+      "pct": 8.22,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "ruthzee-louijeune",
+     "name": "Ruthzee Louijeune",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 54885,
+      "pct": 19.23,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "julia-m-mejia",
+     "name": "Julia M. Mejia",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 47770,
+      "pct": 16.74,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    },
+    {
+     "id": "frank-k-baker",
+     "name": "Frank K. Baker",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+     },
+     "result": {
+      "votes": 28526,
+      "pct": 10.0,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor At Large, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-at-Large.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 285375,
+   "note": "Voters could choose up to four; the top four won. Percent is of the 285,375 votes cast in this race (each ballot could hold up to four votes). 96,405 ballots were cast; 1,170 votes went to other write-ins."
+  },
+  {
+   "id": "council-d1",
+   "office": "City Councilor",
+   "district": "District 1",
+   "level": "County",
+   "wards": [
+    "1"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 1 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "andretti-r-mcduffie-stanziani",
+     "name": "Andretti R. McDuffie-Stanziani",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 1, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-1.pdf"
+     },
+     "result": {
+      "votes": 1518,
+      "pct": 16.35,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 1, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-1.pdf"
+      }
+     }
+    },
+    {
+     "id": "gabriela-coletta-zapata",
+     "name": "Gabriela Coletta Zapata",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 1, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-1.pdf"
+     },
+     "result": {
+      "votes": 7661,
+      "pct": 82.53,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 1, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-1.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 1, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-1.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 9283,
+   "note": "Percent is of the 9,283 votes cast in this race."
+  },
+  {
+   "id": "council-d2",
+   "office": "City Councilor",
+   "district": "District 2",
+   "level": "County",
+   "wards": [
+    "2"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 2 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "charles-jeffrey-delaney",
+     "name": "Charles Jeffrey Delaney",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 2, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-2.pdf"
+     },
+     "result": {
+      "votes": 1214,
+      "pct": 12.13,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 2, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-2.pdf"
+      }
+     }
+    },
+    {
+     "id": "edward-m-flynn",
+     "name": "Edward M. Flynn",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 2, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-2.pdf"
+     },
+     "result": {
+      "votes": 8660,
+      "pct": 86.56,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 2, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-2.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 2, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-2.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 10005,
+   "note": "Percent is of the 10,005 votes cast in this race."
+  },
+  {
+   "id": "council-d3",
+   "office": "City Councilor",
+   "district": "District 3",
+   "level": "County",
+   "wards": [
+    "3"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 3 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "john-m-fitzgerald",
+     "name": "John M. FitzGerald",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 3, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-3.pdf"
+     },
+     "result": {
+      "votes": 7904,
+      "pct": 97.96,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 3, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-3.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 3, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-3.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 8069,
+   "note": "Unopposed: John M. FitzGerald was the only name on the ballot. 165 votes went to write-ins. Percent is of the 8,069 votes cast in this race."
+  },
+  {
+   "id": "council-d4",
+   "office": "City Councilor",
+   "district": "District 4",
+   "level": "County",
+   "wards": [
+    "4"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 4 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "brian-j-worrell",
+     "name": "Brian J. Worrell",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 4, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-4.pdf"
+     },
+     "result": {
+      "votes": 6331,
+      "pct": 84.41,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 4, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-4.pdf"
+      }
+     }
+    },
+    {
+     "id": "helen-y-cameron",
+     "name": "Helen Y. Cameron",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 4, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-4.pdf"
+     },
+     "result": {
+      "votes": 1119,
+      "pct": 14.92,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 4, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-4.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 4, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-4.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 7500,
+   "note": "Percent is of the 7,500 votes cast in this race."
+  },
+  {
+   "id": "council-d5",
+   "office": "City Councilor",
+   "district": "District 5",
+   "level": "County",
+   "wards": [
+    "5"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 5 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "enrique-pepen",
+     "name": "Enrique Pepén",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 5, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-5.pdf"
+     },
+     "result": {
+      "votes": 9101,
+      "pct": 68.96,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 5, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-5.pdf"
+      }
+     }
+    },
+    {
+     "id": "winston-pierre",
+     "name": "Winston Pierre",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 5, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-5.pdf"
+     },
+     "result": {
+      "votes": 3994,
+      "pct": 30.26,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 5, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-5.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 5, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-5.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 13198,
+   "note": "Percent is of the 13,198 votes cast in this race."
+  },
+  {
+   "id": "council-d6",
+   "office": "City Councilor",
+   "district": "District 6",
+   "level": "County",
+   "wards": [
+    "6"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 6 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "benjamin-jacob-weber",
+     "name": "Benjamin Jacob Weber",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 6, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-6.pdf"
+     },
+     "result": {
+      "votes": 13020,
+      "pct": 86.26,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 6, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-6.pdf"
+      }
+     }
+    },
+    {
+     "id": "steven-ray-berry",
+     "name": "Steven Ray Berry",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 6, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-6.pdf"
+     },
+     "result": {
+      "votes": 1894,
+      "pct": 12.55,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 6, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-6.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 6, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-6.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 15094,
+   "note": "Percent is of the 15,094 votes cast in this race."
+  },
+  {
+   "id": "council-d7",
+   "office": "City Councilor",
+   "district": "District 7",
+   "level": "County",
+   "wards": [
+    "7"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 7 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "miniard-culpepper",
+     "name": "Miniard Culpepper",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 7, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-7.pdf"
+     },
+     "result": {
+      "votes": 3894,
+      "pct": 53.28,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 7, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-7.pdf"
+      }
+     }
+    },
+    {
+     "id": "said-coach-ahmed",
+     "name": "Said Coach Ahmed",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 7, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-7.pdf"
+     },
+     "result": {
+      "votes": 3305,
+      "pct": 45.22,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 7, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-7.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 7, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-City-Councillor-District-7.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 7308,
+   "note": "Open seat: no incumbent ran (Ballotpedia). The official count also lists write-ins: Mavrick F. Afonso 22, Roy A. Owens Sr. 2, and 85 other write-ins. Percent is of the 7,308 votes cast in this race."
+  },
+  {
+   "id": "council-d8",
+   "office": "City Councilor",
+   "district": "District 8",
+   "level": "County",
+   "wards": [
+    "8"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 8 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "sharon-e-durkan",
+     "name": "Sharon E. Durkan",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 8, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-8.pdf"
+     },
+     "result": {
+      "votes": 4898,
+      "pct": 96.04,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 8, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-8.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 8, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-8.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 5100,
+   "note": "Unopposed: Sharon E. Durkan was the only name on the ballot. 202 votes went to write-ins. Percent is of the 5,100 votes cast in this race."
+  },
+  {
+   "id": "council-d9",
+   "office": "City Councilor",
+   "district": "District 9",
+   "level": "County",
+   "wards": [
+    "9"
+   ],
+   "seats": 1,
+   "term": "2026 to 2027",
+   "what": "The District 9 councilor represents the district on the 13-member City Council, which passes ordinances, approves the city budget and confirms some appointments.",
+   "candidates": [
+    {
+     "id": "pilar-ortiz",
+     "name": "Pilar Ortiz",
+     "party": null,
+     "incumbent": false,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 9, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-9.pdf"
+     },
+     "result": {
+      "votes": 2485,
+      "pct": 30.96,
+      "won": false,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 9, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-9.pdf"
+      }
+     }
+    },
+    {
+     "id": "liz-a-breadon",
+     "name": "Liz A. Breadon",
+     "party": null,
+     "incumbent": true,
+     "hometown": null,
+     "background": null,
+     "website": null,
+     "accounts": [],
+     "positions": [],
+     "source": {
+      "label": "Boston Election Department, official results, City Councillor District 9, Nov 4, 2025",
+      "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-9.pdf"
+     },
+     "result": {
+      "votes": 5478,
+      "pct": 68.24,
+      "won": true,
+      "source": {
+       "label": "Boston Election Department, official results, City Councillor District 9, Nov 4, 2025",
+       "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-9.pdf"
+      }
+     }
+    }
+   ],
+   "source": {
+    "label": "Boston Election Department, official results, City Councillor District 9, Nov 4, 2025",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-11-04-25-City-Councillor-District-9.pdf"
+   },
+   "results_status": "final",
+   "results_as_of": "Official results posted by the Boston Election Department (opened Dec 15, 2026)",
+   "called": true,
+   "votes_cast": 8027,
+   "note": "Percent is of the 8,027 votes cast in this race."
+  }
+ ],
+ "wardRaces": {
+  "1": [
+   "mayor",
+   "council-at-large",
+   "council-d1"
+  ],
+  "2": [
+   "mayor",
+   "council-at-large",
+   "council-d2"
+  ],
+  "3": [
+   "mayor",
+   "council-at-large",
+   "council-d3"
+  ],
+  "4": [
+   "mayor",
+   "council-at-large",
+   "council-d4"
+  ],
+  "5": [
+   "mayor",
+   "council-at-large",
+   "council-d5"
+  ],
+  "6": [
+   "mayor",
+   "council-at-large",
+   "council-d6"
+  ],
+  "7": [
+   "mayor",
+   "council-at-large",
+   "council-d7"
+  ],
+  "8": [
+   "mayor",
+   "council-at-large",
+   "council-d8"
+  ],
+  "9": [
+   "mayor",
+   "council-at-large",
+   "council-d9"
+  ]
+ },
+ "wardMappingSource": {
+  "label": "Boston Election Department, unofficial race results, Nov 4, 2025 (one race per City Council district)",
+  "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-Unofficial-Race-Results-General-Municipal-Election.pdf"
+ },
+ "wardMappingNote": "Boston votes by City Council district. Every voter had the Mayor and At-Large races; each district had its own district councilor race.",
+ "levelNote": "Boston's city races use level County so the Vote page groups them; the heading reads City of Boston.",
+ "measures": {
+  "note": "No city ballot questions appeared on the Boston Election Department's Nov 4, 2025 race results.",
+  "source": {
+   "label": "Boston Election Department, unofficial race results, Nov 4, 2025 (as of Nov 5, 2025, 10:16 am)",
+   "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-Unofficial-Race-Results-General-Municipal-Election.pdf"
+  },
+  "local": [],
+  "regional": [],
+  "state": []
+ },
+ "otherContests": [],
+ "methodology": "Contests, candidate names and vote totals are from the Boston Election Department's official results for each race (marked CITY OF BOSTON - OFFICIAL), listed on its State and City election results page, cross-checked against its unofficial race results of Nov 5, 2025. Names follow the ballot, with the spelling of sitting councilors' names as in the city's council roster. Incumbency is from Ballotpedia. Percent is each candidate's share of votes cast in the race, including write-ins. Boston city elections are nonpartisan, so no party is shown. The official result files carry no certification date. Positions and summaries were not gathered for this results view. The 'what' text is a general description of each office.",
+ "sources": [
+  {
+   "label": "Boston Election Department, State and City election results",
+   "url": "https://www.boston.gov/departments/elections/results"
+  },
+  {
+   "label": "Boston Election Department, unofficial race results, Nov 4, 2025 (as of Nov 5, 2025, 10:16 am)",
+   "url": "https://www.boston.gov/sites/default/files/file/2025/11/2025-Unofficial-Race-Results-General-Municipal-Election.pdf"
+  },
+  {
+   "label": "Ballotpedia, City elections in Boston, Massachusetts (2025)",
+   "url": "https://ballotpedia.org/City_elections_in_Boston,_Massachusetts_(2025)"
+  },
+  {
+   "label": "CBS News Boston, Josh Kraft drops out of Boston mayor's race, Sept 11, 2025",
+   "url": "https://www.cbsnews.com/boston/news/josh-kraft-drops-out-boston-mayor-race"
+  }
+ ],
+ "levelLabels": {
+  "County": "City of Boston"
+ }
+}

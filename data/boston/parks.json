@@ -1,0 +1,799 @@
+{
+ "as_of": "2026-12-15",
+ "note": "From Boston Parks and Recreation, Boston Centers for Youth and Families (BCYF), City of Boston Golf and The Skating Club of Boston's Frog Pond pages, with a source on every item. Parks and Recreation runs 293 properties (about 2,200 acres), including the Common, Public Garden and Emerald Necklace, and two public golf courses; BCYF runs the community centers and pools. State (DCR) rinks, pools and reservations in Boston are not included.",
+ "department": {
+  "name": "Boston Parks and Recreation Department",
+  "url": "https://www.boston.gov/departments/parks-and-recreation",
+  "phone": "617-635-4505",
+  "email": "parks@boston.gov",
+  "address": "1010 Massachusetts Avenue, 3rd Floor, Boston, MA 02118",
+  "hours": "Monday to Friday, 9 am to 5 pm",
+  "what": "Maintains 293 properties (about 2,200 acres) including Boston Common, the Public Garden and the Emerald Necklace, 31 urban wilds, 4 high school athletic fields, 2 public golf courses, historic burying grounds and over 45,000 street trees. Community centers and pools are run by BCYF.",
+  "source": {
+   "label": "Boston Parks and Recreation",
+   "url": "https://www.boston.gov/departments/parks-and-recreation"
+  }
+ },
+ "registration": {
+  "url": "https://www.boston.gov/news/bcyf-program-and-registration-information",
+  "label": "Register for BCYF classes, programs and swim times",
+  "note": "Classes are booked through BCYF's online registration system; pool visitors book a swim slot, opening 24 hours before the next day's sessions. Park permits are booked separately through the Parks permitting portal (apm.activecommunities.com/cobparksandrecdepart)."
+ },
+ "facilities": [
+  {
+   "id": "boston-common",
+   "name": "Boston Common",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "America's oldest park, per the city",
+    "Frog Pond (skating rink in winter, spray pool in summer)"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/boston-common",
+   "note": "Part of the Emerald Necklace.",
+   "source": {
+    "label": "Boston Parks, Emerald Necklace",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/emerald-necklace"
+   }
+  },
+  {
+   "id": "frog-pond",
+   "name": "Frog Pond skating rink",
+   "kind": "Rink",
+   "address": "Boston Common, Boston, MA",
+   "features": [
+    "Skate rentals",
+    "Lockers",
+    "Skate sharpening",
+    "Skating aids"
+   ],
+   "hours": "Sun 10 am to 9 pm; Mon 10 am to 3:45 pm; Tue to Thu 10 am to 9 pm; Fri and Sat 10 am to 10 pm. Ticket sales end 30 minutes before closing.",
+   "seasonal": "Winter skating runs November to March. Holiday hours: Dec 24 closes at 5 pm, Dec 25 closed, Dec 31 closes at 3 pm, Jan 1 regular hours.",
+   "url": "https://bostonfrogpond.com/?p=100",
+   "note": "Managed by The Skating Club of Boston. Admission $10 for skaters 58 inches and over, free under 58 inches; rentals $15 adult, $10 kids; lockers $7.",
+   "source": {
+    "label": "Boston Frog Pond, Winter Ice Skating",
+    "url": "https://bostonfrogpond.com/?p=100"
+   },
+   "needs_review": true,
+   "review_note": "The rink's page says 'Winter Ice Skating Now Open!' but shows no season year; hours and prices as posted there. No 2026 opening-day news story was found."
+  },
+  {
+   "id": "public-garden",
+   "name": "Public Garden",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "Described by the city as the first public botanical garden in America"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/public-garden",
+   "note": "Part of the Emerald Necklace.",
+   "source": {
+    "label": "Boston Parks, Emerald Necklace",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/emerald-necklace"
+   }
+  },
+  {
+   "id": "commonwealth-avenue-mall",
+   "name": "Commonwealth Avenue Mall",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "32 acres, designed in 1856"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/commonwealth-avenue-mall",
+   "note": "Part of the Emerald Necklace.",
+   "source": {
+    "label": "Boston Parks, Emerald Necklace",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/emerald-necklace"
+   }
+  },
+  {
+   "id": "back-bay-fens",
+   "name": "Back Bay Fens",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "Shattuck Visitor Center of the Emerald Necklace Conservancy"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/back-bay-fens",
+   "note": "Part of the Emerald Necklace.",
+   "source": {
+    "label": "Boston Parks, Emerald Necklace",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/emerald-necklace"
+   }
+  },
+  {
+   "id": "jamaica-pond",
+   "name": "Jamaica Pond",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "Concerts, children's programs and theater",
+    "Rowing, sailing and fishing"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/jamaica-pond",
+   "note": "Part of the Emerald Necklace, in Jamaica Plain.",
+   "source": {
+    "label": "Boston Parks, Emerald Necklace",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/emerald-necklace"
+   }
+  },
+  {
+   "id": "franklin-park",
+   "name": "Franklin Park",
+   "kind": "Park",
+   "address": "1 Franklin Park Road, Boston, MA 02121",
+   "features": [
+    "Boston's largest open space, per the city",
+    "William J. Devine Golf Course",
+    "White Stadium (under reconstruction)"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/parks/franklin-park",
+   "note": "Part of the Emerald Necklace, in Roxbury. Address as given on the S'more in the Parks page.",
+   "source": {
+    "label": "Boston Parks, S'more in the Parks",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/smore-parks"
+   }
+  },
+  {
+   "id": "christopher-columbus-park",
+   "name": "Christopher Columbus Park",
+   "kind": "Park",
+   "address": "100 Atlantic Avenue, Boston, MA 02110",
+   "features": [],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/parks-and-recreation/smore-parks",
+   "note": "North End waterfront park; hosts S'more in the Parks on Feb 13, 2027.",
+   "source": {
+    "label": "Boston Parks, S'more in the Parks",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/smore-parks"
+   }
+  },
+  {
+   "id": "moakley-park",
+   "name": "Moakley Park",
+   "kind": "Park",
+   "address": null,
+   "features": [
+    "Winter Festival on Dec 20, 2026"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://boston.gov/moakley",
+   "note": "South Boston waterfront park; design and permitting for a climate resilience redesign is under way.",
+   "source": {
+    "label": "Boston Parks, Moakley Park Initiatives",
+    "url": "https://boston.gov/moakley"
+   }
+  },
+  {
+   "id": "copps-hill",
+   "name": "Copp's Hill Burying Ground",
+   "kind": "Historic burying ground",
+   "address": "Snow Hill Street, North End, Boston",
+   "features": [],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://www.boston.gov/news/closer-look-restoration-copps-hill-burying-grounds-historic-fence",
+   "note": "Cast-iron fence repairs finished in 2026.",
+   "source": {
+    "label": "Boston.gov news, Copp's Hill fence restoration",
+    "url": "https://www.boston.gov/news/closer-look-restoration-copps-hill-burying-grounds-historic-fence"
+   }
+  },
+  {
+   "id": "george-wright-golf",
+   "name": "George Wright Golf Course",
+   "kind": "Golf course",
+   "address": "420 West Street, Hyde Park, MA 02136",
+   "features": [
+    "Tee times booked online"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://cityofbostongolf.com/",
+   "note": "City-owned course. Phone 617-364-2300.",
+   "source": {
+    "label": "City of Boston Golf",
+    "url": "https://cityofbostongolf.com/"
+   }
+  },
+  {
+   "id": "devine-golf",
+   "name": "William J. Devine Golf Course",
+   "kind": "Golf course",
+   "address": "1 Circuit Drive, Dorchester, MA 02121",
+   "features": [
+    "Tee times booked online"
+   ],
+   "hours": null,
+   "seasonal": null,
+   "url": "https://cityofbostongolf.com/",
+   "note": "City-owned course in Franklin Park. Phone 617-265-4084.",
+   "source": {
+    "label": "City of Boston Golf",
+    "url": "https://cityofbostongolf.com/"
+   }
+  },
+  {
+   "id": "bcyf-quincy",
+   "name": "BCYF Quincy",
+   "kind": "Community center",
+   "address": "885 Washington Street, Boston, MA 02111",
+   "features": [
+    "Indoor pool",
+    "Gymnasium",
+    "Auditorium",
+    "Dance studio"
+   ],
+   "hours": "Mon to Fri 1 to 9 pm; Sat 8 am to 4 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-quincy",
+   "note": "Chinatown and Leather District.",
+   "source": {
+    "label": "BCYF Quincy",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-quincy"
+   }
+  },
+  {
+   "id": "bcyf-condon",
+   "name": "BCYF Condon",
+   "kind": "Community center",
+   "address": "200 D Street, Boston, MA 02127",
+   "features": [
+    "Indoor pool",
+    "Gymnasium",
+    "Computer lab"
+   ],
+   "hours": "Mon to Fri 11 am to 9 pm; Sat 8 am to 4 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-condon",
+   "note": "South Boston.",
+   "source": {
+    "label": "BCYF Condon",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-condon"
+   }
+  },
+  {
+   "id": "bcyf-curtis-hall",
+   "name": "BCYF Curtis Hall",
+   "kind": "Community center",
+   "address": "20 South Street, Boston, MA 02130",
+   "features": [
+    "Indoor pool",
+    "Gym",
+    "Fitness center",
+    "Computer lab"
+   ],
+   "hours": "Center: Mon to Fri 7 am to 9 pm, Sat 9 am to 5 pm. Pool: Tue to Fri 10 am to 8:30 pm, Sat 9 am to 5 pm.",
+   "seasonal": "The center's page says the pool is closing for an expected year-long repair project, last day of open operations Friday, June 26.",
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-curtis-hall",
+   "note": "Jamaica Plain.",
+   "source": {
+    "label": "BCYF Curtis Hall",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-curtis-hall"
+   },
+   "needs_review": true,
+   "review_note": "The page does not give the year of the June 26 closing date; confirm whether the pool is open now."
+  },
+  {
+   "id": "bcyf-charlestown",
+   "name": "BCYF Charlestown",
+   "kind": "Community center",
+   "address": "255 Medford Street, Boston, MA 02129",
+   "features": [
+    "Indoor pool",
+    "Gymnasium",
+    "Fitness center",
+    "Computer lab"
+   ],
+   "hours": "Mon to Fri 1 to 9 pm; Sat 9 am to 5 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-charlestown",
+   "note": null,
+   "source": {
+    "label": "BCYF Charlestown",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-charlestown"
+   }
+  },
+  {
+   "id": "bcyf-hennigan",
+   "name": "BCYF Hennigan",
+   "kind": "Community center",
+   "address": "200 Heath Street, Boston, MA 02130",
+   "features": [
+    "Indoor pool",
+    "Fitness center",
+    "Teen center",
+    "Computer lab"
+   ],
+   "hours": "Mon to Fri 1 to 9 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-hennigan",
+   "note": "Jamaica Plain.",
+   "source": {
+    "label": "BCYF Hennigan",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-hennigan"
+   }
+  },
+  {
+   "id": "bcyf-mildred-avenue",
+   "name": "BCYF Mildred Avenue",
+   "kind": "Community center",
+   "address": "5 Mildred Avenue, Boston, MA 02126",
+   "features": [
+    "Pool",
+    "Gymnasium",
+    "Theater",
+    "Fitness center",
+    "Dance studio"
+   ],
+   "hours": "Mon, Wed, Fri 11 am to 9 pm; Tue and Thu 8 am to 9 pm; Sat 9 am to 5 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mildred-avenue",
+   "note": "Mattapan.",
+   "source": {
+    "label": "BCYF Mildred Avenue",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mildred-avenue"
+   }
+  },
+  {
+   "id": "bcyf-leahy-holloran",
+   "name": "BCYF Leahy-Holloran",
+   "kind": "Community center",
+   "address": "1 Worrell Street, Boston, MA 02122",
+   "features": [
+    "Pool",
+    "Rock wall",
+    "Fitness center",
+    "Teen center"
+   ],
+   "hours": "Mon to Fri 1 to 9 pm; Sat 9 am to 5 pm",
+   "seasonal": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-leahyholloran",
+   "note": "Dorchester.",
+   "source": {
+    "label": "BCYF Leahy-Holloran",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-leahyholloran"
+   }
+  },
+  {
+   "id": "bcyf-flaherty-pool",
+   "name": "BCYF Flaherty Pool",
+   "kind": "Pool",
+   "address": "160 Florence Street, Boston, MA 02131",
+   "features": [],
+   "hours": null,
+   "seasonal": "Closed for maintenance and upgrades from Sunday, November 15; expected to reopen six to eight weeks later.",
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-flaherty-pool",
+   "note": "Roslindale. BCYF members can swim at other open BCYF pools during the closure.",
+   "source": {
+    "label": "BCYF Flaherty Pool",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-flaherty-pool"
+   },
+   "needs_review": true,
+   "review_note": "The notice gives no year; page last updated Nov 12, 2026, so likely Nov 15, 2026, reopening about late December 2026 to mid-January 2027."
+  },
+  {
+   "id": "bcyf-holland",
+   "name": "BCYF Holland",
+   "kind": "Community center",
+   "address": "85 Olney Street, Boston, MA 02121",
+   "features": [
+    "Pool (closed)"
+   ],
+   "hours": null,
+   "seasonal": "The center's page says the pool is currently closed; no dates given.",
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-holland",
+   "note": "Dorchester.",
+   "source": {
+    "label": "BCYF Holland",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-holland"
+   }
+  },
+  {
+   "id": "bcyf-mirabella-pool",
+   "name": "BCYF Mirabella Pool",
+   "kind": "Pool",
+   "address": "475 Commercial Street, Boston, MA 02113",
+   "features": [
+    "Seasonal outdoor pool"
+   ],
+   "hours": null,
+   "seasonal": "Closed until summer 2028 for construction of a new North End community center.",
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mirabella-pool",
+   "note": "North End.",
+   "source": {
+    "label": "BCYF Mirabella Pool",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mirabella-pool"
+   }
+  }
+ ],
+ "programs": [
+  {
+   "name": "S'more in the Parks",
+   "who": "All ages",
+   "when": "Saturdays, noon to 4 pm: Jan 16 (Franklin Park), Jan 23 (Hunt/Almont Park, 40 Almont St), Jan 30 (Training Field, Charlestown), Feb 6 (Town Field, 1565 Dorchester Ave), Feb 13 (Christopher Columbus Park), Feb 27 (Lopresti Park, 33 Sumner St), Mar 6, 2027 (Horatio Harris Park, 85 Harold St)",
+   "where": "Neighborhood parks citywide",
+   "cost": "Free",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/smore-parks",
+   "source": {
+    "label": "Boston Parks, S'more in the Parks",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/smore-parks"
+   }
+  },
+  {
+   "name": "BCYF classes and programs",
+   "who": "Youth, teens, adults and families",
+   "when": "Year round; register online",
+   "where": "36 BCYF community centers and pools",
+   "cost": null,
+   "url": "https://www.boston.gov/news/bcyf-program-and-registration-information",
+   "source": {
+    "label": "BCYF program and registration information (Dec 2, 2026)",
+    "url": "https://www.boston.gov/news/bcyf-program-and-registration-information"
+   }
+  },
+  {
+   "name": "BCYF winter break programs",
+   "who": "Youth and families",
+   "when": "December 28 to 31, 2026",
+   "where": "Most BCYF centers",
+   "cost": null,
+   "url": "https://www.boston.gov/winter-fun",
+   "source": {
+    "label": "Boston.gov, Make the Most of Winter in Boston",
+    "url": "https://www.boston.gov/winter-fun"
+   }
+  },
+  {
+   "name": "Free swimming at BCYF pools",
+   "who": "Boston residents with a BCYF membership",
+   "when": "Book a time slot; registration opens 24 hours before the next day's sessions",
+   "where": "BCYF pools",
+   "cost": "Free for residents",
+   "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics",
+   "source": {
+    "label": "BCYF Aquatics",
+    "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics"
+   }
+  },
+  {
+   "name": "Adaptive Open Swim",
+   "who": "Swimmers with disabilities",
+   "when": null,
+   "where": "Draper, Marshall and Mason pools",
+   "cost": null,
+   "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics",
+   "source": {
+    "label": "BCYF Aquatics",
+    "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics"
+   }
+  },
+  {
+   "name": "Park Ranger programs",
+   "who": "All ages",
+   "when": null,
+   "where": "Parks citywide",
+   "cost": null,
+   "url": "https://www.boston.gov/departments/parks-and-recreation/boston-park-rangers",
+   "source": {
+    "label": "Boston Parks and Recreation",
+    "url": "https://www.boston.gov/departments/parks-and-recreation"
+   }
+  }
+ ],
+ "projects": [
+  {
+   "title": "White Stadium reconstruction (Franklin Park)",
+   "status": "Under construction; opening targeted for summer 2027",
+   "summary": "The city is rebuilding the public east side of White Stadium for $135 million under a guaranteed maximum price contract with BOND Building Construction; Boston Legacy FC is building the west side for more than $190 million. The stadium will be a citywide hub for BPS athletics with a new eight-lane track. Demolition is active; work runs 7 am to 5 pm Monday to Saturday, and Walnut Avenue between Park Lane and Seaver Street is periodically limited to local access.",
+   "cost": 135000000,
+   "url": "https://boston.gov/departments/mayors-office/white-stadium-construction-updates",
+   "keywords": [
+    "White Stadium",
+    "Franklin Park",
+    "Boston Legacy",
+    "stadium",
+    "BPS athletics"
+   ],
+   "source": {
+    "label": "Boston.gov, White Stadium construction updates (Dec 10, 2026); Mayor's release, Feb 6, 2026",
+    "url": "https://boston.gov/news/mayor-michelle-wu-shares-progress-updates-white-stadium"
+   },
+   "needs_review": true,
+   "review_note": "Cost is the city's publicly funded share from the Feb 2026 release; the construction page shows conflicting last-updated dates."
+  },
+  {
+   "title": "Resilient Moakley Park (South Boston)",
+   "status": "Design and permitting, July 2025 to December 2026",
+   "summary": "Design and permitting for a climate resilient redesign of Moakley Park, funded through FEMA's BRIC grant. Construction of the resilient landscape and Phase A is the next phase, to be funded by city capital and federal money; full build-out may take up to 10 years in phases.",
+   "cost": null,
+   "url": "https://boston.gov/moakley",
+   "keywords": [
+    "Moakley",
+    "resilience",
+    "South Boston",
+    "flood"
+   ],
+   "source": {
+    "label": "Boston.gov, Moakley Park Initiatives (updated Dec 7, 2026)",
+    "url": "https://boston.gov/moakley"
+   }
+  },
+  {
+   "title": "West of Washington Family Park (Dorchester)",
+   "status": "Under construction; completion expected fall 2027",
+   "summary": "Four vacant lots next to the Fairmount Greenway near Talbot Avenue station become a park with a play area, splash pad, seating, a performance space, lawn and planting beds. Groundbreaking was September 19. Budget about $1.46 million ($1.37 million construction), mainly a Community Preservation Act grant.",
+   "cost": 1460000,
+   "url": "https://boston.gov/news/city-boston-celebrates-groundbreaking-west-washington-family-park-dorchester",
+   "keywords": [
+    "West of Washington",
+    "Dorchester",
+    "playground",
+    "splash pad"
+   ],
+   "source": {
+    "label": "Boston.gov news (updated Oct 8, 2026)",
+    "url": "https://boston.gov/news/city-boston-celebrates-groundbreaking-west-washington-family-park-dorchester"
+   }
+  },
+  {
+   "title": "Steven P. Odom Serenity Garden (Hopkins Street)",
+   "status": "Complete; ribbon cutting October 3, 2026",
+   "summary": "A renamed and improved garden honoring 13-year-old Steven Phillip Odom, with a stone patio, water fountain, engraved pillars and native plantings, next to Morton Station Village. Total budget $456,123, with construction funded by a Community Preservation Act grant.",
+   "cost": 456123,
+   "url": "https://www.boston.gov/node/16633251",
+   "keywords": [
+    "Odom",
+    "Serenity Garden",
+    "Mattapan",
+    "Dorchester"
+   ],
+   "source": {
+    "label": "Boston.gov news (updated Oct 16, 2026)",
+    "url": "https://www.boston.gov/node/16633251"
+   },
+   "needs_review": true,
+   "review_note": "The release calls the location both Dorchester and Mattapan."
+  },
+  {
+   "title": "Copp's Hill Burying Ground fence restoration (North End)",
+   "status": "Complete",
+   "summary": "The Historic Burying Grounds Initiative repaired cast-iron fencing destroyed when a tree fell in a storm, casting replacement parts at a foundry. The Freedom Trail Foundation gave a $16,667 preservation grant.",
+   "cost": null,
+   "url": "https://www.boston.gov/news/closer-look-restoration-copps-hill-burying-grounds-historic-fence",
+   "keywords": [
+    "Copp's Hill",
+    "burying ground",
+    "North End",
+    "fence"
+   ],
+   "source": {
+    "label": "Boston.gov news (updated Dec 9, 2026)",
+    "url": "https://www.boston.gov/news/closer-look-restoration-copps-hill-burying-grounds-historic-fence"
+   }
+  },
+  {
+   "title": "Franklin Park Action Plan projects",
+   "status": "Upcoming",
+   "summary": "The plan lists five upcoming projects: an Overlook Shelter design study, Shattuck Picnic Grove and tennis expansion, Bear Dens safety improvements, Circuit Drive traffic calming and drainage, and a dog facility study. Funding is $28 million from the Winthrop Square Garage sale, with $5 million set aside for a maintenance endowment.",
+   "cost": 28000000,
+   "url": "https://www.boston.gov/departments/parks-and-recreation/franklin-park-action-plan",
+   "keywords": [
+    "Franklin Park",
+    "Action Plan",
+    "Circuit Drive",
+    "Bear Dens"
+   ],
+   "source": {
+    "label": "Boston Parks, Franklin Park Action Plan (updated Apr 1, 2025)",
+    "url": "https://www.boston.gov/departments/parks-and-recreation/franklin-park-action-plan"
+   },
+   "needs_review": true,
+   "review_note": "The page was last updated April 2025 and gives no project dates."
+  },
+  {
+   "title": "New North End community center",
+   "status": "Under construction; Mirabella Pool closed until summer 2028",
+   "summary": "BCYF says the Mirabella Pool at 475 Commercial Street is closed until summer 2028 because of construction of a new community center in the North End.",
+   "cost": null,
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mirabella-pool",
+   "keywords": [
+    "North End",
+    "Nazzaro",
+    "Mirabella",
+    "community center"
+   ],
+   "source": {
+    "label": "BCYF Mirabella Pool",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mirabella-pool"
+   }
+  }
+ ],
+ "seasonal": [
+  {
+   "title": "Frog Pond skating rink open for winter",
+   "detail": "The Skating Club of Boston's Frog Pond page says winter skating is open. Hours: Sunday 10 am to 9 pm, Monday 10 am to 3:45 pm, Tuesday to Thursday 10 am to 9 pm, Friday and Saturday 10 am to 10 pm. Admission $10 (58 inches and over), free under 58 inches. Closes early Dec 24 (5 pm) and Dec 31 (3 pm); closed Dec 25.",
+   "dates": "November to March",
+   "url": "https://bostonfrogpond.com/?p=100",
+   "source": {
+    "label": "Boston Frog Pond, Winter Ice Skating",
+    "url": "https://bostonfrogpond.com/?p=100"
+   },
+   "needs_review": true,
+   "review_note": "Season year not printed on the rink's page."
+  },
+  {
+   "title": "BCYF indoor pools open year round, free for Boston residents",
+   "detail": "Swimming is free for Boston residents with a BCYF membership. Pool visitors register for a swim time slot; registration opens 24 hours before the next day's sessions. Indoor pools include Charlestown, Condon, Curtis Hall, Hennigan and Quincy.",
+   "dates": null,
+   "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics",
+   "source": {
+    "label": "BCYF Aquatics (updated Dec 8, 2026); BCYF program and registration information (Dec 2, 2026)",
+    "url": "https://boston.gov/departments/boston-centers-youth-families/bcyf-aquatics"
+   }
+  },
+  {
+   "title": "Flaherty Pool closed for upgrades",
+   "detail": "BCYF Flaherty Pool in Roslindale closed for maintenance and upgrades on Sunday, November 15 and is expected to reopen six to eight weeks later.",
+   "dates": "From November 15",
+   "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-flaherty-pool",
+   "source": {
+    "label": "BCYF Flaherty Pool",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-families/bcyf-flaherty-pool"
+   },
+   "needs_review": true,
+   "review_note": "Year not printed in the notice; page updated Nov 12, 2026."
+  },
+  {
+   "title": "Holland pool closed; Mirabella closed until summer 2028",
+   "detail": "The BCYF Holland page in Dorchester says its pool is currently closed. The North End's outdoor Mirabella Pool is closed until summer 2028 while a new North End community center is built.",
+   "dates": null,
+   "url": "https://www.boston.gov/community-centers",
+   "source": {
+    "label": "BCYF community centers list",
+    "url": "https://www.boston.gov/community-centers"
+   }
+  },
+  {
+   "title": "Outdoor pools closed for the season",
+   "detail": "BCYF Clougherty Pool in Charlestown is an outdoor pool open June to September.",
+   "dates": "June to September",
+   "url": "https://www.boston.gov/community-centers",
+   "source": {
+    "label": "BCYF community centers list",
+    "url": "https://www.boston.gov/community-centers"
+   }
+  },
+  {
+   "title": "BCYF winter break programs, December 28 to 31",
+   "detail": "Most BCYF community centers run winter break programs December 28 to 31, 2026, with swim, gym, teen and youth activities.",
+   "dates": "December 28 to 31, 2026",
+   "url": "https://www.boston.gov/winter-fun",
+   "source": {
+    "label": "Boston.gov, Make the Most of Winter in Boston",
+    "url": "https://www.boston.gov/winter-fun"
+   }
+  },
+  {
+   "title": "Holidays on the Square at Copley Square",
+   "detail": "Parks Department and Meet Boston holiday event at Copley Square Park, 2 to 6 pm. Remaining dates include December 19 and 20.",
+   "dates": "November 27 to December 20, 2026",
+   "url": "https://www.boston.gov/news/city-boston-announces-holidays-square-copley-square-park",
+   "source": {
+    "label": "Boston.gov, Make the Most of Winter in Boston",
+    "url": "https://www.boston.gov/winter-fun"
+   }
+  },
+  {
+   "title": "Boston Common drone show, December 19",
+   "detail": "Free drone show on Boston Common at 6 pm; the last of three dates (Dec 5, 12 and 19).",
+   "dates": "December 19, 2026",
+   "url": "https://www.boston.gov/winter-fun",
+   "source": {
+    "label": "Boston.gov, Make the Most of Winter in Boston",
+    "url": "https://www.boston.gov/winter-fun"
+   }
+  },
+  {
+   "title": "Moakley Park Winter Festival, December 20",
+   "detail": "Winter Festival at Moakley Park in South Boston, all ages; time to be announced.",
+   "dates": "December 20, 2026",
+   "url": "https://www.boston.gov/winter-fun",
+   "source": {
+    "label": "Boston.gov, Make the Most of Winter in Boston",
+    "url": "https://www.boston.gov/winter-fun"
+   }
+  },
+  {
+   "title": "City golf courses: winter status not posted",
+   "detail": "City of Boston Golf's site lists George Wright (Hyde Park) and William J. Devine (Franklin Park) with tee time links but does not say whether either course is open for the winter.",
+   "dates": null,
+   "url": "https://cityofbostongolf.com/",
+   "source": {
+    "label": "City of Boston Golf",
+    "url": "https://cityofbostongolf.com/"
+   },
+   "needs_review": true,
+   "review_note": "Confirm winter closing with the courses (617-364-2300, 617-265-4084)."
+  }
+ ],
+ "contacts": [
+  {
+   "role": "Boston Parks and Recreation",
+   "name": null,
+   "phone": "617-635-4505",
+   "email": "parks@boston.gov",
+   "source": {
+    "label": "Boston Parks and Recreation",
+    "url": "https://www.boston.gov/departments/parks-and-recreation"
+   }
+  },
+  {
+   "role": "Boston Centers for Youth and Families (BCYF)",
+   "name": null,
+   "phone": "617-635-4920",
+   "email": "BCYF@boston.gov",
+   "source": {
+    "label": "BCYF",
+    "url": "https://www.boston.gov/departments/boston-centers-youth-and-families"
+   }
+  },
+  {
+   "role": "Frog Pond (The Skating Club of Boston)",
+   "name": null,
+   "phone": "617-635-2120",
+   "email": null,
+   "source": {
+    "label": "Boston.gov, Frog Pond",
+    "url": "https://www.boston.gov/frog-pond"
+   }
+  },
+  {
+   "role": "Moakley Park project",
+   "name": "Marin Braco",
+   "phone": null,
+   "email": "marin.braco@boston.gov",
+   "source": {
+    "label": "Boston.gov, Moakley Park Initiatives",
+    "url": "https://boston.gov/moakley"
+   }
+  },
+  {
+   "role": "George Wright Golf Course",
+   "name": null,
+   "phone": "617-364-2300",
+   "email": null,
+   "source": {
+    "label": "City of Boston Golf",
+    "url": "https://cityofbostongolf.com/"
+   }
+  },
+  {
+   "role": "William J. Devine Golf Course",
+   "name": null,
+   "phone": "617-265-4084",
+   "email": null,
+   "source": {
+    "label": "City of Boston Golf",
+    "url": "https://cityofbostongolf.com/"
+   }
+  }
+ ],
+ "methodology": "Compiled December 15, 2026 from pages opened that day: Boston Parks and Recreation home page, Emerald Necklace, Franklin Park Action Plan, Boston Common Master Plan, S'more in the Parks, Make the Most of Winter in Boston, Boston.gov news releases (White Stadium Feb 6, 2026; West of Washington Park; Odom Serenity Garden; Copp's Hill fence), White Stadium construction updates, Moakley Park Initiatives, BCYF home, community centers list, Aquatics and individual center pages, BCYF registration page, City of Boston Golf home page, Boston Frog Pond pages. The Parks project search page was blocked and no winter 2026-27 Frog Pond opening-day news was found."
+}

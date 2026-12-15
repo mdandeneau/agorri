@@ -1,0 +1,3449 @@
+{
+ "about": {
+  "town": "Boston, MA",
+  "as_of": "2026-12-15",
+  "records_from": "2026-10-07",
+  "documents_used": 31,
+  "note": "Plain-English summaries written by AI from City of Boston sources: posted City Council agendas, the City Council Roll Call Votes page on boston.gov (every recorded vote by name), election results and department pages, plus Boston Policy Notes, WBUR, the Boston Globe, Boston.com and The Boston Report. Written Council minutes were not available, so meetings are marked \"news report\" with a source note; vote outcomes are copied from the roll call page. Items with needs_review=true are where the record is incomplete or secondary-sourced."
+ },
+ "next_council_meeting": {
+  "date": null,
+  "items": [
+   {
+    "item": "Dec 9 was the Council's last regular meeting of 2026. The first 2027 meeting date was not yet posted; the Council normally meets Wednesdays at 12 p.m.",
+    "from": "Boston Policy Notes, Dec 11"
+   },
+   {
+    "item": "Parking minimums: the Council's Nov 18 zoning change awaits a Zoning Commission vote.",
+    "from": "Nov 18 meeting"
+   },
+   {
+    "item": "First quarterly revenue report due to the Council Jan 30, 2027.",
+    "from": "Dec 9 meeting"
+   }
+  ],
+  "source": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-121126"
+ },
+ "issues": [
+  {
+   "id": "fy27-tax-rates",
+   "title": "FY2027 property tax rates",
+   "topic": "Budget & taxes",
+   "status": "Council approved the tax classification and residential exemption 13-0 on Dec 9; rates await state approval",
+   "next": "",
+   "summary": "Each year the Council decides how Boston's property tax is split between homes and businesses. On Dec 9 it voted to shift the most tax allowed to commercial property and to keep the 35% residential exemption for owner-occupied homes. The Boston Globe reports the projected residential rate rises from $12.40 to $13.13 per $1,000 of value and the commercial rate from $26.96 to $28.",
+   "points": [
+    "Dec 9: Docket #2163 passed 13-0 (the order was passed: yeas 13).",
+    "Projected rates: residential $13.13 (from $12.40), commercial $28 (from $26.96) per $1,000, pending state approval (Boston Globe).",
+    "The maximum residential exemption rises from $4,353.74 to $4,675.34; the average single-family bill is up 8.3% (Boston Globe). The City announced an 8.5% increase for single-family owners on Dec 3 (Boston Policy Notes).",
+    "Residential property will pay 48% of the levy, up from 46% (Boston Globe).",
+    "At the Dec 4 Ways and Means hearing, Interim Assessing Commissioner Hinlan Wong said final rates were not ready and denied plans to seek a Proposition 2 1/2 override (Boston Policy Notes).",
+    "FY27 budgeted net property tax levy: $3.61 billion, 73.1% of City revenue (boston.gov)."
+   ],
+   "keywords": [
+    "property tax",
+    "tax rate",
+    "residential exemption",
+    "classification",
+    "assessing",
+    "Prop 2 1/2",
+    "override",
+    "levy"
+   ],
+   "sources": [
+    {
+     "label": "Boston sets FY2027 property tax rates (Boston Globe)",
+     "url": "https://bostonglobe.com/2026/12/09/metro/boston-sets-fy2027-property-tax-rates/"
+    },
+    {
+     "label": "FY27 property taxes (boston.gov)",
+     "url": "https://boston.gov/departments/budget/fy27-property-taxes"
+    },
+    {
+     "label": "Weekly round-up, Dec 4 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-120426"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    }
+   ],
+   "scope": "council",
+   "related": [],
+   "stage": "adopted",
+   "tally": "13-0",
+   "cost": {
+    "value": "$3.61B",
+    "note": "FY27 budgeted net property tax levy",
+    "source": {
+     "label": "FY27 property taxes (boston.gov)",
+     "url": "https://boston.gov/departments/budget/fy27-property-taxes"
+    }
+   }
+  },
+  {
+   "id": "parking-minimums",
+   "title": "Ending parking requirements for new housing",
+   "topic": "Housing & zoning",
+   "status": "Council passed it 9-4 on Nov 18; awaits Zoning Commission approval",
+   "next": "Zoning Commission vote (date not yet posted)",
+   "summary": "A zoning change sponsored by Councilors Durkan, Santana and Breadon would stop requiring a minimum number of parking spaces for new homes (now 0.5 to 2 per unit, depending on the neighborhood). Developers could still build parking. The Council passed it Nov 18 with carve-outs for East Boston, Charlestown and Mattapan; the Zoning Commission must give final approval.",
+   "points": [
+    "Nov 18: passed 9-4 (FitzGerald, Flynn, Murphy and Worrell opposed); an earlier vote was 8-4 with Mejia present.",
+    "WBUR: East Boston and Charlestown minimums stay until at least Jan 1, 2029; Mattapan also gets a carve-out.",
+    "Amendments from FitzGerald, Flynn, Culpepper and Worrell to exempt their districts failed.",
+    "Mayor Wu told WBUR it is \"a good idea\" but she prefers a neighborhood-by-neighborhood approach; her planning department is studying the effects.",
+    "The Zoning Commission's Dec 9 agenda did not include the measure."
+   ],
+   "keywords": [
+    "parking minimums",
+    "parking",
+    "zoning",
+    "Docket #0809",
+    "housing",
+    "Zoning Commission"
+   ],
+   "sources": [
+    {
+     "label": "WBUR, Nov 18",
+     "url": "https://www.wbur.org/news/2026/11/18/boston-parking-requirements-housing"
+    },
+    {
+     "label": "WBUR, Nov 25",
+     "url": "https://www.wbur.org/news/2026/11/25/mayor-wu-boston-city-council-minimum-parking"
+    },
+    {
+     "label": "Weekly round-up, Nov 20 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-112026"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    }
+   ],
+   "scope": "council",
+   "related": []
+  },
+  {
+   "id": "hybrid-school-committee",
+   "title": "A partly elected School Committee",
+   "topic": "Schools",
+   "status": "Council passed the home rule petition 11-1 on Dec 2; Mayor Wu disapproved it on Dec 4",
+   "next": "",
+   "summary": "Boston's School Committee has seven members appointed by the Mayor. A home rule petition from Councilors Mejia and Worrell would create a 13-member committee: nine elected, one from each Council district, and four appointed by the Mayor. The Council passed it Dec 2; Mayor Wu disapproved it, so it will not go to the State Legislature.",
+   "points": [
+    "Dec 2: passed 11-1 (Durkan opposed; Culpepper absent).",
+    "Mayor Wu emailed councilors the night before saying she would veto it; her Dec 4 letter says she \"declined to approve\" the petition (The Boston Report).",
+    "The veto message (Docket #2297) was on the Dec 9 agenda; Mejia said she would keep pushing the issue in 2027.",
+    "Even if signed, a home rule petition needs approval from the Legislature and the Governor.",
+    "In a nonbinding 2021 ballot question, about 79% of voters supported an elected committee (The Boston Report)."
+   ],
+   "keywords": [
+    "School Committee",
+    "elected school committee",
+    "hybrid",
+    "home rule",
+    "Docket #0162",
+    "veto"
+   ],
+   "sources": [
+    {
+     "label": "The Boston Report, Dec 7",
+     "url": "https://thebostonreport.com/2026/12/07/boston-city-council-votes-11-1-for-a-partly-elected-school-committee-as-wu-says-she-will-veto-it"
+    },
+    {
+     "label": "The Boston Report, Dec 10",
+     "url": "https://thebostonreport.com/2026/12/10/boston-elected-school-committee-hybrid-wu-veto"
+    },
+    {
+     "label": "Dec 9 agenda",
+     "url": "https://www.boston.gov/public-notices/16553006"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    }
+   ],
+   "scope": "council",
+   "related": [
+    "school-closures"
+   ]
+  },
+  {
+   "id": "school-closures",
+   "title": "Closing Charlestown High and two other schools",
+   "topic": "Schools",
+   "status": "School Committee voted 6-1 on Dec 2 to close three schools at the end of the 2027-2028 school year",
+   "next": "School Committee meets Dec 16, 6 p.m.",
+   "summary": "The School Committee voted to close Charlestown High, Greater Egleston High in Roxbury and the East Boston Early Education Center at the end of the 2027-2028 school year. Together they enroll about 750 students. Superintendent Skipper cited falling enrollment and low test scores and graduation rates. The Council had adopted a resolution asking to postpone the vote.",
+   "points": [
+    "Dec 2: School Committee vote 6-1; Rafaela Polanco Garcia voted no (WBUR).",
+    "It is the fourth round of closures since 2024 under the facilities plan, which aims for 95 schools by 2030 (WBUR).",
+    "Nov 4: the Council adopted a resolution to postpone the Charlestown High and other closure votes (yeas 11, Durkan present).",
+    "Nov 18: the Council adopted a resolution on school closure decisions including Greater Egleston High.",
+    "BPS hopes to name a replacement school for the Charlestown building in late spring (WBUR)."
+   ],
+   "keywords": [
+    "school closures",
+    "Charlestown High",
+    "Greater Egleston",
+    "East Boston Early Education Center",
+    "BPS",
+    "facilities plan"
+   ],
+   "sources": [
+    {
+     "label": "WBUR, Dec 3",
+     "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston"
+    },
+    {
+     "label": "Nov 4 agenda",
+     "url": "https://www.boston.gov/public-notices/16552981"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    },
+    {
+     "label": "BPS School Committee",
+     "url": "https://www.bostonpublicschools.org/school-committee"
+    }
+   ],
+   "scope": "council",
+   "related": [
+    "hybrid-school-committee"
+   ]
+  },
+  {
+   "id": "bric-grants",
+   "title": "Federal security grants for the Regional Intelligence Center",
+   "topic": "Public safety",
+   "status": "Council accepted all three grants on Dec 2 (9-3 and 7-5)",
+   "next": "",
+   "summary": "The Council voted on a $13.5 million federal Urban Areas Security Initiative grant and two smaller earmarks ($850,000 and $750,000) that fund the Boston Regional Intelligence Center (BRIC), a police intelligence unit. Supporters, including Councilor Flynn, urged passage in letters to the Council; Council President Breadon said she would vote no.",
+   "points": [
+    "Dec 2: UASI grant (Docket #1675) passed 9-3; Breadon, Mejia and Weber opposed.",
+    "BRIC earmarks (Dockets #0100 and #1773) each passed 7-5; Breadon, Louijeune, Mejia, Weber and Worrell opposed.",
+    "A motion to table all three failed 5-6, with Santana present.",
+    "A Section 17F response on BRIC and agency agreements (Docket #2228) was on the same agenda.",
+    "Nov 10: the Public Safety Committee reviewed the 2025 surveillance report, which the Council rejected in 2025 (Boston Policy Notes)."
+   ],
+   "keywords": [
+    "BRIC",
+    "UASI",
+    "Regional Intelligence Center",
+    "surveillance",
+    "federal grant",
+    "police"
+   ],
+   "sources": [
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    },
+    {
+     "label": "The Boston Report, Dec 7",
+     "url": "https://thebostonreport.com/2026/12/07/boston-city-council-votes-11-1-for-a-partly-elected-school-committee-as-wu-says-she-will-veto-it"
+    },
+    {
+     "label": "Dec 2 agenda preview (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/green-sheets-preview-of-120226-boston"
+    },
+    {
+     "label": "Weekly round-up, Nov 13 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-111326"
+    }
+   ],
+   "scope": "council",
+   "related": [],
+   "cost": {
+    "value": "$15.1M",
+    "note": "UASI ($13,471,070.40) plus BRIC earmarks ($850,000 and $750,000)",
+    "source": {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    }
+   }
+  },
+  {
+   "id": "last-call-3am",
+   "title": "3 a.m. last call",
+   "topic": "Downtown & business",
+   "status": "Council passed the home rule petition 12-1 on Dec 9; goes to Mayor Wu, then the Legislature",
+   "next": "",
+   "summary": "A home rule petition led by Councilor Worrell, co-sponsored by Councilor Mejia, would let Boston allow bars and restaurants to serve alcohol until 3 a.m. Mayor Wu has said she supports it. It needs approval from the State Legislature, and each business would still need Licensing Board approval.",
+   "points": [
+    "Dec 9: passed in a new draft 12-1; Flynn opposed, citing public safety and quality of life (Boston.com).",
+    "Director of Nightlife Economy Corean Reynolds presented survey results at a Council hearing on Dec 8 (Boston.com).",
+    "Government Operations Chair Coletta Zapata presented the committee report (Boston Policy Notes)."
+   ],
+   "keywords": [
+    "last call",
+    "3 a.m.",
+    "nightlife",
+    "bars",
+    "liquor",
+    "Licensing Board",
+    "Docket #1236"
+   ],
+   "sources": [
+    {
+     "label": "Boston.com, Dec 10",
+     "url": "https://www.boston.com/news/local-news/2026/12/10/boston-city-council-approves-measure-that-would-extend-last-call-to-3-a-m/"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    },
+    {
+     "label": "Weekly round-up, Dec 11 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-121126"
+    }
+   ],
+   "scope": "council",
+   "related": []
+  },
+  {
+   "id": "blue-hill-ave",
+   "title": "Blue Hill Avenue bus lane and Orange Line idea",
+   "topic": "Parking & transportation",
+   "status": "MBTA General Manager testified to the Civil Rights Committee on Dec 7; Council backed an Orange Line study on Dec 9",
+   "next": "",
+   "summary": "The MBTA plans a center-running bus lane on Blue Hill Avenue. Councilor Culpepper, who chairs the Civil Rights Committee, has held hearings on transit equity and a possible Orange Line extension along the avenue. The Council voted to summon MBTA General Manager Phil Eng, who appeared on Dec 7.",
+   "points": [
+    "Oct 14: Civil Rights Committee hearing at Prince Hall Grand Lodge; most councilors who spoke raised concerns about the bus lane, and Councilor Pepén supported it (Boston Policy Notes).",
+    "Oct 21: order to summon Eng passed 8-2-3 (Coletta Zapata and Durkan opposed).",
+    "Nov 18: Culpepper withdrew a court enforcement order after Eng agreed to appear; Culpepper and Worrell asked Governor Healey to pause the design.",
+    "Dec 9: resolution supporting evaluation of an Orange Line extension (Docket #1341) adopted, yeas 12.",
+    "The project's $80 million in federal funding is not locked in until the MBTA submits a final plan (Boston Policy Notes)."
+   ],
+   "keywords": [
+    "Blue Hill Avenue",
+    "bus lane",
+    "Orange Line",
+    "MBTA",
+    "Mattapan",
+    "Eng"
+   ],
+   "sources": [
+    {
+     "label": "Weekly round-up, Oct 16 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-101626"
+    },
+    {
+     "label": "Weekly round-up, Dec 11 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-121126"
+    },
+    {
+     "label": "Nov 18 agenda preview (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/green-sheets-preview-of-111826-boston"
+    },
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    }
+   ],
+   "scope": "council",
+   "related": []
+  },
+  {
+   "id": "tenant-protections",
+   "title": "Condo conversions and a \"Bad Landlords List\"",
+   "topic": "Housing & zoning",
+   "status": "Both ordinances passed 13-0 (Nov 18 and Dec 9)",
+   "next": "",
+   "summary": "Two ordinances from the Government Operations Committee add tenant protections. One extends Boston's condo conversion rules to buildings with 3 or fewer units. The other creates a public list of chronic code violators and extends rental code enforcement.",
+   "points": [
+    "Nov 18: condo conversion ordinance (Docket #1711) passed 13-0.",
+    "Dec 9: \"Bad Landlords List\" ordinance (Docket #1958) passed 13-0.",
+    "Administration officials said they need 2027 to collect data, so the list would come out in 2028 (Boston Policy Notes).",
+    "An ordinance on tenant protections during rental code violations (Docket #0864) was heard but not voted on this year."
+   ],
+   "keywords": [
+    "condo conversion",
+    "tenants",
+    "Bad Landlords List",
+    "code enforcement",
+    "rental",
+    "Scofflaw"
+   ],
+   "sources": [
+    {
+     "label": "City Council roll call votes",
+     "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+    },
+    {
+     "label": "Nov 18 agenda preview (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/green-sheets-preview-of-111826-boston"
+    },
+    {
+     "label": "Weekly round-up, Dec 11 (Boston Policy Notes)",
+     "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-121126"
+    }
+   ],
+   "scope": "council",
+   "related": []
+  }
+ ],
+ "council_meetings": [
+  {
+   "body": "City Council",
+   "date": "2026-12-09",
+   "minutes_url": "https://www.boston.gov/public-notices/16553006",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the posted agenda (boston.gov public notice), the City Council Roll Call Votes page on boston.gov (named votes) and Boston Policy Notes and news coverage. Written minutes were not available when this was updated. Outcomes are copied from the roll call page.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "Last regular meeting of 2026: the Council set up the FY2027 tax classification 13-0, passed a 3 a.m. last call home rule petition 12-1 and passed three reporting ordinances, including a \"Bad Landlords List\".",
+   "decisions": [
+    {
+     "title": "FY2027 tax classification and residential exemption (Docket #2163)",
+     "detail": "Ways and Means recommended passage. The orders shift the most tax allowed to commercial property (commercial at 175% of the neutral rate) and adopt the 35% residential exemption for owner-occupied homes. The Boston Globe reported projected rates of $13.13 per $1,000 for residential property (up from $12.40) and $28 for commercial (up from $26.96), pending state approval.",
+     "outcome": "the order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Budget & taxes",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "3 a.m. last call home rule petition (Docket #1236)",
+     "detail": "A special law petition to let the City allow alcohol sales until 3 a.m. Lead sponsor Councilor Worrell. It goes to Mayor Wu, then needs approval from the State Legislature; each business would still need Licensing Board approval.",
+     "outcome": "the petition was passed in a new draft: yeas 12, nays 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "Flynn"
+      ]
+     },
+     "dissent": [
+      "Flynn"
+     ],
+     "topic": "Downtown & business",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Quarterly revenue reports ordinance (Docket #1099)",
+     "detail": "Requires the administration to give the Council quarterly revenue reports. Boston Policy Notes reports the first is due January 30, 2027.",
+     "outcome": "the ordinance was passed in a new draft: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Budget & taxes",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Annual streets projects report ordinance (Docket #1415)",
+     "detail": "Requires a yearly report on street projects. Sponsored by Councilor Pepén; Boston Policy Notes reports the first report is due April 14, 2027.",
+     "outcome": "the ordinance was passed in a new draft: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "\"Bad Landlords List\" ordinance (Docket #1958)",
+     "detail": "Creates a public list of chronic code violators and extends rental code enforcement. Administration officials told the Council they need to collect data in 2027, so the list would come out in 2028 (Boston Policy Notes).",
+     "outcome": "the ordinance was passed in a new draft: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "$19.8 million Commonwealth Builder Program grant (Docket #2207)",
+     "detail": "State grant for new homeownership housing for working households. Councilor Coletta Zapata was recorded not present.",
+     "outcome": "the order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": 19821500,
+     "ordinance_reading": null
+    },
+    {
+     "title": "$100,000 Ivory Prize for Housing Affordability grant (Docket #2220)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": 100000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Six workforce and financial help grants (Dockets #2210, #2211, #2212, #2219, #2221, #2224)",
+     "detail": "RESEA reemployment ($960,819.37), One Stop Career Center ($862,354.46), WIOA Dislocated Workers ($828,912.60), United Way Financial Empowerment ($120,000), Santander Boston Tax Help Coalition ($75,000) and Jobs for Veterans ($40,412).",
+     "outcome": "each order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 2887498.43,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Five public safety grants (Dockets #2208, #2213, #2214, #2223, #2225)",
+     "detail": "State Enhanced 911 support ($4,125,000), federal Assistance to Firefighters ($676,363.63), state 911 training ($528,423.14), DMH police mental health training ($50,000) and a CJP grant for security cameras outside Jewish institutions ($35,000).",
+     "outcome": "each order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": 5414786.77,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Surad Transportation for-hire vehicle license (Docket #1230)",
+     "detail": "The Planning, Development and Transportation Committee recommended rejection.",
+     "outcome": "the petition was rejected: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution supporting evaluation of an Orange Line extension along Blue Hill Avenue (Docket #1341)",
+     "detail": "Councilor Santana was recorded not present.",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution to reinstate $2 million for the Blackstone Pool renovation (Docket #2323)",
+     "detail": "Filed by Councilor Flynn. Councilor Durkan voted present.",
+     "outcome": "the resolution was adopted: yeas 12, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parks & recreation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution for BPS reform, democracy and accountability (Docket #2319)",
+     "detail": "Filed by Councilor Mejia. Councilor Durkan voted present.",
+     "outcome": "the resolution was adopted: yeas 12, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution opposing the USDA's proposed SNAP eligibility change (Docket #2317)",
+     "detail": "Filed by Councilors Weber and Culpepper.",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Police age waiver petitions (Dockets #2310, #2311)",
+     "detail": "Special law petitions to waive the police maximum age requirement for two applicants.",
+     "outcome": "each petition was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information requests on youth jobs and the Blackstone Pool (Dockets #2315, #2316)",
+     "detail": "Section 17F orders (formal requests for information from the administration).",
+     "outcome": "each order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Mayor's veto of the hybrid School Committee petition",
+     "detail": "Mayor Wu's message disapproving Docket #0162 (Docket #2297) was on the agenda, with a letter from Councilors Mejia and Worrell asking for approval (#2308). Mejia said she would keep pushing the issue.",
+     "topic": "Schools"
+    },
+    {
+     "title": "Grants and requests filed",
+     "detail": "A $500,000 MassDOT grant for Wood Avenue safety improvements in Hyde Park (#2296); Councilor Flynn orders on the Office of Food Justice, the family homelessness commission and Veterans Services funding.",
+     "topic": "Budget & taxes"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": [
+    {
+     "date": "2027-01-30",
+     "item": "First quarterly revenue report to the Council due under the new ordinance"
+    },
+    {
+     "date": "2027-04-14",
+     "item": "First annual streets projects report due"
+    }
+   ]
+  },
+  {
+   "body": "City Council",
+   "date": "2026-12-02",
+   "minutes_url": "https://www.boston.gov/public-notices/16552996",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the posted agenda, the City Council Roll Call Votes page on boston.gov and news coverage (The Boston Report, Boston Policy Notes). Written minutes were not available when this was updated.",
+   "attendance": {
+    "present": [],
+    "absent": [
+     "Culpepper"
+    ]
+   },
+   "headline": "The Council passed a hybrid School Committee home rule petition 11-1 and accepted a $13.5 million federal security grant 9-3 and two Regional Intelligence Center grants 7-5.",
+   "decisions": [
+    {
+     "title": "Hybrid School Committee home rule petition (Docket #0162)",
+     "detail": "Would replace the 7-member appointed School Committee with 13 members: 9 elected, one from each Council district, and 4 appointed by the Mayor. Sponsors Councilors Mejia and Worrell. Mayor Wu had told councilors she would veto it; she disapproved it on Dec 4.",
+     "outcome": "passed in a new draft: yeas 11, nays 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "Durkan"
+      ]
+     },
+     "dissent": [
+      "Durkan"
+     ],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Urban Areas Security Initiative grant (Docket #1675)",
+     "detail": "Federal UASI grant for regional public safety and emergency preparedness, including the Boston Regional Intelligence Center.",
+     "outcome": "the order was passed: yeas 9, nays 3",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Coletta Zapata",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Worrell"
+      ],
+      "no": [
+       "Breadon",
+       "Mejia",
+       "Weber"
+      ]
+     },
+     "dissent": [
+      "Breadon",
+      "Mejia",
+      "Weber"
+     ],
+     "topic": "Public safety",
+     "dollars": 13471070.4,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Boston Regional Intelligence Center earmark, FY25 (Docket #0100)",
+     "detail": "A motion to table Dockets #0100, #1675 and #1773 failed 5 yeas, 6 nays, 1 present (Santana).",
+     "outcome": "the order was passed: yeas 7, nays 5",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Coletta Zapata",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Murphy",
+       "Pepén",
+       "Santana"
+      ],
+      "no": [
+       "Breadon",
+       "Louijeune",
+       "Mejia",
+       "Weber",
+       "Worrell"
+      ]
+     },
+     "dissent": [
+      "Breadon",
+      "Louijeune",
+      "Mejia",
+      "Weber",
+      "Worrell"
+     ],
+     "topic": "Public safety",
+     "dollars": 850000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Boston Regional Intelligence Center grant, FY26 (Docket #1773)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 7, nays 5",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Coletta Zapata",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Murphy",
+       "Pepén",
+       "Santana"
+      ],
+      "no": [
+       "Breadon",
+       "Louijeune",
+       "Mejia",
+       "Weber",
+       "Worrell"
+      ]
+     },
+     "dissent": [
+      "Breadon",
+      "Louijeune",
+      "Mejia",
+      "Weber",
+      "Worrell"
+     ],
+     "topic": "Public safety",
+     "dollars": 750000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Four youth jobs and learning grants (Dockets #1775, #1776, #1785, #1786)",
+     "detail": "$267,721.80, $250,000, $50,000 and $43,312.50 for youth workforce, BPS career and summer programs.",
+     "outcome": "each order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": 611034.3,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Community Mitigation Grant from the Gaming Commission (Docket #1953)",
+     "detail": "Councilors Coletta Zapata, Santana and Worrell were recorded not present.",
+     "outcome": "the order was passed: yeas 9",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Budget & taxes",
+     "dollars": 668500,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Four Age Strong and cultural grants (Dockets #2209, #2216, #2217, #2218)",
+     "detail": "Age Strong transportation ($1,000,000), Senior Companion Program ($344,335), Local Cultural Council ($313,600) and Retired Senior Volunteer Program ($155,500).",
+     "outcome": "each order was passed",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 1813435,
+     "ordinance_reading": null
+    },
+    {
+     "title": "$75,000 in-kind donation for the Roche Community Center, West Roxbury (Docket #2222)",
+     "detail": "Taken up under suspension of the rules.",
+     "outcome": "the order was passed: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parks & recreation",
+     "dollars": 75000,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Mayor's ordinance on salary categories and residency compliance (Docket #2206)",
+     "detail": "Filed by Mayor Wu; assigned for a hearing.",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "Responses to Council information requests",
+     "detail": "Thirteen Section 17F responses from the administration (Dockets #2228 to #2240), including Regional Intelligence Center agreements, Madison Park documents and summer youth jobs.",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "Inclusionary zoning",
+     "detail": "A letter from Chief of Planning Kairos Shen on changes to the Inclusionary Zoning Policy (#2243).",
+     "topic": "Housing & zoning"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "City Council",
+   "date": "2026-11-18",
+   "minutes_url": "https://www.boston.gov/public-notices/16552991",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the agenda preview (Boston Policy Notes, with the agenda packet), the City Council Roll Call Votes page on boston.gov and WBUR coverage. Written minutes were not available when this was updated.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "The Council voted 9-4 to end minimum parking requirements for new housing (with East Boston, Charlestown and Mattapan carve-outs) and passed condo conversion tenant protections 13-0.",
+   "decisions": [
+    {
+     "title": "Ending residential parking minimums (Docket #0809)",
+     "detail": "A zoning text amendment sponsored by Councilors Durkan, Santana and Breadon. Developers would decide how many parking spaces to build instead of the current 0.5 to 2 per unit. WBUR reports East Boston and Charlestown are carved out until at least Jan 1, 2029, and Mattapan also gets a carve-out. Amendments from Councilors FitzGerald, Flynn, Murphy, Worrell and Culpepper failed, as did a motion by Councilor Mejia to postpone. An earlier vote was 8-4 with Mejia present; she then voted yes. It goes to the Zoning Commission for final approval.",
+     "outcome": "the order was passed in a new draft: yeas 9, nays 4",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "Louijeune",
+       "Mejia",
+       "Pepén",
+       "Santana",
+       "Weber"
+      ],
+      "no": [
+       "FitzGerald",
+       "Flynn",
+       "Murphy",
+       "Worrell"
+      ]
+     },
+     "dissent": [
+      "FitzGerald",
+      "Flynn",
+      "Murphy",
+      "Worrell"
+     ],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Condo conversion tenant protections (Docket #1711)",
+     "detail": "Extends Boston's condo conversion protections for tenants to buildings with 3 or fewer units.",
+     "outcome": "the ordinance was passed in a new draft: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Bluebikes e-bike subsidy grant (Docket #2083)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 12, nays 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "Flynn"
+      ]
+     },
+     "dissent": [
+      "Flynn"
+     ],
+     "topic": "Parking & transportation",
+     "dollars": 798000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Seven job training grants (Dockets #1787, #2026, #2028, #2029, #2082, #2084, #2085)",
+     "detail": "Including the WIOA Adult grant ($1,822,840.20), a federal grant for jobless residents ($1,112,383) and a $300,000 Bloomberg Harvard City Leadership fellow grant.",
+     "outcome": "each order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 3656164.96,
+     "ordinance_reading": null
+    },
+    {
+     "title": "BPS custodians contract funding (Dockets #2080, #2081)",
+     "detail": "Moves $787,501 from the collective bargaining reserve to fund raises under the custodians' new contract. Councilor Worrell was recorded not present.",
+     "outcome": "each order was passed",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": 787501,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Waterways Board and BERDO Review Board appointments (Dockets #1590, #1686 to #1694)",
+     "detail": "Confirmed Robyn Casper to the BERDO Review Board (building emissions) and nine mayoral appointees to the Boston Waterways Board. Councilor Coletta Zapata was recorded not present.",
+     "outcome": "each appointment was confirmed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Environment & resilience",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution urging Governor Healey not to opt into federal tax credit scholarships (Docket #2168)",
+     "detail": "Filed by Councilor Weber. Councilor Durkan voted present.",
+     "outcome": "the resolution was adopted",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution to prioritize a Boston Public Library branch in Fort Point's Gillette redevelopment (Docket #2160)",
+     "detail": "Councilor Durkan voted present.",
+     "outcome": "the resolution was adopted",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "City buildings & facilities",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution opposing HUD rule changes affecting mixed-status families (Docket #2170)",
+     "detail": "Filed by Councilor Pepén.",
+     "outcome": "the resolution was adopted",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution on school closure decisions, including Greater Egleston High (Docket #2171)",
+     "detail": "Filed by Councilor Mejia.",
+     "outcome": "the resolution was adopted",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution opposing a $1 billion cut to Mass Save (Docket #2172)",
+     "detail": "Filed by Councilor Worrell. Boston Policy Notes reports it passed by voice vote with no roll call.",
+     "outcome": "passed by voice vote",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Environment & resilience",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": true,
+     "review_note": "Outcome from Boston Policy Notes, not the roll call page."
+    },
+    {
+     "title": "In-kind gifts for BCYF Curtis Hall, Jamaica Plain (Dockets #2133, #2134)",
+     "detail": "Program support ($10,000) and fitness equipment ($9,809.90) from Jamaica Plain Community Centers.",
+     "outcome": "each order was passed: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parks & recreation",
+     "dollars": 19809.9,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Summons enforcement against the MBTA General Manager withdrawn (Docket #2165)",
+     "detail": "Councilor Culpepper withdrew an order to seek court enforcement of a summons after MBTA General Manager Phillip Eng agreed to appear before the Civil Rights Committee on Dec 7.",
+     "topic": "Parking & transportation"
+    },
+    {
+     "title": "Council President's information request order (Docket #2166)",
+     "detail": "Council President Breadon's order, sponsored by 12 councilors, asking the Mayor to answer 11 outstanding Section 17F requests by Dec 2. Not voted on.",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "FY2027 tax classification filed (Dockets #2163, #2164)",
+     "detail": "Ways and Means Chair Weber filed the annual tax classification and rate orders.",
+     "topic": "Budget & taxes"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": [
+    {
+     "date": "2026-12-07",
+     "item": "MBTA General Manager Phillip Eng appears before the Civil Rights Committee on the Blue Hill Avenue bus lane"
+    }
+   ]
+  },
+  {
+   "body": "City Council",
+   "date": "2026-11-04",
+   "minutes_url": "https://www.boston.gov/public-notices/16552981",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the posted agenda (boston.gov public notice) and the City Council Roll Call Votes page on boston.gov. Written minutes were not available when this was updated.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "The Council adopted a resolution asking to postpone the Charlestown High School closure vote and voted down a request for information on a South Boston block party permit, 4-5.",
+   "decisions": [
+    {
+     "title": "Resolution to postpone the Charlestown High and other school closure votes (Docket #2106)",
+     "detail": "Asks for more community input before the School Committee votes. Councilor Durkan voted present; Councilor Santana was recorded not present.",
+     "outcome": "the resolution was adopted: yeas 11, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information request on an O Street block party permit, South Boston (Docket #2104)",
+     "detail": "Councilor Mejia voted present; Louijeune, Santana and Worrell were recorded not present.",
+     "outcome": "the order failed: yeas 4, nays 5, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Culpepper",
+       "FitzGerald",
+       "Flynn",
+       "Murphy"
+      ],
+      "no": [
+       "Breadon",
+       "Coletta Zapata",
+       "Durkan",
+       "Pepén",
+       "Weber"
+      ]
+     },
+     "dissent": [
+      "Culpepper",
+      "FitzGerald",
+      "Flynn",
+      "Murphy"
+     ],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information request on O'Connor Way bike lane costs (Docket #2103)",
+     "detail": "Councilor Durkan voted present.",
+     "outcome": "the order was passed: yeas 11, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information request on BPS and police agreements (Docket #2105)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 10",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Hiring more parking enforcement officers: committee referral (Docket #2108)",
+     "detail": "A vote on the Chair's decision to refer the resolution to committee. Councilor Culpepper voted present; Mejia and Santana were recorded not present.",
+     "outcome": "Decision of the Chair prevailed: yeas 7, nays 3, present 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Durkan",
+       "Louijeune",
+       "Pepén",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "FitzGerald",
+       "Flynn",
+       "Murphy"
+      ]
+     },
+     "dissent": [
+      "FitzGerald",
+      "Flynn",
+      "Murphy"
+     ],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Housing broadband expansion grant (Docket #1772)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Infrastructure & utilities",
+     "dollars": 1361182,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Neighborhood block party and events grant (Docket #1788)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 10, nays 1",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Louijeune",
+       "Murphy",
+       "Pepén",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "Flynn"
+      ]
+     },
+     "dissent": [
+      "Flynn"
+     ],
+     "topic": "Arts & culture",
+     "dollars": 25000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Waste reduction and recycling grant (Docket #0976)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Environment & resilience",
+     "dollars": 60000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Donations for Curtis Hall and Quincy community centers (Dockets #2087, #2088)",
+     "detail": "Basketball programs ($6,000) and office chairs from Tufts Medical Center ($630).",
+     "outcome": "each order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Parks & recreation",
+     "dollars": 6630,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Police age waiver petition (Docket #2096)",
+     "detail": "",
+     "outcome": "the petition was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution condemning a football team's exclusion from the MIAA tournament (Docket #2130)",
+     "detail": "",
+     "outcome": "the resolution was adopted: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": null,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Mayor's filings",
+     "detail": "A $787,501 reallocation for BPS custodian raises, several grants, and Section 17F reports on White Stadium costs, parking meters and BPS contracting; the FY27 first-quarter budget report.",
+     "topic": "Budget & taxes"
+    },
+    {
+     "title": "Condo conversion ordinance",
+     "detail": "Listed under matters recently heard (passed Nov 18).",
+     "topic": "Housing & zoning"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "City Council",
+   "date": "2026-10-28",
+   "minutes_url": "https://boston.legistar.com/View.ashx?M=PA&ID=1456375&GUID=86168696-8A9E-4A02-A8D1-76E54567BBDC",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the agenda packet as described by Boston Policy Notes and the City Council Roll Call Votes page on boston.gov. Written minutes were not available when this was updated.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "A short agenda: the Council confirmed a Zoning Board of Appeal alternate and new constables and accepted a $187,000 grant for the East Boston senior center.",
+   "decisions": [
+    {
+     "title": "Zoning Board of Appeal alternate member (Docket #2031)",
+     "detail": "Mercy Robinson, term to May 1, 2029. Councilor Pepén was recorded not present.",
+     "outcome": "the appointment was confirmed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "East Boston Foundation grant for Age Strong (Docket #2030)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 187000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "New constables (Docket #2032)",
+     "detail": "",
+     "outcome": "the appointment was confirmed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information request on youth jobs (Docket #2051)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Police age waiver petition (Docket #2042)",
+     "detail": "",
+     "outcome": "the petition was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Grants filed by the Mayor",
+     "detail": "WIOA Youth ($2.4 million) and Adult ($1.8 million) grants, a $760,000 hazardous materials team earmark for the Fire Department and others, sent to committee.",
+     "topic": "Budget & taxes"
+    },
+    {
+     "title": "Hearings on the Police Crime Lab and in-custody deaths (Dockets #0180, #0870)",
+     "detail": "Heard Oct 26; Boston Policy Notes reports the City and the Sheriff's office did not send representatives.",
+     "topic": "Public safety"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "City Council",
+   "date": "2026-10-21",
+   "minutes_url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the City Council Roll Call Votes page on boston.gov and Boston Policy Notes. The agenda and written minutes were not opened for this meeting.",
+   "attendance": {
+    "present": [],
+    "absent": []
+   },
+   "headline": "The Council voted 8-2 to summon the MBTA General Manager over the Blue Hill Avenue bus lane, confirmed 10 Zoning Board of Appeal members and accepted a $3.25 million bikeshare grant 10-2.",
+   "decisions": [
+    {
+     "title": "Summons for the MBTA General Manager (Docket #1968)",
+     "detail": "Councilor Culpepper's order summoning MBTA General Manager and Interim MassDOT Secretary Phil Eng to the Civil Rights, Racial Equity and Immigrant Advancement Committee about the center-running bus lane on Blue Hill Avenue. FitzGerald, Pepén and Weber voted present.",
+     "outcome": "the order was passed: yeas 8, nays 2, present 3",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Culpepper",
+       "Flynn",
+       "Louijeune",
+       "Mejia",
+       "Murphy",
+       "Santana",
+       "Worrell"
+      ],
+      "no": [
+       "Coletta Zapata",
+       "Durkan"
+      ]
+     },
+     "dissent": [
+      "Coletta Zapata",
+      "Durkan"
+     ],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution making Election Day a holiday for Council staff (Docket #1975)",
+     "detail": "Also urges the City and the Commonwealth to do the same.",
+     "outcome": "the resolution was adopted: yeas 10, nays 3",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "Louijeune",
+       "Mejia",
+       "Pepén",
+       "Santana",
+       "Weber",
+       "Worrell"
+      ],
+      "no": [
+       "FitzGerald",
+       "Flynn",
+       "Murphy"
+      ]
+     },
+     "dissent": [
+      "FitzGerald",
+      "Flynn",
+      "Murphy"
+     ],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Bikeshare e-bikes and batteries grant (Docket #1883)",
+     "detail": "Councilor Worrell was recorded not present.",
+     "outcome": "the order was passed: yeas 10, nays 2",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Breadon",
+       "Coletta Zapata",
+       "Culpepper",
+       "Durkan",
+       "FitzGerald",
+       "Louijeune",
+       "Mejia",
+       "Pepén",
+       "Santana",
+       "Weber"
+      ],
+      "no": [
+       "Flynn",
+       "Murphy"
+      ]
+     },
+     "dissent": [
+      "Flynn",
+      "Murphy"
+     ],
+     "topic": "Parking & transportation",
+     "dollars": 3250220,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Immigrant advancement grant (Docket #1774)",
+     "detail": "",
+     "outcome": "the report was accepted; the order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 500000,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Zoning Board of Appeal appointments (Dockets #1515 to #1524)",
+     "detail": "Ten members and alternates confirmed or reappointed, including William Masterson, Carla B. Monteiro, David Collins, Shamaiah Turner, Sherry Dong, Alan E. Langham, Katie Whewell, Giovanny Valencia and Patrick Walsh.",
+     "outcome": "each appointment was confirmed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Firefighter age waiver petition (Docket #1961)",
+     "detail": "",
+     "outcome": "the petition was passed: yeas 11",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Information request on Section 17F orders (Docket #1969)",
+     "detail": "Asks the administration for the status of earlier information requests.",
+     "outcome": "the order was passed: yeas 13",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "City Council",
+   "date": "2026-10-07",
+   "minutes_url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes",
+   "minutes_status": "news report",
+   "ocr": false,
+   "source_note": "Built from the City Council Roll Call Votes page on boston.gov and Boston Policy Notes, which described the meeting as having little action. The agenda and written minutes were not opened for this meeting.",
+   "attendance": {
+    "present": [],
+    "absent": [
+     "Breadon"
+    ]
+   },
+   "headline": "The Council funded five BPS union contracts from the collective bargaining reserve and adopted resolutions on Election Day registration, displaced Haitians and the Mass General Brigham labor talks.",
+   "decisions": [
+    {
+     "title": "Funding for five BPS union contracts (Dockets #1829 to #1838)",
+     "detail": "Each contract is funded by a reduction in the FY27 Reserve for Collective Bargaining and a matching appropriation to BPS: school police ($268,887 and $111,802), employee pay raises ($85,879), plant administrators ($40,365) and one more contract ($10,320). Councilor Mejia voted present on the last three. Council President Breadon was absent.",
+     "outcome": "each order was passed (yeas 12 on #1829 to #1832; yeas 11, present 1 on #1833 to #1838)",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Schools",
+     "dollars": 517253,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Workforce development grant (Docket #1885)",
+     "detail": "",
+     "outcome": "the order was passed: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 14272.98,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution supporting Election Day voter registration (Docket #1805)",
+     "detail": "",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution urging Mass General Brigham to negotiate in good faith with workers (Docket #1921)",
+     "detail": "",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution calling on Boston to provide shelter for displaced Haitians (Docket #1925)",
+     "detail": "",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": null,
+     "ordinance_reading": null
+    },
+    {
+     "title": "Resolution supporting the Artificial Intelligence Civil Rights Act (Docket #1923)",
+     "detail": "",
+     "outcome": "the resolution was adopted: yeas 12",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null
+    }
+   ],
+   "discussed": [],
+   "public_comment": [],
+   "coming_up": []
+  }
+ ],
+ "board_meetings": [
+  {
+   "body": "Planning Department (BPDA) Board",
+   "date": "2026-12-10",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/12/Planning%20Department%20-%20BRA%20CITY%20CLERK%2012.10.2026%20REVISED.pdf",
+   "record_type": "agenda only",
+   "results_url": "https://www.boston.gov/news/planning-extends-office-residential-conversion-program-through-2028",
+   "headline": "Board approved 202 apartments at 222 Friend Street in the West End (40 income-restricted), a Mass. College of Pharmacy dorm project with 225 student beds, and a new schedule for developers' housing linkage payments.",
+   "items": [
+    {
+     "address": "222 Friend St, West End",
+     "applicant": "Not named on the agenda",
+     "request": "Article 80B Large Project Review (the City's review of big buildings) for 202 rental apartments, 40 of them income-restricted under inclusionary zoning (IZ, the rule that a share of new homes be affordable), with 228 bike spaces. The City lists $75,000 for bikeshare and $100,000 to Community Work Services.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "179R Longwood Ave, Mission Hill",
+     "applicant": "Massachusetts College of Pharmacy and Health Sciences",
+     "request": "Second amendment to the college's 2014 Institutional Master Plan (a long-term campus plan the City must approve) for a project with 225 student beds.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "1035 Commonwealth Ave, Allston",
+     "applicant": "Not named on the agenda",
+     "request": "Second amendment to Planned Development Area No. 6 (a special zoning plan for one site) adding 2 apartments, for up to 57, by converting part of the ground floor to homes. Also goes to the Zoning Commission.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "Downtown",
+     "applicant": "Planning Department",
+     "request": "Extend the Downtown Office to Residential Conversion Incentive Pilot Program (tax breaks for turning offices into homes) through Dec 31, 2028.",
+     "decision": "Advanced",
+     "vote": "Not recorded",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": true,
+     "review_note": "The City's news headline says the program was extended; its text says staff 'advanced' it. Confirm the board's action."
+    },
+    {
+     "address": "9 Arch St, 615 Albany St and 95 Berkeley St",
+     "applicant": "Not named on the agenda",
+     "request": "Amend PILOT agreements (payments in lieu of property taxes) to extend construction deadlines at 9 Arch St and 615 Albany St, and allow historic tax credits at 95 Berkeley St.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": true,
+     "review_note": "No outcome published for these items."
+    },
+    {
+     "address": "Little Mystic Channel, Terminal St, Charlestown",
+     "applicant": "Mystic River Watershed Association",
+     "request": "Accept a $1,200,000 philanthropic grant for the Little Mystic Channel Harborwalk extension, and extend Massport's lease of the Little Mystic Parcel to June 30, 2031.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Parks & recreation",
+     "needs_review": true,
+     "review_note": "No outcome published for these items."
+    }
+   ],
+   "policy_items": [
+    "Adopted a Linkage payment schedule policy: payments to the Neighborhood Housing Trust spread over seven yearly installments starting at building permit, instead of two (the City's summary says it was adopted).",
+    "Petition to the Zoning Commission to define 'Restaurant' citywide to include takeout and remove outdated takeout rules (recommended; still needs Zoning Commission approval).",
+    "Contract increase of $190,600 for Karp Strategies' Citywide Needs Assessment, to a total of $990,600 (outcome not published).",
+    "Public hearings set for Jan 21, 2027: Reserved Channel Development (PDA No. 157), 370 West First St, South Boston; and a Chapter 121A tax agreement application for 125 Lincoln St."
+   ]
+  },
+  {
+   "body": "Landmarks Commission",
+   "date": "2026-12-08",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/11/12.8.26%20BLC%20Hearing%20Agenda%20-%20Google%20Docs_0.pdf",
+   "record_type": "agenda only",
+   "headline": "Agenda for Dec 8: a petition to study Bunker Hill Burying Ground as a landmark, a 2-story addition to the former Masonic Lodge at 51 Dudley Street, a new home at 42 Lambert Street, and three demolition delay hearings.",
+   "items": [
+    {
+     "address": "51 Dudley St",
+     "applicant": "Derric Small",
+     "request": "Design review: revitalize the first two floors of the former Masonic Lodge building and add a 2-story addition.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "42 Lambert St",
+     "applicant": "Gary Webster, Jr.",
+     "request": "Design review: a three-story residential building on a vacant lot.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "Bunker Hill Burying Ground, Charlestown",
+     "applicant": "Petition #312.26",
+     "request": "Petition to designate the burying ground as a Boston Landmark (presentation, discussion and vote on whether to accept it for study).",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "179 Hebron St; 42 Greenville St; 55-57 River St",
+     "applicant": "As listed (D.26.0062, D.26.0068, D.26.0073)",
+     "request": "Article 85 demolition delay hearings (the commission can delay tearing down a significant building to look for alternatives): staff findings on each building's significance, then a vote.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "539 Washington St (Keith Opera House)",
+     "applicant": "Mary Nastasi, Ryan LLC",
+     "request": "Advisory review: recreate the historic blade sign and marquee of the former B.F. Keith Theater.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "2 Boylston St; 488 Commonwealth Ave; 10 Kenmore St; 22 Kenilworth St; 31 Highland Park Ave",
+     "applicant": "Not printed",
+     "request": "Administrative review (small jobs staff approve, ratified by the commission): security devices, window replacements, fencing and deck work, and removing a Norway maple.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": []
+  },
+  {
+   "body": "Zoning Board of Appeal",
+   "date": "2026-12-08",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/12/Official%20Hearing%20Minutes%20for%20December%208%2C%202026.pdf",
+   "record_type": "minutes",
+   "headline": "Board approved new buildings of 12 to 20 homes on Richmond Street, Walnut Park, Gallivan Boulevard and Norwood Street, a 152,500 square foot warehouse off McClellan Highway, and six homes at 51 Gates Street, which Councilor Flynn opposed.",
+   "items": [
+    {
+     "address": "139-145 Richmond St (Ward 3)",
+     "applicant": "Plumbrook Capital Partners",
+     "request": "Increase a building from 17 to 20 apartments and add a roof deck; needs variances (permission to break a zoning rule for one property) for open space, roof access and parking.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Barraza, second Collins)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "57 Walnut Park (Ward 11)",
+     "applicant": "57 Walnut LLC",
+     "request": "Tear down and build a 14-unit building with 12 parking spaces.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Valencia, second Langham)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "8 Norwood St and 16 Norwood St (Ward 16)",
+     "applicant": "Tim Longden; William Callahan",
+     "request": "Two four-story, 12-unit buildings with elevators (16 Norwood with 12 covered parking spaces).",
+     "decision": "Approved with provisos",
+     "vote": "Unanimous (motion Barraza, second Langham)",
+     "conditions": [
+      "Planning Department Design Review (city planners review the design before a permit) of the rear massing",
+      "Housing agreement with the Mayor's Office of Housing for IDP units (income-restricted homes required by the Inclusionary Development Policy)"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "500 Gallivan Blvd (Ward 16)",
+     "applicant": "500 Gallivan, LLC",
+     "request": "New 12-unit building with 18 parking spaces and ground-floor amenity space; floor area larger than zoning allows.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Valencia, second Collins)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "99 Erie St (Ward 14)",
+     "applicant": "Dana Tate",
+     "request": "Increase from 6 to 8 apartments, including basement units.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Barraza, second Collins)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "150R William F. McClellan Hwy and 581-599 Chelsea St (Ward 1)",
+     "applicant": "Horizon/McClellan LLC and CV580 Chelsea LLC",
+     "request": "New two-story building of about 152,500 square feet for warehousing, light manufacturing and distribution, with parking and access on the Chelsea Street lot.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Whewell, second Langham)",
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "51 Gates St (Ward 7)",
+     "applicant": "Mark Little",
+     "request": "Tear down, combine two lots and build a three-story, six-unit building with eight parking spaces. Councilor Flynn and one abutter opposed.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Valencia, second Whewell)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "35-37, 39-41, 43 and 45 Walk Hill St (Ward 19)",
+     "applicant": "Luis Santana",
+     "request": "Two three-story single-family homes and two three-story two-family homes, each with a two-car garage.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Collins, second Langham)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "546 Gallivan Blvd (Ward 16)",
+     "applicant": "Goodwin Gallivan LLC",
+     "request": "Change a one-family home and dentist office into a three-family home.",
+     "decision": "Approved",
+     "vote": "Carried (motion Barraza, second Whewell; Collins recused)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "722 Truman Hwy (Ward 18)",
+     "applicant": "722 Truman Realty, LLC",
+     "request": "Tear down and build a six-unit building with six parking spaces in the Greenbelt Protection Overlay District.",
+     "decision": "Approved with proviso",
+     "vote": "Unanimous (motion Barraza, second Whewell)",
+     "conditions": [
+      "Planning Department Design Review (city planners review the design before a permit) of site planning, parking maneuvering and permeable area, plus review by Boston Parks and Recreation"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "670 East Broadway (Ward 6)",
+     "applicant": "Jerry Bowes",
+     "request": "Change a 1,400 square foot barbershop into a yoga and fitness studio.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Langham, second Whewell)",
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "41R-41B Chickatawbut St (Ward 16)",
+     "applicant": "David Cawley",
+     "request": "Four townhomes.",
+     "decision": "Deferred",
+     "vote": "Motion and second, no tally recorded",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "25A Alabama St (Ward 18)",
+     "applicant": "Dexter Coy",
+     "request": "Two homes with parking and decks.",
+     "decision": "Withdrawn",
+     "vote": "Motion and second, no tally recorded",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    "11 permit extensions, 3 final arbiter requests and 6 advisory subcommittee recommendations, all approved."
+   ]
+  },
+  {
+   "body": "Landmarks Commission",
+   "date": "2026-11-24",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/11/BLCR.11.23.2026.pdf",
+   "record_type": "agenda only",
+   "headline": "Agenda for Nov 24: an accessible path from Beacon Street onto Boston Common near the Shaw Memorial, and a demolition delay hearing for 77 Bailey Street in Dorchester.",
+   "items": [
+    {
+     "address": "Boston Common, near the Shaw Memorial",
+     "applicant": "Boston Parks and Recreation",
+     "request": "Design review: an accessible walkway from Beacon Street onto the Common, extending the Freedom Trail brick line, moving some benches and utility cabinets, protecting trees and planting three shade trees.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Parks & recreation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "77 Bailey St",
+     "applicant": "As listed (D26.0064)",
+     "request": "Article 85 demolition delay hearing (the commission can delay tearing down a significant building): staff findings, then a vote.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "100 Park Dr; 84 Harrison Ave; 206 Washington St; 130 Warren St; One City Hall Square",
+     "applicant": "Not printed",
+     "request": "Administrative review: tree planting in the Back Bay Fens, fire escape repairs, window tinting at the Old State House, an accessible walkway at the Warren House, and a coffee stall sign in City Hall.",
+     "decision": null,
+     "vote": null,
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": []
+  },
+  {
+   "body": "Zoning Board of Appeal",
+   "date": "2026-11-17",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/12/Official%20Hearing%20Minutes%20for%20November%2017th%2C%202026.pdf",
+   "record_type": "minutes",
+   "headline": "Board approved 13 single-family homes on Norfolk Street, Charles Road and Balina Place for Origen Norfolk LLC with the Mayor's Office of Housing, six townhouses at 79-89 Hooker Street, and four homes at 68 Clarkson Street.",
+   "items": [
+    {
+     "address": "183-185 Norfolk St, 1-7 Charles Rd and 10-12R Balina Place (Ward 17)",
+     "applicant": "Origen Norfolk LLC-MOH",
+     "request": "Combine lots and build single-family homes on 13 new lots, with the Mayor's Office of Housing.",
+     "decision": "Approved with provisos",
+     "vote": "Unanimous (motion Barraza, second Whewell)",
+     "conditions": [
+      "Planning Department Design Review (city planners review the design before a permit)"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "79-89 Hooker St (Ward 22)",
+     "applicant": "Eagle Hill Capital LLC",
+     "request": "Tear down and build six townhouses with garages.",
+     "decision": "Approved with provisos",
+     "vote": "Unanimous (motion Barraza, second Whewell)",
+     "conditions": [
+      "Planning Department Design Review (city planners review the design before a permit), with attention to site planning and how the building faces the corner"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "68 Clarkson St (Ward 15)",
+     "applicant": "Sara Velardi",
+     "request": "Four-story, four-unit building on a vacant lot.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Barraza, second Whewell)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "168 West Canton St (Ward 4)",
+     "applicant": "Marc LaCasse",
+     "request": "Rear extension, roof deck and rooftop condensers. The Mayor's Office of Neighborhood Services opposed.",
+     "decision": "Approved with provisos",
+     "vote": "Carried (motion Barraza, second Stembridge; Turner opposed)",
+     "conditions": [
+      "Landmarks Commission review",
+      "Roof mechanical units set back at least five feet from the roof edge"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "179-195 Freeport St (Ward 16)",
+     "applicant": "Resonant Energy",
+     "request": "Solar canopy over a parking lot.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Collins, second Turner)",
+     "conditions": [],
+     "topic": "Environment & resilience",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "210 Hanover St (Ward 3)",
+     "applicant": "Hamel Properties, LLC",
+     "request": "Change of use to a restaurant with takeout and an office.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Turner, second Collins)",
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "1970 Dorchester Ave (Ward 16)",
+     "applicant": "Torie Ashmont Food LLC",
+     "request": "Change a store into a 27-seat restaurant with takeout.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Whewell, second Turner)",
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "1025-1027 and 1029-1031 River St (Ward 18)",
+     "applicant": "1025 River LLC",
+     "request": "Two two-family homes on two lots.",
+     "decision": "Approved",
+     "vote": "Unanimous (motion Turner, second Whewell)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "11 Cheever Ct (Ward 1)",
+     "applicant": "Frank Knippenberg",
+     "request": "Three-family home on the existing foundation. Councilor Coletta opposed.",
+     "decision": "Deferred to Jan 12, 2027",
+     "vote": "Unanimous (motion Pinado, second Collins)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "51 Buttonwood St (Ward 13)",
+     "applicant": "John Pulgini",
+     "request": "Combine lots and build an 11-unit building.",
+     "decision": "Deferred to Feb 9, 2027",
+     "vote": "Motion and second, no tally recorded",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    "17 permit extensions approved unanimously; 2 final arbiter requests granted."
+   ]
+  },
+  {
+   "body": "Planning Department (BPDA) Board",
+   "date": "2026-11-12",
+   "record_url": "https://www.boston.gov/sites/default/files/file/2026/11/BRA.11.9.2026.pdf",
+   "record_type": "agenda only",
+   "results_url": "https://www.boston.gov/node/16672131",
+   "headline": "Board approved six projects with 657 homes (187 income-restricted), including 476 apartments in a former office building at 140 Providence Street, and sent changes to linkage and inclusionary zoning rules toward the Zoning Commission.",
+   "items": [
+    {
+     "address": "140 Providence St, Back Bay",
+     "applicant": "Not named",
+     "request": "Office-to-housing conversion with 476 apartments, 95 income-restricted; Large Project Review, a demonstration project plan and a PILOT agreement (payments in lieu of property taxes).",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "329 Blue Hill Ave, Roxbury",
+     "applicant": "Not named",
+     "request": "Five-story mixed-use building with 40 income-restricted apartments (Small Project Review).",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "587-595 Washington St (On the Square), Dorchester",
+     "applicant": "Not named",
+     "request": "41 income-restricted apartments with offices for Codman Square NDC.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "1576 Blue Hill Ave, Mattapan",
+     "applicant": "Not named",
+     "request": "57 apartments, 8 income-restricted, with 2 parking spaces and a $16,300 bikeshare payment.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "1214 Bennington St, East Boston",
+     "applicant": "Not named",
+     "request": "28 apartments with 18 parking spaces and a $7,700 bikeshare payment.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "105 Beach St, Leather District",
+     "applicant": "Not named",
+     "request": "15 apartments, 3 income-restricted, with a PILOT contract.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "41 Berkeley St, South End",
+     "applicant": "Not named",
+     "request": "Project change to an all-rental building of about 312 apartments with 3,000 square feet of community space.",
+     "decision": "Approved",
+     "vote": "Not recorded (the City's summary says all were approved)",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    "Linkage fees (paid by large commercial projects for affordable housing and job training): no increase for 2027 and payments spread over seven installments instead of two; current fees are $30.78 per square foot for lab space and $23.09 for other commercial uses. Needs Zoning Commission approval.",
+    "Inclusionary zoning amendments: seven payment installments instead of two, condo payment-in-lieu fee cut from 75% to 50% of the value difference, and the project threshold raised from seven to ten units. Goes to the City Council, then the Zoning Commission.",
+    "Request for proposals for a new operator of Shipyard Park in the Charlestown Navy Yard.",
+    "New England Conservatory Institutional Master Plan renewed with a two-year extension."
+   ]
+  }
+ ],
+ "officials": {
+  "council": [
+   {
+    "name": "Michelle Wu",
+    "last": "Wu",
+    "role": "Mayor",
+    "votes2025": 78997,
+    "term": "2026-2029",
+    "ward": null,
+    "contact": {
+     "phone": "617-635-4500",
+     "email": "311@boston.gov",
+     "address": "1 City Hall Square, Suite 500, Boston, MA 02201"
+    },
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "name": "Liz Breadon",
+    "last": "Breadon",
+    "role": "Council President, District 9 Councilor",
+    "votes2025": 5478,
+    "term": "2026-2027",
+    "ward": "9",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Gabriela Coletta Zapata",
+    "last": "Coletta Zapata",
+    "role": "District 1 Councilor",
+    "votes2025": 7661,
+    "term": "2026-2027",
+    "ward": "1",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Edward M. Flynn",
+    "last": "Flynn",
+    "role": "District 2 Councilor",
+    "votes2025": 8660,
+    "term": "2026-2027",
+    "ward": "2",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "John FitzGerald",
+    "last": "FitzGerald",
+    "role": "District 3 Councilor",
+    "votes2025": 7904,
+    "term": "2026-2027",
+    "ward": "3",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Brian Worrell",
+    "last": "Worrell",
+    "role": "District 4 Councilor",
+    "votes2025": 6331,
+    "term": "2026-2027",
+    "ward": "4",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Enrique J. Pepén",
+    "last": "Pepén",
+    "role": "District 5 Councilor",
+    "votes2025": 9101,
+    "term": "2026-2027",
+    "ward": "5",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Benjamin J. Weber",
+    "last": "Weber",
+    "role": "District 6 Councilor",
+    "votes2025": 13020,
+    "term": "2026-2027",
+    "ward": "6",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Miniard Culpepper",
+    "last": "Culpepper",
+    "role": "District 7 Councilor",
+    "votes2025": 3894,
+    "term": "2026-2027",
+    "ward": "7",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Sharon Durkan",
+    "last": "Durkan",
+    "role": "District 8 Councilor",
+    "votes2025": 4898,
+    "term": "2026-2027",
+    "ward": "8",
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Ruthzee Louijeune",
+    "last": "Louijeune",
+    "role": "At-Large Councilor",
+    "votes2025": 54885,
+    "term": "2026-2027",
+    "ward": null,
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Julia M. Mejia",
+    "last": "Mejia",
+    "role": "At-Large Councilor",
+    "votes2025": 47770,
+    "term": "2026-2027",
+    "ward": null,
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Erin J. Murphy",
+    "last": "Murphy",
+    "role": "At-Large Councilor",
+    "votes2025": 46709,
+    "term": "2026-2027",
+    "ward": null,
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Henry Santana",
+    "last": "Santana",
+    "role": "At-Large Councilor",
+    "votes2025": 44206,
+    "term": "2026-2027",
+    "ward": null,
+    "contact": {
+     "phone": "617-635-3040",
+     "email": "city.council@boston.gov",
+     "address": "Boston City Hall, 1 City Hall Square, Room 550"
+    },
+    "source": "https://www.boston.gov/departments/city-council"
+   }
+  ],
+  "councilNote": "Thirteen councilors: nine elected by district and four at-large, all elected Nov 4, 2025 to two-year terms. Liz Breadon (District 9) is Council President for 2026. The Mayor is not a member of the Council but can veto its votes. The Council meets Wednesdays at 12 p.m. in the Iannella Chamber, City Hall, fifth floor.",
+  "councilNote_needs_review": true,
+  "councilNote_review_note": "Roster and Council President from boston.gov. 2025 vote totals (votes2025) are from Wikipedia's 2025 election page, which cites official boston.gov results; term years follow the two-year Council term and four-year mayoral term and were not read from an official page.",
+  "railNote": "Mayor Wu, Council President Breadon, 8 district councilors and 4 at-large councilors.",
+  "rollCallNote": "Boston posts a named roll call for every recorded Council vote on boston.gov (City Council Roll Call Votes), listing each councilor as yes, no, present or not present. Votes taken by voice are not listed there.",
+  "committees": [
+   {
+    "name": "Government Operations",
+    "chair": "Coletta Zapata",
+    "vice": null,
+    "members": [],
+    "meets": null,
+    "url": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Ways and Means",
+    "chair": "Weber",
+    "vice": null,
+    "members": [],
+    "meets": null,
+    "url": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "name": "Planning, Development and Transportation",
+    "chair": "Durkan",
+    "vice": null,
+    "members": [],
+    "meets": null,
+    "url": "https://www.boston.gov/node/16670571"
+   },
+   {
+    "name": "Civil Rights, Racial Equity and Immigrant Advancement",
+    "chair": "Culpepper",
+    "vice": null,
+    "members": [],
+    "meets": null,
+    "url": "https://www.boston.gov/departments/city-council"
+   }
+  ],
+  "committeesSource": "https://www.boston.gov/departments/city-council",
+  "committeesNote": "Only chairs named in this update's sources are listed (Boston Policy Notes and a boston.gov hearing notice). Full committee membership is on boston.gov.",
+  "staff": [
+   {
+    "name": "Alex Geourntas",
+    "role": "City Clerk",
+    "since": null,
+    "note": "Keeps City Council records and posts public meeting notices. City Hall Room 601.",
+    "phone": "617-635-4601",
+    "source": "https://www.boston.gov/departments/city-clerk"
+   },
+   {
+    "name": "Ashley Groffenberger",
+    "role": "Chief Financial Officer and Collector-Treasurer",
+    "since": null,
+    "note": "Heads the Finance Cabinet (Assessing, Auditing, Budget Management, Treasury).",
+    "phone": null,
+    "source": "https://www.boston.gov/sites/default/files/file/2026/04/V3-1-Finance_2.pdf"
+   },
+   {
+    "name": "Hinlan Wong",
+    "role": "Interim Assessing Commissioner",
+    "since": null,
+    "note": "Presented FY2027 tax classification to the Ways and Means Committee on Dec 4, 2026 (Boston Policy Notes).",
+    "phone": null,
+    "source": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-120426"
+   },
+   {
+    "name": "Kairos Shen",
+    "role": "Chief of Planning",
+    "since": null,
+    "note": "Wrote to the Council on inclusionary zoning changes (Docket #2243, Dec 2, 2026).",
+    "phone": null,
+    "source": "https://bostonpolicynotes.substack.com/p/green-sheets-preview-of-120226-boston"
+   },
+   {
+    "name": "Michael Cox",
+    "role": "Police Commissioner",
+    "since": null,
+    "note": "Named in a Council communication on the Oct 28, 2026 agenda.",
+    "phone": null,
+    "source": "https://bostonpolicynotes.substack.com/p/green-sheets-preview-of-102826-boston"
+   },
+   {
+    "name": "Mary Skipper",
+    "role": "Superintendent, Boston Public Schools",
+    "since": null,
+    "note": "Appointed by the School Committee.",
+    "phone": null,
+    "source": "https://www.bostonpublicschools.org/school-committee"
+   },
+   {
+    "name": "Evandro C. Carvalho",
+    "role": "Executive Director, Office of Police Accountability and Transparency",
+    "since": null,
+    "note": "Civilian office that investigates complaints of police misconduct. 617-635-4224.",
+    "phone": "617-635-4224",
+    "source": "https://www.boston.gov/departments/police-accountability-and-transparency"
+   }
+  ],
+  "staffNote": "Key appointed officials named in this update's sources. Boston's department heads are appointed by the Mayor.",
+  "schoolBoard": {
+   "note": "Boston School Committee: seven members appointed by the Mayor from candidates screened by a nominating panel, to four-year terms. Chair Jeri Robinson, Vice Chair Rachel Skerritt (elected January 2026). Superintendent Mary Skipper. Meets in hybrid sessions; the next is Dec 16, 2026 at 6 p.m.",
+   "members": [
+    {
+     "name": "Jeri Robinson",
+     "term": "to Jan 5, 2027",
+     "role": "Chair"
+    },
+    {
+     "name": "Rachel Skerritt",
+     "term": "to Jan 1, 2028",
+     "role": "Vice Chair"
+    },
+    {
+     "name": "Quoc Tran",
+     "term": "to Jan 5, 2027",
+     "role": null
+    },
+    {
+     "name": "Rafaela Polanco Garcia",
+     "term": "to Jan 1, 2028",
+     "role": null
+    },
+    {
+     "name": "Stephen Alkins",
+     "term": "to Jan 7, 2030",
+     "role": null
+    },
+    {
+     "name": "Lydia Torres",
+     "term": "to Jan 1, 2029",
+     "role": null
+    },
+    {
+     "name": "Franklin Peralta",
+     "term": "to Jan 7, 2030",
+     "role": null
+    }
+   ],
+   "source": "https://www.boston.gov/departments/schools/Boston-School-Committee",
+   "needs_review": true,
+   "review_note": "Chair and vice chair from the Dorchester Reporter (Jan 7, 2026); the boston.gov roster does not list roles. That the Mayor makes the appointment is not stated on the boston.gov page."
+  },
+  "commissions": [],
+  "commissionsNote": "Boston's boards and commissions are appointed by the Mayor, several with Council confirmation. See boards.",
+  "boards": [
+   {
+    "name": "Zoning Board of Appeal",
+    "meets": "Every other Tuesday, 9:30 AM, City Hall Room 801 (subcommittee on Thursdays)",
+    "does": "Decides requests for exceptions to the zoning code, such as variances (permission to break a zoning rule for one property). Seven seats plus alternates, appointed by the Mayor; the Council confirmed ten appointments on Oct 21, 2026 and an alternate on Oct 28.",
+    "url": "https://www.boston.gov/departments/inspectional-services/zoning-board-appeal"
+   },
+   {
+    "name": "Zoning Commission",
+    "meets": "As scheduled (Dec 9, 2026 hearing held virtually)",
+    "does": "Gives final approval to zoning text and map amendments, including the Council's Nov 18 vote to end residential parking minimums. On Dec 9, 2026 it heard a Linkage fee schedule change and a one-year 0% Linkage increase starting Jan 1, 2027.",
+    "url": "https://www.boston.gov/node/16688796"
+   },
+   {
+    "name": "Boston Planning and Development Agency (BPDA) Board",
+    "meets": "Monthly, Thursdays",
+    "does": "Votes on large development projects and tax agreements (121A and 121B). In October 2026 it approved $31 million in 121B property tax breaks, and in November it approved Mayor Wu's inclusionary zoning changes (Boston Policy Notes).",
+    "url": "https://bostonpolicynotes.substack.com/p/weekly-transcript-round-up-for-111326"
+   },
+   {
+    "name": "Boston Landmarks Commission",
+    "meets": "Public hearings as scheduled (Dec 16 and 17, 2026)",
+    "does": "Designates and protects historic buildings and places, with 10 historic district commissions. Commissioners are nominated by neighborhood and professional groups, appointed by the Mayor and confirmed by the Council.",
+    "url": "https://www.boston.gov/departments/landmarks-commission"
+   },
+   {
+    "name": "Civilian Review Board and Internal Affairs Oversight Panel (OPAT)",
+    "meets": "Each board meets four times a year in a public community space",
+    "does": "The nine-member Civilian Review Board reviews civilian complaints of police misconduct; the five-member Internal Affairs Oversight Panel hears appeals of Police Internal Affairs decisions. Both are part of the Office of Police Accountability and Transparency.",
+    "url": "https://www.boston.gov/departments/police-accountability-and-transparency"
+   }
+  ],
+  "boardsNote": "Meeting times for the BPDA Board are from news coverage, not an official page; bostonplans.org could not be opened in this update."
+ },
+ "roll_call_votes": [
+  {
+   "date": "2026-12-09",
+   "title": "FY2027 tax classification and residential exemption (Docket #2163)",
+   "outcome": "the order was passed: yeas 13",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "3 a.m. last call home rule petition (Docket #1236)",
+   "outcome": "the petition was passed in a new draft: yeas 12, nays 1",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "Flynn"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Quarterly revenue reports ordinance (Docket #1099)",
+   "outcome": "the ordinance was passed in a new draft: yeas 13",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Annual streets projects report ordinance (Docket #1415)",
+   "outcome": "the ordinance was passed in a new draft: yeas 13",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "\"Bad Landlords List\" ordinance (Docket #1958)",
+   "outcome": "the ordinance was passed in a new draft: yeas 13",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Hybrid School Committee home rule petition (Docket #0162)",
+   "outcome": "passed in a new draft: yeas 11, nays 1",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "Durkan"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Urban Areas Security Initiative grant (Docket #1675)",
+   "outcome": "the order was passed: yeas 9, nays 3",
+   "yes": [
+    "Coletta Zapata",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Worrell"
+   ],
+   "no": [
+    "Breadon",
+    "Mejia",
+    "Weber"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Boston Regional Intelligence Center earmark, FY25 (Docket #0100)",
+   "outcome": "the order was passed: yeas 7, nays 5",
+   "yes": [
+    "Coletta Zapata",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Murphy",
+    "Pepén",
+    "Santana"
+   ],
+   "no": [
+    "Breadon",
+    "Louijeune",
+    "Mejia",
+    "Weber",
+    "Worrell"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Boston Regional Intelligence Center grant, FY26 (Docket #1773)",
+   "outcome": "the order was passed: yeas 7, nays 5",
+   "yes": [
+    "Coletta Zapata",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Murphy",
+    "Pepén",
+    "Santana"
+   ],
+   "no": [
+    "Breadon",
+    "Louijeune",
+    "Mejia",
+    "Weber",
+    "Worrell"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Ending residential parking minimums (Docket #0809)",
+   "outcome": "the order was passed in a new draft: yeas 9, nays 4",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "Louijeune",
+    "Mejia",
+    "Pepén",
+    "Santana",
+    "Weber"
+   ],
+   "no": [
+    "FitzGerald",
+    "Flynn",
+    "Murphy",
+    "Worrell"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Condo conversion tenant protections (Docket #1711)",
+   "outcome": "the ordinance was passed in a new draft: yeas 13",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Bluebikes e-bike subsidy grant (Docket #2083)",
+   "outcome": "the order was passed: yeas 12, nays 1",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "Flynn"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Information request on an O Street block party permit, South Boston (Docket #2104)",
+   "outcome": "the order failed: yeas 4, nays 5, present 1",
+   "yes": [
+    "Culpepper",
+    "FitzGerald",
+    "Flynn",
+    "Murphy"
+   ],
+   "no": [
+    "Breadon",
+    "Coletta Zapata",
+    "Durkan",
+    "Pepén",
+    "Weber"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Hiring more parking enforcement officers: committee referral (Docket #2108)",
+   "outcome": "Decision of the Chair prevailed: yeas 7, nays 3, present 1",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Durkan",
+    "Louijeune",
+    "Pepén",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "FitzGerald",
+    "Flynn",
+    "Murphy"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Neighborhood block party and events grant (Docket #1788)",
+   "outcome": "the order was passed: yeas 10, nays 1",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Louijeune",
+    "Murphy",
+    "Pepén",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "Flynn"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Summons for the MBTA General Manager (Docket #1968)",
+   "outcome": "the order was passed: yeas 8, nays 2, present 3",
+   "yes": [
+    "Breadon",
+    "Culpepper",
+    "Flynn",
+    "Louijeune",
+    "Mejia",
+    "Murphy",
+    "Santana",
+    "Worrell"
+   ],
+   "no": [
+    "Coletta Zapata",
+    "Durkan"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Resolution making Election Day a holiday for Council staff (Docket #1975)",
+   "outcome": "the resolution was adopted: yeas 10, nays 3",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "Louijeune",
+    "Mejia",
+    "Pepén",
+    "Santana",
+    "Weber",
+    "Worrell"
+   ],
+   "no": [
+    "FitzGerald",
+    "Flynn",
+    "Murphy"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Bikeshare e-bikes and batteries grant (Docket #1883)",
+   "outcome": "the order was passed: yeas 10, nays 2",
+   "yes": [
+    "Breadon",
+    "Coletta Zapata",
+    "Culpepper",
+    "Durkan",
+    "FitzGerald",
+    "Louijeune",
+    "Mejia",
+    "Pepén",
+    "Santana",
+    "Weber"
+   ],
+   "no": [
+    "Flynn",
+    "Murphy"
+   ],
+   "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Schools",
+   "count": 11
+  },
+  {
+   "topic": "Housing & zoning",
+   "count": 10
+  },
+  {
+   "topic": "Health & human services",
+   "count": 10
+  },
+  {
+   "topic": "Public safety",
+   "count": 10
+  },
+  {
+   "topic": "Parking & transportation",
+   "count": 9
+  },
+  {
+   "topic": "Government & elections",
+   "count": 9
+  },
+  {
+   "topic": "Budget & taxes",
+   "count": 7
+  },
+  {
+   "topic": "Parks & recreation",
+   "count": 4
+  },
+  {
+   "topic": "Environment & resilience",
+   "count": 3
+  },
+  {
+   "topic": "Downtown & business",
+   "count": 1
+  },
+  {
+   "topic": "City buildings & facilities",
+   "count": 1
+  },
+  {
+   "topic": "Infrastructure & utilities",
+   "count": 1
+  },
+  {
+   "topic": "Arts & culture",
+   "count": 1
+  }
+ ],
+ "budget": {
+  "fiscalYear": "FY2027 (July 2026 to June 2027)",
+  "fundLabel": "Operating budget",
+  "adopted": "2026-06-24",
+  "adoptedNote": "Mayor Wu filed the budget April 8, 2026. The City Council passed an amended budget 12-1 on June 10, 2026 (Councilor At-Large Julia Mejia voted no), adding $11.8 million in amendments offset by cuts elsewhere. The Mayor returned it June 17, 2026, accepting all but one change (she restored a $1.4 million cut to Transportation Department staff and cut its contracted services by the same amount). The Council gave final approval June 24, 2026, and the budget took effect July 1, 2026. Separately, the Council approved the Boston Public Schools budget 8-5.",
+  "adoptedVote": "Amended FY27 budget passed 12-1 on June 10, 2026; final approval June 24, 2026 (tally not found)",
+  "adoptedVote_needs_review": true,
+  "adoptedVote_review_note": "The 12-1 tally is from the Dorchester Reporter for June 10. WBUR reports the final June 24 approval without a tally; the City's Executive Summary says no override votes were taken. Confirm the June 24 roll call on the Council's records.",
+  "generalFund": 4942400000,
+  "generalFundNote": "Total FY27 appropriations, $4,942.4 million, from Table 1 of the FY27 Operating Budget (all City, School, fixed-cost and state assessment lines).",
+  "priorGeneralFund": 4913000000,
+  "changePct": 0.6,
+  "changeNote": "Up $29 million (0.6%) over FY26. The City says that adjusted for one-time FY26 supplemental spending, the increase is $99 million (2.1%).",
+  "departments": [
+   {
+    "name": "Boston Public Schools",
+    "fy26": 1662138095,
+    "fy27": 1726565143,
+    "short": "Schools",
+    "note": "Up $64.4 million (3.9%); the City says $87.4 million (5.3%) adjusted for one-time FY26 items."
+   },
+   {
+    "name": "Police Department",
+    "fy26": 487396059,
+    "fy27": 484521843,
+    "short": "Police"
+   },
+   {
+    "name": "Pensions (Boston Retirement System)",
+    "fy26": 467700000,
+    "fy27": 443000000,
+    "short": "Pensions",
+    "note": "Fixed cost. Savings of $24.7 million from re-scheduling pension payments; the system was 89.4% funded as of Jan 1, 2025."
+   },
+   {
+    "name": "Fire Department",
+    "fy26": 328719256,
+    "fy27": 336556974,
+    "short": "Fire"
+   },
+   {
+    "name": "Charter school tuition (state assessment)",
+    "fy26": 296400000,
+    "fy27": 306200000,
+    "short": "Charter school tuition",
+    "note": "Charged by the state to the City."
+   },
+   {
+    "name": "Debt service",
+    "fy26": 310000000,
+    "fy27": 296900000,
+    "short": "Debt payments",
+    "note": "Down $13.1 million from restructuring the debt schedule."
+   },
+   {
+    "name": "Health insurance",
+    "fy26": 251307372,
+    "fy27": 295162265,
+    "short": "Health insurance",
+    "note": "City employees' health insurance, up $43.8 million (17.5%), the largest area of growth."
+   },
+   {
+    "name": "Public Health Commission",
+    "fy26": 145926750,
+    "fy27": 148424838,
+    "short": "Public health and EMS",
+    "note": "Includes Boston EMS."
+   },
+   {
+    "name": "Public Works",
+    "fy26": 130501771,
+    "fy27": 130065375,
+    "short": "Public Works"
+   },
+   {
+    "name": "MBTA (state assessment)",
+    "fy26": 100400000,
+    "fy27": 103100000,
+    "short": "MBTA assessment"
+   },
+   {
+    "name": "Mayor's Office of Housing",
+    "fy26": 54468982,
+    "fy27": 52311197,
+    "short": "Housing"
+   },
+   {
+    "name": "Library Department",
+    "fy26": 50770930,
+    "fy27": 50524322,
+    "short": "Library"
+   },
+   {
+    "name": "Transportation Department",
+    "fy26": 43865831,
+    "fy27": 44072413,
+    "short": "Transportation"
+   },
+   {
+    "name": "Parks and Recreation",
+    "fy26": 37145056,
+    "fy27": 36470628,
+    "short": "Parks"
+   }
+  ],
+  "departmentsNote": "The largest departments (from Table 4, department appropriations, in whole dollars) and the largest fixed costs and state assessments (from Table 1, in millions rounded to $0.1 million), all from the City's FY27 Operating Budget. Department figures are General Fund appropriations; grants and other funds are not included.",
+  "drivers": [
+   "Health insurance up $43.8 million (17.5%), the largest area of growth",
+   "Pension schedule changes save $24.7 million (5.3%)",
+   "Debt service down $13.1 million (4.2%) from restructuring",
+   "Boston Public Schools up $64.4 million (3.9%) to $1.73 billion",
+   "Charter school tuition up $9.8 million (3.3%) and the MBTA assessment up $2.7 million (2.7%)",
+   "$21.9 million reserve for collective bargaining (union contracts)",
+   "Interest income budgeted at $39.8 million, down from $79.6 million, as interest rates fall",
+   "Parking meter fund use raised to $46 million from the usual $30 million as a one-time bridge",
+   "Council amendments of $11.8 million (0.2% of the budget), offset by cuts elsewhere"
+  ],
+  "driverChips": [
+   [
+    "Health insurance",
+    "+$43.8M"
+   ],
+   [
+    "Schools",
+    "$1.73B"
+   ]
+  ],
+  "revenue": {
+   "propertyTaxLevy": 3611400000,
+   "nonPropertyTax": 1331000000,
+   "nonPropertyTaxDetail": [
+    {
+     "name": "State aid",
+     "amount": 538100000
+    },
+    {
+     "name": "Excise taxes (motor vehicle, hotel, meals and others)",
+     "amount": 315100000
+    },
+    {
+     "name": "Department revenue",
+     "amount": 78700000
+    },
+    {
+     "name": "Fines",
+     "amount": 63500000
+    },
+    {
+     "name": "Payments in lieu of taxes",
+     "amount": 59700000
+    },
+    {
+     "name": "Licenses and permits",
+     "amount": 54800000
+    },
+    {
+     "name": "Available funds (including parking meter fund)",
+     "amount": 47000000
+    },
+    {
+     "name": "Other intergovernmental revenue",
+     "amount": 46100000
+    },
+    {
+     "name": "Budgetary fund balance (free cash)",
+     "amount": 40000000
+    },
+    {
+     "name": "Interest on investments",
+     "amount": 39800000
+    },
+    {
+     "name": "Chapter 121A urban redevelopment payments",
+     "amount": 37900000
+    },
+    {
+     "name": "Penalties and interest",
+     "amount": 10500000
+    }
+   ],
+   "note": "FY27 revenue from Table 1 of the FY27 Operating Budget: property tax $3,649.4 million less a $38.0 million overlay (reserve for abatements) gives the $3,611.4 million net levy, which the City says provides 73.1% of revenue. State aid is $538.1 million (10.9% of the budget). Lines are rounded to $0.1 million, so they differ from the total by $0.2 million."
+  },
+  "taxRate": {
+   "fy27Estimate": 13.13,
+   "fy26": 12.4,
+   "rateLabel": "residential rate per $1,000",
+   "note": "Boston taxes homes and businesses at different rates. The City Council voted unanimously on Dec 9, 2026 to keep the commercial share at the highest level state law allows, and the City projected FY27 rates of $13.13 per $1,000 for residential property and $28.00 for commercial, industrial and personal property, pending final state approval. FY26 rates were $12.40 and $26.96. Homeowners are projected to pay 48% of the levy in FY27, up from 46%; businesses 52%, down from 54%.",
+   "commercial": {
+    "fy26": 26.96,
+    "fy27": 28.0,
+    "label": "Commercial, industrial and personal property, per $1,000"
+   },
+   "residentialExemption": {
+    "fy27": 4675.34,
+    "fy26": 4353.74,
+    "fy25": 3984,
+    "note": "State law lets the City exempt up to 35 percent of value for owner-occupied homes, and Boston offers the maximum; these are the largest dollar savings each year (FY25 figure from the Dorchester Reporter, FY26 and FY27 from the Boston Globe)."
+   },
+   "components": [],
+   "history": [
+    {
+     "fy": "FY25",
+     "rate": 11.58,
+     "note": "Commercial $25.96"
+    },
+    {
+     "fy": "FY26",
+     "rate": 12.4,
+     "note": "Commercial $26.96"
+    },
+    {
+     "fy": "FY27",
+     "rate": 13.13,
+     "note": "Commercial $28.00; projected Dec 9, 2026, pending state approval"
+    }
+   ],
+   "history_needs_review": true,
+   "history_review_note": "The FY25 rates come from an undated Dorchester Reporter article that says they are the 2025 rates; confirm on boston.gov Assessing.",
+   "medianHome": {
+    "value": null,
+    "fy27Increase": 570,
+    "note": "The City projects the average single-family tax bill rises 8.3%, about $570, in FY27 (as reported by WBUR and Axios). Actual changes vary with each home's value and exemptions. The City did not state the average bill itself."
+   },
+   "setSource": {
+    "label": "Boston Globe, Dec 9, 2026",
+    "url": "https://bostonglobe.com/2026/12/09/metro/boston-sets-fy2027-property-tax-rates/"
+   }
+  },
+  "taxDollar": null,
+  "enterprise": null,
+  "waterSewerBill": null,
+  "debtOutstanding": null,
+  "valuation": {
+   "total": 228600000000,
+   "note": "Total assessed value for FY26, $228.6 billion, up $2.2 billion (1.0%) from FY25 (City FY27 property tax page)."
+  },
+  "cip": {
+   "label": "Capital Plan, FY2027 to FY2031",
+   "fiveYear": 4400000000,
+   "projects": 321,
+   "top": [],
+   "note": "The City's capital plan page lists $4.4 billion over five years for 321 projects (schools, parks, libraries, community centers and pools, coastal resilience and streets), paid for mainly with City bonds plus parking meter money and state, federal and private grants. The Council passed the five-year capital budget in June 2026. The FY27 Executive Summary rounds the plan to $4.5 billion.",
+   "needs_review": true,
+   "review_note": "$4.4 billion (capital plan page, WBUR) vs $4.5 billion (Executive Summary)."
+  },
+  "sources": {
+   "operatingBudget": "https://www.boston.gov/sites/default/files/file/2026/10/FY27_Operating%20Budget_1.pdf",
+   "executiveSummary": "https://www.boston.gov/sites/default/files/file/2026/10/FY27_Executive%20Summary_0.pdf",
+   "hub": "https://boston.gov/departments/budget/fiscal-year-2027",
+   "operatingPage": "https://www.boston.gov/departments/budget/fy27-operating-budget",
+   "propertyTax": "https://boston.gov/departments/budget/fy27-property-taxes",
+   "capitalPlan": "https://www.boston.gov/departments/budget/fy27-31-capital-plan",
+   "mayorReturn": "https://www.boston.gov/sites/default/files/file/2026/06/Mayor%27s%20Returned%20Budget%20June%2017.pdf",
+   "councilVote": "https://www.dotnews.com/?p=77894",
+   "finalApproval": "https://www.wbur.org/news/2026/06/24/wu-boston-city-council-pass-budget-ending-debate",
+   "taxRate": "https://bostonglobe.com/2026/12/09/metro/boston-sets-fy2027-property-tax-rates/",
+   "taxBill": "https://wbur.org/news/2026/12/04/boston-homeowners-property-taxes-commercial-property",
+   "taxBill2": "https://www.axios.com/local/boston/2026/12/08/boston-property-tax-hike-vote",
+   "fy25Rates": "https://dotnews.com/node/197184",
+   "councilReview": "https://www.boston.gov/departments/city-council/fy2027-city-council-legislative-budget-review"
+  }
+ },
+ "town": {
+  "name": "Boston",
+  "state": "MA",
+  "registeredVoters": 430528,
+  "registeredByWard": {
+   "1": 50214,
+   "2": 57268,
+   "3": 48526,
+   "4": 46438,
+   "5": 53015,
+   "6": 54905,
+   "7": 42406,
+   "8": 35343,
+   "9": 42413
+  },
+  "registeredByWard_needs_review": true,
+  "registeredByWard_review_note": "From the Nov 4, 2025 unofficial race results, where each district's registered count sits beside its race. The PDF's district headings were offset by one when read, so districts were matched by winning candidate (Flynn D2 through Breadon D9). District 1 has no figure in the PDF and is the citywide total minus the other eight.",
+  "turnout2025": {
+   "ballots": 95690,
+   "registered": 430528,
+   "pct": 22.23,
+   "note": "Unofficial Nov 4, 2025 results. The official mayoral results report 96,405 ballots cast."
+  },
+  "votersNote": "Registered voters as of the Nov 4, 2025 municipal election, by City Council district, from the Election Department's unofficial results.",
+  "sources": {
+   "election": "https://search.boston.gov/sites/default/files/file/2025/11/2025-11-04-Mayor.pdf",
+   "roster": "https://www.boston.gov/departments/city-council",
+   "wards": "https://www.boston.gov/sites/default/files/file/2025/11/2025-Unofficial-Race-Results-General-Municipal-Election.pdf",
+   "voters": "https://www.boston.gov/sites/default/files/file/2025/11/2025-Unofficial-Race-Results-General-Municipal-Election.pdf",
+   "rollcall": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes"
+  },
+  "body": "City Council",
+  "bodyShort": "Council",
+  "members": "councilors",
+  "wardLabel": "District",
+  "demoAddress": "1 City Hall Square, Boston, MA 02201",
+  "nextCityElection": null,
+  "nextCityElectionNote": "The Mayor's seat is next on the ballot in 2029; all 13 Council seats are on the November 2027 municipal ballot (two-year terms). The 2027 election dates were not yet posted on an official page.",
+  "financeNote": "no campaign finance yet (Boston candidates file with the state Office of Campaign and Political Finance; not added to this dataset)",
+  "contactNote": "City Council office: 617-635-3040, city.council@boston.gov, City Hall Room 550. Mayor's office: 617-635-4500."
+ },
+ "attendance": {},
+ "attendance_from": null,
+ "attendanceNote": "Not counted: written minutes were not available, and the roll call page records members as not present for individual votes, not for whole meetings. Roll calls show Council President Breadon absent on Oct 7 and Councilor Culpepper absent on Dec 2, 2026.",
+ "resident_requests": null
+}

@@ -204,6 +204,26 @@
    }
   },
   {
+   "id": "boston",
+   "name": "Boston",
+   "state": "MA",
+   "stateName": "Massachusetts",
+   "kind": "City",
+   "status": "live",
+   "site": "https://www.boston.gov/",
+   "files": {
+    "record": "data/boston/record.json",
+    "local": "data/boston/local.json",
+    "beyond": "data/boston/beyond.json",
+    "feeds": "data/boston/feeds.json",
+    "parks": "data/boston/parks.json",
+    "business": "data/boston/business.json",
+    "questions": "data/boston/questions.json",
+    "schools": "data/boston/schools.json",
+    "candidates": "data/boston/candidates.json"
+   }
+  },
+  {
    "id": "new-hampshire",
    "name": "New Hampshire",
    "state": "NH",

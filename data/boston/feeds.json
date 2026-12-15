@@ -1,0 +1,111 @@
+{
+ "note": "Live sources for /api/feed. type: rss, atom, bluesky (actor) or links (a homepage, match = article URL regex). tag: safety, news, business or parks routes items to that page instead of the social scroll. level: City, County, State or Federal. kind: official or candidate. max: items kept per source (default 6, tagged sources 12). Every URL below loaded on Dec 15, 2026, and every Bluesky account is the one its office links from its boston.gov page.",
+ "sources": [
+  {
+   "id": "boston-news-rss",
+   "who": "City of Boston",
+   "platform": "Web",
+   "type": "rss",
+   "url": "https://www.boston.gov/rss/news",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "boston-bluesky",
+   "who": "City of Boston",
+   "platform": "Bluesky",
+   "type": "bluesky",
+   "actor": "boston.gov",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "mayor-wu-bluesky",
+   "who": "Office of Mayor Michelle Wu",
+   "platform": "Bluesky",
+   "type": "bluesky",
+   "actor": "mayorwu.boston.gov",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "city-council-bluesky",
+   "who": "Boston City Council",
+   "platform": "Bluesky",
+   "type": "bluesky",
+   "actor": "bostoncitycouncil.bsky.social",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "bpd-news",
+   "who": "Boston Police Department",
+   "platform": "Web",
+   "type": "rss",
+   "url": "https://police.boston.gov/feed/",
+   "tag": "safety",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "bfd-bluesky",
+   "who": "Boston Fire Department",
+   "platform": "Bluesky",
+   "type": "bluesky",
+   "actor": "fire.boston.gov",
+   "tag": "safety",
+   "kind": "official",
+   "level": "City"
+  },
+  {
+   "id": "x-bostonpolice",
+   "who": "Boston Police Department",
+   "platform": "X",
+   "type": "x",
+   "handle": "bostonpolice",
+   "tag": "safety",
+   "level": "City",
+   "kind": "official"
+  },
+  {
+   "id": "x-bostonfire",
+   "who": "Boston Fire Department",
+   "platform": "X",
+   "type": "x",
+   "handle": "bostonfire",
+   "tag": "safety",
+   "level": "City",
+   "kind": "official"
+  },
+  {
+   "id": "x-boscitycouncil",
+   "who": "Boston City Council",
+   "platform": "X",
+   "type": "x",
+   "handle": "BOSCityCouncil",
+   "level": "City",
+   "kind": "official"
+  },
+  {
+   "id": "news-universal-hub",
+   "who": "Universal Hub",
+   "platform": "News",
+   "type": "rss",
+   "url": "https://www.universalhub.com/rss.xml",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  },
+  {
+   "id": "news-dorchester-reporter",
+   "who": "Dorchester Reporter",
+   "platform": "News",
+   "type": "links",
+   "url": "https://www.dotnews.com/",
+   "match": "/(\\d{4})/(\\d{2})/(\\d{2})/[^/?#\"]+/?$",
+   "tag": "news",
+   "level": "Other",
+   "max": 12
+  }
+ ]
+}

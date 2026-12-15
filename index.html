@@ -3263,7 +3263,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  else if(ISSTATE()){const r=stateRoute(h);html=r.html;active=r.active;}
  else
  if(h.startsWith('issue-')){html=pageIssue(h.slice(6));active='issues';if((D.issues||[]).some(x=>x.id===h.slice(6)))viewPing('issue',h.slice(6));}
- else if(h.startsWith('official-')){html=pageOfficial(h.slice(9));active='lookup';}
+ else if(h.startsWith('official-')){html=pageOfficial((()=>{try{return decodeURIComponent(h.slice(9));}catch(e){return h.slice(9);}})());active='lookup';}
  else if(h.startsWith('decision-')){const x=h.slice(9);const k=(D.council_meetings||[]).findIndex(m=>m.date===x.slice(0,10)&&(m.decisions||[]).some(d=>d&&r7Slug(d.title)===x.slice(11)));html=pageMeeting(k);active='lookup';if(k>=0)viewPing('decision',x);}
  else if(h.startsWith('meeting-')){html=pageMeeting(+h.slice(8));active='lookup';viewPing('meeting',mvMeetId(+h.slice(8)));}
  else if(h.startsWith('bmeeting-')){html=pageBoardMeeting(+h.slice(9));active='lookup';}
@@ -4682,7 +4682,7 @@ function budgetGlance(){
  const B=D&&D.budget;if(!B)return '';
  const I=baInfo();
  if(I){const top=I.top.map(x=>({name:x.name,v:x.v,pct:x.pct,href:'#budget-'+x.slug}));if(I.restV>0)top.push({name:I.restName,v:I.restV,pct:I.restV/I.tot*100,rest:true,href:'#budget-other'});
-  const what=I.all?'budget, all funds':(B.fundLabel&&!/general fund/i.test(B.fundLabel)?B.fundLabel.replace(/\s*\(.*$/,''):'budget');
+  const what=I.allF?'budget, all funds':(B.fundLabel&&!/general fund/i.test(B.fundLabel)?B.fundLabel.replace(/\s*\(.*$/,''):'budget');
   return `<section class="card stack bgt" aria-label="Budget breakdown">${head(`Where ${esc(TN())}'s money goes`,`${esc(I.yr)} ${esc(what)}: ${bgtMoney(I.tot)}${I.proposed?' (proposed)':''}`)}${bgtRows(top,'the total')}<span class="muted bgt-foot">Tap a line for who runs it and the decisions behind it.</span></section>`;}
  const T=B.taxDollar;if(T&&T.items&&T.items.length>=2){const items=T.items.map(i=>({name:i.name,v:null,pct:i.pct}));
   return `<section class="card stack bgt" aria-label="Where a tax dollar goes">${head(`Where ${esc(TN())}'s tax dollar goes`,esc(T.label||''))}${bgtRows(items,'the tax bill')}</section>`;}
@@ -4696,10 +4696,10 @@ const BA_KW=[[/school|education|\bsau\b/i,'\\bschools?\\b|\\bstudents?\\b|superi
  [/debt|notes due|\bbonds?\b/i,'\\bbonds?\\b|\\bdebt\\b|borrow'],[/transfer station|solid waste|recycl|sanitation/i,'transfer station|solid waste|recycl|\\btrash\\b|landfill'],[/water|sewer|wastewater/i,'\\bwater\\b|\\bsewer|wastewater|stormwater'],
  [/welfare|human services/i,'welfare|human services|general assistance'],[/planning|zoning|inspection|code enforcement/i,'planning|zoning|inspections?|code enforcement'],[/county/i,'county tax|county budget|county commissioners?'],[/sheriff/i,'\\bsheriff']];
 function baInfo(){const B=D&&D.budget;if(!B||ALLMODE())return null;const deps=(B.departments||[]).filter(d=>d&&d.fy27>0);if(deps.length<3)return null;
- const sum=deps.reduce((n,d)=>n+d.fy27,0);const all=B.totalAllFunds&&B.totalAllFunds>sum?B.totalAllFunds:null;const tot=all||sum;const AR=B.areas||[];
+ const sum=deps.reduce((n,d)=>n+d.fy27,0);const allF=B.totalAllFunds&&B.totalAllFunds>sum?B.totalAllFunds:null;const gfx=!allF&&B.generalFund&&B.generalFund>sum*1.01?B.generalFund:null;const all=allF||gfx;const tot=all||sum;const AR=B.areas||[];
  const mk=d=>{const a=AR.find(x=>x.dept===d.name)||null;return {d,a,slug:(a&&a.slug)||baSlug(d.short||d.name),name:d.short||d.name,v:d.fy27,pct:d.fy27/tot*100};};
  const sorted=[...deps].sort((a,b)=>b.fy27-a.fy27).map(mk);const top=sorted.slice(0,6),rest=sorted.slice(6);const restV=rest.reduce((n,x)=>n+x.v,0)+(all?all-sum:0);
- return {B,tot,all,sum,top,rest,restV,restName:all?'All other departments':`Everything else (${rest.length} lines)`,yr:String(B.fiscalYear||'').replace(/\s*\(.*$/,''),proposed:B.adopted===false||/propos|draft|warrant/i.test(B.fundLabel||'')};}
+ return {B,tot,all,sum,top,rest,restV,allF,restName:allF?'All other departments':gfx?'All other spending':`Everything else (${rest.length} lines)`,yr:String(B.fiscalYear||'').replace(/\s*\(.*$/,''),proposed:B.adopted===false||/propos|draft|warrant/i.test(B.fundLabel||'')};}
 function baHref(d){const I=baInfo();if(!I)return null;const x=[...I.top,...I.rest].find(z=>z.d===d||z.d.name===d.name);return x?'#budget-'+x.slug:null;}
 function baCfg(x){const a=x.a||{};let rx=a.match||null;const n=x.d.name;
  if(!rx){const k=BA_KW.find(([re])=>re.test(n));if(k)rx=k[1];else{const par=(n.match(/\(([^)]+)\)/)||[])[1];if(par)rx=par.split(/,|\band\b/).map(w=>w.trim()).filter(w=>w.length>3).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')||null;}}
@@ -4743,7 +4743,7 @@ function pageBudgetArea(slug){const I=baInfo();if(!I)return pageBudget();if(slug
  return `
  <section class="stack" style="gap:6px"><a href="#budget" class="muted" style="text-decoration:none">‹ Budget and taxes</a><span class="eyebrow">${esc(x.name)} · ${esc(I.yr)} budget</span><h1 style="font-size:30px">${esc(title)}</h1>${cfg.about?`<p class="lead">${esc(cfg.about)}${cfg.aboutSrc?` <a class="ba-src" href="${esc(cfg.aboutSrc)}" target="_blank" rel="noopener">Source ↗</a>`:''}</p>`:''}<div class="row ba-star" style="gap:8px">${itemBar(ref,{sm:true})}<span class="muted" style="font-size:13px">Star for email updates, or comment</span></div></section>
  <div class="cols"><div class="main">
-  <section class="card stack ba-money"><div class="ba-fig"><span class="ba-v">${bgtMoney(x.v)}</span><span class="muted">${pct}% of ${esc(TN())}'s ${bgtMoney(I.tot)} ${I.all?'budget, all funds':'budget'}${I.proposed?' (proposed)':''}</span></div>
+  <section class="card stack ba-money"><div class="ba-fig"><span class="ba-v">${bgtMoney(x.v)}</span><span class="muted">${pct}% of ${esc(TN())}'s ${bgtMoney(I.tot)} ${I.allF?'budget, all funds':'budget'}${I.proposed?' (proposed)':''}</span></div>
    <div class="ba-share" role="img" aria-label="${esc(pct+'% of the total')}"><i style="width:${Math.max(.6,x.pct).toFixed(2)}%"></i></div>
    ${ch!=null?`<span class="bnx-d" style="align-self:flex-start"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="${ch<0?'M6 10.5L1 3h10z':'M6 1.5L11 9H1z'}" fill="currentColor"/></svg><span class="sr">${ch<0?'Down':'Up'} </span>${Math.abs(ch).toFixed(1)}% from ${money(d.fy26)} last year</span>`:''}
    ${seg}${noteRest?`<p class="muted" style="font-size:13.5px">${esc(noteRest)}</p>`:''}${debt}
@@ -4763,7 +4763,7 @@ function pageBudgetArea(slug){const I=baInfo();if(!I)return pageBudget();if(slug
 function baOther(I){const B=I.B;const rows=I.rest.map(x=>({name:x.d.name,v:x.v,pct:x.pct,href:'#budget-'+x.slug}));const un=I.all?I.all-I.sum:0;
  if(un>0)rows.push({name:'Departments not listed in this summary',v:un,pct:un/I.tot*100,rest:true});
  return `
- <section class="stack" style="gap:6px"><a href="#budget" class="muted" style="text-decoration:none">‹ Budget and taxes</a><span class="eyebrow">${esc(I.yr)} budget</span><h1 style="font-size:30px">${esc(I.restName)}</h1><p class="lead">${bgtMoney(I.restV)}, ${Math.round(I.restV/I.tot*100)}% of ${esc(TN())}'s ${bgtMoney(I.tot)} ${I.all?'budget, all funds':'budget'}. ${rows.some(r=>r.href)?'Tap a line for its page.':''}</p></section>
+ <section class="stack" style="gap:6px"><a href="#budget" class="muted" style="text-decoration:none">‹ Budget and taxes</a><span class="eyebrow">${esc(I.yr)} budget</span><h1 style="font-size:30px">${esc(I.restName)}</h1><p class="lead">${bgtMoney(I.restV)}, ${Math.round(I.restV/I.tot*100)}% of ${esc(TN())}'s ${bgtMoney(I.tot)} ${I.allF?'budget, all funds':'budget'}. ${rows.some(r=>r.href)?'Tap a line for its page.':''}</p></section>
  <div class="cols"><div class="main"><section class="card stack bgt">${bgtRows(rows,'the total')}${B.departmentsNote?`<span class="srcline">${esc(B.departmentsNote)}</span>`:''}</section>${baHow(I)}${baRail(I,'other')}</div></div>${foot()}`;}
 function askCard(){const q=todaysQ();
  if(!q)return tkComposer({id:'home',kinds:['idea'],kind:'idea',compact:true,showRef:false,head:`<b>Share an idea for the ${CW1()}.</b> <span class="muted">To comment on something, tap ${BUBBLE} on it.</span>`});

@@ -1,0 +1,583 @@
+{
+ "as_of": "2026-12-15",
+ "note": "Boston Public Schools runs the city's public schools, with 44,520 students in 2026-27 according to the state. The School Committee is appointed by the Mayor. Charter schools are listed separately.",
+ "districts": [
+  {
+   "id": "bps",
+   "name": "Boston Public Schools",
+   "towns": [
+    "Boston"
+   ],
+   "sau": null,
+   "site": "https://www.bostonpublicschools.org",
+   "superintendent": {
+    "name": "Mary Skipper",
+    "since": null,
+    "src": {
+     "label": "WBUR, Dec 3, 2026",
+     "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston"
+    }
+   },
+   "board": {
+    "name": "Boston School Committee",
+    "meets": "Seven members appointed by the Mayor from candidates screened by a nominating panel, for four-year terms. Meets about twice a month during the school year at the Bruce C. Bolling Municipal Building, 2300 Washington Street, Roxbury, usually at 6 pm and in hybrid form; agendas are posted 48 hours ahead and meetings include public comment and air on Boston City TV.",
+    "agendasUrl": "https://www.bostonpublicschools.org/school-committee",
+    "videoUrl": null,
+    "members": [
+     {
+      "name": "Jeri Robinson",
+      "role": "Chair",
+      "term": "Expires Jan 5, 2027",
+      "ward": null
+     },
+     {
+      "name": "Quoc Tran",
+      "role": "Member",
+      "term": "Expires Jan 5, 2027",
+      "ward": null
+     },
+     {
+      "name": "Rafaela Polanco Garcia",
+      "role": "Member",
+      "term": "Expires Jan 1, 2028",
+      "ward": null
+     },
+     {
+      "name": "Rachel Skerritt",
+      "role": "Member",
+      "term": "Expires Jan 1, 2028",
+      "ward": null
+     },
+     {
+      "name": "Lydia Torres",
+      "role": "Member",
+      "term": "Expires Jan 1, 2029",
+      "ward": null
+     },
+     {
+      "name": "Stephen Alkins",
+      "role": "Member",
+      "term": "Expires Jan 7, 2030",
+      "ward": null
+     },
+     {
+      "name": "Franklin Peralta",
+      "role": "Member",
+      "term": "Expires Jan 7, 2030",
+      "ward": null
+     }
+    ],
+    "source": {
+     "label": "Boston.gov, Boston School Committee; Mayor's release, Jan 5, 2026",
+     "url": "https://www.boston.gov/departments/schools/Boston-School-Committee"
+    },
+    "needs_review": true,
+    "review_note": "Chair is from the Jan 5, 2026 release. Two terms expire Jan 5, 2027; watch for appointments."
+   },
+   "schools": [
+    {
+     "name": "Boston Latin School (exam school)",
+     "level": "High",
+     "grades": "7-12",
+     "address": "78 Avenue Louis Pasteur, Boston, MA 02115",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Jason Gallagher (Headmaster)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-latin-school"
+    },
+    {
+     "name": "Boston Latin Academy (exam school)",
+     "level": "High",
+     "grades": "7-12",
+     "address": "205 Townsend Street, Dorchester, MA 02121",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Gavin Smith (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-latin-academy"
+    },
+    {
+     "name": "John D. O'Bryant School of Mathematics and Science (exam school)",
+     "level": "High",
+     "grades": "7-12",
+     "address": "55 Malcolm X Boulevard, Roxbury, MA 02120",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Patreka Wood (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/obryant-school-of-math-science"
+    },
+    {
+     "name": "Albert D. Holland School of Technology",
+     "level": "High",
+     "grades": "7-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/albert-d-holland-school-of-technology"
+    },
+    {
+     "name": "Boston Adult Technical Academy",
+     "level": "High",
+     "grades": "11-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-adult-technical-academy"
+    },
+    {
+     "name": "Boston Arts Academy",
+     "level": "High",
+     "grades": "9-12",
+     "address": "174 Ipswich Street, Boston, MA 02215",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Tyronne Sutton (Headmaster)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-arts-academy"
+    },
+    {
+     "name": "Boston Collaborative High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-collaborative-high-school"
+    },
+    {
+     "name": "Boston Day and Evening Academy",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-day-evening-academy"
+    },
+    {
+     "name": "Boston Green Academy",
+     "level": "High",
+     "grades": "7-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-green-academy"
+    },
+    {
+     "name": "Boston International High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/boston-international-high-school"
+    },
+    {
+     "name": "Brighton High School",
+     "level": "High",
+     "grades": "7-12",
+     "address": "25 Warren Street, Brighton, MA 02135",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Andrew Bott (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/brighton-high-school"
+    },
+    {
+     "name": "Charlestown High School",
+     "level": "High",
+     "grades": "7-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://charlestownhs.org/"
+    },
+    {
+     "name": "Dearborn STEM Academy",
+     "level": "High",
+     "grades": "7-12",
+     "address": "36 Winthrop Street, Roxbury, MA 02121",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Darlene Marcano (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/dearborn-stem-academy"
+    },
+    {
+     "name": "East Boston High School",
+     "level": "High",
+     "grades": "7-12",
+     "address": "86 White Street, East Boston, MA 02128",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Phillip R. Brangiforte (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/east-boston-high-school"
+    },
+    {
+     "name": "Edward M. Kennedy Academy for Health Careers",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/kennedy-edward-m-academy-for-health-careers"
+    },
+    {
+     "name": "English High School",
+     "level": "High",
+     "grades": "7-12",
+     "address": "144 McBride Street, Jamaica Plain, MA 02130",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Caitlin Murphy (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/english-high-school"
+    },
+    {
+     "name": "Fenway High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": "67 Alleghany Street, Boston, MA 02215",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Geoffrey Walker (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/fenway-high-school"
+    },
+    {
+     "name": "Greater Egleston High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/greater-egleston-high-school"
+    },
+    {
+     "name": "Madison Park Technical Vocational High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": "75 Malcolm X Boulevard, Roxbury, MA 02120",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Paul Neal (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/madison-park-technical-vocational-high-school"
+    },
+    {
+     "name": "Margarita Muniz Academy",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/muniz-margarita-academy"
+    },
+    {
+     "name": "Mel H. King South End Academy",
+     "level": "High",
+     "grades": "5-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/melvin-h-king-south-end-academy"
+    },
+    {
+     "name": "New Mission High School",
+     "level": "High",
+     "grades": "7-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/new-mission-high-school"
+    },
+    {
+     "name": "Newcomers Academy",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/newcomers-academy"
+    },
+    {
+     "name": "Quincy Upper School",
+     "level": "High",
+     "grades": "6-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/quincy-upper-school"
+    },
+    {
+     "name": "Ruth Batson Academy",
+     "level": "High",
+     "grades": "7-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/ruth-batson-academy"
+    },
+    {
+     "name": "Snowden International High School",
+     "level": "High",
+     "grades": "9-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/snowden-international-school-at-copley"
+    },
+    {
+     "name": "TechBoston Academy",
+     "level": "High",
+     "grades": "7-12",
+     "address": "9 Peacevale Road, Dorchester, MA 02124",
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": "Patrick Cleary (Head of School)",
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/techboston-academy"
+    },
+    {
+     "name": "Carter School",
+     "level": "Special education",
+     "grades": "K0-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/carter-school"
+    },
+    {
+     "name": "Henderson K-12 Inclusion School (Upper)",
+     "level": "K-12",
+     "grades": "K0-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/henderson-dr-william-w-inclusion-school"
+    },
+    {
+     "name": "Horace Mann School for the Deaf and Hard of Hearing",
+     "level": "K-12",
+     "grades": "K0-12",
+     "address": null,
+     "enrollment": null,
+     "enrollmentYear": null,
+     "principal": null,
+     "url": "https://www.bostonpublicschools.org/schools-container/school-profile/horace-mann-school-for-the-deaf-and-hard-of-hearing"
+    }
+   ],
+   "enrollment": {
+    "total": 44520,
+    "year": "2026-27",
+    "source": {
+     "label": "Massachusetts DESE, Boston district enrollment profile",
+     "url": "https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00350000&orgtypecode=5"
+    }
+   },
+   "budget": {
+    "year": "FY2027 (2026-27)",
+    "total": 1730000000,
+    "prior": null,
+    "changePct": null,
+    "adopted": null,
+    "adoptedVote": "Approved by the City Council in June 2026 as part of the city budget (vote count not confirmed)",
+    "perPupil": null,
+    "perPupilYear": null,
+    "perPupilSource": null,
+    "note": "BPS operating budget of $1.73 billion (rounded), about $88 million more than FY26. Charter school tuition of $306 million is separate.",
+    "source": {
+     "label": "Boston.gov, FY27 Education budget",
+     "url": "https://boston.gov/departments/budget/education-fy27"
+    },
+    "perPupilLabel": null,
+    "needs_review": true,
+    "review_note": "Council approval month from Boston.com, Jul 6, 2026; exact date and vote not confirmed."
+   },
+   "results": [],
+   "calendarUrl": "https://www.bostonpublicschools.org/calendar",
+   "closingsUrl": null,
+   "issues": [
+    {
+     "title": "School Committee votes 6-1 to close three schools",
+     "status": "Approved December 2, 2026; closures at the end of the 2027-28 school year",
+     "summary": "The School Committee voted 6-1 (Rafaela Polanco Garcia voting no) to close Charlestown High School, East Boston Early Education Center and Greater Egleston High School at the end of the 2027-28 school year. The three schools enroll about 750 students, roughly 300 with disabilities. The district plans to keep using all three buildings: EBEEC classrooms join the McKay K-8 School, and a school not yet named will move into the Charlestown building, with a decision expected in late spring.",
+     "date": "2026-12-02",
+     "source": {
+      "label": "WBUR, Dec 3, 2026",
+      "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston"
+     },
+     "needs_review": true,
+     "review_note": "WBUR reports the vote was 'Wednesday night' in a Dec 3 story, read here as Dec 2; confirm against the meeting minutes."
+    },
+    {
+     "title": "Other school moves and grade changes proposed",
+     "status": "Proposed November 2026; some changes need no Committee vote",
+     "summary": "BPS proposed that Hurley K-8 and Joyce Kilmer K-8 become pre-K to grade 6 schools, Boston Arts Academy and Fenway High add grades 7 and 8, Boston Green Academy move to the South Boston Education Complex, and Boston International High School, Newcomers Academy and Boston Adult Technical Academy move into the Cleveland building in Dorchester. Under a 2019 policy grade reconfigurations do not require a vote. WBUR reports Boston had 119 schools in 2023, falling to 97 by 2028 with past and proposed closures, with a goal of 95 by 2030.",
+     "date": "2026-11-03",
+     "source": {
+      "label": "Boston.com, Nov 3, 2026",
+      "url": "https://www.boston.com/news/education/2026/11/03/bps-proposes-closing-3-schools-and-overhauling-7-others-heres-what-to-know/"
+     }
+    },
+    {
+     "title": "FY27 budget: $1.73 billion, with positions cut",
+     "status": "In effect for 2026-27",
+     "summary": "The city's FY27 budget gives BPS a $1.73 billion operating budget, about $88 million more than FY26, plus $306 million for charter school tuition. The administration said 568.5 positions were reduced, citing an enrollment drop of about 3,000 students over two years, school closures, program changes and a net drop in state aid; the City Council approved the budget in June 2026, with Councilor Ed Flynn voting against.",
+     "date": "2026-07-06",
+     "source": {
+      "label": "Boston.gov, FY27 Education budget; Boston.com, Jul 6, 2026",
+      "url": "https://boston.gov/departments/budget/education-fy27"
+     }
+    },
+    {
+     "title": "Proposal for an elected School Committee",
+     "status": "Home rule petition filed in the City Council January 28, 2026",
+     "summary": "Ten city councilors filed a home rule petition to replace the appointed committee with 13 members: nine elected by City Council district plus four mayoral appointees at first, then nine district and four at-large members, all elected, plus two non-voting student members.",
+     "date": "2026-01-28",
+     "source": {
+      "label": "City Council home rule petition (PDF)",
+      "url": "https://content.boston.gov/sites/default/files/file/2026/02/HOME%20RULE%20PETITION%20FOR%20A%20SPECIAL%20LAW%20AN%20ACT%20RELATIVE%20TO%20REORGANIZATION%20OF%20THE%20BOSTON%20SCHOOL%20COMMITTEE%20%284%29.pdf"
+     },
+     "needs_review": true,
+     "review_note": "Council vote and any State House action were not confirmed in this run."
+    }
+   ],
+   "upcoming": [
+    {
+     "date": "2026-12-16",
+     "time": "6:00 pm",
+     "title": "School Committee meeting (hybrid)",
+     "venue": "Bruce C. Bolling Municipal Building, 2300 Washington Street, Roxbury",
+     "url": "https://www.bostonpublicschools.org/school-committee"
+    },
+    {
+     "date": "2026-12-24",
+     "time": null,
+     "title": "Winter recess begins, no school through January 1",
+     "venue": null,
+     "url": "https://www.bostonpublicschools.org/calendar"
+    },
+    {
+     "date": "2027-01-05",
+     "time": null,
+     "title": "Students return from winter recess",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-01-18",
+     "time": null,
+     "title": "Martin Luther King Jr. Day, no school",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-02-15",
+     "time": null,
+     "title": "Presidents Day, no school",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-02-16",
+     "time": null,
+     "title": "February recess, no school through February 19",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-03-26",
+     "time": null,
+     "title": "Good Friday, no school",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-04-19",
+     "time": null,
+     "title": "Patriots' Day, no school; spring recess April 20 to 23",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    },
+    {
+     "date": "2027-06-22",
+     "time": null,
+     "title": "Last day of school if no days are lost (seniors' last day June 7)",
+     "venue": null,
+     "url": "https://agendahero.com/page/ma-boston-2026-27",
+     "needs_review": true,
+     "review_note": "From a third-party copy of the district calendar; the official PDF (Google Drive) could not be read."
+    }
+   ],
+   "news": [
+    {
+     "title": "Boston school closures approved: Charlestown, Egleston, EBEEC (WBUR)",
+     "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Boston proposes closing schools as enrollment falls (WBUR)",
+     "url": "https://www.wbur.org/news/2026/11/03/city-boston-close-schools-enrollment-charlestown-egleston-ebee",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "BPS proposes closing 3 schools and overhauling 7 others: here's what to know (Boston.com)",
+     "url": "https://www.boston.com/news/education/2026/11/03/bps-proposes-closing-3-schools-and-overhauling-7-others-heres-what-to-know/",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "City declines to use reserve funds to prevent BPS layoffs (Boston.com)",
+     "url": "https://www.boston.com/news/local-news/2026/07/06/city-declines-to-use-reserve-funds-to-prevent-bps-layoffs-as-more-than-560-positions-are-cut/",
+     "date": "2026-07-06"
+    }
+   ],
+   "note": "BPS lists 104 schools. Shown here are the schools serving grades 9 to 12, including the three exam schools (Boston Latin School, Boston Latin Academy and the O'Bryant). Addresses are shown where the school's BPS profile was opened; for every school see the full directory at bostonpublicschools.org/schools-container/schools-listings.",
+   "kind": "district"
+  },
+  {
+   "id": "boston-charter-schools",
+   "name": "Charter schools in Boston",
+   "towns": [
+    "Boston"
+   ],
+   "sau": null,
+   "site": "https://boston.gov/departments/budget/education-fy27",
+   "note": "Public charter schools in Boston are authorized by the state, not BPS. The city's FY27 budget says about 10,200 Boston students attend charter schools, paid for through $306 million in charter tuition. A school list was not compiled in this run.",
+   "superintendent": null,
+   "board": null,
+   "schools": [],
+   "enrollment": null,
+   "budget": null,
+   "results": [],
+   "calendarUrl": null,
+   "closingsUrl": null,
+   "issues": [],
+   "upcoming": [],
+   "news": [],
+   "kind": "charter"
+  }
+ ],
+ "methodology": "Built December 15, 2026 from pages opened that day: BPS School Committee page, school listings and individual school profiles, BPS calendar page; Boston.gov Boston School Committee page, Mayor's release of Jan 5, 2026, FY27 Education budget page, the School Committee home rule petition; DESE district enrollment profile; WBUR (Nov 3 and Dec 3, 2026) and Boston.com (Jul 6 and Nov 3, 2026). The official 2026-27 calendar PDF is on Google Drive and could not be read, so dates other than winter recess come from a third-party copy and are marked for review. DESE's school directory search was blocked."
+}

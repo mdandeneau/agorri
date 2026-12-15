@@ -132,3 +132,11 @@ North Conway is a village of the Town of Conway, so its record is the Town of Co
 - Cost of living: the same sources as the towns (step 6c): EIA weekly heating fuel table, AAA state averages, New Hampshire Association of Realtors figures as reported, New Hampshire Housing's yearly rent report as reported, Eversource default rate notices
 - Electric supply rates: Eversource as for the towns; Liberty, Unitil and the New Hampshire Electric Co-op from their own notices or reports of the regulators' orders (rates change Feb. 1 and Aug. 1)
 - Known gaps (Dec 9, 2026): bills have request numbers only, with bill numbers and hearing dates expected in late December and January; Executive Council agendas, results and minutes are linked but not summarized, because the PDF files could not be opened; the 2026 statewide voter count was not posted, so the ideas threshold uses the 2022 count. Sources differ by one seat on the House count (293 to 106 in a count updated Dec. 8, 292 to 107 in reports from Dec. 1 to 3).
+
+## Boston sources
+- City Council: meets Wednesdays at noon, Iannella Chamber, City Hall. Named roll calls on boston.gov's City Council Roll Call Votes page (use it for council_meetings decisions and roll_call_votes); dockets on boston.legistar.com (often unreadable from the refresh).
+- City news: https://www.boston.gov/news (RSS: https://www.boston.gov/rss/news); traffic advisories and public notices on boston.gov.
+- Boards: Zoning Board of Appeal minutes and Landmarks Commission agendas on boston.gov; Planning Department (BPDA) board on bostonplans.org.
+- Police: https://police.boston.gov (news and year-to-date crime stats); Fire: https://www.boston.gov/departments/fire-operations.
+- News headlines: WBUR local news (the Globe is paywalled).
+- Elections: https://www.boston.gov/departments/elections. Next city election November 2027.

@@ -1,0 +1,1689 @@
+{
+ "as_of": "2026-12-15",
+ "note": "Items on this page come from City of Boston departments' own releases and pages, the MBTA, Boston Public Schools and local news outlets. Each item links to its source. Nothing here is a live feed yet; see the Sources card.",
+ "housing": {
+  "boston": {
+   "source": "Redfin, Boston MA housing market",
+   "url": "https://www.redfin.com/city/1826/MA/Boston/housing-market",
+   "period": "November 2026 (Redfin's three-month window ending November 2026)",
+   "median": 869369,
+   "yoy": 4.2,
+   "sold": 968,
+   "soldLastYear": 1087,
+   "soldLabel": "Homes sold",
+   "dom": 38,
+   "domLastYear": 32,
+   "overList": 22.3,
+   "note": "All home types. Homes sold for 98.1% of list price on average (down 0.36 points from a year earlier); 22.3% sold above list (down 2.7 points). Median price per square foot $654. Redfin's page summary also shows a $867K median up 0.5%, which may cover a different period. Checked Dec 15, 2026.",
+   "needs_review": true,
+   "review_note": "Redfin's page shows two different medians; confirm which period the 968 sales and $869,369 median cover."
+  },
+  "region": {
+   "source": "Homes.com Boston housing market report, Oct 23, 2026 (Boston metro area, Census CBSA)",
+   "url": "https://www.homes.com/reports/boston-housing-market/",
+   "period": "September 2026",
+   "median": 700000,
+   "yoy": 2.9,
+   "sold": 3528,
+   "soldYoy": -1.0,
+   "dom": 58,
+   "saleToList": 98.3,
+   "inventory": 12268,
+   "inventoryYoy": 5.9,
+   "monthsSupply": 4,
+   "note": "Greater Boston metro area, not the city alone."
+  },
+  "regionNote": "Greater Boston Association of Realtors figures for November 2026 were not yet posted when checked Dec 15."
+ },
+ "business": {
+  "note": "Openings and closures in the City of Boston from local news coverage in the last 60 days, not a complete list. Checked Dec 15, 2026. The Boston Globe is paywalled and was not used.",
+  "closures": [
+   {
+    "name": "Alcove",
+    "what": "Restaurant at Lovejoy Wharf near TD Garden, open since 2018",
+    "date": "2026-12-30",
+    "detail": "Last day Dec 30. The owner cited the economics of running an independent restaurant.",
+    "source": {
+     "label": "Boston.com, Dec 10",
+     "url": "https://www.boston.com/food/food-news/2026/12/10/alcove-restaurant-boston-closing/"
+    }
+   },
+   {
+    "name": "Banyan Bar + Refuge",
+    "what": "Asian gastropub",
+    "date": "2026-11-05",
+    "detail": "Reported officially closed the week of Nov 5, after a June 2025 kitchen fire and a long insurance wait.",
+    "source": {
+     "label": "Axios Boston, Nov 5",
+     "url": "https://www.axios.com/local/boston/2026/11/05/banyan-saus-other-boston-area-restaurants-close"
+    }
+   },
+   {
+    "name": "Wahlburgers (Fenway)",
+    "what": "Burger restaurant",
+    "date": "2026-10-29",
+    "detail": "Closed in late October; no reason given. Le Petit Four Bakery plans to open in the former space at 132 Brookline Ave. in 2027.",
+    "source": {
+     "label": "Axios Boston, Nov 5",
+     "url": "https://www.axios.com/local/boston/2026/11/05/banyan-saus-other-boston-area-restaurants-close"
+    },
+    "needs_review": true,
+    "review_note": "Axios said it closed 'last week'; exact date not given."
+   },
+   {
+    "name": "Potbelly Sandwich Shop (Downtown Crossing)",
+    "what": "Sandwich shop",
+    "date": null,
+    "detail": "Reported closed; no date or reason given.",
+    "source": {
+     "label": "Axios Boston, Nov 5",
+     "url": "https://www.axios.com/local/boston/2026/11/05/banyan-saus-other-boston-area-restaurants-close"
+    }
+   }
+  ],
+  "openings": [
+   {
+    "name": "Session House",
+    "what": "Irish pub with live music",
+    "date": "2026-11-25",
+    "detail": "Opened the day before Thanksgiving at 782 Adams St., Dorchester.",
+    "source": {
+     "label": "Boston.com, Nov 27",
+     "url": "https://www.boston.com/food/restaurants/2026/11/27/best-restaurant-openings-november-27-2026/"
+    }
+   },
+   {
+    "name": "Tacos Mejor",
+    "what": "Mexican street food stall",
+    "date": "2026-11",
+    "detail": "Open in Hub Hall, 80 Causeway St., West End.",
+    "source": {
+     "label": "Boston.com, Nov 27",
+     "url": "https://www.boston.com/food/restaurants/2026/11/27/best-restaurant-openings-november-27-2026/"
+    }
+   },
+   {
+    "name": "Brick Street Bagels",
+    "what": "Bagel shop, new location",
+    "date": "2026-11",
+    "detail": "Moved to 160 Charles St., Beacon Hill, in November.",
+    "source": {
+     "label": "Boston.com, Dec 11",
+     "url": "https://www.boston.com/food/restaurants/2026/12/11/best-restaurant-openings-december-11-2026/"
+    }
+   },
+   {
+    "name": "Murlene's Caribbean Cuisine & Cocktails",
+    "what": "Caribbean restaurant (coming)",
+    "date": null,
+    "detail": "Planned for January or February 2027 at 12-14 Bowdoin St., Dorchester, from the team behind Murl's Kitchen.",
+    "source": {
+     "label": "Boston.com, Dec 3",
+     "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/"
+    }
+   },
+   {
+    "name": "Galaxie",
+    "what": "Cocktail bar (coming)",
+    "date": null,
+    "detail": "Planned for this winter at 525 Western Ave., Brighton, from the State Park team.",
+    "source": {
+     "label": "Boston.com, Dec 3",
+     "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/"
+    }
+   }
+  ]
+ },
+ "notices": [
+  {
+   "date": "2026-12-14",
+   "kind": "Weather",
+   "title": "Winter rules: snow emergencies, space savers, sidewalks and the new Snow Squad",
+   "detail": "During a declared snow emergency, cars on posted snow emergency arteries are ticketed and towed. Space savers must be gone within 48 hours after an emergency ends and are not allowed in the South End or Bay Village. Property owners must clear sidewalks and curb ramps within three hours after snow stops (three hours after sunrise for overnight snow), at least 42 inches wide. A new Snow Squad pilot matches residents 60 and older, or with a disability, with a neighbor who shovels for a set fee; sign up at snowsquad.boston, with matches announced in January.",
+   "source": {
+    "label": "Office of the Mayor, Dec 14",
+    "url": "https://www.boston.gov/news/mayor-wu-shares-winter-weather-preparations-announces-boston-snow-squad-pilot"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "Parking",
+   "title": "Snow emergency parking: discounted garages for residents",
+   "detail": "When a snow emergency is declared, participating lots and garages let Boston residents park starting two hours before the ban, typically about $10 to $19 per 24 hours (some free). Cars must leave within two hours after the ban is lifted or pay the standard rate. Proof of residency or a resident permit is usually required, and some garages serve only certain neighborhoods.",
+   "source": {
+    "label": "BOS:311, snow emergency parking",
+    "url": "https://www.boston.gov/departments/311/snow-emergency-parking"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "Holiday",
+   "title": "Christmas Day, Friday, Dec 25: City offices, libraries and BCYF centers closed",
+   "detail": "Parking meters are free with no time limit. Daytime street cleaning is canceled; overnight cleaning runs as scheduled. Trash and recycling pickup is delayed in some neighborhoods that week; the Trash Day app shows each schedule.",
+   "source": {
+    "label": "BOS:311, City of Boston holidays",
+    "url": "https://www.boston.gov/departments/311/city-boston-holidays"
+   },
+   "strip": "Christmas",
+   "stripLine": "City closed, meters free, trash may shift"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "Holiday",
+   "title": "New Year's Day, Friday, Jan 1: City offices, libraries and BCYF centers closed",
+   "detail": "Meters are free, daytime street cleaning is canceled and overnight cleaning runs as scheduled. Trash and recycling may be delayed in some neighborhoods; check the Trash Day app.",
+   "source": {
+    "label": "BOS:311, City of Boston holidays",
+    "url": "https://www.boston.gov/departments/311/city-boston-holidays"
+   },
+   "strip": "New Year's Day",
+   "stripLine": "City closed, meters free, trash may shift"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "Transit",
+   "title": "Blue Line suspended between Bowdoin and Orient Heights through Sunday, Dec 20",
+   "detail": "Track and infrastructure work. Free shuttle buses run Orient Heights to Maverick to Haymarket, connecting to the Orange and Green Lines. The East Boston Ferry (Aquarium to Maverick) is fare free during the outage. The City advises shuttle riders to allow an extra 40 to 55 minutes.",
+   "source": {
+    "label": "City of Boston traffic advisory, Dec 11",
+    "url": "https://www.boston.gov/news/traffic-advisory-december-11-2026"
+   },
+   "until": "2026-12-20",
+   "strip": "Blue Line",
+   "stripLine": "Shuttles Bowdoin to Orient Heights, to Dec 20"
+  },
+  {
+   "date": "2027-01-09",
+   "kind": "Transit",
+   "title": "Green Line central tunnel closures planned Jan 9 to 10 and Jan 16 to 24",
+   "detail": "The MBTA's tentative 2027 schedule closes the Green Line from North Station to Babcock Street, Kenmore and Heath Street on Jan 9 to 10 and Jan 16 to 24 for signal upgrades and tunnel inspection. Confirm with the MBTA before traveling.",
+   "source": {
+    "label": "Boston.com, Nov 19",
+    "url": "https://www.boston.com/news/local-news/2026/11/19/mbta-announces-2027-schedule-promising-fewer-shutdowns/"
+   },
+   "until": "2027-01-24",
+   "strip": "Green Line",
+   "stripLine": "Tunnel closed Jan 9 to 10, 16 to 24",
+   "needs_review": true,
+   "review_note": "Dates are from the MBTA's tentative 2027 schedule as reported by Boston.com and Axios; the MBTA alerts page did not yet list them on Dec 15."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "Road closure",
+   "title": "Downtown: Chatham Street parking restricted Tuesday, Dec 15, 10 am to 1 pm",
+   "detail": "Both sides of Chatham Street from Merchants Row to Butler Square, for the National Guard's birthday celebration at Faneuil Hall.",
+   "source": {
+    "label": "City of Boston traffic advisory, Dec 11",
+    "url": "https://www.boston.gov/news/traffic-advisory-december-11-2026"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "Road closure",
+   "title": "East Boston: two Webster Street spaces restricted through Dec 18 for Fire Engine 9 site work",
+   "detail": "South side of Webster Street next to Orleans Street, from the driveway to the No Stopping zone at the corner.",
+   "source": {
+    "label": "City of Boston traffic advisory, Dec 11",
+    "url": "https://www.boston.gov/news/traffic-advisory-december-11-2026"
+   },
+   "until": "2026-12-18"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "Road closure",
+   "title": "Roslindale: Canterbury Street Bridge closed to vehicles until further notice",
+   "detail": "Pedestrians can still cross. Eastbound detour: Seymour Street to Brown Avenue to Cummins Highway. Westbound: Hyde Park Avenue to Cummins Highway to Rowe Street to Seymour Street.",
+   "source": {
+    "label": "City of Boston traffic advisory, Dec 11",
+    "url": "https://www.boston.gov/news/traffic-advisory-december-11-2026"
+   },
+   "needs_review": true,
+   "review_note": "The advisory still lists the closure as starting Sept 12, 2025 with no end date; confirm it is current."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "Schools",
+   "title": "School Committee meets Wednesday, Dec 16, 6 pm (hybrid)",
+   "detail": "Listed on the Boston Public Schools district calendar. Meetings are held in the School Committee Chamber at the Bolling Municipal Building, 2300 Washington Street, Roxbury, and streamed on Boston City TV and Zoom.",
+   "source": {
+    "label": "BPS district calendar",
+    "url": "https://www.bostonpublicschools.org/district-calendar"
+   },
+   "strip": "School Committee",
+   "stripLine": "Wed 6 pm, Bolling Building and online"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "Schools",
+   "title": "BPS winter recess, Dec 24 to Jan 1",
+   "detail": "Boston Public Schools are on winter recess from Thursday, Dec 24 through Friday, Jan 1.",
+   "source": {
+    "label": "BPS district calendar",
+    "url": "https://www.bostonpublicschools.org/district-calendar"
+   },
+   "until": "2027-01-01",
+   "strip": "Winter recess",
+   "stripLine": "No BPS classes Dec 24 to Jan 1"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "Schools",
+   "title": "School Committee votes 6-1 to close three schools at the end of 2027-28",
+   "detail": "Charlestown High School, the East Boston Early Education Center and Greater Egleston High School in Roxbury will close at the end of the 2027-2028 school year under the Long-Term Facilities Plan Cycle 4 recommendations.",
+   "source": {
+    "label": "WBUR, Dec 3",
+    "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "Housing",
+   "title": "Expanded condo conversion protections for tenants take effect Jan 1",
+   "detail": "The amended Condominium and Cooperative Conversion Ordinance covers buildings of all sizes (the City says about 97 percent of conversions, up from about 20 percent) and adds safeguards against displacement before a conversion. The Council passed it Nov 18; the Mayor signed it Nov 30.",
+   "source": {
+    "label": "Office of the Mayor, Dec 3",
+    "url": "https://www.boston.gov/news/mayor-michelle-wu-signs-ordinance-expanding-protections-tenants-facing-condominium-conversions"
+   }
+  },
+  {
+   "date": "2027-01-13",
+   "kind": "Health",
+   "title": "Free health insurance enrollment help at City Hall, Wednesday, Jan 13, 11 am to 4 pm",
+   "detail": "Walk-in help with MassHealth and Health Connector applications at the City Hall Pavilion. Health Connector open enrollment ends Jan 23. The Mayor's Health Line, 617-534-5050, offers free, confidential help by phone.",
+   "source": {
+    "label": "City of Boston, Dec 7",
+    "url": "https://www.boston.gov/news/city-boston-launches-emergency-management-response-protect-access-health-insurance-and-food"
+   },
+   "strip": "Health coverage help",
+   "stripLine": "City Hall walk-in, Jan 13, 11 to 4"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Library",
+   "title": "New Fields Corner Branch Library opens in Dorchester",
+   "detail": "A two-story, 14,790 square foot building. Hours: Monday, Wednesday and Thursday 10 am to 6 pm; Tuesday noon to 8 pm; Friday and Saturday 9 am to 5 pm.",
+   "source": {
+    "label": "City of Boston, Dec 14",
+    "url": "https://www.boston.gov/news/new-fields-corner-branch-library-celebrated"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "Housing",
+   "title": "Office to residential conversion program extended through 2028",
+   "detail": "The Planning Department says the program has drawn 28 applications since 2023, covering 2.1 million square feet of office space and 2,408 homes, 461 of them income-restricted.",
+   "source": {
+    "label": "Planning Department, Dec 11",
+    "url": "https://www.boston.gov/news/planning-extends-office-residential-conversion-program-through-2028"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "Parks",
+   "title": "City launches a Winter Fun hub for free winter events",
+   "detail": "Parks and Recreation lists S'mores in the Park gatherings on Jan 16 (Franklin Park), Jan 23 (Hunt/Almont Park) and Jan 30 (Charlestown Training Field). The page will add events as they are announced.",
+   "source": {
+    "label": "City of Boston, Dec 11",
+    "url": "https://www.boston.gov/news/city-boston-launches-new-winter-fun-hub-connect-residents"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "Council",
+   "title": "City Council holds its last scheduled meeting of the legislative year",
+   "detail": "The Council's 2026 schedule lists Dec 9 as its final meeting of the year. No January 2027 meeting dates were posted when checked. Earlier in December the Council accepted grants including $13.5 million in federal homeland security funds and $2.4 million for youth employment.",
+   "source": {
+    "label": "City Council 2026 meeting schedule",
+    "url": "https://www.boston.gov/sites/default/files/file/2026/01/2026%20CITY%20COUNCIL%20MEETING%20SCHEDULE.pdf"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "City",
+   "title": "City sues fire truck manufacturers and a private equity firm",
+   "detail": "The antitrust suit names American Industrial Partners, REV Group, Boise Mobile Equipment, Oshkosh Corporation and its subsidiary Pierce Manufacturing. The City says it now pays over $1 million per fire truck, compared with about $500,000 in 2018.",
+   "source": {
+    "label": "City of Boston, Nov 30",
+    "url": "https://www.boston.gov/news/city-boston-sues-fire-truck-manufacturers-and-private-equity-firm-anticompetitive"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "Hearing",
+   "title": "Air Pollution Control Commission public hearing, Wednesday, Dec 16, 2:30 pm (online)",
+   "detail": "Posted as a public notice by the City.",
+   "source": {
+    "label": "City of Boston public notices",
+    "url": "https://www.boston.gov/public-notices/16688291"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "Hearing",
+   "title": "Zoning Board of Appeal hearing, Tuesday, Dec 15, 9:30 am, City Hall Room 801",
+   "detail": "Posted as a public notice by the City.",
+   "source": {
+    "label": "City of Boston public notices",
+    "url": "https://www.boston.gov/public-notices/16690681"
+   }
+  }
+ ],
+ "election": null,
+ "social": {
+  "feedNote": "Posts from these accounts are not pulled in yet, except where feeds.json lists a source. When the live feed runs, Agorri shows official posts word for word with the time and a link back, no replies or comments, newest first, never ranked.",
+  "accounts": [
+   {
+    "who": "Mayor Michelle Wu (Office of the Mayor)",
+    "level": "City",
+    "role": "Mayor",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/mayorwu.boston.gov",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "Mayor Michelle Wu (Office of the Mayor)",
+    "level": "City",
+    "role": "Mayor",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/mayorwu/",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "Mayor Michelle Wu (Office of the Mayor)",
+    "level": "City",
+    "role": "Mayor",
+    "platform": "TikTok",
+    "url": "https://www.tiktok.com/@officeofmayorwu",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "Mayor Michelle Wu (Office of the Mayor)",
+    "level": "City",
+    "role": "Mayor",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/MayorWu/",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "Mayor Michelle Wu (Office of the Mayor)",
+    "level": "City",
+    "role": "Mayor",
+    "platform": "Flickr",
+    "url": "https://www.flickr.com/photos/bosmayorsoffice/",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "City of Boston",
+    "level": "City",
+    "role": "City of Boston",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/user/cityofboston",
+    "type": "Official",
+    "source": "https://www.boston.gov/"
+   },
+   {
+    "who": "Boston City TV",
+    "level": "City",
+    "role": "City of Boston",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/channel/UCImopNmmU11qfuWBbiXdowQ",
+    "type": "Official",
+    "source": "https://www.boston.gov/"
+   },
+   {
+    "who": "Boston City Council",
+    "level": "City",
+    "role": "City Council",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/bostoncitycouncil.bsky.social",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "who": "Boston City Council",
+    "level": "City",
+    "role": "City Council",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/user/BostonCityCouncil",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "who": "Boston City Council",
+    "level": "City",
+    "role": "City Council",
+    "platform": "X",
+    "url": "https://twitter.com/BOSCityCouncil",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "who": "Boston City Council",
+    "level": "City",
+    "role": "City Council",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/Boston-City-Council-106846899335407/",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "who": "Boston City Council",
+    "level": "City",
+    "role": "City Council",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/bostoncitycouncil/",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/city-council"
+   },
+   {
+    "who": "Boston Police Department",
+    "level": "City",
+    "role": "Police",
+    "platform": "X",
+    "url": "https://twitter.com/BostonPolice",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/police"
+   },
+   {
+    "who": "Boston Police Department",
+    "level": "City",
+    "role": "Police",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/BostonPoliceDepartment",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/police"
+   },
+   {
+    "who": "Boston Police Department",
+    "level": "City",
+    "role": "Police",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/channel/UCXz-zHOms21TmdEUtdBwS0A",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/police"
+   },
+   {
+    "who": "Boston Police Department",
+    "level": "City",
+    "role": "Police",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/police.boston.gov",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/police"
+   },
+   {
+    "who": "Boston Police Department",
+    "level": "City",
+    "role": "Police",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/bostonpolice/",
+    "type": "Official",
+    "source": "https://police.boston.gov/"
+   },
+   {
+    "who": "Boston Fire Department",
+    "level": "City",
+    "role": "Fire",
+    "platform": "X",
+    "url": "https://twitter.com/bostonfire",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/fire-operations"
+   },
+   {
+    "who": "Boston Fire Department",
+    "level": "City",
+    "role": "Fire",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/BostonFireDepartment",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/fire-operations"
+   },
+   {
+    "who": "Boston Fire Department",
+    "level": "City",
+    "role": "Fire",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/fire.boston.gov",
+    "type": "Official",
+    "source": "https://www.boston.gov/departments/fire-operations"
+   }
+  ],
+  "notListed": [
+   {
+    "who": "City of Boston on X",
+    "why": "The Mayor's office page lists @CityOfBoston in its metadata but does not link to it, so it is not listed here.",
+    "source": "https://www.boston.gov/departments/mayors-office"
+   },
+   {
+    "who": "Individual city councilors (13 members)",
+    "why": "Councilors' own pages were not checked for this file."
+   },
+   {
+    "who": "Boston Public Schools, BTD, Parks and Recreation, Public Library, Public Works",
+    "why": "Not yet checked against each department's own site."
+   }
+  ],
+  "rules": "Official means the account is listed by the office itself. Personal accounts are never listed. No account is added from memory or a search result; each row links to where it was found."
+ },
+ "links": [
+  {
+   "name": "BOS:311 City services",
+   "url": "https://311.boston.gov/",
+   "note": "Or call 311 (617-635-4500)."
+  },
+  {
+   "name": "Snow emergency parking (BOS:311)",
+   "url": "https://www.boston.gov/departments/311/snow-emergency-parking"
+  },
+  {
+   "name": "City holidays: trash, meters, offices (BOS:311)",
+   "url": "https://www.boston.gov/departments/311/city-boston-holidays"
+  },
+  {
+   "name": "AlertBoston emergency alerts",
+   "url": "https://www.boston.gov/departments/emergency-management/city-boston-alerts-and-notifications",
+   "note": "Phone, text or email, in 11 languages."
+  },
+  {
+   "name": "City news and weekly traffic advisories",
+   "url": "https://www.boston.gov/news"
+  },
+  {
+   "name": "MBTA subway alerts",
+   "url": "https://www.mbta.com/alerts/subway"
+  },
+  {
+   "name": "City Council",
+   "url": "https://www.boston.gov/departments/city-council",
+   "note": "Meets Wednesdays at noon when in session."
+  },
+  {
+   "name": "Council agendas and minutes (Legistar)",
+   "url": "https://boston.legistar.com/Calendar.aspx"
+  },
+  {
+   "name": "Public notices: hearings and meetings",
+   "url": "https://www.boston.gov/public-notices"
+  },
+  {
+   "name": "Election Department",
+   "url": "https://www.boston.gov/departments/elections"
+  },
+  {
+   "name": "BPS district calendar",
+   "url": "https://www.bostonpublicschools.org/district-calendar"
+  },
+  {
+   "name": "Boston Police news",
+   "url": "https://police.boston.gov/stories-in-the-news/",
+   "note": "Posted by the department. Agorri does not republish names."
+  }
+ ],
+ "newsSources": [
+  {
+   "name": "City of Boston news (boston.gov)",
+   "url": "https://www.boston.gov/news",
+   "status": "used"
+  },
+  {
+   "name": "WBUR",
+   "url": "https://www.wbur.org/news",
+   "status": "used (headlines on Home)"
+  },
+  {
+   "name": "Boston.com",
+   "url": "https://www.boston.com/",
+   "status": "used (business, MBTA)"
+  },
+  {
+   "name": "Axios Boston",
+   "url": "https://www.axios.com/local/boston",
+   "status": "used (business, MBTA)"
+  },
+  {
+   "name": "Universal Hub",
+   "url": "https://www.universalhub.com/",
+   "status": "checked, not used"
+  },
+  {
+   "name": "The Boston Globe",
+   "url": "https://www.bostonglobe.com/",
+   "status": "paywalled, not used"
+  },
+  {
+   "name": "Dorchester Reporter",
+   "url": "https://www.dotnews.com/",
+   "status": "not yet connected"
+  },
+  {
+   "name": "Bay State Banner",
+   "url": "https://www.baystatebanner.com/",
+   "status": "not yet connected"
+  }
+ ],
+ "events_as_of": "2026-12-15",
+ "events": [
+  {
+   "date": "2026-12-15",
+   "time": "12:30 pm",
+   "title": "A Tree For Boston (Park Rangers talk)",
+   "venue": "Boston Common Christmas Tree, 140 Tremont St.",
+   "town": "Boston",
+   "kind": "Talk",
+   "url": "https://www.boston.gov/node/16689206",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "Also Dec 17 and Dec 20 at 12:30 pm.",
+   "about": "A free outdoor talk by Boston Park Rangers at the Common's Christmas tree on why Nova Scotia sends Boston a tree each year."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "Holiday Pops",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://www.bostonglobe.com/2026/09/03/arts/holiday-pops-tickets-2026-season/",
+   "source": "Boston Globe (season announcement)",
+   "note": "Runs through Dec 28. Kids matinees Dec 19, 20, 23 and 24."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "The Nutcracker (Boston Ballet)",
+   "venue": "Citizens Opera House, 539 Washington St.",
+   "town": "Boston",
+   "kind": "Dance",
+   "url": "https://www.bostonballet.org/?p=3653",
+   "source": "Boston Ballet",
+   "note": "Runs through Dec 31."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "Blue Man Group: A New Holiday Surprise",
+   "venue": "Wang Theatre (Boch Center)",
+   "town": "Boston",
+   "kind": "Theater",
+   "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season",
+   "source": "WBUR holiday guide",
+   "note": "Dec 15 to 23.",
+   "needs_review": true,
+   "review_note": "Listed in WBUR's guide; confirm dates with the Boch Center."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "Black Nativity",
+   "venue": "Emerson Paramount Center",
+   "town": "Boston",
+   "kind": "Theater",
+   "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season",
+   "source": "WBUR holiday guide",
+   "note": "Through Dec 20. Presented by the National Center of Afro-American Artists.",
+   "needs_review": true,
+   "review_note": "Listed in WBUR's guide; confirm with the presenter."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "Urban Nutcracker",
+   "venue": "Shubert Theatre",
+   "town": "Boston",
+   "kind": "Dance",
+   "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season",
+   "source": "WBUR holiday guide",
+   "note": "Through Dec 20.",
+   "needs_review": true,
+   "review_note": "Listed in WBUR's guide; confirm with the presenter."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "The Nutcracker (Jose Mateo Ballet Theatre)",
+   "venue": "Strand Theatre, Dorchester",
+   "town": "Boston",
+   "kind": "Dance",
+   "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season",
+   "source": "WBUR holiday guide",
+   "note": "Through Dec 20.",
+   "needs_review": true,
+   "review_note": "Listed in WBUR's guide; confirm with the presenter."
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "The Notebook",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Theater",
+   "url": "https://us.atgtickets.com/events/the-notebook/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)",
+   "note": "Through Dec 20."
+  },
+  {
+   "date": "2026-12-16",
+   "time": "4:00 pm",
+   "title": "Mental Health Youth Town Hall (Mayor's Youth Council)",
+   "venue": "Boston Public Library, Teen Central (Central Library, Copley Square)",
+   "town": "Boston",
+   "kind": "Civic",
+   "url": "https://www.eventbrite.com/e/youth-mental-health-town-hall-mayors-youth-council-tickets-2004774791368",
+   "source": "City of Boston events",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "6:00 pm",
+   "title": "School Committee meeting (hybrid)",
+   "venue": "Bolling Municipal Building, 2300 Washington St., Roxbury",
+   "town": "Boston",
+   "kind": "Meeting",
+   "url": "https://www.bostonpublicschools.org/district-calendar",
+   "source": "Boston Public Schools"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "5:00 pm",
+   "title": "Winter Exhibitions Opening Reception",
+   "venue": "Boston City Hall, 1 City Hall Square",
+   "town": "Boston",
+   "kind": "Arts",
+   "url": "https://www.boston.gov/node/16689536",
+   "source": "City of Boston events",
+   "price": "Free"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00 am",
+   "title": "Homeowner Workshop",
+   "venue": "Nate Smith House, 155 Lamartine St., Jamaica Plain",
+   "town": "Boston",
+   "kind": "Civic",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd6F5tSuvDsYIa2yRANDYM2NTpnsAkhLJeFsa0UJSAt9RKTxg/viewform?usp=header",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "Registration form."
+  },
+  {
+   "date": "2026-12-20",
+   "time": "1:00 pm",
+   "title": "Holidays on the Square",
+   "venue": "Copley Square Park, 560 Boylston St.",
+   "town": "Boston",
+   "kind": "Holiday",
+   "url": "https://www.boston.gov/node/16689731",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "1 to 5 pm.",
+   "about": "Food, Berklee student performances and holiday arts and crafts in Copley Square Park.",
+   "needs_review": true,
+   "review_note": "The City's page lists the weekend dates inconsistently (weekends through Dec 20, or Sundays through Dec 21); the events calendar shows Dec 19 and 20."
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "Oh, Mary!",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Theater",
+   "url": "https://us.atgtickets.com/events/oh-mary/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)",
+   "note": "Dec 21 to Jan 3."
+  },
+  {
+   "date": "2026-12-27",
+   "time": null,
+   "title": "The Muppet Christmas Carol in concert (Boston Pops)",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Film",
+   "url": "https://www.bostonglobe.com/2026/09/03/arts/holiday-pops-tickets-2026-season/",
+   "source": "Boston Globe (season announcement)",
+   "note": "Dec 27 and 28. Film with the score played live."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "10:00 am",
+   "title": "First Night Boston: free performances",
+   "venue": "Copley Square, Boston Public Library, Boston Public Market, Trinity Church, Old South Church and other venues",
+   "town": "Boston",
+   "kind": "Festival",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "price": "Free",
+   "note": "10 am to 11:10 pm. Indoor venues first come, first served.",
+   "about": "Free indoor and outdoor performances across Back Bay and downtown on New Year's Eve."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "3:00 pm",
+   "title": "Frog Pond Skating Spectacular (First Night)",
+   "venue": "Boston Common Frog Pond",
+   "town": "Boston",
+   "kind": "Holiday",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "note": "Shows at 3:00 and 5:30 pm."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "6:00 pm",
+   "title": "First Night Procession",
+   "venue": "Copley Square to Boston Common",
+   "town": "Boston",
+   "kind": "Festival",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "price": "Free",
+   "note": "The 50th procession, with giant puppets and marching bands. Bring a lantern or light stick."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "7:00 pm",
+   "title": "First Night fireworks on Boston Common",
+   "venue": "Boston Common",
+   "town": "Boston",
+   "kind": "Holiday",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "10:00 am",
+   "title": "First Day: Jeff Jam Sing-Along",
+   "venue": "Boston Public Market, 100 Hanover St.",
+   "town": "Boston",
+   "kind": "Family",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "note": "10 to 10:30 am."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "12:00 am",
+   "title": "Midnight fireworks over Boston Harbor",
+   "venue": "Boston Harbor",
+   "town": "Boston",
+   "kind": "Holiday",
+   "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+   "source": "Meet Boston",
+   "price": "Free"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "4:30 pm",
+   "title": "ADU Budget Workshop",
+   "venue": "Online (registration form)",
+   "town": "Boston",
+   "kind": "Civic",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScrhW8X399tw1PwT13ALZW9VwQhSyOup4vp5BT_PlVWHcwBjw/viewform",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "Accessory dwelling unit budgeting, from the City's events calendar."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "7:30 pm",
+   "title": "BSO: Tchaikovsky Symphonies Nos. 1 and 6 (Andris Nelsons)",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://www.bso.org/events/tchaikovsky",
+   "source": "Boston Symphony Orchestra",
+   "note": "Also Jan 8 (1:30 pm), Jan 9 (8 pm) and Jan 12 (7:30 pm)."
+  },
+  {
+   "date": "2027-01-11",
+   "time": "6:00 pm",
+   "title": "Rogers Park Phase 1: Community Meeting 2",
+   "venue": "Online (Zoom)",
+   "town": "Boston",
+   "kind": "Meeting",
+   "url": "https://www.boston.gov/node/16688336",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "Brighton park project."
+  },
+  {
+   "date": "2027-01-13",
+   "time": "11:00 am",
+   "title": "MassHealth and Health Connector enrollment help",
+   "venue": "Boston City Hall, Civic Pavilion",
+   "town": "Boston",
+   "kind": "Civic",
+   "url": "https://www.boston.gov/node/16672041",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "Walk in, 11 am to 4 pm. Health Connector open enrollment ends Jan 23."
+  },
+  {
+   "date": "2027-01-14",
+   "time": "7:30 pm",
+   "title": "BSO: Tchaikovsky Symphonies Nos. 3 and 4",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://www.bso.org/events/tchaikovsky",
+   "source": "Boston Symphony Orchestra",
+   "note": "Also Jan 15 (1:30 pm), Jan 16 (8 pm) and Jan 19 (7:30 pm)."
+  },
+  {
+   "date": "2027-01-15",
+   "time": null,
+   "title": "Romeo + Juliet Film in Concert",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Film",
+   "url": "https://us.atgtickets.com/events/romeo-juliet/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "12:00 pm",
+   "title": "S'mores in the Park: Franklin Park",
+   "venue": "Franklin Park, 1 Franklin Park Road",
+   "town": "Boston",
+   "kind": "Family",
+   "url": "https://www.boston.gov/node/16690466",
+   "source": "Boston Parks and Recreation",
+   "price": "Free",
+   "note": "Noon to 4 pm. Part of the City's Winter Fun series."
+  },
+  {
+   "date": "2027-01-16",
+   "time": null,
+   "title": "Clifford The Big Red Dog: The Musical",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Family",
+   "url": "https://us.atgtickets.com/events/clifford-the-big-red-dog/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)",
+   "note": "Jan 16 and 17."
+  },
+  {
+   "date": "2027-01-18",
+   "time": "10:00 am",
+   "title": "MLK Day Open House",
+   "venue": "Museum of Fine Arts, 465 Huntington Ave.",
+   "town": "Boston",
+   "kind": "Museum",
+   "url": "https://mfa.org/event/open-house/mlk-day",
+   "source": "Museum of Fine Arts, Boston",
+   "price": "Free with a Massachusetts zip code",
+   "note": "10 am to 5 pm. Tickets first come, first served, in person.",
+   "about": "Drop-in art making, performances, storytelling, guided tours and a community partners fair honoring Dr. Martin Luther King Jr."
+  },
+  {
+   "date": "2027-01-21",
+   "time": "7:30 pm",
+   "title": "BSO: Tchaikovsky Symphonies Nos. 2 and 5 (Andris Nelsons)",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://www.bso.org/events/tchaikovsky",
+   "source": "Boston Symphony Orchestra",
+   "note": "Also Jan 22 (1:30 pm) and Jan 23 (8 pm)."
+  },
+  {
+   "date": "2027-01-22",
+   "time": null,
+   "title": "The Wiz",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Theater",
+   "url": "https://us.atgtickets.com/events/the-wiz/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)",
+   "note": "Jan 22 to 24."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "12:00 pm",
+   "title": "S'mores in the Park: Hunt/Almont Park",
+   "venue": "Hunt/Almont Park, 40 Almont St., Mattapan",
+   "town": "Boston",
+   "kind": "Family",
+   "url": "https://www.boston.gov/node/16690471",
+   "source": "Boston Parks and Recreation",
+   "price": "Free",
+   "note": "Noon to 4 pm. Next: Charlestown Training Field, Jan 30."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "1:00 pm",
+   "title": "Fixit Clinic: Codman Square",
+   "venue": "86 Southern Ave., Dorchester",
+   "town": "Boston",
+   "kind": "Community",
+   "url": "https://www.boston.gov/node/16687246",
+   "source": "City of Boston events",
+   "price": "Free",
+   "note": "1 to 4 pm."
+  },
+  {
+   "date": "2027-01-29",
+   "time": "7:30 pm",
+   "title": "BSO: Tchaikovsky, The Queen of Spades",
+   "venue": "Symphony Hall, 301 Massachusetts Ave.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://www.bso.org/events/tchaikovsky",
+   "source": "Boston Symphony Orchestra",
+   "note": "Also Jan 31 at 2 pm."
+  },
+  {
+   "date": "2027-01-29",
+   "time": null,
+   "title": "An Evening with Shoshana Bean",
+   "venue": "Emerson Colonial Theatre, 106 Boylston St.",
+   "town": "Boston",
+   "kind": "Music",
+   "url": "https://us.atgtickets.com/events/shoshana-bean/emerson-colonial-theatre/",
+   "source": "Emerson Colonial Theatre (ATG)"
+  }
+ ],
+ "eventsNote": "Events from the City of Boston events calendar and Winter Fun hub, Boston Public Schools, Meet Boston (First Night), the Boston Symphony Orchestra, Boston Ballet, the Museum of Fine Arts, the Emerson Colonial Theatre and WBUR's holiday guide, checked Dec 15. Items from the WBUR guide are marked for review; confirm with the organizer. Celtics and Bruins games are not listed because the teams' official schedule pages did not load.",
+ "posts": [
+  {
+   "who": "Office of the Mayor",
+   "platform": "City website",
+   "when": "2026-12-14",
+   "gist": "Winter weather preparations and a new Snow Squad pilot matching older residents and residents with disabilities with neighbors who shovel.",
+   "url": "https://www.boston.gov/news/mayor-wu-shares-winter-weather-preparations-announces-boston-snow-squad-pilot",
+   "snap": true
+  },
+  {
+   "who": "Boston Public Library",
+   "platform": "City website",
+   "when": "2026-12-14",
+   "gist": "New Fields Corner Branch Library celebrated in Dorchester.",
+   "url": "https://www.boston.gov/news/new-fields-corner-branch-library-celebrated",
+   "snap": true
+  },
+  {
+   "who": "Planning Department",
+   "platform": "City website",
+   "when": "2026-12-11",
+   "gist": "Office to residential conversion program extended through 2028.",
+   "url": "https://www.boston.gov/news/planning-extends-office-residential-conversion-program-through-2028",
+   "snap": true
+  },
+  {
+   "who": "City of Boston",
+   "platform": "City website",
+   "when": "2026-12-11",
+   "gist": "City launches a Winter Fun hub listing free winter events.",
+   "url": "https://www.boston.gov/news/city-boston-launches-new-winter-fun-hub-connect-residents",
+   "snap": true
+  },
+  {
+   "who": "Transportation Department",
+   "platform": "City website",
+   "when": "2026-12-11",
+   "gist": "Traffic advisory: parking restrictions, the Blue Line diversion and the Canterbury Street Bridge closure.",
+   "url": "https://www.boston.gov/news/traffic-advisory-december-11-2026",
+   "snap": true
+  },
+  {
+   "who": "City of Boston",
+   "platform": "City website",
+   "when": "2026-12-10",
+   "gist": "Winners announced in the Child-Friendly Housing Design Challenge.",
+   "url": "https://www.boston.gov/news/city-boston-announces-winners-child-friendly-housing-design-challenge",
+   "snap": true
+  },
+  {
+   "who": "City of Boston",
+   "platform": "City website",
+   "when": "2026-12-08",
+   "gist": "Emergency management response to protect residents' access to health insurance and food benefits; enrollment help at City Hall Jan 13.",
+   "url": "https://www.boston.gov/news/city-boston-launches-emergency-management-response-protect-access-health-insurance-and-food",
+   "snap": true
+  },
+  {
+   "who": "City Council",
+   "platform": "City website",
+   "when": "2026-12-05",
+   "gist": "Council approves grants for public safety, senior services, youth employment and community programs.",
+   "url": "https://www.boston.gov/news/council-approves-funding-public-safety-senior-services-youth-employment-and-community-programs",
+   "snap": true
+  },
+  {
+   "who": "Office of the Mayor",
+   "platform": "City website",
+   "when": "2026-12-03",
+   "gist": "Mayor signs ordinance expanding protections for tenants facing condominium conversions; effective Jan 1.",
+   "url": "https://www.boston.gov/news/mayor-michelle-wu-signs-ordinance-expanding-protections-tenants-facing-condominium-conversions",
+   "snap": true
+  },
+  {
+   "who": "City of Boston",
+   "platform": "City website",
+   "when": "2026-11-30",
+   "gist": "City sues fire truck manufacturers and a private equity firm over market consolidation.",
+   "url": "https://www.boston.gov/news/city-boston-sues-fire-truck-manufacturers-and-private-equity-firm-anticompetitive",
+   "snap": true
+  },
+  {
+   "who": "Office of the Mayor",
+   "platform": "City website",
+   "when": "2026-11-30",
+   "gist": "2,000 school-year youth jobs and a City Youth Corps pilot.",
+   "url": "https://www.boston.gov/news/mayor-wu-delivers-2000-school-year-youth-jobs-launches-city-youth-corps-pilot",
+   "snap": true
+  }
+ ],
+ "postsAsOf": "2026-12-15T15:00:00Z",
+ "postsNote": "Snapshot, not live. These are City releases from boston.gov; summaries are from the release titles and pages. Social posts from Facebook, Instagram, X and Bluesky need API access or a collector before they can appear here.",
+ "notHere": [
+  {
+   "title": "Celtics and Bruins home games",
+   "text": "The teams' official schedule pages did not load for this file, so home games are not listed with events. Use the teams' own schedules.",
+   "url": "https://www.nhl.com/bruins/schedule",
+   "label": "Bruins schedule"
+  },
+  {
+   "title": "January Council meetings",
+   "text": "The Council's posted schedule ends with its Dec 9 meeting. January 2027 dates were not posted when checked.",
+   "url": "https://www.boston.gov/public-notices",
+   "label": "public notices"
+  },
+  {
+   "title": "Fire Department figures",
+   "text": "No current Boston Fire Department incident counts or annual report were found for this file.",
+   "url": "https://www.boston.gov/departments/fire-operations",
+   "label": "BFD"
+  }
+ ],
+ "safety": {
+  "as_of": "2026-12-15",
+  "note": "Compiled from Boston Police and Boston Fire Department pages, boston.gov and local news. Police items list BPD news posts by type, date and neighborhood only; no names of people involved. Missing person alerts are not repeated here.",
+  "alerts": {
+   "name": "AlertBoston: sign up for emergency alerts by phone, text or email (11 languages)",
+   "url": "https://www.boston.gov/departments/emergency-management/city-boston-alerts-and-notifications"
+  },
+  "police": {
+   "name": "Boston Police Department",
+   "chief": {
+    "name": "Michael Cox",
+    "title": "Police Commissioner",
+    "since": "2022",
+    "src": "https://whdh.com/news/michelle-wu-names-michael-cox-new-boston-police-commissioner/"
+   },
+   "emergency": "911",
+   "nonEmergency": "(617) 343-4500 (headquarters general line); loud parties (617) 343-5500",
+   "address": "One Schroeder Plaza, Boston, MA 02120 (Headquarters, Roxbury Crossing)",
+   "site": "https://police.boston.gov/",
+   "oversight": "Office of Police Accountability and Transparency (OPAT), a civilian office: its Civilian Review Board reviews civilian complaints and its Internal Affairs Oversight Panel hears appeals of Internal Affairs decisions. 617-635-4224.",
+   "oversightSrc": "https://www.boston.gov/departments/police-accountability-and-transparency",
+   "logsUrl": "https://police.boston.gov/stories-in-the-news/",
+   "logsNote": "BPD posts a daily \"Boston 24 And Public Journal\" in its news feed. Agorri does not count or republish it yet; open the department's feed for the journals.",
+   "logDigest": [],
+   "stats": [
+    {
+     "label": "Part One crimes, Jan 1 to Dec 13",
+     "value": 15770,
+     "year": "2026",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Part One crimes, same period 2025",
+     "value": 16106,
+     "year": "2025",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Violent crimes (homicide, rape, robbery, aggravated assault), Jan 1 to Dec 13",
+     "value": 3318,
+     "year": "2026",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Violent crimes, same period 2025",
+     "value": 3332,
+     "year": "2025",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Property crimes (burglary, larceny, auto theft), Jan 1 to Dec 13",
+     "value": 12452,
+     "year": "2026",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Homicides, Jan 1 to Dec 13",
+     "value": 30,
+     "year": "2026",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Homicides, same period 2025",
+     "value": 32,
+     "year": "2025",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26.pdf"
+    },
+    {
+     "label": "Shooting victims (18 fatal, 89 non-fatal), Jan 1 to Dec 13",
+     "value": 107,
+     "year": "2026",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26-2.pdf"
+    },
+    {
+     "label": "Shooting victims, same period 2025",
+     "value": 116,
+     "year": "2025",
+     "src": "https://police.boston.gov/wp-content/uploads/2026/12/Pages-from-Weekly-Crime-Overview_-12-13-26-2.pdf"
+    }
+   ],
+   "statsNote": "Preliminary figures from BPD's weekly crime overview for Jan 1 to Dec 13, 2026, posted Dec 14. Part One total down 2%; violent crime about level; property crime down 3%. Shooting figures may not include the last 48 hours.",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "kind": "Firearm",
+     "title": "Loaded firearm recovered during an armed robbery warrant arrest",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "District B-3",
+     "source": {
+      "label": "BPD news, 2026-12-14",
+      "url": "https://police.boston.gov/2026/12/14/loaded-firearm-recovered-during-b-3-armed-robbery-warrant-arrest/"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "Arrest",
+     "title": "Arrest after a break-in to a neighbor's apartment through a shared wall panel",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "North End",
+     "source": {
+      "label": "BPD news, 2026-12-12",
+      "url": "https://police.boston.gov/2026/12/12/suspect-arrested-for-breaking-into-sleeping-neighbors-apartment-through-shared-wall-panel-in-the-north-end/"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "Arrest",
+     "title": "Arrest for assault and battery and burglary",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "North End",
+     "source": {
+      "label": "BPD news, 2026-12-12",
+      "url": "https://police.boston.gov/2026/12/12/officers-arrest-suspect-for-assault-and-battery-and-burglary-in-the-north-end/"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "Investigation",
+     "title": "Officers dismantle a fencing operation (stolen goods)",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Roxbury",
+     "source": {
+      "label": "BPD news, 2026-12-12",
+      "url": "https://police.boston.gov/2026/12/12/officers-dismantle-fencing-operation-in-roxbury/"
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "Enforcement",
+     "title": "Operation Kickstand: 22 motorcycles towed in targeted enforcement",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-12-09",
+      "url": "https://police.boston.gov/2026/12/09/operation-kickstand-results-in-22-motorcycle-tows-during-targeted-enforcement-operation/"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "Community alert",
+     "title": "Detectives seek to identify a person of interest in a larceny",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Western Avenue, Brighton",
+     "source": {
+      "label": "BPD news, 2026-12-08",
+      "url": "https://police.boston.gov/2026/12/08/bpd-community-alert-district-d-14-detectives-seek-to-identify-person-of-interest-in-larceny-in-the-area-of-370-western-avenue-brighton/"
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "kind": "Arrest",
+     "title": "Shots fired call leads to three arrests",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-12-06",
+      "url": "https://police.boston.gov/2026/12/06/shots-fired-call-leads-to-three-arrests-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "kind": "Arrest",
+     "title": "Home invasion leads to three arrests and recovery of a loaded firearm",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-12-06",
+      "url": "https://police.boston.gov/2026/12/06/home-invasion-leads-to-three-arrests-and-the-recovery-of-a-loaded-firearm-in-boston/"
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "kind": "Death investigation",
+     "title": "Death investigation",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Talbot Avenue, Dorchester",
+     "source": {
+      "label": "BPD news, 2026-12-06",
+      "url": "https://police.boston.gov/2026/12/06/death-investigation-in-the-area-of-80-talbot-avenue-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "Community alert",
+     "title": "Detectives seek help identifying a person in a burglary investigation",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-12-05",
+      "url": "https://police.boston.gov/2026/12/05/bpd-community-alert-detectives-seek-publics-assistance-in-efforts-to-identify-individual-in-relation-to-an-ongoing-burglary-investigation-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "Enforcement",
+     "title": "Operation Kickstand: ten motorcycles towed, parking complaints addressed",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-12-04",
+      "url": "https://police.boston.gov/2026/12/04/boston-police-officers-conduct-operation-kickstand-towing-ten-motorcycles-and-addressing-community-parking-complaints/"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "Traffic",
+     "title": "Traffic advisory: water main break at Temple Place causes delays",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Downtown Crossing",
+     "source": {
+      "label": "BPD news, 2026-12-04",
+      "url": "https://police.boston.gov/2026/12/04/traffic-advisory-water-main-break-at-11-temple-place-causes-delays-across-downtown-crossing/"
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "Community alert",
+     "title": "Detectives seek help identifying a person in an indecent assault and battery investigation",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-11-27",
+      "url": "https://police.boston.gov/2026/11/27/bpd-community-alert-detectives-seek-publics-assistance-in-efforts-to-identify-individual-in-relation-to-an-ongoing-indecent-assault-and-battery-investigation-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "Arrest",
+     "title": "Drug trafficking arrest after search warrants",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Hyde Park",
+     "source": {
+      "label": "BPD news, 2026-11-25",
+      "url": "https://police.boston.gov/2026/11/25/malden-man-arrested-on-drug-trafficking-charges-following-execution-of-search-warrants-in-hyde-park/"
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "Arrest",
+     "title": "Arrest following a joint drug investigation",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-11-25",
+      "url": "https://police.boston.gov/2026/11/25/cambridge-man-arrested-following-joint-drug-investigation/"
+     }
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "Firearm",
+     "title": "Machine gun with an obliterated serial number recovered",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-11-18",
+      "url": "https://police.boston.gov/2026/11/18/b-3-officers-recover-machine-gun-with-obliterated-serial-number-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-11-17",
+     "kind": "Arrest",
+     "title": "Neighborhood Engagement Safety Team arrests three for drug violations",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-11-17",
+      "url": "https://police.boston.gov/2026/11/17/neighborhood-engagement-safety-team-arrests-three-for-drug-violations-in-boston/"
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "kind": "Notice",
+     "title": "Commissioner's safety letter to college students before Thanksgiving",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": null,
+     "source": {
+      "label": "BPD news, 2026-11-12",
+      "url": "https://police.boston.gov/2026/11/12/bpd-community-alert-a-thanksgiving-message-on-safety-from-commissioner-cox-3/"
+     }
+    },
+    {
+     "date": "2026-10-31",
+     "kind": "Arrest",
+     "title": "Traffic stop leads to the arrest of a 17-year-old",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-10-31",
+      "url": "https://police.boston.gov/2026/10/31/traffic-stop-leads-arrest-of-17-year-old-in-dorchester/"
+     }
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "Firearm",
+     "title": "Firearm recovered after a foot pursuit",
+     "detail": "Boston Police news post. Agorri lists it by type, date and area only; open the link for details.",
+     "area": "Dorchester",
+     "source": {
+      "label": "BPD news, 2026-10-29",
+      "url": "https://police.boston.gov/2026/10/29/officers-recover-firearm-after-foot-pursuit-in-dorchester/"
+     }
+    }
+   ],
+   "programs": [
+    {
+     "name": "CrimeStoppers tip line",
+     "detail": "Call 1-800-494-TIPS (8477) or text TIP to 27463. Anonymous.",
+     "url": "https://police.boston.gov/"
+    },
+    {
+     "name": "Safe exchange zones",
+     "detail": "Areas inside Boston police stations for online sale exchanges and custody handoffs.",
+     "url": "https://police.boston.gov/2026/10/15/reminder-to-the-public-to-utilize-safe-exchange-zones-located-inside-boston-police-stations/"
+    },
+    {
+     "name": "Data and Transparency Hub",
+     "detail": "BPD's public crime data portal.",
+     "url": "https://boston-pd-crime-hub-boston.hub.arcgis.com/"
+    }
+   ],
+   "social": [
+    {
+     "platform": "X",
+     "url": "https://twitter.com/BostonPolice"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/BostonPoliceDepartment"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/bostonpolice/"
+    },
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCXz-zHOms21TmdEUtdBwS0A"
+    },
+    {
+     "platform": "Bluesky",
+     "url": "https://bsky.app/profile/police.boston.gov"
+    }
+   ]
+  },
+  "fire": {
+   "name": "Boston Fire Department",
+   "chief": {
+    "name": "Rodney Marshall",
+    "title": "Fire Commissioner and Chief of Department (45th)",
+    "since": "2026",
+    "src": "https://whdh.com/news/rodney-marshall-sworn-in-as-bostons-first-black-fire-commissioner/"
+   },
+   "emergency": "911",
+   "nonEmergency": "617-343-3550 (Fire Department headquarters); 311 for City services",
+   "address": "115 Southampton Street, Boston, MA 02118 (Headquarters)",
+   "site": "https://www.boston.gov/departments/fire-operations",
+   "oversight": "The Fire Commissioner is appointed by the Mayor.",
+   "oversightSrc": "https://boston.gov/news/rodney-marshall-appointed-45th-commissioner-boston-fire-department",
+   "stats": [],
+   "statsNote": "No current incident counts were found on the department's pages for this file.",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "kind": "Fire",
+     "title": "Three-alarm fire in a three-story wood-frame house",
+     "detail": "Injuries and displacement were not reported when the story posted; cause not stated.",
+     "area": "Highland Street, Roxbury",
+     "source": {
+      "label": "Boston 25 News, Dec 9",
+      "url": "https://www.boston25news.com/news/local/firefighters-battle-heavy-flames-home-roxbury/MSGIRLDVKJEFPF5CQF2ORVSTFQ/"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "City",
+     "title": "City files antitrust suit against fire truck makers",
+     "detail": "The City says it now pays over $1 million per truck, compared with about $500,000 in 2018.",
+     "area": null,
+     "source": {
+      "label": "City of Boston, Nov 30",
+      "url": "https://www.boston.gov/news/city-boston-sues-fire-truck-manufacturers-and-private-equity-firm-anticompetitive"
+     }
+    },
+    {
+     "date": "2026-11-01",
+     "kind": "Fire",
+     "title": "Second-alarm fire in a six-unit building; residents rescued from a rear porch",
+     "detail": "Three people taken to the hospital; about 11 to 12 residents displaced (reports vary); damage estimated at $500,000. A separate fire the same day on Boylston Street in Jamaica Plain found no one home.",
+     "area": "Kerwins Street, Dorchester",
+     "source": {
+      "label": "Boston.com, Nov 1",
+      "url": "https://boston.com/news/local-news/2026/11/01/more-than-20-displaced-from-fires-in-homes-in-dorchester-jamaica-plain"
+     }
+    }
+   ],
+   "recentNote": "The department's boston.gov page lists no dated news; fire items come from City releases and local news.",
+   "programs": [
+    {
+     "name": "Fire Prevention",
+     "detail": "Home fire safety and carbon monoxide safety resources.",
+     "url": "https://www.boston.gov/departments/fire-operations"
+    },
+    {
+     "name": "Boston Fire Cadet Program",
+     "detail": "New cadet program and firefighter recruitment.",
+     "url": "https://www.boston.gov/departments/fire-operations"
+    },
+    {
+     "name": "Fire reports",
+     "detail": "Request through the City's Public Records Center. Public information: BFDpublicinfo@boston.gov.",
+     "url": "https://www.boston.gov/departments/fire-operations"
+    }
+   ],
+   "social": [
+    {
+     "platform": "X",
+     "url": "https://twitter.com/bostonfire"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/BostonFireDepartment"
+    },
+    {
+     "platform": "Bluesky",
+     "url": "https://bsky.app/profile/fire.boston.gov"
+    }
+   ],
+   "stations": [],
+   "stationsSummary": null,
+   "burnPermits": null,
+   "liveIncidents": {
+    "name": "Boston Fire Department on X (@BostonFire), where the department posts working fires",
+    "url": "https://twitter.com/bostonfire"
+   },
+   "logsUrl": null
+  },
+  "benchmarksNote": "Not shown: matching FBI figures for Boston, Massachusetts and the U.S. for the same year were not gathered for this file."
+ },
+ "paper": {
+  "name": "WBUR",
+  "url": "https://www.wbur.org/news",
+  "asOf": "2026-12-15",
+  "note": "Newest WBUR news stories about Boston as of Dec 15. Statewide-only stories, arts features, photo galleries and opinion were skipped. The Boston Globe is paywalled.",
+  "headlines": [
+   {
+    "title": "Brockton native AJ Dybantsa adds another memory despite loss in return to Celtics' TD Garden",
+    "url": "https://www.wbur.org/news/2026/12/15/aj-dybantsa-wizards-celtics-td-garden",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Transit police investigating altercation at MBTA station",
+    "url": "https://www.wbur.org/news/2026/12/14/mbta-fight-ruggles-station",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "What Michael Curry focused on as incoming leader of powerful Boston Foundation",
+    "url": "https://www.wbur.org/news/2026/12/14/curry-health-centers-violence-roxbury-charitable",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "What's on track for Gov. Healey's second-term transportation agenda?",
+    "url": "https://www.wbur.org/news/2026/12/14/maura-healey-second-term-transportation",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Boston loses to Philadelphia in bid to host the 2028 Democratic National Convention",
+    "url": "https://www.wbur.org/news/2026/12/13/boston-loses-philadelphia-democratic-national-convention",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "Thousands gather in Boston to honor Chinese chef killed in NYC",
+    "url": "https://www.wbur.org/news/2026/12/13/jacky-liang-boston-rally-vigil-memorial",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "Boston Calling is asking for another year off",
+    "url": "https://www.wbur.org/news/2026/12/11/boston-calling-music-festival-delayed-again",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
+    "url": "https://wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+    "date": "2026-12-03"
+   }
+  ]
+ }
+}
