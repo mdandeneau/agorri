@@ -70,3 +70,8 @@ CREATE TABLE IF NOT EXISTS pool_reports (member_id INTEGER NOT NULL, by_id INTEG
 CREATE TABLE IF NOT EXISTS pool_rides (id INTEGER PRIMARY KEY AUTOINCREMENT, town TEXT NOT NULL, school TEXT NOT NULL, member_id INTEGER NOT NULL, kind TEXT NOT NULL, dir TEXT NOT NULL, days TEXT NOT NULL, time TEXT, area TEXT, seats INTEGER, note TEXT, status TEXT NOT NULL DEFAULT 'open', created TEXT NOT NULL, closed TEXT);
 CREATE TABLE IF NOT EXISTS pool_log (id INTEGER PRIMARY KEY AUTOINCREMENT, member_id INTEGER, ride_id INTEGER, author TEXT, ip TEXT, kind TEXT NOT NULL, token TEXT, at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS pool_blocks (member_id INTEGER NOT NULL, author TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (member_id, author));
+
+-- 0009: Layout 13's poll and the resident's ward
+ALTER TABLE talk_residents ADD COLUMN ward INTEGER;   -- ward number from the Census 2020 voting district, never the address
+CREATE TABLE IF NOT EXISTS poll_votes (pid TEXT NOT NULL, town TEXT NOT NULL, author TEXT NOT NULL, choice TEXT NOT NULL, verified INTEGER NOT NULL DEFAULT 0, ward INTEGER, at TEXT NOT NULL, PRIMARY KEY (pid, author));
+CREATE INDEX IF NOT EXISTS poll_votes_town_pid ON poll_votes (town, pid);
