@@ -51,7 +51,7 @@ for (const t of units) {
   // A state page (kind "State") has no wards, tax rate, local desk or county-state-federal file; it carries a "state" block instead.
   const STATE = t.kind === 'State';
   // A header photo is optional, but one that is listed must say whose it is and under what license.
-  if (t.photo) { const P = t.photo; if (!/^https:\/\/.+\{w\}px-/.test(P.src || '')) errs.push(`${id}: towns.json photo.src must be an https address with {w}px- in it`);
+  if (t.photo) { const P = t.photo; if (!/^https:\/\/.+\{w\}px-/.test(P.src || '') && !/^https:\/\/[^{}]+\.(jpe?g|png|webp)$/i.test(P.src || '')) errs.push(`${id}: towns.json photo.src must be an https address with {w}px- in it (Wikimedia thumbnails), or a direct https image file`);
     if (!P.alt) errs.push(`${id}: towns.json photo needs alt text`);
     if (!/^\d{1,3}% \d{1,3}%$/.test(P.pos || '50% 50%')) errs.push(`${id}: towns.json photo.pos must look like "50% 40%"`);
     if (P.credit !== false && (!P.author || !P.license || !/^https:\/\//.test(P.page || ''))) errs.push(`${id}: towns.json photo needs author, license and page (or credit: false for a public domain photo)`); }
