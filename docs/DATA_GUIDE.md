@@ -118,3 +118,6 @@ A state is a place like a town, with `"kind": "State"` in towns.json and four fi
 - `costs.json` is the same file a town has (see above), with statewide figures only. Do not copy a town's figure into it.
 - Party labels are facts from the source, shown in plain gray tags. No color coding by party.
 - Header photo: like a town, a state can carry a `photo` in towns.json (`src` with `{w}` for the width, `alt`, `author`, `license`, `licenseUrl`, `page`, `pos`). The state's Home then opens on that photo with the state name and the date, and credits the photographer. New Hampshire's is the State House dome in Concord, from Wikimedia Commons.
+
+## facts.json (Home banner fun fact)
+`as_of`, `note`, `facts` [{text, source {label, url}}]. One fact shows on the Home photo banner each day, in order (day count since Jan 1, 2026, modulo the list length), in place of the photo credit; the credit stays on a small "Photo" link. One sentence, 160 characters at most, no politics, crime or tragedies, nothing that dates quickly, every fact confirmed on its source. Add more facts any time; the rotation picks them up.
