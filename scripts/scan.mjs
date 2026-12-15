@@ -340,9 +340,9 @@ for (const t of states) {
   // what the pages say agrees with the record
   const cmp = await page.evaluate(() => { const out = []; const go = h => { location.hash = '#' + h; route(); return document.getElementById('app'); };
     const home = go('home'); const n = home.querySelectorAll('.st-l a.st-t[href^="#issue-"]').length - home.querySelectorAll('.st-l .date + .evt a.st-t[href^="#issue-"]').length; if (n !== Math.min(8, D.issues.length)) out.push(`Home lists ${n} things being decided, record has ${D.issues.length}`);
-    { const P = TOWN.photo, im = home.querySelector('.st-hero img'), cr = home.querySelector('.st-hero .hero2-cr');
+    { const P = TOWN.photo, im = home.querySelector('.st-hero img'), cr = home.querySelector('.st-hero .hero2-cr') || home.querySelector('.st-hero .hero2-pl'); const crt = cr ? (cr.innerText + ' ' + (cr.getAttribute('title') || '')) : '';
       if (P && P.src) { if (!im) out.push('Home has a photo in towns.json but no photo header'); else { if (!im.getAttribute('alt')) out.push('the photo header has no alt text'); if (!im.getAttribute('src').includes('/960px-')) out.push('the photo header does not ask for the 960px size'); }
-        if (P.credit !== false && (!cr || cr.getAttribute('href') !== P.page || !cr.innerText.includes(P.author) || !cr.innerText.includes(P.license))) out.push('the photo header credit does not name the author and license with a link to the photo page');
+        if (P.credit !== false && (!cr || cr.getAttribute('href') !== P.page || !crt.includes(P.author) || !crt.includes(P.license))) out.push('the photo header credit does not name the author and license with a link to the photo page');
         if ((home.querySelector('h1') || {}).innerText !== TOWN.name) out.push('the photo header does not carry the state name as the page heading'); }
       else if (im) out.push('Home shows a photo header with no photo in towns.json'); }
     const iss = go('issues'); const cards = iss.querySelectorAll('.st-i').length; if (cards !== D.issues.length) out.push(`Being decided shows ${cards} cards, record has ${D.issues.length}`);

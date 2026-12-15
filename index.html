@@ -4794,7 +4794,7 @@ function sayingPreview(){const all=(window.TALK&&TALK.ready)?tkTop():[];const to
 function todayFact(){const F=(LX&&LX.facts&&LX.facts.facts)||[];if(!F.length)return null;const d=ld(TODAY);const day=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,0,1))/864e5);return F[((day%F.length)+F.length)%F.length];}
 function heroCr(P){const f=todayFact();const cr=`Photo: ${esc(P.author||'')}, ${esc(P.license||'')}`;
  if(!f)return P.credit===false?'':`<a class="hero2-cr" href="${esc(P.page)}" target="_blank" rel="noopener">${cr}</a>`;
- const pc=P.credit===false||!P.page?'':` · <a href="${esc(P.page)}" target="_blank" rel="noopener" title="${cr}" aria-label="${cr}">Photo</a>`;
+ const pc=P.credit===false||!P.page?'':` · <a class="hero2-pl" href="${esc(P.page)}" target="_blank" rel="noopener" title="${cr}" aria-label="${cr}">Photo</a>`;
  return `<div class="hero2-fact"><b>Did you know?</b> ${esc(f.text)} <span class="hero2-fs">${f.source&&f.source.url?`<a href="${esc(f.source.url)}" target="_blank" rel="noopener" title="${esc(f.source.label||'Source')}">Source</a>`:''}${pc}</span></div>`;}
 function heroHead(hi){const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const P=TOWN&&TOWN.photo;
  const PN=TOWN?TOWN.name:TN();if(!P||!P.src)return `<section class="between hhead"><div class="stack" style="gap:2px"><h1>${hi}, ${PN}</h1><span class="muted">${d}</span></div></section>`;
