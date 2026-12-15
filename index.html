@@ -2351,45 +2351,54 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
 body.l13home{--bg:#FFFFFF}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body.l13home{--bg:#18191A}}
 :root[data-theme="dark"] body.l13home{--bg:#18191A}
-.b13{background:var(--np);color:var(--ink13);font-family:var(--sans);font-size:15px;line-height:1.55;display:flex;flex-direction:column;gap:0;font-variant-numeric:tabular-nums}
+.b13{background:var(--np);color:var(--ink13);font-family:var(--sans);font-size:14px;line-height:1.6;max-width:1180px;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:0;font-variant-numeric:tabular-nums}
 .b13 a{color:inherit}
 .b13-mono{font-family:var(--mono);font-size:12px;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:var(--mut13)}
 .b13-k{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut13)}
 .b13-tag{display:inline-flex;align-items:center;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--hair);border-radius:2px;color:var(--ink13);background:transparent;white-space:nowrap}
 .b13-tag.red{border-color:var(--brick);color:var(--brick)}
+.b13-tag[class*=st-]{border:0;border-radius:4px;padding:3px 8px;background:#EEF1F5;color:#3C4043}
+.b13-tag.st-vote,.b13-tag.st-hearing{background:#FBE9E6;color:#A52E1E}
+.b13-tag.st-pilot,.b13-tag.st-review{background:#E7EFF8;color:#1F4E79}
+.b13-tag.st-adopted{background:#E5F2EA;color:#17603F}
+.b13-tag.st-defeated{background:#F2E9E9;color:#7A2E2E}
+.b13-tag.st-study{background:#F5EFE1;color:#7A5410}
+.b13-tp{font-size:11.5px;font-weight:700;letter-spacing:.03em;color:var(--tc,var(--mut13))}
+.b13-tp::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--tc,var(--mut13));margin-right:6px;vertical-align:1px}
 .b13-tag.green{border-color:var(--forest);color:var(--forest)}
-.b13-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:9px 0;border-top:1px solid var(--ink13);border-bottom:1px solid var(--hair);font-size:13.5px}
+.b13-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px 16px;background:#EEF3F9;border-radius:6px;font-size:13px;color:#13293D}
 .b13-strip a{text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-width:0}
 .b13-strip a:hover{text-decoration:underline}
 .b13-strip .al{flex:1 1 260px;justify-content:flex-end;text-align:right}
 .b13-strip .muted{color:var(--mut13);margin-left:auto}
 .b13-dot{width:7px;height:7px;border-radius:50%;background:var(--brick);display:inline-block}
-.b13-mast{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:22px 0 16px;border-bottom:3px double var(--ink13)}
-.b13-mast h1{font-family:var(--serif);font-size:56px;font-weight:600;letter-spacing:-.02em;line-height:1;margin:4px 0 0;color:var(--ink13)}
-.b13-mast p{max-width:360px;margin:0;color:var(--mut13);font-size:14px;text-align:right;display:flex;flex-direction:column;gap:4px}
-.b13-grid{display:grid;grid-template-columns:minmax(0,68fr) minmax(0,32fr);grid-template-rows:auto 1fr;grid-template-areas:"main rail" "more rail";column-gap:0;border-bottom:1px solid var(--hair)}
-.b13-main{grid-area:main;padding:22px 28px 24px 0;border-right:1px solid var(--hair);min-width:0}
-.b13-more2{grid-area:more;padding:0 28px 26px 0;border-right:1px solid var(--hair);min-width:0}
-.b13-rail{grid-area:rail;padding:22px 0 24px 24px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.b13-mast{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:34px 0 22px;border-bottom:1px solid var(--hair)}
+.b13-mast h1{font-family:var(--serif);font-size:42px;font-weight:600;letter-spacing:-.02em;line-height:1;margin:4px 0 0;color:var(--ink13)}
+.b13-mast p{max-width:340px;margin:0;color:var(--mut13);font-size:13px;text-align:right;display:flex;flex-direction:column;gap:4px}
+.b13-grid{display:grid;grid-template-columns:minmax(0,66fr) minmax(0,34fr);grid-template-rows:auto 1fr;grid-template-areas:"main rail" "more rail";column-gap:0;border-bottom:1px solid var(--hair)}
+.b13-main{grid-area:main;padding:36px 44px 32px 0;border-right:1px solid var(--hair);min-width:0}
+.b13-more2{grid-area:more;padding:0 44px 36px 0;border-right:1px solid var(--hair);min-width:0}
+.b13-rail{grid-area:rail;padding:36px 0 32px 36px;display:flex;flex-direction:column;gap:36px;min-width:0}
 .b13-pick{margin-bottom:14px}
-.b13-kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
-.b13-lead h2{font-family:var(--serif);font-size:40px;line-height:1.08;font-weight:600;letter-spacing:-.015em;margin:0 0 12px;color:var(--ink13)}
+.b13-kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.b13-lead h2{font-family:var(--serif);font-size:31px;line-height:1.15;font-weight:600;letter-spacing:-.01em;margin:0 0 16px;color:var(--ink13)}
 .b13-lead h2 a{text-decoration:none}
 .b13-lead h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.b13-dek{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink13);margin:0 0 18px;max-width:64ch}
-.b13-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:0 0 20px;border-top:1px solid var(--ink13);border-bottom:1px solid var(--hair)}
-.b13-facts>div{padding:10px 14px 12px 0;margin:0}
-.b13-facts>div+div{padding-left:14px;border-left:1px solid var(--hair)}
+.b13-dek{font-family:var(--serif);font-size:16.5px;line-height:1.65;color:#3C4043;margin:0 0 28px;max-width:62ch}
+.b13-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 28px}
+.b13-facts>div{padding:12px 16px 14px;margin:0;background:#F6F8FB;border-radius:6px;border-top:3px solid var(--tc,#13293D)}
+
 .b13-facts dt{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut13)}
 .b13-facts dd{margin:0}
-.b13-facts .v{font-family:var(--mono);font-size:17px;font-weight:500;color:var(--ink13);margin-top:3px;font-variant-numeric:tabular-nums}
-.b13-facts .n{font-size:13px;color:var(--mut13);line-height:1.4;margin-top:3px}
-.b13-poll{background:var(--card);border:1px solid var(--hair);border-top:2px solid var(--ink13);padding:16px 18px;display:flex;flex-direction:column;gap:12px}
-.b13-ph h3{font-family:var(--serif);font-size:22px;font-weight:600;margin:2px 0 0;color:var(--ink13)}
+.b13-facts .v{font-family:var(--mono);font-size:15px;font-weight:500;color:var(--ink13);margin-top:3px;font-variant-numeric:tabular-nums}
+.b13-facts .n{font-size:12.5px;color:var(--mut13);line-height:1.4;margin-top:3px}
+.b13-poll{background:var(--card);border:1px solid var(--hair);border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+.b13-ph h3{font-family:var(--serif);font-size:19px;font-weight:600;margin:2px 0 0;color:var(--ink13)}
 .b13-pbs{display:flex;gap:10px;flex-wrap:wrap}
-.b13-pb{min-height:44px;min-width:128px;padding:0 18px;font:600 15px var(--sans);color:var(--ink13);background:var(--card);border:1px solid var(--ink13);border-radius:2px;cursor:pointer}
-.b13-pb:hover{background:var(--strip)}
-.b13-pb.on{background:var(--ink13);color:var(--np)}
+.b13-pb{min-height:42px;min-width:124px;padding:0 18px;font:600 14px var(--sans);color:var(--pc);background:var(--card);border:1.5px solid var(--pc);border-radius:6px;cursor:pointer}
+.b13-pb.s{--pc:#1F4E79}.b13-pb.o{--pc:#C43825}
+.b13-pb:hover{background:color-mix(in srgb,var(--pc) 8%,transparent)}
+.b13-pb.on{background:var(--pc);color:#fff}
 .b13-pb:focus-visible,.b13-btn:focus-visible,.b13-al:focus-visible,.b13-dc:focus-visible,.b13-chips button:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
 .b13-res{display:flex;flex-direction:column;gap:5px;padding-top:10px;border-top:1px solid var(--hair)}
 .b13-rl{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -2427,52 +2436,53 @@ body.l13home{--bg:#FFFFFF}
 .b13-la{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
 .b13-more{font-size:13.5px;font-weight:700;text-decoration:none;color:var(--ink13);align-self:flex-start}
 .b13-more:hover{text-decoration:underline}
-.b13-sh{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink13);margin:0 0 4px;padding-bottom:7px;border-bottom:1px solid var(--ink13)}
-.b13-also{display:flex;flex-direction:column;gap:0;padding-top:20px;border-top:1px solid var(--hair)}
-.b13-also article{padding:14px 0;border-bottom:1px solid var(--hair)}
+.b13-sh{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--shc,var(--ink13));margin:0 0 6px;padding-bottom:8px;border-bottom:2px solid var(--shc,var(--ink13))}
+.b13-sh.c-brick{--shc:#C43825}.b13-sh.c-navy{--shc:#1F4E79}.b13-sh.c-green{--shc:#1B6B46}
+.b13-also{display:flex;flex-direction:column;gap:0;padding-top:28px;border-top:1px solid var(--hair)}
+.b13-also article{padding:20px 0 20px 16px;border-bottom:1px solid var(--hair);border-left:3px solid var(--tc,var(--hair));margin-top:6px}
 .b13-also article .b13-kick{margin-bottom:6px}
-.b13-also h3{font-family:var(--serif);font-size:21px;line-height:1.2;font-weight:600;margin:0 0 5px}
+.b13-also h3{font-family:var(--serif);font-size:18px;line-height:1.2;font-weight:600;margin:0 0 5px}
 .b13-also h3 a{text-decoration:none}
 .b13-also h3 a:hover{text-decoration:underline}
-.b13-also p{margin:0;font-size:14.5px;color:var(--mut13)}
+.b13-also p{margin:0;font-size:13.5px;color:var(--mut13)}
 .b13-also .b13-nx{margin-top:6px;color:var(--ink13);font-size:13.5px}
 .b13-also .b13-more{margin-top:12px}
 .b13-rc{display:flex;flex-direction:column;gap:6px}
 .b13-list{list-style:none;margin:0;padding:0}
 .b13-list li{border-bottom:1px solid var(--hair)}
-.b13-list li>a{display:flex;flex-direction:column;gap:2px;padding:9px 0;text-decoration:none}
+.b13-list li>a{display:flex;flex-direction:column;gap:3px;padding:12px 0;text-decoration:none}
 .b13-list li>a:hover b{text-decoration:underline}
-.b13-list b{font-size:14.5px;line-height:1.35;font-weight:600}
-.b13-list .d{font-size:13px;color:var(--mut13);line-height:1.4}
+.b13-list b{font-size:13.5px;line-height:1.35;font-weight:600}
+.b13-list .d{font-size:12.5px;color:var(--mut13);line-height:1.4}
 .b13 .mh-f{color:var(--ink13);font-family:var(--mono);font-weight:500}
-.b13-hl li{display:flex;align-items:flex-start;gap:10px;padding:9px 0}
+.b13-hl li{display:flex;align-items:flex-start;gap:12px;padding:12px 0}
 .b13-hd{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
 .b13-hd a{text-decoration:none}
 .b13-hd a:hover b{text-decoration:underline}
-.b13-al{flex-shrink:0;min-height:32px;padding:0 10px;font:700 12.5px var(--sans);background:transparent;color:var(--ink13);border:1px solid var(--ink13);border-radius:2px;cursor:pointer;white-space:nowrap}
+.b13-al{flex-shrink:0;min-height:30px;padding:0 10px;font:700 12px var(--sans);background:#EEF3F9;color:#1F4E79;border:1px solid #C9D8EA;border-radius:6px;cursor:pointer;white-space:nowrap}
 .b13-al.on{background:var(--forest);border-color:var(--forest);color:#fff}
-.b13-navy{background:#13293D;color:#F4F5F7;padding:18px;display:flex;flex-direction:column;gap:10px;border-radius:2px}
+.b13-navy{background:#13293D;color:#F4F5F7;padding:24px;display:flex;flex-direction:column;gap:12px;border-radius:8px}
 .b13-navy .b13-k{color:#A9BCCD}
-.b13-navy h2{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.15;margin:0;color:#fff}
-.b13-navy p{margin:0;font-size:14px;color:#D9DEE3}
+.b13-navy h2{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.15;margin:0;color:#fff}
+.b13-navy p{margin:0;font-size:13.5px;color:#D9DEE3}
 .b13-navy b{color:#fff}
 .b13-navy .b13-btn{align-self:flex-start}
 .b13-nm{border-top:1px solid rgba(255,255,255,.18);padding-top:10px;display:flex;flex-direction:column;gap:8px}
 .b13-map .card{background:var(--card);border:1px solid var(--hair);border-radius:2px;box-shadow:none}
-.b13-sq{padding:28px 0 8px;display:flex;flex-direction:column;gap:16px}
-.b13-sqhd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--ink13);padding-bottom:12px}
-.b13-sqhd h2{font-family:var(--serif);font-size:34px;font-weight:600;margin:2px 0 4px;line-height:1.05}
-.b13-sqhd p{margin:0;color:var(--mut13);font-size:14px;max-width:56ch}
+.b13-sq{padding:48px 0 16px;display:flex;flex-direction:column;gap:22px}
+.b13-sqhd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-bottom:4px}
+.b13-sqhd h2{font-family:var(--serif);font-size:28px;font-weight:600;margin:2px 0 4px;line-height:1.05}
+.b13-sqhd p{margin:0;color:var(--mut13);font-size:13.5px;max-width:56ch}
 .b13-chips{display:flex;gap:6px;flex-wrap:wrap}
-.b13-chips button{min-height:34px;padding:0 12px;font:600 13px var(--sans);background:transparent;color:var(--ink13);border:1px solid var(--hair);border-radius:2px;cursor:pointer}
-.b13-chips button.on{background:var(--ink13);color:var(--np);border-color:var(--ink13)}
-.b13-sqg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hair);border-left:1px solid var(--hair)}
-.b13-dc{display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px 16px 16px;background:var(--card);border:0;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);color:var(--ink13);font:inherit;cursor:pointer;min-height:150px}
-.b13-dc:hover{background:var(--strip)}
-.b13-dc b{font-family:var(--serif);font-size:19px;line-height:1.25;font-weight:600}
-.b13-dc .l{font-size:13.5px;color:var(--mut13);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.b13-chips button{min-height:32px;padding:0 14px;font:600 12.5px var(--sans);background:#F1F3F6;color:var(--ink13);border:1px solid transparent;border-radius:999px;cursor:pointer}
+.b13-chips button.on{background:#13293D;color:#fff}
+.b13-sqg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.b13-dc{display:flex;flex-direction:column;gap:8px;text-align:left;padding:18px 20px 18px;background:var(--card);border:1px solid var(--hair);border-top:4px solid var(--tc,#5F6368);border-radius:8px;color:var(--ink13);font:inherit;cursor:pointer;min-height:170px}
+.b13-dc:hover{background:color-mix(in srgb,var(--tc,#5F6368) 5%,#fff)}
+.b13-dc b{font-family:var(--serif);font-size:17px;line-height:1.25;font-weight:600}
+.b13-dc .l{font-size:13px;color:var(--mut13);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .b13-dc .f{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;padding-top:6px}
-.b13-dk{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.b13-dk{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tc,var(--forest))}
 .b13 .pfoot{border-top:1px solid var(--hair);margin-top:18px;background:transparent}
 @media (max-width:1100px){.b13-sqg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){
@@ -5029,6 +5039,8 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const hd=$('f
 const L13ON=()=>LAYOUT()==='13'&&!(TLIVE()&&ISSTATE());
 var P13={id:null,res:null,busy:false,anim:false,wopen:false,f:'All'};
 const B13_TOPICS=[['Housing',/\b(hous|homes?\b|zoning|rent|afford|apartment|density|accessory dwelling)/i],['Traffic',/\b(traffic|parking|park(?:s)? and ride|roads?\b|street|transit|shuttle|bike|sidewalk|crosswalk|transport)/i],['Schools',/\b(schools?|students?|educat|classroom|teachers?)\b/i],['Budget',/\b(budget|tax(es)?\b|spending|capital (plan|improvement)|bond|fund(s|ing)?\b|fiscal|\$\d)/i]];
+const B13_TC=[[/hous|zoning/i,'#6B4BA8'],[/park(ing)?\b.*transport|parking|transport|traffic|road/i,'#2A63A3'],[/school/i,'#1B7A4F'],[/budget|tax/i,'#B4690E'],[/historic/i,'#8A5A3A'],[/infrastructure|utilit|water|sewer/i,'#0B7C86'],[/parks? &|recreation/i,'#3B8A3E'],[/buildings|facilities/i,'#4A5F78'],[/safety|police|fire/i,'#B23A3A'],[/environment|resilien/i,'#2F7D6B']];
+function b13Color(t){for(const [re,c] of B13_TC)if(re.test(t||''))return c;return '#5F6368';}
 function b13Topic(t){for(const [k,re] of B13_TOPICS)if(re.test(t))return k;return '';}
 const B13_DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const B13_MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -5055,7 +5067,7 @@ function p13Bar(lbl,g,sub){if(!g||!g.shown)return `<div class="b13-res"><div cla
  <div class="b13-pct"><span>Support <b>${sp}%</b></span><span>Oppose <b>${op}%</b></span></div></div>`;}
 function p13Html(i){const mine=S.votes[i.id]||null;const res=P13.id===i.id?P13.res:null;const W=+(TOWN&&TOWN.wards)||0;const tn=TN();const ward=b13Ward();
  if(OWNHOST&&P13.id!==i.id)p13Load(i.id);
- const btn=(k,l)=>`<button type="button" class="b13-pb${mine===k?' on':''}" data-p13="${k}" data-id="${esc(i.id)}" aria-pressed="${mine===k?'true':'false'}"${P13.busy?' disabled':''}>${l}</button>`;
+ const btn=(k,l)=>`<button type="button" class="b13-pb ${k}${mine===k?' on':''}" data-p13="${k}" data-id="${esc(i.id)}" aria-pressed="${mine===k?'true':'false'}"${P13.busy?' disabled':''}>${l}</button>`;
  let body='';
  if(mine){
   if(res){body=p13Bar('Verified residents',res.verified,'Address checked in '+tn)+p13Bar('All readers',res.all,'Anyone who answered');
@@ -5080,14 +5092,14 @@ function b13Facts(x){const i=x.i,cells=[];
 /* Town Square: the decisions and residents' own posts, newest activity first. Never ranked by counts, and a count shows
    only from five comments. A card opens its discussion in a drawer: reading is open to all, replying needs the check. */
 function b13Square(){const out=[];const last=list=>list.reduce((a,x)=>x.at>a?x.at:a,'');
- (D.issues||[]).forEach(i=>{const c=tkFor('issue',i.id);const n=c.reduce((a,x)=>a+1+tkReplies(x.key).length,0);out.push({k:'Decision',topic:b13Topic(i.topic+' '+i.title),title:i.title,line:fpSent(i.summary,1),n,at:last(c)||'',open:JSON.stringify({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})});});
+ (D.issues||[]).forEach(i=>{const c=tkFor('issue',i.id);const n=c.reduce((a,x)=>a+1+tkReplies(x.key).length,0);out.push({k:'Decision',topic:b13Topic(i.topic),tcol:i.topic,title:i.title,line:fpSent(i.summary,1),n,at:last(c)||'',open:JSON.stringify({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})});});
  tkTop().filter(x=>!x.ref&&/^(idea|question|argument)$/.test(x.kind)&&(x.title||x.body)).forEach(x=>{const n=tkReplies(x.key).length;out.push({k:x.kind==='idea'?'Resident idea':x.kind==='question'?'Resident question':'Resident post',topic:b13Topic((x.title||'')+' '+(x.body||'')+' '+(x.tag||'')),title:x.title||short(x.body),line:x.title?short(x.body):'',n,at:x.at,post:x.key});});
  return out.sort((a,b)=>(b.at||'').localeCompare(a.at||''));}
 function b13SquareHtml(){const all=b13Square();const has=new Set(all.map(x=>x.topic).filter(Boolean));const chips=['All',...B13_TOPICS.map(t=>t[0]).filter(t=>has.has(t))];if(!chips.includes(P13.f))P13.f='All';
  const list=P13.f==='All'?all:all.filter(x=>x.topic===P13.f);
  return `<section class="b13-sq" aria-labelledby="b13-sqh"><div class="b13-sqhd"><div><span class="b13-k">Below the fold</span><h2 id="b13-sqh">Town Square</h2><p>${esc(TN())} residents on what the ${CW()} ${CWIS()} deciding. Anyone can read. Verified residents can reply.</p></div>
  ${chips.length>2?`<div class="b13-chips" role="group" aria-label="Topic">${chips.map(c=>`<button type="button" data-b13f="${esc(c)}" class="${P13.f===c?'on':''}" aria-pressed="${P13.f===c?'true':'false'}">${esc(c)}</button>`).join('')}</div>`:''}</div>
- <div class="b13-sqg">${list.slice(0,9).map(x=>`<button type="button" class="b13-dc" ${x.post?`data-b13post="${esc(x.post)}"`:`data-b13open="${esc(x.open)}"`}><span class="b13-dk">${esc(x.k)}${x.topic?' · '+esc(x.topic):''}</span><b>${esc(x.title)}</b>${x.line?`<span class="l">${esc(x.line)}</span>`:''}<span class="f">${x.n>=5?`<span class="b13-mono">${x.n} comments</span>`:'<span>Join the discussion</span>'}<span aria-hidden="true">→</span></span></button>`).join('')}</div>
+ <div class="b13-sqg">${list.slice(0,9).map(x=>`<button type="button" class="b13-dc" style="--tc:${b13Color(x.tcol||x.topic||x.k)}" ${x.post?`data-b13post="${esc(x.post)}"`:`data-b13open="${esc(x.open)}"`}><span class="b13-dk">${esc(x.k)}${x.topic?' · '+esc(x.topic):''}</span><b>${esc(x.title)}</b>${x.line?`<span class="l">${esc(x.line)}</span>`:''}<span class="f">${x.n>=5?`<span class="b13-mono">${x.n} comments</span>`:'<span>Join the discussion</span>'}<span aria-hidden="true">→</span></span></button>`).join('')}</div>
  <a class="b13-more" href="#talk">All of Talk →</a></section>`;}
 
 function pageHome13(){if(!WX.ok||WX.town!==TOWN.id)loadWX();const tn=TN();const A=(D&&D.about)||{};const CWT=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
@@ -5097,12 +5109,12 @@ function pageHome13(){if(!WX.ok||WX.town!==TOWN.id)loadWX();const tn=TN();const 
   ${cm?`<a href="${esc(cm.href)}"${cm.ext?' target="_blank" rel="noopener"':''}><span class="b13-dot"></span>${esc(GB())} meets <b>${b13Until(cm.date)}</b> <span class="b13-mono">${b13Mono(cm.date)}${cm.time?' · '+esc(cm.time):''}</span></a>`:''}
   ${AL.length?`<a href="${esc(AL[0].href)}"${AL[0].ext?' target="_blank" rel="noopener"':''} class="al"><span class="b13-tag red">${AL.length} alert${AL.length===1?'':'s'}</span>${esc(AL[0].t)}</a>`:`<span class="muted">No road or utility alerts posted</span>`}</div>`;
  const mast=`<header class="b13-mast"><div><span class="b13-k">${esc(TOWN?townLabel(TOWN):tn)}</span><h1>${esc(tn)}</h1></div><p>What the ${CW()} ${CWIS()} deciding, in plain English. Every item links to its source.<span class="b13-mono">${A.as_of?'Updated '+esc(fmtDY(A.as_of)):''}${A.documents_used?' · '+Number(A.documents_used).toLocaleString()+' documents':''}</span></p></header>`;
- const leadH=lead?`<article class="b13-lead"><div class="b13-kick"><span class="b13-k">The lead</span><span class="b13-tag ${/^(vote|hearing)$/.test(lead.st.k)?'red':/^(adopted)$/.test(lead.st.k)?'green':''}">${esc(lead.st.label)}</span>${lead.i.topic?`<span class="b13-mono">${esc(lead.i.topic)}</span>`:''}</div>
+ const leadH=lead?`<article class="b13-lead" style="--tc:${b13Color(lead.i.topic)}"><div class="b13-kick"><span class="b13-k">The lead</span><span class="b13-tag st-${esc(lead.st.k)}">${esc(lead.st.label)}</span>${lead.i.topic?`<span class="b13-tp" style="--tc:${b13Color(lead.i.topic)}">${esc(lead.i.topic)}</span>`:''}</div>
   <h2><a href="#issue-${esc(lead.i.id)}">${esc(lead.i.title)}</a></h2><p class="b13-dek">${esc(fpSent(lead.i.summary,3))}</p>${b13Facts(lead)}
   ${p13Html(lead.i)}<div class="b13-la"><a class="b13-more" href="#issue-${esc(lead.i.id)}">Read the full context and sources →</a>${itemBar({t:'issue',id:lead.i.id,label:lead.i.title,href:'#issue-'+lead.i.id})}</div></article>`:'';
- const more=rest.length?`<section class="b13-also" aria-labelledby="b13-ah"><h2 class="b13-sh" id="b13-ah">Also being decided</h2>${rest.map(x=>{const nx=fpNext(x.i);return `<article><div class="b13-kick"><span class="b13-tag ${/^(vote|hearing)$/.test(x.st.k)?'red':x.st.k==='adopted'?'green':''}">${esc(x.st.label)}</span>${x.i.topic?`<span class="b13-mono">${esc(x.i.topic)}</span>`:''}</div><h3><a href="#issue-${esc(x.i.id)}">${esc(x.i.title)}</a></h3><p>${esc(fpSent(x.i.summary,1))}</p>${nx?`<p class="b13-nx"><span class="b13-mono">NEXT</span> ${esc(nx)}</p>`:''}</article>`;}).join('')}${ISS.length>rest.length+1?`<a class="b13-more" href="#issues">All ${ISS.length} decisions →</a>`:''}</section>`:'';
- const alerts=`<section class="b13-rc" aria-labelledby="b13-alh"><h2 class="b13-sh" id="b13-alh">Operational &amp; road alerts</h2>${AL.length?`<ul class="b13-list">${AL.slice(0,5).map(a=>`<li><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}><span class="b13-mono">${a.now?'NOW':b13Mono(a.day)}</span><b>${esc(a.t)}</b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</a></li>`).join('')}</ul>`:`<p class="b13-hint">No road, parking, closure or utility notices are posted right now.</p>`}<a class="b13-more" href="#local">All ${CWT.toLowerCase()} notices →</a></section>`;
- const hear=M.slice(0,5);const hearH=`<section class="b13-rc" aria-labelledby="b13-hh"><h2 class="b13-sh" id="b13-hh">Upcoming public hearings &amp; meetings</h2>${hear.length?`<ul class="b13-list b13-hl">${hear.map(m=>{const on=m.ref&&isInt(m.ref);return `<li><div class="b13-hd"><span class="b13-mono">${b13Mono(m.date)}${m.time?' · '+esc(m.time):''}</span><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}><b>${esc(m.short||m.body)}</b></a>${m.hook?`<span class="d">${mhHtml(m.hook,{bare:1})}</span>`:m.title?`<span class="d">${esc(mhShort(m.title,90))}</span>`:''}</div>${m.ref?`<button type="button" class="b13-al${on?' on':''}" data-a13="${esc(JSON.stringify(m.ref))}" aria-pressed="${on?'true':'false'}" aria-label="${on?'Alert on for':'Get an alert for'} ${esc(m.short||m.body)}">${on?'✓ Alert':'+ Alert'}</button>`:''}</li>`;}).join('')}</ul>`:`<p class="b13-hint">No public meetings are posted for the next 30 days.</p>`}<a class="b13-more" href="#events">All meetings and events →</a></section>`;
+ const more=rest.length?`<section class="b13-also" aria-labelledby="b13-ah"><h2 class="b13-sh c-green" id="b13-ah">Also being decided</h2>${rest.map(x=>{const nx=fpNext(x.i);return `<article style="--tc:${b13Color(x.i.topic)}"><div class="b13-kick"><span class="b13-tag st-${esc(x.st.k)}">${esc(x.st.label)}</span>${x.i.topic?`<span class="b13-tp" style="--tc:${b13Color(x.i.topic)}">${esc(x.i.topic)}</span>`:''}</div><h3><a href="#issue-${esc(x.i.id)}">${esc(x.i.title)}</a></h3><p>${esc(fpSent(x.i.summary,1))}</p>${nx?`<p class="b13-nx"><span class="b13-mono">NEXT</span> ${esc(nx)}</p>`:''}</article>`;}).join('')}${ISS.length>rest.length+1?`<a class="b13-more" href="#issues">All ${ISS.length} decisions →</a>`:''}</section>`:'';
+ const alerts=`<section class="b13-rc" aria-labelledby="b13-alh"><h2 class="b13-sh c-brick" id="b13-alh">Operational &amp; road alerts</h2>${AL.length?`<ul class="b13-list">${AL.slice(0,5).map(a=>`<li><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}><span class="b13-mono">${a.now?'NOW':b13Mono(a.day)}</span><b>${esc(a.t)}</b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</a></li>`).join('')}</ul>`:`<p class="b13-hint">No road, parking, closure or utility notices are posted right now.</p>`}<a class="b13-more" href="#local">All ${CWT.toLowerCase()} notices →</a></section>`;
+ const hear=M.slice(0,5);const hearH=`<section class="b13-rc" aria-labelledby="b13-hh"><h2 class="b13-sh c-navy" id="b13-hh">Upcoming public hearings &amp; meetings</h2>${hear.length?`<ul class="b13-list b13-hl">${hear.map(m=>{const on=m.ref&&isInt(m.ref);return `<li><div class="b13-hd"><span class="b13-mono">${b13Mono(m.date)}${m.time?' · '+esc(m.time):''}</span><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}><b>${esc(m.short||m.body)}</b></a>${m.hook?`<span class="d">${mhHtml(m.hook,{bare:1})}</span>`:m.title?`<span class="d">${esc(mhShort(m.title,90))}</span>`:''}</div>${m.ref?`<button type="button" class="b13-al${on?' on':''}" data-a13="${esc(JSON.stringify(m.ref))}" aria-pressed="${on?'true':'false'}" aria-label="${on?'Alert on for':'Get an alert for'} ${esc(m.short||m.body)}">${on?'✓ Alert':'+ Alert'}</button>`:''}</li>`;}).join('')}</ul>`:`<p class="b13-hint">No public meetings are posted for the next 30 days.</p>`}<a class="b13-more" href="#events">All meetings and events →</a></section>`;
  const ward=b13Ward();const W=+(TOWN&&TOWN.wards)||0;const m=S.mail||{};
  const navy=`<section class="b13-navy" aria-labelledby="b13-nh"><span class="b13-k">Free for ${esc(tn)} residents</span><h2 id="b13-nh">${S.verified?'You are a verified resident':'Make your voice count'}</h2>
   ${S.verified?`<p>${ward?`Ward ${ward}. `:''}Your Support and Oppose count as a verified resident's${W&&ward?' and show in your ward’s breakdown':''}, and you can reply in the Town Square.</p>${W&&!ward&&OWNHOST?'<button type="button" class="b13-btn light" data-v13>Add my ward</button>':''}`:`<p>Verify your street address once. Your answers then count as a verified resident's${W?', by ward':''}, and you can reply in the Town Square. Your address is never shown or stored.</p><button type="button" class="b13-btn light" data-v13>Verify my address</button>`}
