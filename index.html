@@ -2338,6 +2338,181 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
  .fp-band{padding:26px 0 28px}
  .fp-row{font-size:15px}
 }
+/* ===== Layout 13: Broadsheet. Newsprint, ink and 1px hairlines; Newsreader for headlines, DM Sans for the rest, IBM Plex
+   Mono for dates and numbers. No shadows, gradients or rounded pills beyond 2px. Scoped to .b13 (Home only). ===== */
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/dm-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/dm-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+.b13,.sheet.b13s{--np:#F8F6F1;--card:#FFFFFF;--strip:#F2EFE9;--hair:#DDD7CC;--ink13:#141413;--mut13:#5C5A55;--brick:#C43825;--navy:#13293D;--forest:#1B6B46;--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'DM Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .b13,:root:not([data-theme="light"]) .sheet.b13s{--np:#161614;--card:#1E1E1B;--strip:#1B1B19;--hair:#34322D;--ink13:#EDEAE3;--mut13:#A9A59B;--brick:#E2644F;--forest:#4FB07F}}
+:root[data-theme="dark"] .b13,:root[data-theme="dark"] .sheet.b13s{--np:#161614;--card:#1E1E1B;--strip:#1B1B19;--hair:#34322D;--ink13:#EDEAE3;--mut13:#A9A59B;--brick:#E2644F;--forest:#4FB07F}
+body.l13home{--bg:var(--np13,#F8F6F1)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body.l13home{--bg:#161614}}
+:root[data-theme="dark"] body.l13home{--bg:#161614}
+.b13{background:var(--np);color:var(--ink13);font-family:var(--sans);font-size:15px;line-height:1.55;display:flex;flex-direction:column;gap:0;font-variant-numeric:tabular-nums}
+.b13 a{color:inherit}
+.b13-mono{font-family:var(--mono);font-size:12px;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:var(--mut13)}
+.b13-k{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut13)}
+.b13-tag{display:inline-flex;align-items:center;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--hair);border-radius:2px;color:var(--ink13);background:transparent;white-space:nowrap}
+.b13-tag.red{border-color:var(--brick);color:var(--brick)}
+.b13-tag.green{border-color:var(--forest);color:var(--forest)}
+.b13-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:9px 0;border-top:1px solid var(--ink13);border-bottom:1px solid var(--hair);font-size:13.5px}
+.b13-strip a{text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-width:0}
+.b13-strip a:hover{text-decoration:underline}
+.b13-strip .al{flex:1 1 260px;justify-content:flex-end;text-align:right}
+.b13-strip .muted{color:var(--mut13);margin-left:auto}
+.b13-dot{width:7px;height:7px;border-radius:50%;background:var(--brick);display:inline-block}
+.b13-mast{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:22px 0 16px;border-bottom:3px double var(--ink13)}
+.b13-mast h1{font-family:var(--serif);font-size:56px;font-weight:600;letter-spacing:-.02em;line-height:1;margin:4px 0 0;color:var(--ink13)}
+.b13-mast p{max-width:360px;margin:0;color:var(--mut13);font-size:14px;text-align:right;display:flex;flex-direction:column;gap:4px}
+.b13-grid{display:grid;grid-template-columns:minmax(0,68fr) minmax(0,32fr);grid-template-rows:auto 1fr;grid-template-areas:"main rail" "more rail";column-gap:0;border-bottom:1px solid var(--hair)}
+.b13-main{grid-area:main;padding:22px 28px 24px 0;border-right:1px solid var(--hair);min-width:0}
+.b13-more2{grid-area:more;padding:0 28px 26px 0;border-right:1px solid var(--hair);min-width:0}
+.b13-rail{grid-area:rail;padding:22px 0 24px 24px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.b13-pick{margin-bottom:14px}
+.b13-kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.b13-lead h2{font-family:var(--serif);font-size:40px;line-height:1.08;font-weight:600;letter-spacing:-.015em;margin:0 0 12px;color:var(--ink13)}
+.b13-lead h2 a{text-decoration:none}
+.b13-lead h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.b13-dek{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink13);margin:0 0 18px;max-width:64ch}
+.b13-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:0 0 20px;border-top:1px solid var(--ink13);border-bottom:1px solid var(--hair)}
+.b13-facts>div{padding:10px 14px 12px 0;margin:0}
+.b13-facts>div+div{padding-left:14px;border-left:1px solid var(--hair)}
+.b13-facts dt{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut13)}
+.b13-facts dd{margin:0}
+.b13-facts .v{font-family:var(--mono);font-size:17px;font-weight:500;color:var(--ink13);margin-top:3px;font-variant-numeric:tabular-nums}
+.b13-facts .n{font-size:13px;color:var(--mut13);line-height:1.4;margin-top:3px}
+.b13-poll{background:var(--card);border:1px solid var(--hair);border-top:2px solid var(--ink13);padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.b13-ph h3{font-family:var(--serif);font-size:22px;font-weight:600;margin:2px 0 0;color:var(--ink13)}
+.b13-pbs{display:flex;gap:10px;flex-wrap:wrap}
+.b13-pb{min-height:44px;min-width:128px;padding:0 18px;font:600 15px var(--sans);color:var(--ink13);background:var(--card);border:1px solid var(--ink13);border-radius:2px;cursor:pointer}
+.b13-pb:hover{background:var(--strip)}
+.b13-pb.on{background:var(--ink13);color:var(--np)}
+.b13-pb:focus-visible,.b13-btn:focus-visible,.b13-al:focus-visible,.b13-dc:focus-visible,.b13-chips button:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+.b13-res{display:flex;flex-direction:column;gap:5px;padding-top:10px;border-top:1px solid var(--hair)}
+.b13-rl{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.b13-rl b{font-size:14px}
+.b13-rl span{font-size:12.5px;color:var(--mut13)}
+.b13-rl .b13-n{margin-left:auto;font-family:var(--mono)}
+.b13-bar{display:flex;height:12px;background:var(--strip);border:1px solid var(--hair);overflow:hidden}
+.b13-bar i{display:block;height:100%;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.b13-bar i.s{background:var(--navy)}
+.b13-bar i.o{background:var(--brick)}
+.b13-bar.sm{height:8px;flex:1}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .b13-bar i.s{background:#6E95BC}}
+:root[data-theme="dark"] .b13-bar i.s{background:#6E95BC}
+@media (prefers-reduced-motion: reduce){.b13-bar i{transition:none}}
+.b13-pct{display:flex;justify-content:space-between;font-size:13px;color:var(--mut13)}
+.b13-pct b{font-family:var(--mono);color:var(--ink13);font-weight:500}
+.b13-wait,.b13-hint{margin:0;font-size:13.5px;color:var(--mut13)}
+.b13-wards{border-top:1px solid var(--hair);padding-top:10px}
+.b13-wards summary{cursor:pointer;font-weight:700;font-size:14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.b13-wards summary span{font-weight:400;font-size:12.5px;color:var(--mut13)}
+.b13-wl{display:flex;flex-direction:column;gap:7px;margin:10px 0 6px}
+.b13-wr{display:flex;align-items:center;gap:12px;font-size:13.5px}
+.b13-wr .k{width:62px;flex-shrink:0;font-weight:600}
+.b13-wr .v{font-family:var(--mono);width:96px;text-align:right;white-space:nowrap}
+.b13-wr .v small{font-family:var(--sans);font-size:12px;color:var(--mut13)}
+.b13-gate{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between;padding:12px 14px;background:var(--strip);border-left:3px solid var(--forest)}
+.b13-gate p{margin:0;font-size:14px;flex:1 1 280px}
+.b13-btn{min-height:40px;padding:0 16px;font:700 14px var(--sans);background:var(--brick);color:#fff;border:1px solid var(--brick);border-radius:2px;cursor:pointer;white-space:nowrap}
+.b13-btn:hover{filter:brightness(.94)}
+.b13-btn.ghost{background:transparent;color:var(--ink13);border-color:var(--ink13)}
+.b13-btn.light{background:#fff;color:#13293D;border-color:#fff}
+.b13-btn.outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.b13-fine{margin:0;font-size:12px;color:var(--mut13);line-height:1.45}
+.b13-lk{background:none;border:0;padding:0;font:inherit;color:var(--ink13);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.b13-la{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.b13-more{font-size:13.5px;font-weight:700;text-decoration:none;color:var(--ink13);align-self:flex-start}
+.b13-more:hover{text-decoration:underline}
+.b13-sh{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink13);margin:0 0 4px;padding-bottom:7px;border-bottom:1px solid var(--ink13)}
+.b13-also{display:flex;flex-direction:column;gap:0;padding-top:20px;border-top:1px solid var(--hair)}
+.b13-also article{padding:14px 0;border-bottom:1px solid var(--hair)}
+.b13-also article .b13-kick{margin-bottom:6px}
+.b13-also h3{font-family:var(--serif);font-size:21px;line-height:1.2;font-weight:600;margin:0 0 5px}
+.b13-also h3 a{text-decoration:none}
+.b13-also h3 a:hover{text-decoration:underline}
+.b13-also p{margin:0;font-size:14.5px;color:var(--mut13)}
+.b13-also .b13-nx{margin-top:6px;color:var(--ink13);font-size:13.5px}
+.b13-also .b13-more{margin-top:12px}
+.b13-rc{display:flex;flex-direction:column;gap:6px}
+.b13-list{list-style:none;margin:0;padding:0}
+.b13-list li{border-bottom:1px solid var(--hair)}
+.b13-list li>a{display:flex;flex-direction:column;gap:2px;padding:9px 0;text-decoration:none}
+.b13-list li>a:hover b{text-decoration:underline}
+.b13-list b{font-size:14.5px;line-height:1.35;font-weight:600}
+.b13-list .d{font-size:13px;color:var(--mut13);line-height:1.4}
+.b13 .mh-f{color:var(--ink13);font-family:var(--mono);font-weight:500}
+.b13-hl li{display:flex;align-items:flex-start;gap:10px;padding:9px 0}
+.b13-hd{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.b13-hd a{text-decoration:none}
+.b13-hd a:hover b{text-decoration:underline}
+.b13-al{flex-shrink:0;min-height:32px;padding:0 10px;font:700 12.5px var(--sans);background:transparent;color:var(--ink13);border:1px solid var(--ink13);border-radius:2px;cursor:pointer;white-space:nowrap}
+.b13-al.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.b13-navy{background:#13293D;color:#F3F1EC;padding:18px;display:flex;flex-direction:column;gap:10px;border-radius:2px}
+.b13-navy .b13-k{color:#A9BCCD}
+.b13-navy h2{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.15;margin:0;color:#fff}
+.b13-navy p{margin:0;font-size:14px;color:#D9DEE3}
+.b13-navy b{color:#fff}
+.b13-navy .b13-btn{align-self:flex-start}
+.b13-nm{border-top:1px solid rgba(255,255,255,.18);padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.b13-map .card{background:var(--card);border:1px solid var(--hair);border-radius:2px;box-shadow:none}
+.b13-sq{padding:28px 0 8px;display:flex;flex-direction:column;gap:16px}
+.b13-sqhd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--ink13);padding-bottom:12px}
+.b13-sqhd h2{font-family:var(--serif);font-size:34px;font-weight:600;margin:2px 0 4px;line-height:1.05}
+.b13-sqhd p{margin:0;color:var(--mut13);font-size:14px;max-width:56ch}
+.b13-chips{display:flex;gap:6px;flex-wrap:wrap}
+.b13-chips button{min-height:34px;padding:0 12px;font:600 13px var(--sans);background:transparent;color:var(--ink13);border:1px solid var(--hair);border-radius:2px;cursor:pointer}
+.b13-chips button.on{background:var(--ink13);color:var(--np);border-color:var(--ink13)}
+.b13-sqg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hair);border-left:1px solid var(--hair)}
+.b13-dc{display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px 16px 16px;background:var(--card);border:0;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);color:var(--ink13);font:inherit;cursor:pointer;min-height:150px}
+.b13-dc:hover{background:var(--strip)}
+.b13-dc b{font-family:var(--serif);font-size:19px;line-height:1.25;font-weight:600}
+.b13-dc .l{font-size:13.5px;color:var(--mut13);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.b13-dc .f{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;padding-top:6px}
+.b13-dk{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.b13 .pfoot{border-top:1px solid var(--hair);margin-top:18px;background:transparent}
+@media (max-width:1100px){.b13-sqg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+ .b13-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"main" "rail" "more"}
+ .b13-main,.b13-more2{padding-right:0;border-right:0}
+ .b13-rail{padding:22px 0;border-top:1px solid var(--hair)}
+ .b13-more2{padding-bottom:20px}
+ .b13-mast{flex-direction:column;align-items:flex-start;gap:8px}
+ .b13-mast p{text-align:left;max-width:none}
+ .b13-strip .al{justify-content:flex-start;text-align:left}
+}
+@media (max-width:640px){
+ .b13-mast h1{font-size:42px}
+ .b13-lead h2{font-size:30px}
+ .b13-dek{font-size:17px}
+ .b13-facts{grid-template-columns:1fr}
+ .b13-facts>div+div{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
+ .b13-sqg{grid-template-columns:minmax(0,1fr)}
+ .b13-dc{min-height:0}
+ .b13-pb{flex:1;min-width:0}
+}
+/* the two-step check and the discussion drawer */
+.sheet.b13s{font-family:var(--sans)}
+.sheet.b13s h2{font-family:var(--serif);font-weight:600;font-size:24px}
+.sheet.b13s label{font-weight:700;font-size:14px}
+.sheet.b13s input{height:44px;border:1px solid var(--hair);border-radius:2px;padding:0 12px;font:inherit}
+.b13-steps{display:flex;gap:0;list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.b13-steps li{flex:1;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:8px;border-top:3px solid transparent;margin-top:-2px}
+.b13-steps li.on{color:var(--ink);border-top-color:#C43825}
+.b13-match{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 12px;border:1px solid var(--line);border-radius:2px}
+.sheet .b13-tag.green{border-color:#1B6B46;color:#1B6B46;display:inline-flex;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border:1px solid;border-radius:2px}
+.sheet .b13-mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px}
+.sheet .b13-btn{min-height:44px;padding:0 16px;font:700 15px 'DM Sans',sans-serif;background:#C43825;color:#fff;border:1px solid #C43825;border-radius:2px;cursor:pointer}
+.sheet .b13-k{font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.sheet .b13-fine{margin:0;font-size:12.5px;color:var(--muted)}
+.sheet .b13-lk{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer;color:var(--ink);margin-left:auto}
+.scrim.drawer{justify-content:flex-end;align-items:stretch;padding:0}
+.sheet.drawer{width:min(500px,100%);max-height:none;height:100%;border-radius:0;border-left:1px solid var(--line);box-shadow:none;animation:b13in .22s ease-out}
+@keyframes b13in{from{transform:translateX(24px);opacity:.6}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion: reduce){.sheet.drawer{animation:none}}
 </style>
 
 <aside class="side" id="side" aria-label="Main">
@@ -2500,7 +2675,7 @@ function caseRow(c){const cref={t:'case',id:c.midx+':'+c.address,label:c.address
 /* ================= Identity ================= */
 let pending=null;
 function needVerify(fn){if(S.verified){fn();return;}pending=fn;const keep=panel;openVerify();panel=keep;}
-function openVerify(){openSheet(`
+function openVerify(){if(L13ON()){openVerify13();return;}openSheet(`
  <div class="between" style="flex-wrap:nowrap;align-items:flex-start"><h2>Check your address to post</h2><button class="x" data-close aria-label="Close" data-tip="Close">×</button></div>
  <p style="color:var(--ink2)">Anyone can read everything here. To post, comment, or weigh in on what the ${CW()} ${CWIS()} deciding, we check that your address is in ${esc(TN())}, so the conversation stays local.</p>
  <form id="vform" class="stack"><div class="stack" style="gap:6px"><label for="vaddr">Home address</label><input id="vaddr" placeholder="${ISSTATE()?'Street address and town, like 12 Main St, Concord':'Your street address, with the house number'}" autocomplete="street-address" required></div><div class="stack" style="gap:6px"><label for="vuser">Public username</label><input id="vuser" value="${esc(S.username||'')}" placeholder="south_end_neighbor" autocomplete="nickname" required><span class="muted">Other residents see this name. Your address is never shown.</span></div><div id="vstatus" class="tkc-err" hidden></div><button class="btn primary" type="submit">Check address</button></form>
@@ -2883,7 +3058,7 @@ function pageStaff(){const nDec=D.council_meetings.reduce((n,m)=>n+m.decisions.l
  <div class="cols"><div class="main"><section class="stack"><h2>Live issues</h2><div class="list">${D.issues.map(i=>{const c=cnt(i.id),n=c.s+c.o;return `<div class="stack" style="gap:4px"><b>${esc(i.title)}</b><span class="muted">${n?`${Math.round(c.s/n*100)}% support · ${n} verified`:'No resident input yet'} · ${i.related.length} decisions on record · next: ${esc(i.next)}</span></div>`;}).join('')}</div></section>
  <section class="stack"><h2>Record quality</h2><div class="strip" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="tile"><span class="big num">${nDec}</span><span class="muted">${esc(GBS().toLowerCase())} decisions captured</span></div><div class="tile"><span class="big num">${rev}</span><span class="muted">flagged where minutes are ambiguous</span></div><div class="tile"><span class="big num">${D.council_meetings.filter(m=>m.ocr).length}</span><span class="muted">meetings read from scanned PDFs</span></div></div><p class="muted">Flags are the places the official record is ambiguous or contradicts itself. The Clerk's office could clear these quickly.</p></section></div>
  <aside class="rail"><div class="card stack"><h3>Free for every city</h3><p class="muted">Claim official accounts, answer questions, update status, post documents, and get this weekly report.</p><h3>Paid</h3><p class="muted">The full signal report, an issue workflow (route, assign, respond, close), and surveys to verified residents.</p><button class="btn" data-toast="The city account claim flow would start here.">Claim ${TN()}'s account</button></div></aside></div>${foot()}`;}
-function foot(o){if(L11ON())return fpFoot(o);return `<footer class="pfoot">${(o&&o.noDigest)||['8','9'].includes(LAYOUT())?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
+function foot(o){if(L11ON())return fpFoot(o);return `<footer class="pfoot">${(o&&o.noDigest)||['8','9','13'].includes(LAYOUT())?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<form id="dform" class="row digest" style="gap:8px;flex-wrap:nowrap;justify-content:center"><label for="demail" class="muted" style="white-space:nowrap">Sunday digest</label><input id="demail" type="email" placeholder="you@example.com" required style="height:36px;max-width:240px"><button class="btn primary sm" type="submit" style="min-height:36px">Subscribe</button></form>`}<span><b>Agorri.</b> Government you can see. A voice they can count. Independent, not affiliated with any city or town government.${D&&TLIVE()?` Built from ${D.about.documents_used} ${esc(TN())} documents as of ${fmtD(D.about.as_of)}; summaries are AI-written and every item links to its source.`:''}</span><span><button class="btn ghost sm" id="fbopen" style="min-height:24px">Feedback on Agorri</button>${unsureLink()} · <a href="#embed">Add to your site</a> · <a href="#staff">For city staff</a> · <a href="https://agorri.com" target="_blank" rel="noopener">agorri.com</a></span></footer>`;}
 
 /* While a place's records are loading, TOWN is already the new place and D is still the old one: do not draw then. */
 let TSW=0;
@@ -3107,7 +3282,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  else html=pageHomeL();
  currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote',budget:'State budget',officials:'State officials'}[active]||'Home';
  const STP=TLIVE()&&ISSTATE();const L8=['8','9'].includes(LAYOUT())&&!STP;document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
- const L11=L11ON();document.body.classList.toggle('l11',L11);if(L11&&TLIVE())html=sub11(h)+html;
+ const L11=L11ON();document.body.classList.toggle('l11',L11);document.body.classList.toggle('l13home',L13ON()&&TLIVE()&&html.startsWith('<div class="b13">'));if(L11&&TLIVE())html=sub11(h)+html;
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
  $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
  const L=STP?[['home','State'],['issues','Deciding'],['budget','Budget'],['officials','Officials'],['costs','Costs']]:L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
@@ -3121,7 +3296,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  $('nav').innerHTML=L8?nav8(h,L,TIP,I):SL.map(l=>`<a href="#${l[0]}" class="${active===l[0]?'on':''}" aria-label="${l[1]}" data-tip="${TIP[l[0]]}"${active===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg><span class="lbl">${l[1]}</span></a>`).join('')+`<button type="button" class="sitefb-nav" data-sitefb data-tip="Feedback on Agorri: bugs, ideas, anything that would make the site better"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.4A8 8 0 1 1 21 12z"/><path d="M12 8v4M12 15.5v.01"/></svg><span class="lbl">Site feedback</span></button>${STP?stNavPlaces():'<div class="navrec lbl"><span class="navrec-h">Records</span>'+REC.map(r=>`<a href="#${r[0]}" class="${(h===r[0]||(r[0]==='officials'&&h.startsWith('official-'))||(r[0]==='beyond'&&h.startsWith('person-'))||(r[0]==='record'&&/^b?meeting-/.test(h)))?'on':''}">${r[1]}</a>`).join('')+'</div>'}`;
  fillTopics(SL,I,REC);layoutPicker();{const ls=$('lytsel');if(ls)ls.hidden=STP;}setZoom();fpChrome(L11,h);
  $('tabbar').innerHTML=L.map(l=>`<a href="#${l[0]}" class="${(L8?p8(h)===l[0]:(active===l[0]||(['social','safety','housing','costs','business','parks','schools','sports','election'].includes(active)&&l[0]==='lookup')))?'on':''}" aria-label="${l[1]}"${L8&&p8(h)===l[0]?' aria-current="page"':''}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[l[0]]}</svg>${l[1]}</a>`).join('');
- const w=$('who');w.hidden=false;w.className='who'+(S.verified?' ok':'');w.innerHTML=S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
+ const w=$('who');w.hidden=false;w.className='who'+(S.verified?' ok':'');w.innerHTML=L13ON()?(S.verified?`✓ <span>Verified${b13Ward()?' · Ward '+b13Ward():''}</span>`:'Verify address'):S.verified?`✓ <span>${esc(S.username)}</span>`:'Verify';
  w.setAttribute('data-tip',S.verified?'Address checked as @'+S.username+'. Your address stays private.':'Verify your address so your Support and Oppose are counted. Your address is never shown.');
  const ib=$('ideasbtn');if(ib){ib.setAttribute('data-tip','Community Feedback: residents\' ideas for the '+CW1()+'. At '+fmtN(REQ_T)+' verified supporters the '+CW1()+' owes a public answer.');ib.hidden=(h==='ideas');const n=allRequests().filter(d=>!d.mine).length;$('ideascount').textContent=n;$('ideascount').hidden=!n;const sc=$('sideforumcount');if(sc)sc.textContent=n;}}
 let panel=null;
@@ -3132,8 +3307,8 @@ window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0);});
 
 /* ================= Sheet ================= */
 let lastFocus=null;
-function openSheet(html){if(panel!=='ideas'||!html.includes('Community Feedback'))panel=null;lastFocus=document.activeElement;delete $('sheet').dataset.thread;$('sheet').innerHTML=html;$('scrim').hidden=false;const f=$('sheet').querySelector('input,textarea,button:not(.x)');if(f)f.focus();}
-function closeSheet(){$('scrim').hidden=true;$('sheet').innerHTML='';delete $('sheet').dataset.thread;$('sheet').classList.remove('wide');panel=null;pending=null;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openSheet(html){$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s');if(panel!=='ideas'||!html.includes('Community Feedback'))panel=null;lastFocus=document.activeElement;delete $('sheet').dataset.thread;$('sheet').innerHTML=html;$('scrim').hidden=false;const f=$('sheet').querySelector('input,textarea,button:not(.x)');if(f)f.focus();}
+function closeSheet(){$('scrim').hidden=true;$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s');$('sheet').innerHTML='';delete $('sheet').dataset.thread;$('sheet').classList.remove('wide');panel=null;pending=null;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('scrim').hidden)closeSheet();if(e.key==='Enter'&&e.target.id==='townq'){e.preventDefault();const b=document.querySelector('#townlist [data-town]');if(b)b.click();}});
 $('scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet();});
 $('sheet').addEventListener('click',e=>{const a=e.target.closest('a[data-closelink]');if(a)closeSheet();});
@@ -4002,7 +4177,7 @@ function tkThreadSheet(ref){const c=tkCtx(ref)||{label:ref.label||'',href:'#talk
  <div class="row" style="gap:6px">${intBtn(ref)}${c.href&&c.href!=='#talk'?`<a class="tkb" href="${esc(c.href)}"${c.ext?' target="_blank" rel="noopener"':' data-closelink'}>Open ${c.ext?'↗':'›'}</a>`:''}<a class="tkb" href="#talk" data-tkgo="${esc(k)}">In Talk ›</a></div>
  ${tkThreadList(list)}
  <div class="tk-addh muted">${list.length?'Add to the conversation':'Start the conversation'}</div>${tkComposer({id:'sheet',kinds:['comment'],ref:{t:ref.t,id:ref.id,label:ref.label||c.label,url:ref.url||'',href:ref.href||''},showRef:false,compact:true})}`;}
-function openThread(ref){openSheet(tkThreadSheet(ref));$('sheet').dataset.thread=JSON.stringify(ref);const t=$('sheet').querySelector('.tkc-body');if(t&&!tkFor(ref.t,ref.id).length)t.focus();}
+function openThread(ref){openSheet(tkThreadSheet(ref));b13Drawer();$('sheet').dataset.thread=JSON.stringify(ref);const t=$('sheet').querySelector('.tkc-body');if(t&&!tkFor(ref.t,ref.id).length)t.focus();}
 function refreshThread(){const s=$('sheet');if($('scrim').hidden||!s.dataset.thread)return false;try{const ref=JSON.parse(s.dataset.thread);const y=s.scrollTop;s.innerHTML=tkThreadSheet(ref);s.scrollTop=y;return true;}catch(e){return false;}}
 /* ---- Home: the open box posts ideas and questions; its Comments tab is your conversations ---- */
 function myThreads(){const mine=tkAll().filter(x=>x.mine&&(x.kind==='comment'||x.kind==='question'||x.parent));const by={};mine.forEach(x=>{let ref=x.ref;if(x.parent){const p=tkFind(x.parent);ref=p?p.ref:null;}if(!ref)return;const k=refKey(ref);if(!by[k])by[k]={ref,n:0,at:x.at,total:tkFor(ref.t,ref.id).length};by[k].n++;if(x.at>by[k].at)by[k].at=x.at;});return Object.values(by).sort((a,b)=>b.at.localeCompare(a.at));}
@@ -4844,11 +5019,148 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-fpdigest],
  if(t.dataset.fpalerts!==undefined){const b=$('fp-abar');if(b){const on=b.classList.toggle('open');t.setAttribute('aria-expanded',on?'true':'false');}return;}
  if(t.dataset.fpjump!==undefined){const id=t.dataset.fpjump;setTimeout(()=>{const el=$(id);if(el)el.scrollIntoView({behavior:smooth,block:'start'});},120);}});
 document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const hd=$('fphead');if(hd&&!hd.hidden){fpMenu(false);fpSearch(false);}});
-const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'},{id:'11',name:'Layout 11',note:'Front page: decisions first, alerts and dates on the side'},{id:'12',name:'Layout 12',note:'Headlines: the news and what people are talking about'}];
+/* ===== Layout 13: Broadsheet. A civic front page: a status strip (date, the next council meeting, road and utility
+   alerts), the lead decision with its facts and an anchored Support / Oppose poll, a rail of alerts, public hearings and a
+   verified-resident card, and the Town Square below. The sidebar and tab bar stay as they are on every page; only Home
+   changes. Three lanes never share an item: decisions come from the issues Agorri tracks, alerts are road, parking,
+   closure and utility notices, hearings are the posted meetings. The poll is /api/poll: anyone can answer, an
+   address-checked resident's answer also counts as a verified resident's (with their ward), and a split shows only from
+   25 answers (10 in a ward). ===== */
+const L13ON=()=>LAYOUT()==='13'&&!(TLIVE()&&ISSTATE());
+var P13={id:null,res:null,busy:false,anim:false,wopen:false,f:'All'};
+const B13_TOPICS=[['Housing',/\b(hous|homes?\b|zoning|rent|afford|apartment|density|accessory dwelling)/i],['Traffic',/\b(traffic|parking|park(?:s)? and ride|roads?\b|street|transit|shuttle|bike|sidewalk|crosswalk|transport)/i],['Schools',/\b(schools?|students?|educat|classroom|teachers?)\b/i],['Budget',/\b(budget|tax(es)?\b|spending|capital (plan|improvement)|bond|fund(s|ing)?\b|fiscal|\$\d)/i]];
+function b13Topic(t){for(const [k,re] of B13_TOPICS)if(re.test(t))return k;return '';}
+const B13_DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const B13_MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function b13Long(d){const x=ld(d);return B13_DAYS[x.getDay()]+', '+B13_MONTHS[x.getMonth()]+' '+x.getDate()+', '+x.getFullYear();}
+function b13Mono(d){const x=ld(d);return MON[x.getMonth()].toUpperCase()+' '+x.getDate()+(x.getFullYear()!==+TODAY.slice(0,4)?', '+x.getFullYear():'');}
+function b13Days(d){return Math.round((ld(d)-ld(TODAY))/864e5);}
+function b13Until(d){const n=b13Days(d);return n<=0?'today':n===1?'tomorrow':'in '+n+' days';}
+function b13Ward(){return (S.wards&&TOWN&&S.wards[TOWN.id])||null;}
+function b13SetWard(w){if(!TOWN)return;S.wards=S.wards||{};if(w)S.wards[TOWN.id]=w;else delete S.wards[TOWN.id];save();}
+
+/* the poll's numbers: from the server on agorri.com, nothing anywhere else */
+async function p13Load(id,force){if(!OWNHOST||!id)return;if(!force&&P13.id===id&&P13.res)return;P13.id=id;
+ try{const r=await fetch(`/api/poll?town=${encodeURIComponent(TOWN.id)}&id=${encodeURIComponent(id)}`,{headers:{'x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},cache:'no-store'});if(!r.ok)return;const j=await r.json();p13Take(j);if(LAYOUT()==='13'&&(location.hash||'#home')==='#home'&&$('scrim').hidden&&!tkTyping())rerender();}catch(e){}}
+function p13Take(j){if(!j||!j.id)return;P13.id=j.id;P13.res=j;if(j.me){if(j.me.ward)b13SetWard(j.me.ward);}if(j.mine==='s'||j.mine==='o')S.votes[j.id]=j.mine;else if(j.mine===null&&P13.res)delete S.votes[j.id];save();}
+async function p13Vote(id,c){const cur=S.votes[id]||null;const next=cur===c?'':c;P13.anim=!!next;
+ if(next)S.votes[id]=next;else delete S.votes[id];save();rerender();if(next){const i=(D.issues||[]).find(x=>x.id===id);if(i&&typeof notifyIssue==='function'){try{notifyIssue(i,next);}catch(e){}}}
+ if(!OWNHOST)return;P13.busy=true;
+ try{const r=await fetch('/api/poll',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,id,choice:next})});const j=await r.json().catch(()=>({}));if(!r.ok){toast(j.error||'Your answer didn’t save. Try again.');return;}p13Take(j);}
+ catch(e){toast('Your answer didn’t save. Check your connection.');}finally{P13.busy=false;rerender();}}
+function p13Bar(lbl,g,sub){if(!g||!g.shown)return `<div class="b13-res"><div class="b13-rl"><b>${esc(lbl)}</b>${sub?`<span>${esc(sub)}</span>`:''}</div><p class="b13-wait">Shows after ${(P13.res&&P13.res.showAt)||25} responses.</p></div>`;
+ const n=g.s+g.o,sp=Math.round(g.s/n*100),op=100-sp;const w=v=>P13.anim?`style="width:0" data-w="${v}"`:`style="width:${v}%"`;
+ return `<div class="b13-res"><div class="b13-rl"><b>${esc(lbl)}</b>${sub?`<span>${esc(sub)}</span>`:''}<span class="b13-n">${n.toLocaleString()} responses</span></div>
+ <div class="b13-bar" role="img" aria-label="${esc(lbl)}: ${sp}% support, ${op}% oppose"><i class="s" ${w(sp)}></i><i class="o" ${w(op)}></i></div>
+ <div class="b13-pct"><span>Support <b>${sp}%</b></span><span>Oppose <b>${op}%</b></span></div></div>`;}
+function p13Html(i){const mine=S.votes[i.id]||null;const res=P13.id===i.id?P13.res:null;const W=+(TOWN&&TOWN.wards)||0;const tn=TN();const ward=b13Ward();
+ if(OWNHOST&&P13.id!==i.id)p13Load(i.id);
+ const btn=(k,l)=>`<button type="button" class="b13-pb${mine===k?' on':''}" data-p13="${k}" data-id="${esc(i.id)}" aria-pressed="${mine===k?'true':'false'}"${P13.busy?' disabled':''}>${l}</button>`;
+ let body='';
+ if(mine){
+  if(res){body=p13Bar('Verified residents',res.verified,'Address checked in '+tn)+p13Bar('All readers',res.all,'Anyone who answered');
+   if(W&&res.wards&&res.wards.length)body+=`<details class="b13-wards"${P13.wopen?' open':''}><summary>Ward breakdown <span>Verified residents, Wards 1 to ${W}</span></summary><div class="b13-wl">${res.wards.map(x=>{if(!x.shown)return `<div class="b13-wr"><span class="k">Ward ${x.ward}</span><span class="b13-wait">Not enough responses yet</span></div>`;const n=x.s+x.o,sp=Math.round(x.s/n*100);return `<div class="b13-wr"><span class="k">Ward ${x.ward}</span><div class="b13-bar sm" role="img" aria-label="Ward ${x.ward}: ${sp}% support"><i class="s" style="width:${sp}%"></i><i class="o" style="width:${100-sp}%"></i></div><span class="v">${sp}% <small>support</small></span></div>`;}).join('')}</div><p class="b13-fine">A ward's split shows from ${res.wardAt||10} verified responses, so a few neighbors can't be told apart. Wards from the U.S. Census Bureau's 2020 voting districts.</p></details>`;}
+  else body=`<p class="b13-wait">${OWNHOST?'Loading results…':'Results show here on agorri.com once enough people answer.'}</p>`;
+  if(!S.verified)body+=`<div class="b13-gate"><p><b>Your answer counts under All readers.</b> Verify your ${esc(tn)} street address so it also counts as a verified resident's${W?', in your ward':''}. Your address is never shown.</p><button type="button" class="b13-btn" data-v13>Verify address</button></div>`;
+  else if(W&&!ward&&OWNHOST&&res&&res.me&&!res.me.ward)body+=`<div class="b13-gate"><p><b>Add your ward.</b> Your address was checked before wards were added. Check it once more to count in the ward breakdown.</p><button type="button" class="b13-btn ghost" data-v13>Add my ward</button></div>`;}
+ else body=`<p class="b13-hint">Results show after you answer. Anyone can answer; verified residents are counted separately.</p>`;
+ if(P13.anim)requestAnimationFrame(()=>requestAnimationFrame(()=>{document.querySelectorAll('.b13-bar i[data-w]').forEach(el=>{el.style.width=el.dataset.w+'%';el.removeAttribute('data-w');});P13.anim=false;}));
+ return `<section class="b13-poll" aria-labelledby="b13-pq"><div class="b13-ph"><span class="b13-k">Resident poll</span><h3 id="b13-pq">Where do you stand on this?</h3></div>
+ <div class="b13-pbs" role="group" aria-label="Your answer">${btn('s','Support')}${btn('o','Oppose')}</div>${body}
+ <p class="b13-fine">Feedback from participants, not a binding vote.${mine?` <button type="button" class="b13-lk" data-p13note="${esc(i.id)}">Add a note to the discussion</button>`:''}</p></section>`;}
+
+/* the lead's facts: only what the record says. Cost shows when the issue carries one ("cost": {value, note, source}). */
+function b13Facts(x){const i=x.i,cells=[];
+ if(i.cost&&i.cost.value)cells.push(['Cost',i.cost.value,i.cost.note||'',i.cost.source&&i.cost.source.url]);
+ cells.push(['Where it stands',x.st.label,i.status&&i.status!==x.st.label?i.status:'']);
+ const nx=fpNext(i);const nd=fpTextDates(nx).filter(d=>d>=TODAY).sort()[0];
+ if(nx)cells.push([/\bvot/i.test(nx)?'Next vote':'Next step',nd?b13Mono(nd):'Pending',nd?nx:nx]);
+ return `<dl class="b13-facts">${cells.slice(0,3).map(c=>`<div><dt>${esc(c[0])}</dt><dd class="v">${c[3]?`<a href="${esc(c[3])}" target="_blank" rel="noopener">${esc(c[1])}</a>`:esc(c[1])}</dd>${c[2]?`<dd class="n">${esc(c[2])}</dd>`:''}</div>`).join('')}</dl>`;}
+
+/* Town Square: the decisions and residents' own posts, newest activity first. Never ranked by counts, and a count shows
+   only from five comments. A card opens its discussion in a drawer: reading is open to all, replying needs the check. */
+function b13Square(){const out=[];const last=list=>list.reduce((a,x)=>x.at>a?x.at:a,'');
+ (D.issues||[]).forEach(i=>{const c=tkFor('issue',i.id);const n=c.reduce((a,x)=>a+1+tkReplies(x.key).length,0);out.push({k:'Decision',topic:b13Topic(i.topic+' '+i.title),title:i.title,line:fpSent(i.summary,1),n,at:last(c)||'',open:JSON.stringify({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id})});});
+ tkTop().filter(x=>!x.ref&&/^(idea|question|argument)$/.test(x.kind)&&(x.title||x.body)).forEach(x=>{const n=tkReplies(x.key).length;out.push({k:x.kind==='idea'?'Resident idea':x.kind==='question'?'Resident question':'Resident post',topic:b13Topic((x.title||'')+' '+(x.body||'')+' '+(x.tag||'')),title:x.title||short(x.body),line:x.title?short(x.body):'',n,at:x.at,post:x.key});});
+ return out.sort((a,b)=>(b.at||'').localeCompare(a.at||''));}
+function b13SquareHtml(){const all=b13Square();const has=new Set(all.map(x=>x.topic).filter(Boolean));const chips=['All',...B13_TOPICS.map(t=>t[0]).filter(t=>has.has(t))];if(!chips.includes(P13.f))P13.f='All';
+ const list=P13.f==='All'?all:all.filter(x=>x.topic===P13.f);
+ return `<section class="b13-sq" aria-labelledby="b13-sqh"><div class="b13-sqhd"><div><span class="b13-k">Below the fold</span><h2 id="b13-sqh">Town Square</h2><p>${esc(TN())} residents on what the ${CW()} ${CWIS()} deciding. Anyone can read. Verified residents can reply.</p></div>
+ ${chips.length>2?`<div class="b13-chips" role="group" aria-label="Topic">${chips.map(c=>`<button type="button" data-b13f="${esc(c)}" class="${P13.f===c?'on':''}" aria-pressed="${P13.f===c?'true':'false'}">${esc(c)}</button>`).join('')}</div>`:''}</div>
+ <div class="b13-sqg">${list.slice(0,9).map(x=>`<button type="button" class="b13-dc" ${x.post?`data-b13post="${esc(x.post)}"`:`data-b13open="${esc(x.open)}"`}><span class="b13-dk">${esc(x.k)}${x.topic?' · '+esc(x.topic):''}</span><b>${esc(x.title)}</b>${x.line?`<span class="l">${esc(x.line)}</span>`:''}<span class="f">${x.n>=5?`<span class="b13-mono">${x.n} comments</span>`:'<span>Join the discussion</span>'}<span aria-hidden="true">→</span></span></button>`).join('')}</div>
+ <a class="b13-more" href="#talk">All of Talk →</a></section>`;}
+
+function pageHome13(){if(!WX.ok||WX.town!==TOWN.id)loadWX();const tn=TN();const A=(D&&D.about)||{};const CWT=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
+ const ISS=fpIssues();const lead=ISS[0];const rest=ISS.slice(1,5);const AL=fpAlerts();const M=upMeets(30);const nm=D.next_council_meeting;
+ const cm=M.find(m=>m.kind==='council')||(nm&&nm.date>=TODAY?{date:nm.date,time:nm.time||'',href:nm.url||nm.agenda_url||'#issues',ext:!!(nm.url||nm.agenda_url)}:null);
+ const strip=`<div class="b13-strip" role="region" aria-label="Today in ${esc(tn)}"><span class="b13-mono">${esc(b13Long(TODAY))}</span>
+  ${cm?`<a href="${esc(cm.href)}"${cm.ext?' target="_blank" rel="noopener"':''}><span class="b13-dot"></span>${esc(GB())} meets <b>${b13Until(cm.date)}</b> <span class="b13-mono">${b13Mono(cm.date)}${cm.time?' · '+esc(cm.time):''}</span></a>`:''}
+  ${AL.length?`<a href="${esc(AL[0].href)}"${AL[0].ext?' target="_blank" rel="noopener"':''} class="al"><span class="b13-tag red">${AL.length} alert${AL.length===1?'':'s'}</span>${esc(AL[0].t)}</a>`:`<span class="muted">No road or utility alerts posted</span>`}</div>`;
+ const mast=`<header class="b13-mast"><div><span class="b13-k">${esc(TOWN?townLabel(TOWN):tn)}</span><h1>${esc(tn)}</h1></div><p>What the ${CW()} ${CWIS()} deciding, in plain English. Every item links to its source.<span class="b13-mono">${A.as_of?'Updated '+esc(fmtDY(A.as_of)):''}${A.documents_used?' · '+Number(A.documents_used).toLocaleString()+' documents':''}</span></p></header>`;
+ const leadH=lead?`<article class="b13-lead"><div class="b13-kick"><span class="b13-k">The lead</span><span class="b13-tag ${/^(vote|hearing)$/.test(lead.st.k)?'red':/^(adopted)$/.test(lead.st.k)?'green':''}">${esc(lead.st.label)}</span>${lead.i.topic?`<span class="b13-mono">${esc(lead.i.topic)}</span>`:''}</div>
+  <h2><a href="#issue-${esc(lead.i.id)}">${esc(lead.i.title)}</a></h2><p class="b13-dek">${esc(fpSent(lead.i.summary,3))}</p>${b13Facts(lead)}
+  ${p13Html(lead.i)}<div class="b13-la"><a class="b13-more" href="#issue-${esc(lead.i.id)}">Read the full context and sources →</a>${itemBar({t:'issue',id:lead.i.id,label:lead.i.title,href:'#issue-'+lead.i.id})}</div></article>`:'';
+ const more=rest.length?`<section class="b13-also" aria-labelledby="b13-ah"><h2 class="b13-sh" id="b13-ah">Also being decided</h2>${rest.map(x=>{const nx=fpNext(x.i);return `<article><div class="b13-kick"><span class="b13-tag ${/^(vote|hearing)$/.test(x.st.k)?'red':x.st.k==='adopted'?'green':''}">${esc(x.st.label)}</span>${x.i.topic?`<span class="b13-mono">${esc(x.i.topic)}</span>`:''}</div><h3><a href="#issue-${esc(x.i.id)}">${esc(x.i.title)}</a></h3><p>${esc(fpSent(x.i.summary,1))}</p>${nx?`<p class="b13-nx"><span class="b13-mono">NEXT</span> ${esc(nx)}</p>`:''}</article>`;}).join('')}${ISS.length>rest.length+1?`<a class="b13-more" href="#issues">All ${ISS.length} decisions →</a>`:''}</section>`:'';
+ const alerts=`<section class="b13-rc" aria-labelledby="b13-alh"><h2 class="b13-sh" id="b13-alh">Operational &amp; road alerts</h2>${AL.length?`<ul class="b13-list">${AL.slice(0,5).map(a=>`<li><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}><span class="b13-mono">${a.now?'NOW':b13Mono(a.day)}</span><b>${esc(a.t)}</b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</a></li>`).join('')}</ul>`:`<p class="b13-hint">No road, parking, closure or utility notices are posted right now.</p>`}<a class="b13-more" href="#local">All ${CWT.toLowerCase()} notices →</a></section>`;
+ const hear=M.slice(0,5);const hearH=`<section class="b13-rc" aria-labelledby="b13-hh"><h2 class="b13-sh" id="b13-hh">Upcoming public hearings &amp; meetings</h2>${hear.length?`<ul class="b13-list b13-hl">${hear.map(m=>{const on=m.ref&&isInt(m.ref);return `<li><div class="b13-hd"><span class="b13-mono">${b13Mono(m.date)}${m.time?' · '+esc(m.time):''}</span><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}><b>${esc(m.short||m.body)}</b></a>${m.hook?`<span class="d">${mhHtml(m.hook,{bare:1})}</span>`:m.title?`<span class="d">${esc(mhShort(m.title,90))}</span>`:''}</div>${m.ref?`<button type="button" class="b13-al${on?' on':''}" data-a13="${esc(JSON.stringify(m.ref))}" aria-pressed="${on?'true':'false'}" aria-label="${on?'Alert on for':'Get an alert for'} ${esc(m.short||m.body)}">${on?'✓ Alert':'+ Alert'}</button>`:''}</li>`;}).join('')}</ul>`:`<p class="b13-hint">No public meetings are posted for the next 30 days.</p>`}<a class="b13-more" href="#events">All meetings and events →</a></section>`;
+ const ward=b13Ward();const W=+(TOWN&&TOWN.wards)||0;const m=S.mail||{};
+ const navy=`<section class="b13-navy" aria-labelledby="b13-nh"><span class="b13-k">Free for ${esc(tn)} residents</span><h2 id="b13-nh">${S.verified?'You are a verified resident':'Make your voice count'}</h2>
+  ${S.verified?`<p>${ward?`Ward ${ward}. `:''}Your Support and Oppose count as a verified resident's${W&&ward?' and show in your ward’s breakdown':''}, and you can reply in the Town Square.</p>${W&&!ward&&OWNHOST?'<button type="button" class="b13-btn light" data-v13>Add my ward</button>':''}`:`<p>Verify your street address once. Your answers then count as a verified resident's${W?', by ward':''}, and you can reply in the Town Square. Your address is never shown or stored.</p><button type="button" class="b13-btn light" data-v13>Verify my address</button>`}
+  <div class="b13-nm">${m.status==='on'?`<p>Email alerts are on for <b>${esc(m.email||'you')}</b>. Tap + Alert on any hearing to add it.</p>`:m.status==='pending'?`<p>Confirm the email we sent to <b>${esc(m.email||'you')}</b> to turn on alerts.</p>`:`<p>Get an email when a hearing or decision you follow changes, and a reminder the day before.</p><button type="button" class="b13-btn outline" data-mail="ask">Email me alerts</button>`}</div></section>`;
+ const mc=mapCard();
+ return `<div class="b13">${strip}${mast}<div class="b13-grid"><div class="b13-main">${TOWN.subtowns?`<div class="b13-pick">${subPicker()}</div>`:''}${leadH}</div><aside class="b13-rail" aria-label="Alerts, hearings and your status">${alerts}${hearH}${navy}${mc?`<div class="b13-map">${mc}</div>`:''}</aside><div class="b13-more2">${more}</div></div>${b13SquareHtml()}${foot()}</div>`;}
+
+/* Two-step address check for this layout. Step 1 finds the address and its ward without saving anything; step 2 picks the
+   public username and, if wanted, an email for alerts. Elsewhere the one-step check is unchanged. */
+var V13={step:1,addr:'',matched:'',ward:null,err:''};
+function openVerify13(){V13.err='';if(V13.step!==2)V13.step=1;v13Draw();}
+function v13Draw(){const tn=TN();const W=+(TOWN&&TOWN.wards)||0;const prev=document.activeElement;
+ const head=`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px"><span class="b13-k">Step ${V13.step} of 2</span><h2>${V13.step===1?`Your ${esc(tn)} street address`:'Confirm and finish'}</h2></div><button class="x" data-close aria-label="Close">×</button></div>
+ <ol class="b13-steps" aria-hidden="true"><li class="${V13.step>=1?'on':''}">Address${W?' and ward':''}</li><li class="${V13.step>=2?'on':''}">Confirm</li></ol>`;
+ const err=V13.err?`<p class="tkc-err" role="alert">${esc(V13.err)}</p>`:'';
+ const html=V13.step===1?`${head}<p class="muted">Anyone can read everything. Verifying lets your answers count as a verified resident's${W?' in your ward':''} and lets you reply.</p>
+  <form id="v13a" class="stack"><label for="v13addr">Street address</label><input id="v13addr" value="${esc(V13.addr)}" placeholder="Street address with the house number" autocomplete="street-address" required>${err}<button class="b13-btn" type="submit">${W?'Find my ward':'Check address'}</button></form>
+  <p class="b13-fine">Looked up with the U.S. Census Bureau's address service${W?', which also gives the ward (2020 voting districts)':''}. Agorri keeps only a scrambled fingerprint of the address${W?' and the ward number':''}, never the address.</p>`
+ :`${head}<div class="b13-match"><span class="b13-tag green">${V13.ward?'Ward '+V13.ward:'Inside '+esc(tn)}</span><span class="b13-mono">${esc(V13.matched||V13.addr)}</span><button type="button" class="b13-lk" data-v13back>Change</button></div>
+  <form id="v13b" class="stack"><label for="v13user">Public username</label><input id="v13user" value="${esc(S.username||'')}" placeholder="south_end_neighbor" autocomplete="nickname" required><span class="muted" style="font-size:13px">Other residents see this name. Your address never shows.</span>
+  ${S.mail&&S.mail.status==='on'?'':`<label for="v13mail">Email for alerts <span class="muted">(optional)</span></label><input id="v13mail" type="email" autocomplete="email" placeholder="you@example.com"><span class="muted" style="font-size:13px">We send one confirmation link. Nothing else is sent until you tap it.</span>`}
+  ${err}<button class="b13-btn" type="submit">Verify and finish</button></form>`;
+ openSheet(html);$('sheet').classList.add('b13s');const f=$(V13.step===1?'v13addr':'v13user');if(f)f.focus();}
+async function v13Step1(f){const btn=f.querySelector('[type=submit]');const addr=($('v13addr').value||'').trim();V13.addr=addr;
+ if(addr.length<5||!/\d/.test(addr)){V13.err='Enter your street address with the house number.';v13Draw();return;}
+ if(!OWNHOST){V13.matched=addr;V13.ward=null;V13.step=2;V13.err='';v13Draw();return;}
+ btn.disabled=true;btn.textContent='Checking with the Census Bureau…';
+ try{const r=await fetch('/api/verify',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,address:addr,preview:true})});const j=await r.json().catch(()=>({}));
+  if(!r.ok){V13.err=j.error||'Could not check that address. Try again in a minute.';v13Draw();return;}V13.matched=j.matched||addr;V13.ward=j.ward||null;V13.step=2;V13.err='';v13Draw();}
+ catch(e){V13.err='Couldn’t reach the address check. Check your connection and try again.';v13Draw();}}
+async function v13Step2(f){const btn=f.querySelector('[type=submit]');const user=($('v13user').value||'').trim();const em=$('v13mail')?($('v13mail').value||'').trim():'';btn.disabled=true;btn.textContent='Verifying…';
+ try{let ward=null;
+  if(OWNHOST){const u=user.replace(/\s+/g,'_');if(!/^[A-Za-z0-9_.-]{3,24}$/.test(u))throw new Error('Usernames are 3 to 24 letters, numbers, dots, dashes or underscores.');
+   const r=await fetch('/api/verify',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,address:V13.addr,username:u})});const j=await r.json().catch(()=>({}));
+   if(!r.ok)throw new Error(j.error||'Could not check that address. Try again in a minute.');tkSetResident({username:j.username,method:'address'});ward=j.ward||null;TALK.sig=null;tkApiLoad();}
+  else await tkVerify(V13.addr,user);
+  b13SetWard(ward);if(em)mailApi({action:'start',email:em,refs:mailStartRefs()}).then(j=>{if(j&&j.error)toast(j.error);});
+  const fn=pending;pending=null;V13.step=1;V13.addr='';closeSheet();if(P13.id)p13Load(P13.id,true);rerender();
+  toast((ward?`Verified: Ward ${ward}.`:'Address checked.')+(em?' Check your email for the confirmation link.':''));if(fn)fn();}
+ catch(e){V13.err=e.message||'Could not check that address.';v13Draw();}}
+document.addEventListener('submit',e=>{const f=e.target;if(!f||!f.id)return;if(f.id==='v13a'){e.preventDefault();e.stopImmediatePropagation();v13Step1(f);}else if(f.id==='v13b'){e.preventDefault();e.stopImmediatePropagation();v13Step2(f);}},true);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p13],[data-p13note],[data-v13],[data-v13back],[data-a13],[data-b13f],[data-b13open],[data-b13post]');if(!t)return;
+ if(t.dataset.p13){p13Vote(t.dataset.id,t.dataset.p13);return;}
+ if(t.dataset.p13note!==undefined){const i=(D.issues||[]).find(x=>x.id===t.dataset.p13note);if(i)openThread({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id});return;}
+ if(t.dataset.v13!==undefined){openVerify13();return;}
+ if(t.dataset.v13back!==undefined){V13.step=1;V13.err='';v13Draw();return;}
+ if(t.dataset.a13){let ref;try{ref=JSON.parse(t.dataset.a13);}catch(x){return;}const was=isInt(ref);toggleInt(ref);if(!was&&!mailOn()&&$('scrim').hidden)openMailSheet(ref);return;}
+ if(t.dataset.b13f){P13.f=t.dataset.b13f;rerender();return;}
+ if(t.dataset.b13open){try{openThread(JSON.parse(t.dataset.b13open));}catch(x){}return;}
+ if(t.dataset.b13post){const x=tkFind(t.dataset.b13post);if(!x)return;openSheet(`<div class="between" style="flex-wrap:nowrap;align-items:flex-start"><div class="stack" style="gap:2px;min-width:0"><span class="muted">${x.kind==='idea'?'Resident idea':x.kind==='question'?'Resident question':'Resident post'}</span><h2 style="font-size:18px;line-height:1.3">${esc(x.title||short(x.body))}</h2></div><button class="x" data-close aria-label="Close">×</button></div>${tkThreadList([x])}<p class="muted" style="font-size:13px">Tap Reply under the post to answer. Replying needs the address check.</p>`);b13Drawer();return;}});
+document.addEventListener('toggle',e=>{if(e.target&&e.target.classList&&e.target.classList.contains('b13-wards'))P13.wopen=e.target.open;},true);
+/* discussions open as a drawer from the right on this layout */
+function b13Drawer(){if(L13ON()){$('scrim').classList.add('drawer');$('sheet').classList.add('drawer');}}
+const LAYOUTS=[{id:'1',name:'Layout 1',note:'Current Home'},{id:'2',name:'Layout 2',note:'Section blocks'},{id:'3',name:'Layout 3',note:'One section per row'},{id:'4',name:'Layout 4',note:'At a glance: the numbers first'},{id:'5',name:'Layout 5',note:'The next two weeks, day by day'},{id:'6',name:'Layout 6',note:'Take action: ways to have a say'},{id:'7',name:'Layout 7',note:'Records first: see it, save it, share it'},{id:'8',name:'Layout 8',note:'First visit: three things to know, four places to go'},{id:'9',name:'Layout 9',note:'Talk first: the newest topics, ready for your comment'},{id:'11',name:'Layout 11',note:'Front page: decisions first, alerts and dates on the side'},{id:'12',name:'Layout 12',note:'Headlines: the news and what people are talking about'},{id:'13',name:'Layout 13',note:'Broadsheet: the lead decision, a resident poll, alerts and hearings'}];
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:'1';
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():l==='12'?pageHome12():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():l==='12'?pageHome12():l==='13'?pageHome13():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${mapCard()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
