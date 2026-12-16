@@ -1246,18 +1246,19 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 .hl-ch{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto}
 .hl-pick{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13.5px;text-align:left;cursor:pointer}
 .hl-pick:hover{border-color:var(--accent)}
-.hero2{position:relative;height:190px;border-radius:20px;overflow:hidden;background:var(--soft);box-shadow:var(--shadow)}
+.hero2{position:relative;height:230px;border-radius:20px;overflow:hidden;background:var(--soft);box-shadow:var(--shadow)}
 .hero2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
 .hero2-txt{position:absolute;left:24px;bottom:20px;z-index:1;color:#fff;display:flex;flex-direction:column;gap:2px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 .hero2-txt h1{color:#fff;font-size:30px;letter-spacing:-.01em}.hero2-txt span{font-size:14px;opacity:.92}
+.hero2-wx{font-size:14px;color:#fff;text-decoration:none;opacity:.95}.hero2-wx:hover{text-decoration:underline}.hhead-wx{font-size:14px;text-decoration:none}
 .hero2-fact{position:absolute;top:12px;right:12px;z-index:1;max-width:min(46%,400px);padding:7px 10px;border-radius:12px;background:rgba(0,0,0,.42);color:#fff;font-size:12.5px;line-height:1.38;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .hero2-fact b{font-weight:600}
 .hero2-fs{white-space:nowrap;opacity:.85}
 .hero2-fact a{color:#fff;text-decoration:underline;text-underline-offset:2px}
-@media (max-width:640px){.hero2-fact{top:8px;right:8px;left:8px;max-width:none;font-size:11px;padding:5px 8px;border-radius:10px}.hero2:has(.hero2-fact){height:200px}}
+@media (max-width:640px){.hero2-fact{top:8px;right:8px;left:8px;max-width:none;font-size:11px;padding:5px 8px;border-radius:10px}.hero2:has(.hero2-fact){height:226px}}
 .hero2-cr{position:absolute;right:12px;bottom:10px;z-index:1;font-size:10.5px;color:rgba(255,255,255,.85);text-decoration:none}.hero2-cr:hover{text-decoration:underline}
-@media (max-width:640px){.hero2{height:150px;border-radius:16px;margin:0 -4px}.hero2-txt{left:16px;bottom:16px}.hero2-txt h1{font-size:23px}.hero2-cr{bottom:auto;top:8px;right:10px}}
+@media (max-width:640px){.hero2{height:176px;border-radius:16px;margin:0 -4px}.hero2-txt{left:16px;bottom:16px}.hero2-txt h1{font-size:23px}.hero2-cr{bottom:auto;top:8px;right:10px}}
 .subpick{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .subpick-l{font-size:13px;font-weight:700;color:var(--ink2)}
 .subpick .seg button{font-weight:600}
@@ -3159,7 +3160,7 @@ const stNotYet=Y=>(Y||[]).length?`<section class="blk"><div class="sec"><h2>Not 
 
 /* The state photo header: the same hero a town Home opens on, fed by the place's photo in towns.json. */
 function stHero(){const P=TOWN&&TOWN.photo;if(!P||!P.src)return '';const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const u=w=>P.src.replace('{w}',w);
- return `<section class="hero2 st-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(TN())}</h1><span>${d}</span></div>${heroCr(P)}</section>`;}
+ return `<section class="hero2 st-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(TN())}</h1><span>${d}</span>${wxLine()}</div>${heroCr(P)}</section>`;}
 function stHome(){const X=ST(),C=X.control||{},I=D.issues||[],B=X.budget||{};const hero=stHero();
  const dates=(X.dates||[]).filter(d=>d.date>=TODAY).sort((a,b)=>a.date.localeCompare(b.date)),dec=stDecided();
  const CT=((LX&&LX.costs&&LX.costs.tiles)||[]).slice(0,3);const pl=stPlaces(),live=pl.filter(t=>t.status==='live'),soon=pl.filter(t=>t.status!=='live');
@@ -4560,7 +4561,7 @@ function issueTimelineOne(i){const yr=TODAY.slice(0,4);const rel=relYear(i.relat
  <div class="ols">${last.map(r=>`<div class="ol">${dateBox(r.date)}<span class="evt"><span style="font-weight:600">${esc((r.d&&r.d.title)||r.title||'')}</span><span class="muted">${esc([r.body,r.d&&r.d.outcome].filter(Boolean).join(' · '))}</span></span></div>`).join('')}</div></section>`;}
 
 /* ================= v39: daily-return Home (Today, Today's question, Your stuff, new since last visit). Classic Home stays at #home-classic. ================= */
-const TOWN_PT={portsmouth:[43.0718,-70.7626],nashua:[42.7654,-71.4676],'north-conway':[44.0536,-71.1283],'mount-washington-valley':[44.0536,-71.1283]};
+const TOWN_PT={portsmouth:[43.0718,-70.7626],nashua:[42.7654,-71.4676],'north-conway':[44.0536,-71.1283],'mount-washington-valley':[44.0536,-71.1283],'san-francisco':[37.7793,-122.4193],boston:[42.3601,-71.0589],'new-hampshire':[43.2081,-71.5376]};
 var WX={town:null,at:0,alerts:[],ok:false};
 var QX={id:null,res:null,busy:false};
 const addDays=(s,n)=>{const d=ld(s);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);};
@@ -4576,8 +4577,17 @@ function applyNavBadges(){const n=newCounts();[['issues',n.issues],['talk',n.tal
 var SEEN_ONCE={};const _route39=route;route=function(){if(TOWN&&!SEEN_ONCE[TOWN.id]){SEEN_ONCE[TOWN.id]=1;try{seenInit();}catch(e){}}if(TOWN&&TOWN.subtowns){const st=subTown();if(st&&S.ward!==govName(st)){S.ward=govName(st);}}_route39();try{if(TOWN&&TOWN.kind==='State'){navChrome();return;}applyNavBadges();hcSync();try{mapSync();}catch(e){}navChrome();subInject();valleyDeptInject();valleyBudgetInject();marketInject();numInject();if((location.hash||'')==='#where'){const w=document.getElementById('where-to-vote');if(w)setTimeout(()=>w.scrollIntoView({block:'start'}),0);}}catch(e){}};
 /* live text from outside sources (weather alerts, officials' posts, feed headlines) can carry an em dash; show a spaced hyphen instead */
 function noEm(s){return String(s==null?'':s).replace(/\s*\u2014\s*/g,' - ');}
+/* ---- current conditions for the Home banner: the National Weather Service's hourly forecast for this hour ---- */
+var WXN={};
+async function loadWXNow(id){const pt=TOWN_PT[id];if(!pt)return;const c=WXN[id];if(c&&(c.busy||Date.now()-c.at<20*60e3))return;WXN[id]={...(c||{}),busy:true,at:Date.now()};
+ try{const h={headers:{accept:'application/geo+json'}};let u=c&&c.hourly;if(!u){const r=await fetch(`https://api.weather.gov/points/${pt[0]},${pt[1]}`,h);if(!r.ok)throw 0;const j=await r.json();u=j.properties&&j.properties.forecastHourly;if(!u)throw 0;}
+  const r2=await fetch(u,h);if(!r2.ok)throw 0;const j2=await r2.json();const now=Date.now();const p=((j2.properties&&j2.properties.periods)||[]).find(x=>new Date(x.endTime).getTime()>now);if(!p)throw 0;
+  WXN[id]={at:Date.now(),busy:false,hourly:u,t:p.temperature,unit:p.temperatureUnit||'F',sky:noEm(p.shortForecast||''),url:`https://forecast.weather.gov/MapClick.php?lat=${pt[0]}&lon=${pt[1]}`};
+  if(TOWN&&TOWN.id===id&&((location.hash||'#home').slice(1)||'home')==='home'&&$('scrim').hidden&&!tkTyping())rerender();}catch(e){WXN[id]={...(WXN[id]||{}),busy:false};}}
+function wxLine(cls){const id=TOWN&&TOWN.id;if(!id||!TOWN_PT[id])return '';const w=WXN[id];if(!w||w.busy&&w.t==null){loadWXNow(id);}if(!w||w.t==null)return '';
+ return `<a class="${cls||'hero2-wx'}" href="${esc(w.url)}" target="_blank" rel="noopener" title="National Weather Service forecast for this hour">${esc(String(w.t))}°${esc(w.unit)}${w.sky?', '+esc(w.sky):''}</a>`;}
 /* ---- weather alerts from the National Weather Service ---- */
-async function loadWX(){if(!TOWN||!TOWN_PT[TOWN.id])return;if(WX.town===TOWN.id&&Date.now()-WX.at<15*60e3)return;WX.town=TOWN.id;WX.at=Date.now();
+async function loadWX(){if(!TOWN||!TOWN_PT[TOWN.id])return;if(WX.town===TOWN.id&&Date.now()-WX.at<15*60e3)return;WX.town=TOWN.id;WX.at=Date.now();loadWXNow(TOWN.id);
  try{const [la,lo]=TOWN_PT[TOWN.id];const r=await fetch(`https://api.weather.gov/alerts/active?point=${la},${lo}`,{headers:{accept:'application/geo+json'}});if(!r.ok)throw 0;const j=await r.json();
   WX.alerts=(j.features||[]).map(f=>f.properties||{}).filter(p=>p.event&&p.status==='Actual').map(p=>({event:p.event,headline:noEm(p.headline||p.event),ends:p.ends||p.expires,url:'https://forecast.weather.gov/MapClick.php?lat='+la+'&lon='+lo}));WX.ok=true;
   if(((location.hash||'#home').slice(1)||'home')==='home'&&$('scrim').hidden&&!tkTyping())rerender();}catch(e){WX.ok=false;}}
@@ -4797,9 +4807,9 @@ function heroCr(P){const f=todayFact();const cr=`Photo: ${esc(P.author||'')}, ${
  const pc=P.credit===false||!P.page?'':` · <a class="hero2-pl" href="${esc(P.page)}" target="_blank" rel="noopener" title="${cr}" aria-label="${cr}">Photo</a>`;
  return `<div class="hero2-fact"><b>Did you know?</b> ${esc(f.text)} <span class="hero2-fs">${f.source&&f.source.url?`<a href="${esc(f.source.url)}" target="_blank" rel="noopener" title="${esc(f.source.label||'Source')}">Source</a>`:''}${pc}</span></div>`;}
 function heroHead(hi){const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const P=TOWN&&TOWN.photo;
- const PN=TOWN?TOWN.name:TN();if(!P||!P.src)return `<section class="between hhead"><div class="stack" style="gap:2px"><h1>${hi}, ${PN}</h1><span class="muted">${d}</span></div></section>`;
+ const PN=TOWN?TOWN.name:TN();if(!P||!P.src)return `<section class="between hhead"><div class="stack" style="gap:2px"><h1>${hi}, ${PN}</h1><span class="muted">${d}</span>${wxLine('hhead-wx muted')}</div></section>`;
  const u=w=>P.src.replace('{w}',w);
- return `<section class="hero2"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${hi}, ${PN}</h1><span>${d}</span></div>${heroCr(P)}</section>`;}
+ return `<section class="hero2"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${hi}, ${PN}</h1><span>${d}</span>${wxLine()}</div>${heroCr(P)}</section>`;}
 const ISTOWN=()=>!!(TOWN&&TOWN.kind==='Town');
 const ELEC=()=>(D&&D.town&&D.town.turnoutLabel)||'November 2025 city election';
 /* ---- Explore: one compact grid of doors into the rest of the site (replaces the number tiles, the decisions preview, the residents preview and Your stuff on Home) ---- */
@@ -6390,7 +6400,7 @@ function d9Latest(){const all=(window.TALK&&TALK.ready)?tkVisible().filter(x=>(x
 function d9Mail(){return `<section class="d9-sec d9-mail" aria-label="Email updates">${mailOn()?mailLine():`<div class="mailline">${MAIL_IC}<button type="button" class="linkish" data-mail="ask">Get an email when something you follow changes</button></div>`}</section>`;}
 function d9Head(){const P=TOWN&&TOWN.photo;const d=ld(TODAY).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const t=`What's new in ${TN()}`;
  if(!P||!P.src)return `<section class="between hhead"><div class="stack" style="gap:2px"><h1>${esc(t)}</h1><span class="muted">${d}</span></div></section>`;const u=w=>P.src.replace('{w}',w);
- return `<section class="hero2 d9-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(t)}</h1><span>${d}</span></div>${heroCr(P)}</section>`;}
+ return `<section class="hero2 d9-hero"><img src="${esc(u(960))}" srcset="${esc(u(960))} 960w, ${esc(u(1920))} 1920w" sizes="(max-width:900px) 100vw, 900px" alt="${esc(P.alt||'')}" style="object-position:${esc(P.pos||'50% 50%')}" decoding="async" fetchpriority="high"><div class="hero2-txt"><h1>${esc(t)}</h1><span>${d}</span>${wxLine()}</div>${heroCr(P)}</section>`;}
 function pageHome9(){if(!WX.ok||WX.town!==TOWN.id)loadWX();
  /* the box to say something sits at the top of the column, so the question card drops its own copy of it */
  const ask=askCard().replace(/<form class="tkc[\s\S]*?<\/form>/,'');
