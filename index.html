@@ -1251,6 +1251,8 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 .hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
 .hero2-txt{position:absolute;left:24px;bottom:20px;z-index:1;color:#fff;display:flex;flex-direction:column;gap:2px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 .hero2-txt h1{color:#fff;font-size:30px;letter-spacing:-.01em}.hero2-txt span{font-size:14px;opacity:.92}
+.fp-mast-hero .hero2{margin:0 0 12px}
+.fp-mast-hero .hero2-txt h1{color:#fff;font-size:clamp(1.6rem,3vw,2.3rem)}
 .hero2-wx{font-size:14px;color:#fff;text-decoration:none;opacity:.95}.hero2-wx:hover{text-decoration:underline}.hhead-wx{font-size:14px;text-decoration:none}
 .hero2-fact{position:absolute;top:12px;right:12px;z-index:1;max-width:min(46%,400px);padding:7px 10px;border-radius:12px;background:rgba(0,0,0,.42);color:#fff;font-size:12.5px;line-height:1.38;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .hero2-fact b{font-weight:600}
@@ -5038,7 +5040,7 @@ function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=
  const ISS=fpIssues();const q=todaysQ();let lead=q?ISS.find(x=>x.i.id===q.issue):null;const useQ=!!lead;if(!lead)lead=ISS[0];const rest=ISS.filter(x=>x!==lead).slice(0,4);
  const AL=fpAlerts(),CV=fpCivic(),AT=fpAround();const CW=ISTOWN()||(TOWN&&TOWN.subtowns)?'Town':'City';
  const alist=AL.slice(0,3).map(a=>`<li><b><a href="${esc(a.href)}"${a.ext?' target="_blank" rel="noopener"':''}>${esc(a.t)}</a></b>${a.d?`<span class="d">${esc(a.d)}</span>`:''}</li>`).join('');const amore=`<a class="fp-more" href="#local">${AL.length>3?`View all ${AL.length} alerts`:`All ${CW.toLowerCase()} notices`} →</a>`;
- const mast=`<header class="fp-mast"><h1>Government you can see.<br>A voice they can count.</h1><p class="fp-proof">${esc(TOWN?townLabel(TOWN):tn)}${A.documents_used?` · Built from ${Number(A.documents_used).toLocaleString()} ${esc(tn)} documents`:''} · Independent civic reporting</p>${A.as_of?`<p class="fp-upd">Updated ${fmtDY(A.as_of)}</p>`:''}</header>`;
+ const hr11=new Date().getHours();const mast=`<header class="fp-mast fp-mast-hero">${heroHead(hr11<12?'Good morning':hr11<17?'Good afternoon':'Good evening')}<p class="fp-proof">${esc(TOWN?townLabel(TOWN):tn)}${A.documents_used?` · Built from ${Number(A.documents_used).toLocaleString()} ${esc(tn)} documents`:''} · Independent civic reporting</p>${A.as_of?`<p class="fp-upd">Updated ${fmtDY(A.as_of)}</p>`:''}</header>`;
  const abar=AL.length?`<div class="fp-alertbar" id="fp-abar"><button type="button" data-fpalerts aria-expanded="false" aria-controls="fp-alist">${fpI('warn')}<span><b>${CW} &amp; roads:</b> ${AL.length} active alert${AL.length===1?'':'s'}</span><u>View →</u></button><ul class="fp-list" id="fp-alist">${alist}</ul>${amore}</div>`:'';
  const dec=lead?`<section class="fp-dec" aria-labelledby="fp-dh"><h2 class="fp-k" id="fp-dh"><span class="dot"></span>Active ${esc(tn)} decisions</h2>
   <article class="fp-card fp-lead"><div class="fp-meta">${fpBadge(lead.st)}${fpNext(lead.i)?`<span>${esc(fpNext(lead.i))}</span>`:''}</div><h2><a href="#issue-${esc(lead.i.id)}">${esc(lead.i.title)}</a></h2><p class="fp-sum">${esc(fpSent(lead.i.summary,3))}</p>${fpPoll(lead.i,useQ?q:null)}</article>
@@ -5051,6 +5053,7 @@ function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=
  return `<div class="f11"><div class="fp-main"><div class="fp-left">${mast}${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
  <section class="fp-band" aria-labelledby="fp-rh"><h2 class="fp-k" id="fp-rh"><span class="dot"></span>Evergreen records</h2>${fpRecCards(false)}</section>
  ${AT.length?`<section class="fp-band" aria-labelledby="fp-ah"><h2 class="fp-k" id="fp-ah"><span class="dot"></span>Around Town <small>Local news, openings &amp; events</small></h2><div class="fp-rows">${AT.map(x=>`<a class="fp-row" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="t">${esc(x.t)}</span><span class="fp-pill">${esc(x.pill)}</span></a>`).join('')}</div><a class="fp-more" href="#local">View all community news →</a></section>`:''}
+ <section class="fp-band fp-blocks" aria-labelledby="fp-xh"><h2 class="fp-k" id="fp-xh"><span class="dot"></span>Explore ${esc(tn)} <small>Every section at a glance</small></h2>${sectionBlocks()}</section>
  ${fpFoot()}</div>`;}
 function pageRecords11(){return `<div class="fp-page"><section><h1>Records</h1><p class="lead">${esc(TN())}'s public record. Every item links to its source.</p></section>${fpRecCards(true)}${foot()}</div>`;}
 function pageAbout(){const A=(D&&TLIVE()&&D.about)||null;const tn=TN();const un=TLIVE()&&D?unsureItems().length:0;
