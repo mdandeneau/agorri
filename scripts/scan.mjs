@@ -171,7 +171,7 @@ for (const t of towns) {
         if (app.querySelectorAll('.fp-alerts .fp-list > li').length > 3) out.push('more than three alerts in the side rail');
         if (app.querySelectorAll('.fp-civic .fp-list > li').length > 5) out.push('more than five civic dates');
         if (app.querySelectorAll('.fp-row').length > 6) out.push('more than six Around Town rows');
-        if (app.querySelectorAll('.fp-recs .fp-rec').length !== 4) out.push(app.querySelectorAll('.fp-recs .fp-rec').length + ' record cards; the band holds four');
+        if (!app.querySelector('.fp-events')) out.push('no events scroller');
         const lane = sel => [...app.querySelectorAll(sel)].map(e => e.textContent.trim().toLowerCase()); const seen = new Map();
         [lane('.fp-lead h2, .fp-sec h3'), lane('.fp-alerts .fp-list b'), lane('.fp-civic .fp-list b'), lane('.fp-row .t')].forEach((L, k) => L.forEach(x => { if (seen.has(x) && seen.get(x) !== k) out.push('the same item is in two lanes: "' + x.slice(0, 60) + '"'); seen.set(x, k); }));
         if (document.documentElement.scrollWidth - innerWidth > 0) out.push('the page is wider than the screen');

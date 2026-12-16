@@ -1253,6 +1253,7 @@ a.agm-line:hover .agm-t b{color:var(--accent)}
 .hero2-txt h1{color:#fff;font-size:30px;letter-spacing:-.01em}.hero2-txt span{font-size:14px;opacity:.92}
 .fp-mast-hero .hero2{margin:0 0 12px}
 .fp-mast-hero .hero2-txt h1{color:#fff;font-size:clamp(1.6rem,3vw,2.3rem)}
+@media (max-width:640px){.fp-mast-hero .hero2,.fp-mast-hero .hero2:has(.hero2-fact){height:184px;margin-bottom:8px}.fp-mast-hero .hero2-fact{font-size:10.5px;line-height:1.3}.fp-mast-hero .hero2-txt{bottom:12px}.fp-mast-hero .hero2-txt span,.fp-mast-hero .hero2-wx{font-size:12.5px}}
 .hero2-wx{font-size:14px;color:#fff;text-decoration:none;opacity:.95}.hero2-wx:hover{text-decoration:underline}.hhead-wx{font-size:14px;text-decoration:none}
 .hero2-fact{position:absolute;top:12px;right:12px;z-index:1;max-width:min(46%,400px);padding:7px 10px;border-radius:12px;background:rgba(0,0,0,.42);color:#fff;font-size:12.5px;line-height:1.38;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .hero2-fact b{font-weight:600}
@@ -2137,8 +2138,8 @@ a.st-t:hover{color:var(--accent)}
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/newsreader-latin-wght-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2')}
 .fp-h[hidden]{display:none}
-body.l11{--bg:#FAF9F5;--surface:#FFFFFF;--soft:#F3F0E8;--line:#E4DFD4;--ink:#12233B;--ink2:#2B3440;--muted:#636973;--accent:#26466D;--accent-ink:#FFFFFF;--accent-soft:#EEF1F5;--accent-soft-ink:#26466D;--shadow:0 0 0 1px #E4DFD4;
- --fp-navy:#12233B;--fp-navy-ink:#FFFFFF;--fp-vote:#A93B2C;--fp-adopted:#26466D;--fp-study:#6B5E4C;--fp-badge-ink:#FFFFFF;
+body.l11{--bg:#F4F6F9;--surface:#FFFFFF;--soft:#EEF1F5;--line:#DDE2E9;--ink:#12233B;--ink2:#2B3440;--muted:#636973;--accent:#26466D;--accent-ink:#FFFFFF;--accent-soft:#EEF1F5;--accent-soft-ink:#26466D;--shadow:0 0 0 1px #DDE2E9;
+ --fp-navy:#12233B;--fp-navy-ink:#FFFFFF;--fp-vote:#A93B2C;--fp-adopted:#26466D;--fp-study:#586474;--fp-badge-ink:#FFFFFF;
  --fp-serif:'Newsreader','Source Serif 4',Lora,Georgia,'Times New Roman',serif;--fp-sans:'Inter','Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
  --frame:1200px;--sidew:0px;font-family:var(--fp-sans);background:var(--bg)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body.l11{--bg:inherit;--surface:inherit;--soft:inherit;--line:inherit;--ink:inherit;--ink2:inherit;--muted:inherit;--accent:inherit;--accent-ink:inherit;--accent-soft:inherit;--accent-soft-ink:inherit;--shadow:inherit;--fp-navy:#E4E6EB;--fp-navy-ink:#18191A;--fp-vote:#E0705F;--fp-adopted:#8FB0DA;--fp-study:#B9AC98;--fp-badge-ink:#18191A}}
@@ -5030,7 +5031,7 @@ function fpRecCards(all){const T=ISTOWN()||!!(TOWN&&TOWN.subtowns);let B=null;tr
   ['housing','Housing Market',`Median sale price and recent sales${has('construction')?', and what is being built':''}.`],
   ['officials',T?'Town Officials':'City Officials',`${C.length?C.length+' '+((D.town&&D.town.members)||'members')+': how':'How'} they vote, attendance and how to reach them.`],
   ['record','Meeting Record',`Every ${GB()} decision${A.records_from?' since '+fmtDY(A.records_from):''}, each meeting linked to its source.`]];
- if(all){c.push(['beyond','County, State, Federal',`Who represents ${TN()} beyond ${T?'town hall':'City Hall'}.`]);if(has('construction'))c.push(['construction','New Construction','What is being built, and the permits behind it.']);c.push(['around','Board Cases','Planning, zoning and historic district cases, street by street.']);}
+ if(all){c.push(['beyond','County, State, Federal',`Who represents ${TN()} beyond ${T?'town hall':'City Hall'}.`]);if(has('construction'))c.push(['construction','New Construction','What is being built, and the permits behind it.']);c.push(['around','Board Cases','Planning, zoning and historic district cases, street by street.']);c.push(['map','Map','Meetings, projects, notices and events on one map of '+TN()+'.']);c.push(['town','Voters',`Registered voters and turnout by ${wd()}, and where to vote.`]);c.push(['issues','Decisions','Every issue being decided, where it stands and what comes next.']);if(LX&&LX.safety)c.push(['safety','Police & Fire','Calls, crime trends and fire statistics, with no names.']);if(has('cand'))c.push(['election','Elections','Results race by race, the candidates and where to vote.']);}
  return `<div class="fp-recs">${c.map(x=>`<a class="fp-card fp-rec" href="#${x[0]}"><b>${esc(x[1])}</b><span>${esc(x[2])}</span></a>`).join('')}</div>`;}
 function fpDigest(){return S.digest?`<p><b>Subscribed.</b> Next: ${nextSunday()}.</p>`:`<form id="dform" class="fp-df"><input id="demail" type="email" required autocomplete="email" placeholder="Enter your email address" aria-label="Email address"><button class="fp-btn" type="submit">Subscribe</button></form>`;}
 function fpFoot(o){const st=TOWN?townLabel(TOWN):'';return `<footer class="fp-foot">${FPHOME||(o&&o.noDigest)?'':S.digest?`<span><b>Sunday digest:</b> subscribed. Next: ${nextSunday()}.</span>`:`<span><b>Sunday digest.</b> One email a week.</span>${fpDigest()}`}
@@ -5051,9 +5052,9 @@ function pageHome11(){FPHOME=true;if(!WX.ok||WX.town!==TOWN.id)loadWX();const A=
   ${CV.length?`<section class="fp-card fp-rc fp-civic"><h2 class="fp-k">${fpI('cal')}Next civic dates</h2><ul class="fp-list">${CV.map(m=>`<li><span class="h"><span class="fp-dt">${fpDay(m.date)}${m.time?' · '+m.time:''}</span><b><a href="${esc(m.href)}"${m.ext?' target="_blank" rel="noopener"':''}>${esc(m.t)}</a></b></span>${m.hk?`<span class="d">${mhHtml(m.hk,{bare:1})}</span>`:m.d?`<span class="d">${esc(m.d)}</span>`:''}</li>`).join('')}</ul><a class="fp-more" href="#events">All meetings and events →</a></section>`:''}${mapCard().replace('class="card mp-card"','class="fp-card fp-rc mp-card mp-fp"')}
   <section class="fp-card fp-rc fp-digest" id="fp-digest"><h2 class="fp-k">${fpI('mail')}Sunday digest</h2><p>${esc(tn)}'s decisions in plain English, every Sunday morning.</p>${fpDigest()}${S.digest?'':'<p class="fp-fine">One email a week. No spam.</p>'}</section></aside>`;
  return `<div class="f11"><div class="fp-main"><div class="fp-left">${mast}${TOWN.subtowns?`<div class="fp-pick">${subPicker()}</div>`:''}${abar}${dec}</div>${rail}</div>
- <section class="fp-band" aria-labelledby="fp-rh"><h2 class="fp-k" id="fp-rh"><span class="dot"></span>Evergreen records</h2>${fpRecCards(false)}</section>
+ <section class="fp-band fp-events" aria-label="Events and dates coming up">${comingStrip()}</section>
  ${AT.length?`<section class="fp-band" aria-labelledby="fp-ah"><h2 class="fp-k" id="fp-ah"><span class="dot"></span>Around Town <small>Local news, openings &amp; events</small></h2><div class="fp-rows">${AT.map(x=>`<a class="fp-row" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span class="t">${esc(x.t)}</span><span class="fp-pill">${esc(x.pill)}</span></a>`).join('')}</div><a class="fp-more" href="#local">View all community news →</a></section>`:''}
- <section class="fp-band fp-blocks" aria-labelledby="fp-xh"><h2 class="fp-k" id="fp-xh"><span class="dot"></span>Explore ${esc(tn)} <small>Every section at a glance</small></h2>${sectionBlocks()}</section>
+ <section class="fp-band fp-blocks" aria-label="Every section of the site">${sectionBlocks()}</section>
  ${fpFoot()}</div>`;}
 function pageRecords11(){return `<div class="fp-page"><section><h1>Records</h1><p class="lead">${esc(TN())}'s public record. Every item links to its source.</p></section>${fpRecCards(true)}${foot()}</div>`;}
 function pageAbout(){const A=(D&&TLIVE()&&D.about)||null;const tn=TN();const un=TLIVE()&&D?unsureItems().length:0;
