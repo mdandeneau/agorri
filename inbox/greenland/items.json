@@ -1,18 +1,30 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "greenland",
- "updated": "2026-12-16T02:57:38.004Z",
+ "updated": "2026-12-16T17:58:05.762Z",
  "sources": {
   "agenda-center": {
    "ok": true,
-   "found": 134,
-   "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 557
+   "found": 135,
+   "new": 1,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 1621
   }
  },
  "notes": [],
  "items": [
+  {
+   "key": "agenda-center:eddad2d589b1",
+   "source": "agenda-center",
+   "kind": "meeting-doc",
+   "title": "Minutes: Agenda: _12142026-153",
+   "url": "https://www.greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_12142026-153",
+   "date": "2026-12-14",
+   "doc": "minutes",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "text": "inbox/greenland/docs/eddad2d589b1.txt"
+  },
   {
    "key": "agenda-center:0d9bd3b7f071",
    "source": "agenda-center",

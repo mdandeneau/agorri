@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "durham",
- "updated": "2026-12-16T02:57:38.004Z",
+ "updated": "2026-12-16T17:58:05.762Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 9014
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 9151
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 2234
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 2222
   }
  },
  "notes": [],
@@ -90,7 +90,7 @@
    "date": "2026-12-07",
    "detail": "Zoning Board of Adjustment Regular Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:7b5022f82e72",

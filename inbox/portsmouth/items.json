@@ -1,63 +1,63 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "portsmouth",
- "updated": "2026-12-16T02:57:38.004Z",
+ "updated": "2026-12-16T17:58:05.762Z",
  "sources": {
   "city-news": {
    "ok": true,
    "found": 10,
-   "new": 2,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 267
+   "new": 0,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 167
   },
   "police-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 1474
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 1854
   },
   "fire-news": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 1558
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 1358
   },
   "police-logs": {
    "ok": true,
    "found": 14,
-   "new": 1,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 1509
+   "new": 0,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 3318
   },
   "meetings": {
    "ok": true,
-   "found": 18,
+   "found": 14,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 4619
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 3671
   },
   "meetings-archive": {
    "ok": true,
-   "found": 36,
-   "new": 5,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 1802
+   "found": 37,
+   "new": 2,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 1004
   },
   "council": {
    "ok": true,
    "found": 32,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 2336
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 2960
   },
   "surplus-sales": {
    "ok": true,
    "found": 1,
    "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 1836
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 1450
   }
  },
  "notes": [],
@@ -73,6 +73,18 @@
    "packet": true,
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
+  },
+  {
+   "key": "meetings-archive:5d20f4a914d6",
+   "source": "meetings-archive",
+   "kind": "meeting-doc",
+   "title": "Agenda: Agenda 12-16-26 - Trustees Meeting.pdf",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Trustees%20of%20the%20Trust%20Funds/Agenda%2012-16-26%20-%20Trustees%20Meeting.pdf",
+   "date": "2026-12-16",
+   "doc": "agenda",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "text": "inbox/portsmouth/docs/5d20f4a914d6.txt"
   },
   {
    "key": "city-news:252eff19b3fa",
@@ -149,6 +161,18 @@
    "detail": "Market Russell Intersection bmmurphy Thu, 12/10/2026 - 14:31 Department City The Market Street and Russell Street intersection improvement project has long been included in both the City’s Capital Improvement Plan and the NHDOT Ten-Year Plan. Recently completed and ongoing development nearby is expected to significantly increase traffic at this key gateway to downtown in the coming years. The project will proceed through four phases: Engineering Study, Preliminary Design, Final Design, and Construction. The City recently retained BETA Group, Inc. to commence the Engineering Study phase and ide",
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
+  },
+  {
+   "key": "meetings-archive:b9c3c6d9156e",
+   "source": "meetings-archive",
+   "kind": "meeting-doc",
+   "title": "Draft Minutes 11.18.2026",
+   "url": "https://files.portsmouthnh.gov/agendas/2026/Trustees%20of%20the%20Trust%20Funds/11-18-26%20Minutes%20-Trustees%20of%20Trust%20Funds%20Draft.pdf",
+   "date": "2026-11-18",
+   "doc": "minutes",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "text": "inbox/portsmouth/docs/b9c3c6d9156e.txt"
   },
   {
    "key": "meetings:613a53315189",

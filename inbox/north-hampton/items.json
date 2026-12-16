@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "north-hampton",
- "updated": "2026-12-16T02:57:38.004Z",
+ "updated": "2026-12-16T17:58:05.762Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 6016
+   "found": 31,
+   "new": 1,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 6610
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 1,
-   "checked": "2026-12-16T02:57:38.004Z",
-   "ms": 7418
+   "new": 0,
+   "checked": "2026-12-16T17:58:05.762Z",
+   "ms": 5058
   }
  },
  "notes": [
@@ -23,6 +23,18 @@
   "no text in https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-590 (scanned image?)"
  ],
  "items": [
+  {
+   "key": "town-feeds:2cfd93fa66f7",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "Select Board Workshop Agenda",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/620",
+   "date": "2026-12-15",
+   "detail": "Select Board Workshop Agenda",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
   {
    "key": "agenda-center:b06f514bbd16",
    "source": "agenda-center",
@@ -45,7 +57,7 @@
    "date": "2026-12-14",
    "detail": "Little Boar's Head Planning Board Agenda",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:e64a6476320b",
@@ -69,7 +81,7 @@
    "date": "2026-12-11",
    "detail": "Library Trustees Notice of Quorum",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:cf5fbea995d2",
@@ -81,7 +93,7 @@
    "date": "2026-12-11",
    "detail": "Select Board Meeting Agenda",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:0a5f58e08f34",
@@ -117,7 +129,7 @@
    "date": "2026-11-04",
    "detail": "Event date: December 24, 2026 Event Time: 12:00 PM - 11:59 PM Location: North Hampton, NH 03862",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:3eee69941b0c",
@@ -129,7 +141,7 @@
    "date": "2026-10-27",
    "detail": "Event date: December 25, 2026 Event Time: 07:00 AM - 11:59 PM Location: North Hampton, NH 03862",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:4d0155b0cd15",
@@ -187,6 +199,18 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "key": "town-feeds:fd0a260fd900",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "Budget Committee Meeting",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/530",
+   "date": "2026-12-15",
+   "detail": "Budget Committee Meeting Update: Minutes added or updated",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "key": "town-feeds:e9cdcfffac81",
    "source": "town-feeds",
    "kind": "notice",
@@ -196,7 +220,7 @@
    "date": "2026-12-10",
    "detail": "Little Boar's Head Commissioners Meeting",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:56ea57baba51",
@@ -208,19 +232,7 @@
    "date": "2026-12-10",
    "detail": "ZBA Meeting Agenda",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-15"
-  },
-  {
-   "key": "town-feeds:fd0a260fd900",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "agenda",
-   "title": "Budget Committee Meeting",
-   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/530",
-   "date": "2026-12-09",
-   "detail": "Budget Committee Meeting",
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:aa6838fda9f8",
@@ -232,7 +244,7 @@
    "date": "2026-12-09",
    "detail": "Little Boar's Head Planning Board: Zoning Ordinance Working Group — Work Session",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:8d83e86d53e6",
@@ -256,7 +268,7 @@
    "date": "2026-12-08",
    "detail": "ZBA Public Hearing Notice",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:40a9db9569c5",
@@ -280,7 +292,7 @@
    "date": "2026-12-07",
    "detail": "ZBA Agenda Update: Minutes added or updated",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:371f674fbad6",
@@ -304,7 +316,7 @@
    "date": "2026-12-07",
    "detail": "Library Trustees Meeting Agenda",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:22c848b60226",
@@ -316,7 +328,7 @@
    "date": "2026-12-07",
    "detail": "Section 401 Accessory Dwelling Unit Addendum to 12/15/2026",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:bed995550e85",
@@ -363,7 +375,7 @@
    "date": "2026-12-09",
    "detail": "Budget Committee Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:ef86274c168b",
@@ -399,7 +411,7 @@
    "date": "2026-12-04",
    "detail": "Notice of Quorum",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:353d1763c212",
@@ -435,7 +447,7 @@
    "date": "2026-12-10",
    "detail": "Event date: December 17, 2026 Event Time: 06:00 PM - 11:59 PM Location: North Hampton Town Hall 231 Atlantic Avenue North Hampton, NH 03862",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:a1956f4f5f28",
@@ -471,7 +483,7 @@
    "date": "2026-12-11",
    "detail": "Recreation Commission Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:75294d197823",
@@ -682,10 +694,10 @@
    "feed": "agenda",
    "title": "Budget Committee Meeting Agenda",
    "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/602",
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "detail": "Budget Committee Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:3149c36d6e1d",
@@ -745,7 +757,7 @@
    "date": "2026-12-08",
    "detail": "Water Commission Meeting Agenda - CANCELLED",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:05479a31f853",
@@ -769,7 +781,7 @@
    "date": "2026-11-21",
    "detail": "Previous email and text notification subscriptions did not transfer. To continue receiving Town and Village District updates, you'll need to create an account and subscribe again.",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:ff86d753878d",
@@ -832,6 +844,18 @@
    "lastSeen": "2026-12-03"
   },
   {
+   "key": "town-feeds:e453dd9b4043",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "Budget Committee Meeting",
+   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/526",
+   "date": "2026-12-15",
+   "detail": "Budget Committee Meeting Update: Minutes added or updated",
+   "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "key": "town-feeds:14653958fb8c",
    "source": "town-feeds",
    "kind": "notice",
@@ -862,18 +886,6 @@
    "feed": "agenda",
    "title": "Budget Committee Meeting",
    "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/492",
-   "date": "2026-11-19",
-   "detail": "Budget Committee Meeting Update: Minutes added or updated",
-   "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03"
-  },
-  {
-   "key": "town-feeds:e453dd9b4043",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "agenda",
-   "title": "Budget Committee Meeting",
-   "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/526",
    "date": "2026-11-19",
    "detail": "Budget Committee Meeting Update: Minutes added or updated",
    "firstSeen": "2026-11-21",
@@ -984,7 +996,7 @@
    "date": "2026-12-07",
    "detail": "Conservation Commission Meeting Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:1e5ccfcbb255",
@@ -1233,7 +1245,7 @@
    "date": "2026-12-11",
    "detail": "Planning Board Public Hearing Update: Minutes added or updated",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:d5fd972c2f5f",
@@ -1336,10 +1348,10 @@
    "feed": "agenda",
    "title": "Budget Committee Agenda",
    "url": "https://www.northhampton-nh.gov/AgendaCenter/PreviousVersions/581",
-   "date": "2026-11-19",
+   "date": "2026-12-15",
    "detail": "Budget Committee Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:2c5b77f1c3e9",
@@ -1470,7 +1482,7 @@
    "date": "2026-12-10",
    "detail": "LBH Planning Board Zoning Ordinance Working Group — Work Session Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:0444f98016cd",
@@ -1565,7 +1577,7 @@
    "date": "2026-12-11",
    "detail": "ZBA Public Hearing Update: Minutes added or updated",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:95c442d1ee63",
@@ -1577,7 +1589,7 @@
    "date": "2026-12-04",
    "detail": "Long Range Planning Committee Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "agenda-center:a28e4bea6332",
@@ -1804,7 +1816,7 @@
    "date": "2026-12-10",
    "detail": "LBH Planning Board Zoning Ordinance Working Group — Work Session Update: Minutes added or updated",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-15"
+   "lastSeen": "2026-12-16"
   },
   {
    "key": "town-feeds:e8fecbf211d1",
