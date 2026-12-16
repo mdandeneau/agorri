@@ -1,26 +1,24 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "madison",
- "updated": "2026-12-15T03:39:16.940Z",
+ "updated": "2026-12-16T02:57:38.004Z",
  "sources": {
   "feed": {
    "ok": true,
-   "found": 2,
+   "found": 0,
    "new": 0,
-   "checked": "2026-12-15T03:39:16.940Z",
-   "ms": 464
+   "checked": "2026-12-16T02:57:38.004Z",
+   "ms": 389
   },
   "meeting-docs": {
    "ok": true,
-   "found": 76,
+   "found": 0,
    "new": 0,
-   "checked": "2026-12-15T03:39:16.940Z",
-   "ms": 4146
+   "checked": "2026-12-16T02:57:38.004Z",
+   "ms": 3142
   }
  },
- "notes": [
-  "no text in https://www.madison-nh.org/wp-content/uploads/2026/01/1a-Selectmens-Meeting-Procedure-2.pdf (scanned image?)"
- ],
+ "notes": [],
  "items": [
   {
    "key": "meeting-docs:220cd91e1545",
