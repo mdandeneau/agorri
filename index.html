@@ -2228,9 +2228,9 @@ body.l11 #app h1{font-family:var(--fp-serif);font-weight:600;letter-spacing:-.02
 /* the front page itself */
 .f11{display:flex;flex-direction:column;gap:0;font-family:var(--fp-sans);color:var(--ink2)}
 .f11 a{color:inherit}
-.fp-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);column-gap:32px}
-.fp-left{padding:26px 32px 40px 0;border-right:1px solid var(--line);min-width:0}
-.fp-rail{display:flex;flex-direction:column;gap:20px;padding:28px 0 40px;min-width:0}
+.fp-main{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,2fr);column-gap:32px}
+.fp-left{padding:26px 0 40px 0;min-width:0}
+.fp-rail{display:flex;flex-direction:column;gap:20px;padding:28px 32px 40px 0;border-right:1px solid var(--line);min-width:0;order:-1}
 .fp-mast h1{margin:0;font-family:var(--fp-serif);font-size:clamp(2rem,4vw,3rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
 .fp-proof{margin:12px 0 0;max-width:none!important;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .fp-upd{margin:5px 0 0;font-size:13px;color:var(--muted)}
@@ -2326,7 +2326,7 @@ body.l11 .fp-page h1{margin:0;font-family:var(--fp-serif);font-size:clamp(1.7rem
 @media (max-width:1023px){
  .fp-main{grid-template-columns:minmax(0,1fr);column-gap:0}
  .fp-left{padding:22px 0 28px;border-right:0}
- .fp-rail{padding:0 0 32px}
+ .fp-rail{padding:0 0 32px;border-right:0;order:0}
  .fp-rail .fp-alerts{display:none}
  .fp-alertbar{display:block;margin-top:20px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
  .fp-alertbar>button{width:100%;display:flex;align-items:center;gap:8px;padding:12px 14px;border:0;background:transparent;font:inherit;font-size:14.5px;color:var(--ink2);text-align:left;cursor:pointer}
@@ -5336,7 +5336,7 @@ function hxDayVotes(L){const I=(D&&D.issues)||[];if(!I.length)return {};const op
  const day=Math.round((Date.UTC(+TODAY.slice(0,4),+TODAY.slice(5,7)-1,+TODAY.slice(8,10))-Date.UTC(2026,0,1))/864e5);const used=new Set(),out={};
  L.forEach((b,k)=>{if(b.tone==='issues')return;const rx=HX_TOPIC[b.tone]||/./;let C=pool.filter(i=>rx.test(i.topic||''));if(!C.length)C=pool;const n=C.length;let pick=null;
   for(let j=0;j<n;j++){const c=C[(day+k*3+j)%n];if(!used.has(c.id)){pick=c;break;}}if(!pick)pick=C[(day+k)%n];used.add(pick.id);out[b.tone]=pick;});return out;}
-function hxDayVoteRow(i){if(!i)return '';const v=S.votes&&S.votes[i.id];return `<div class="hx-v" role="group" aria-label="Today's decision to weigh in on"><span class="hx-vk">Today's vote</span><a class="hx-vq" href="#issue-${esc(i.id)}">${esc(i.title)}</a><span class="hx-vb"><button type="button" class="hx-vbtn${v==='s'?' on':''}" data-vote="s" data-id="${esc(i.id)}" aria-pressed="${v==='s'?'true':'false'}">${v==='s'?'Supporting':'Support'}</button><button type="button" class="hx-vbtn${v==='o'?' on':''}" data-vote="o" data-id="${esc(i.id)}" aria-pressed="${v==='o'?'true':'false'}">${v==='o'?'Opposing':'Oppose'}</button></span></div>`;}
+function hxDayVoteRow(i){if(!i)return '';const v=S.votes&&S.votes[i.id];return `<div class="hx-v" role="group" aria-label="Today's decision to weigh in on"><span class="hx-vk">Today's vote</span><a class="hx-vq" href="#issue-${esc(i.id)}">${esc(i.title)}</a><span class="hx-vb"><button type="button" class="hx-vbtn${v==='s'?' on':''}" data-vote="s" data-id="${esc(i.id)}" aria-pressed="${v==='s'?'true':'false'}">${v==='s'?'Supporting':'Support'}</button><button type="button" class="hx-vbtn${v==='o'?' on':''}" data-vote="o" data-id="${esc(i.id)}" aria-pressed="${v==='o'?'true':'false'}">${v==='o'?'Opposing':'Oppose'}</button>${itemBar({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</span></div>`;}
 function hxCard(b){return `<div class="hx hx-${b.tone}${b.wide?' wide':' s'+(b.span||6)}"><a class="hx-in" href="${b.href}"><div class="hx-g" aria-hidden="true">${b.g}</div><div class="hx-tx"><span class="hx-k">${hxI(b.icon||b.tone)}${esc(b.k)}</span><b class="hx-h">${esc(b.h)}</b>${b.s?`<span class="hx-s">${esc(b.s)}</span>`:''}<span class="hx-go">${esc(b.go||'Open')} ›</span></div></a>${hxDayVoteRow(b.dayVote)}</div>`;}
 function hxAll(){return [hxIssues,hxTalk,hxBudget,hxLocal,hxSafety,hxHousing,hxBusiness,hxSchools,hxParks,hxSports,hxVote,hxOfficials,hxRecord,hxIdeas].map(f=>{try{return f();}catch(e){return null;}}).filter(Boolean);}
 function sectionRows(){const L=hxAll();L.forEach(b=>{b.wide=true;});
