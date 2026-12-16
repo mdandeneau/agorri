@@ -1471,6 +1471,16 @@ a.wc-t:hover{text-decoration:underline}
 .hx-hd h2{font-family:var(--l2f);font-size:32px;font-weight:800;letter-spacing:-.025em;line-height:1.1;margin:0;color:var(--ink)}
 .hx-hd p{margin:6px 0 0;color:var(--muted);font-size:15.5px}
 .hx-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;grid-auto-flow:dense}
+.l2c{flex:0 0 300px;scroll-snap-align:start;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;padding:14px 14px 8px;min-height:200px;color:var(--ink);--tn:#2a78d6}
+.l2-dec{--tn:#b3412f}.l2-civic{--tn:#2a78d6}.l2-alert{--tn:#b7791f}.l2-around{--tn:#0f8a7a}
+.l2k{display:flex;align-items:center;gap:8px;min-width:0;font-size:12.5px;color:var(--muted)}
+.l2b{flex-shrink:0;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tn) 12%,var(--surface));color:color-mix(in srgb,var(--tn) 85%,var(--ink));font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l2d{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l2t{font-size:16px;font-weight:700;line-height:1.3;color:var(--ink);text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.l2t:hover{text-decoration:underline}
+.l2s{margin:0;font-size:13.5px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.l2a{margin-top:auto;display:flex;align-items:center;flex-wrap:wrap;gap:6px}.l2a .ibar{margin-left:auto}
+.l2a .hx-vbtn{--tn:#b3412f}
+@media (max-width:640px){.l2c{flex-basis:82%}}
 .hx-in{display:contents;color:inherit;text-decoration:none}
 .hx-v{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 4px 4px;padding:10px 12px;border-radius:16px;background:color-mix(in srgb,var(--tn) 9%,var(--surface));grid-column:1/-1;order:3}
 .hx-vk{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--tn) 80%,var(--ink))}
@@ -5302,12 +5312,26 @@ function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='3'?pa
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${mapCard()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
+/* ---- Layout 2: "In <place> now", one scrollable carousel of what Layout 11 puts on its front page: decisions open for
+   a vote, the next civic dates, city and road alerts, and Around Town. Every card takes likes, stars and comments. ---- */
+var L2F='All';const L2_F=[['All','All'],['dec','Decisions'],['civic','Civic dates'],['alert','City & roads'],['around','Around town']];
+function l2Items(){const out=[];let I=[],C=[],A=[],T=[];try{I=fpIssues().filter(x=>!/^(adopted|defeated)$/.test(x.st.k)).slice(0,8);}catch(e){}try{C=fpCivic();}catch(e){}try{A=fpAlerts();}catch(e){}try{T=fpAround();}catch(e){}
+ I.forEach(x=>out.push({f:'dec',i:x.i,st:x.st}));C.forEach(m=>out.push({f:'civic',m}));A.slice(0,4).forEach(a=>out.push({f:'alert',a}));T.forEach(t=>out.push({f:'around',t}));return out;}
+function l2Card(x){const ext=h=>/^https?:/.test(h||'');const tgt=h=>ext(h)?' target="_blank" rel="noopener"':'';
+ if(x.f==='dec'){const i=x.i,v=S.votes&&S.votes[i.id];return `<article class="l2c l2-dec"><span class="l2k"><span class="l2b b-${esc(x.st.k)}">${esc(x.st.label)}</span>${fpNext(i)?`<span class="l2d">${esc(fpNext(i))}</span>`:''}</span><a class="l2t" href="#issue-${esc(i.id)}">${esc(i.title)}</a><p class="l2s">${esc(fpSent(i.summary,2))}</p><div class="l2a"><button type="button" class="hx-vbtn${v==='s'?' on':''}" data-vote="s" data-id="${esc(i.id)}">${v==='s'?'Supporting':'Support'}</button><button type="button" class="hx-vbtn${v==='o'?' on':''}" data-vote="o" data-id="${esc(i.id)}">${v==='o'?'Opposing':'Oppose'}</button>${itemBar({t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</div></article>`;}
+ if(x.f==='civic'){const m=x.m;const h=m.href||'#events';return `<article class="l2c l2-civic"><span class="l2k"><span class="l2b b-civic">${esc(fpDay(m.date))}${m.time?' · '+esc(m.time):''}</span><span class="l2d">Civic date</span></span><a class="l2t" href="${esc(h)}"${tgt(h)}>${esc(m.t)}</a><p class="l2s">${m.hk?mhHtml(m.hk,{bare:1}):esc(m.d||'')}</p><div class="l2a">${itemBar({t:/^#bmeeting-/.test(h)?'bmeeting':'meeting',id:m.date+' '+m.t,label:m.t+', '+fmtD(m.date),href:h},{sm:true})}</div></article>`;}
+ if(x.f==='alert'){const a=x.a;const h=a.href||'#local';return `<article class="l2c l2-alert"><span class="l2k"><span class="l2b b-alert">${CW1()==='town'?'Town':'City'} &amp; roads</span></span><a class="l2t" href="${esc(h)}"${tgt(h)}>${esc(a.t)}</a><p class="l2s">${esc(a.d||'')}</p><div class="l2a">${itemBar({t:/weather\.gov/.test(h)?'alert':'notice',id:h!=='#local'?h:a.t,label:a.t,href:h},{sm:true})}</div></article>`;}
+ const t=x.t;const h=t.href||'#local';return `<article class="l2c l2-around"><span class="l2k"><span class="l2b b-around">${esc(t.pill)}</span><span class="l2d">Around town</span></span><a class="l2t" href="${esc(h)}"${tgt(h)}>${esc(t.t)}</a><div class="l2a">${itemBar({t:t.ext&&/patch|news|times|sun|globe|wbur|local|herald|telegraph/i.test(t.pill)?'news':'event',id:t.ext?h:t.t,label:t.t,href:h},{sm:true})}</div></article>`;}
+function l2Front(){if(!D||!LX||!TLIVE())return '';const all=l2Items();if(!all.length)return '';const has=f=>f==='All'||all.some(x=>x.f===f);if(!has(L2F))L2F='All';const it=all.filter(x=>L2F==='All'||x.f===L2F);
+ return `<section class="blk hcs l2front"><div class="sec"><h2>In ${esc(TN())} now</h2><a href="#issues">All decisions ›</a></div><div class="chips hcf" role="group" aria-label="Show">${L2_F.filter(([k])=>has(k)).map(([k,l])=>`<button type="button" data-l2f="${k}" class="${L2F===k?'on':''}" aria-pressed="${L2F===k}">${l}</button>`).join('')}</div><div class="hcar"><button type="button" class="hcar-b prev" data-hcar="-1" aria-label="Earlier">‹</button><div class="hcar-track" tabindex="0" aria-label="Decisions, civic dates and local news">${it.map(l2Card).join('')}</div><button type="button" class="hcar-b next" data-hcar="1" aria-label="Later">›</button></div></section>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-l2f]');if(!b)return;L2F=b.dataset.l2f;rerender();});
 function pageHomeBlocks(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `
  ${todayBand(hi)}
  ${subPicker()}
  ${askCard()}
+ ${l2Front()}
  ${comingStrip()}
  ${mapCard()}
  ${featuredBlock()}
