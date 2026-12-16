@@ -1471,6 +1471,13 @@ a.wc-t:hover{text-decoration:underline}
 .hx-hd h2{font-family:var(--l2f);font-size:32px;font-weight:800;letter-spacing:-.025em;line-height:1.1;margin:0;color:var(--ink)}
 .hx-hd p{margin:6px 0 0;color:var(--muted);font-size:15.5px}
 .hx-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;grid-auto-flow:dense}
+.hx-in{display:contents;color:inherit;text-decoration:none}
+.hx-v{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 4px 4px;padding:10px 12px;border-radius:16px;background:color-mix(in srgb,var(--tn) 9%,var(--surface));grid-column:1/-1;order:3}
+.hx-vk{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--tn) 80%,var(--ink))}
+.hx-vq{flex:1 1 200px;min-width:0;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hx-vq:hover{text-decoration:underline}
+.hx-vb{display:flex;gap:6px;margin-left:auto}
+.hx-vbtn{height:30px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--tn) 35%,var(--line));background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.hx-vbtn:hover{border-color:var(--tn)}.hx-vbtn.on{background:var(--tn);border-color:var(--tn);color:#fff}
 .hx{display:flex;flex-direction:column;background:color-mix(in srgb,var(--tn) 6%,var(--surface));border:1px solid color-mix(in srgb,var(--tn) 20%,var(--line));border-radius:26px;padding:10px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s ease,border-color .15s ease;--tn:#2a78d6;min-width:0}
 .hx:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--tn) 60%,var(--line))}.hx:focus-visible{outline:3px solid var(--tn);outline-offset:2px}
 .hx.s5{grid-column:span 5}.hx.s7{grid-column:span 7}.hx.wide{grid-column:1/-1}
@@ -5322,7 +5329,15 @@ const HX_ART={
  safety:`<svg class="hx-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet"><path d="M160 10 L204 26 V60 C204 92 160 116 160 116 C160 116 116 92 116 60 V26z" fill="currentColor" opacity=".6"/><path d="M144 62 l12 12 22 -24" fill="none" stroke="var(--surface)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
  budget:`<svg class="hx-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet"><g fill="currentColor"><rect x="96" y="70" width="26" height="46" rx="3" opacity=".35"/><rect x="132" y="48" width="26" height="68" rx="3" opacity=".5"/><rect x="168" y="30" width="26" height="86" rx="3" opacity=".7"/><rect x="204" y="58" width="26" height="58" rx="3" opacity=".45"/></g></svg>`,
  housing:`<svg class="hx-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMax meet"><path d="M110 62 L160 22 L210 62 V122 H110z" fill="currentColor" opacity=".55"/><rect x="148" y="86" width="24" height="36" fill="var(--surface)"/><rect x="122" y="70" width="18" height="16" fill="var(--surface)"/><rect x="180" y="70" width="18" height="16" fill="var(--surface)"/></svg>`};
-function hxCard(b){return `<a class="hx hx-${b.tone}${b.wide?' wide':' s'+(b.span||6)}" href="${b.href}"><div class="hx-g" aria-hidden="true">${b.g}</div><div class="hx-tx"><span class="hx-k">${hxI(b.icon||b.tone)}${esc(b.k)}</span><b class="hx-h">${esc(b.h)}</b>${b.s?`<span class="hx-s">${esc(b.s)}</span>`:''}<span class="hx-go">${esc(b.go||'Open')} ›</span></div></a>`;}
+/* Each block (but the decisions block, which already lists its own) carries one decision to weigh in on, a different one
+   each day: an issue on the block's subject when the record has one, otherwise any open issue not already shown. */
+const HX_TOPIC={budget:/budget|tax/i,safety:/public safety/i,housing:/housing|zoning/i,business:/downtown|business/i,schools:/school/i,parks:/parks|environment/i,sports:/parks|recreation|school/i,vote:/government|election/i,officials:/government|election/i,record:/./,local:/infrastructure|parking|transportation|buildings/i,talk:/./,ideas:/./};
+function hxDayVotes(L){const I=(D&&D.issues)||[];if(!I.length)return {};const open=I.filter(i=>!/^(adopted|passed|defeated|failed|withdrawn|closed)\b/i.test(i.status||''));const pool=open.length?open:I;
+ const day=Math.round((Date.UTC(+TODAY.slice(0,4),+TODAY.slice(5,7)-1,+TODAY.slice(8,10))-Date.UTC(2026,0,1))/864e5);const used=new Set(),out={};
+ L.forEach((b,k)=>{if(b.tone==='issues')return;const rx=HX_TOPIC[b.tone]||/./;let C=pool.filter(i=>rx.test(i.topic||''));if(!C.length)C=pool;const n=C.length;let pick=null;
+  for(let j=0;j<n;j++){const c=C[(day+k*3+j)%n];if(!used.has(c.id)){pick=c;break;}}if(!pick)pick=C[(day+k)%n];used.add(pick.id);out[b.tone]=pick;});return out;}
+function hxDayVoteRow(i){if(!i)return '';const v=S.votes&&S.votes[i.id];return `<div class="hx-v" role="group" aria-label="Today's decision to weigh in on"><span class="hx-vk">Today's vote</span><a class="hx-vq" href="#issue-${esc(i.id)}">${esc(i.title)}</a><span class="hx-vb"><button type="button" class="hx-vbtn${v==='s'?' on':''}" data-vote="s" data-id="${esc(i.id)}" aria-pressed="${v==='s'?'true':'false'}">${v==='s'?'Supporting':'Support'}</button><button type="button" class="hx-vbtn${v==='o'?' on':''}" data-vote="o" data-id="${esc(i.id)}" aria-pressed="${v==='o'?'true':'false'}">${v==='o'?'Opposing':'Oppose'}</button></span></div>`;}
+function hxCard(b){return `<div class="hx hx-${b.tone}${b.wide?' wide':' s'+(b.span||6)}"><a class="hx-in" href="${b.href}"><div class="hx-g" aria-hidden="true">${b.g}</div><div class="hx-tx"><span class="hx-k">${hxI(b.icon||b.tone)}${esc(b.k)}</span><b class="hx-h">${esc(b.h)}</b>${b.s?`<span class="hx-s">${esc(b.s)}</span>`:''}<span class="hx-go">${esc(b.go||'Open')} ›</span></div></a>${hxDayVoteRow(b.dayVote)}</div>`;}
 function hxAll(){return [hxIssues,hxTalk,hxBudget,hxLocal,hxSafety,hxHousing,hxBusiness,hxSchools,hxParks,hxSports,hxVote,hxOfficials,hxRecord,hxIdeas].map(f=>{try{return f();}catch(e){return null;}}).filter(Boolean);}
 function sectionRows(){const L=hxAll();L.forEach(b=>{b.wide=true;});
  return `<section class="blk hx-sec hr-sec"><div class="hx-hd"><h2>Explore ${esc(TN())}</h2><p>Every section of Agorri for ${esc(TN())}, one at a time, with the latest from each.</p></div><div class="hr-list">${L.map((b,n)=>`<section class="hr hx-${b.tone}${n%2?' flip':''}" aria-label="${esc(b.k)}"><div class="hr-hd"><span class="hr-ic">${hxI(b.icon||b.tone,18)}</span><h3>${esc(b.k)}</h3><span class="hr-rule"></span><a class="hr-all" href="${b.href}" aria-label="Open ${esc(b.k)}">Open ›</a></div>${hxCard(b)}</section>`).join('')}</div></section>`;}
@@ -5331,6 +5346,7 @@ function sectionBlocks(){const L=hxAll();
  L.forEach(b=>{b.wide=b.tone==='issues';});if(L.filter(b=>!b.wide).length%2){(L.find(b=>b.tone==='local')||L[L.length-1]).wide=true;}
  /* pairs alternate a narrow and a wide block (5 and 7 of 12 columns) so the rows do not line up like a table */
  let row=0,pos=0;L.forEach(b=>{if(b.wide)return;b.span=(row%2===0)===(pos===0)?5:7;if(++pos===2){pos=0;row++;}});
+ const DV=hxDayVotes(L);L.forEach(b=>{b.dayVote=DV[b.tone]||null;});
  return `<section class="blk hx-sec"><div class="hx-hd"><h2>Explore ${esc(TN())}</h2><p>Everything Agorri tracks in ${esc(TN())}, with the latest from each.</p></div><div class="hx-grid">${L.map(hxCard).join('')}</div></section>`;}
 function hxIssues(){const I=D.issues||[];if(!I.length)return null;const nm=D.next_council_meeting;const nd=nm&&nm.date&&nm.date>=TODAY?nm.date:null;
  const top=(typeof voteRank==='function'?voteRank().map(r=>r.i):I).slice(0,4);
