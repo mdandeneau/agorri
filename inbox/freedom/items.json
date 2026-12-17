@@ -1,28 +1,28 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "freedom",
- "updated": "2026-12-16T17:58:05.762Z",
+ "updated": "2026-12-17T14:23:00.359Z",
  "sources": {
   "feed": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "checked": "2026-12-16T17:58:05.762Z",
-   "ms": 2967
+   "checked": "2026-12-17T14:23:00.359Z",
+   "ms": 780
   },
   "feed2": {
    "ok": true,
    "found": 0,
    "new": 0,
-   "checked": "2026-12-16T17:58:05.762Z",
-   "ms": 713
+   "checked": "2026-12-17T14:23:00.359Z",
+   "ms": 1186
   },
   "meeting-docs": {
    "ok": true,
    "found": 150,
    "new": 0,
-   "checked": "2026-12-16T17:58:05.762Z",
-   "ms": 1550
+   "checked": "2026-12-17T14:23:00.359Z",
+   "ms": 1803
   }
  },
  "notes": [],
@@ -36,7 +36,7 @@
    "date": "2026-12-11",
    "detail": "PUBLIC NOTICE TOWN OF FREEDOM VOTER REGISTRATION SESSION The Supervisors of the Checklist for the Town of Freedom will be in session on: Tuesday, January 19th, 2027, from 7:00 to 8:00 PM at the Freedom Town Hall 16 Elm Street (Next to the Church) This session will be for additions and corrections to the Voter […]",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "meeting-docs:8fc1e5d4715d",
@@ -47,7 +47,7 @@
    "date": "2026-11-30",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/8fc1e5d4715d.txt"
   },
   {
@@ -59,7 +59,7 @@
    "date": "2026-11-23",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/3089761e554b.txt"
   },
   {
@@ -71,7 +71,7 @@
    "date": "2026-11-16",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/0ecb45a7af8f.txt"
   },
   {
@@ -83,7 +83,7 @@
    "date": "2026-11-09",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/37d687ebdde6.txt"
   },
   {
@@ -95,7 +95,7 @@
    "date": "2026-11-02",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/7a46ef95d46a.txt"
   },
   {
@@ -107,7 +107,7 @@
    "date": "2026-12-01",
    "detail": "If you have changed your mailing address, please notify the office by phone 603-539-6323 or email at office@townoffreedomnh.gov to avoid not receiving any important correspondence from the office in a timely manner such as you tax bill or any land use board notices.",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "feed:0ca82cd46bd4",
@@ -150,7 +150,7 @@
    "date": "2026-10-26",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/4806ef49e364.txt"
   },
   {
@@ -162,7 +162,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/3ffc3a10a0c2.txt"
   },
   {
@@ -174,7 +174,7 @@
    "date": "2026-10-05",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/7c0cdd8476df.txt"
   },
   {
@@ -186,7 +186,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/0a8fbfbd843a.txt"
   },
   {
@@ -221,28 +221,6 @@
    "lastSeen": "2026-11-03"
   },
   {
-   "key": "feed:1775bdbd9426",
-   "source": "feed",
-   "kind": "notice",
-   "title": "Halloween Trick-or-Treat Notice",
-   "url": "https://townoffreedomnh.gov/2026/10/28/halloween-trick-or-treat-notice/",
-   "date": "2026-10-28",
-   "detail": "🎃👻 Halloween Trick-or-Treat Notice 👻🎃 Calling all ghosts, goblins, superheroes, and creatures of the night! Get your costumes ready and grab your candy bags – Town Trick-or-Treating will take place: Halloween Night 🎃 5:00 PM – 8:00 PM Look for porch lights on to find homes welcoming trick-or-treaters. Please remember to stay safe, travel with […]",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
-  },
-  {
-   "key": "feed:171b6f6ee4a7",
-   "source": "feed",
-   "kind": "notice",
-   "title": "We Need Your Help",
-   "url": "https://townoffreedomnh.gov/2026/10/21/we-need-your-help/",
-   "date": "2026-10-21",
-   "detail": "It was discovered Monday morning, October 19th, that the bench pictured in this post went missing from Trout Pond in the Freedom Forest. The theft has been reported to the police If you have any information about the bench or its whereabouts, please contact the Freedom Police at 603-539-8268. Thank you for helping us protect […]",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
-  },
-  {
    "key": "feed:8307be03fdb0",
    "source": "feed",
    "kind": "notice",
@@ -254,28 +232,6 @@
    "lastSeen": "2026-12-02"
   },
   {
-   "key": "feed:1465060d76e9",
-   "source": "feed",
-   "kind": "notice",
-   "title": "Election Day is Tuesday November 3, 2026",
-   "url": "https://townoffreedomnh.gov/2026/10/02/election-day-is-tuesday-november-3-2026/",
-   "date": "2026-10-02",
-   "detail": "Voting will take place at the Freedom Elementary School – 40 Loon Lake Rd Poll are open from 8:00am to 7:00pm Sample Ballots can be seen below:",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
-  },
-  {
-   "key": "feed:a5ad4f804c58",
-   "source": "feed",
-   "kind": "notice",
-   "title": "Request for Proposal",
-   "url": "https://townoffreedomnh.gov/2026/10/02/request-for-proposal/",
-   "date": "2026-10-02",
-   "detail": "TOWN OF FREEDOM, NEW HAMPSHIRE FREEDOM PLANNING BOARD REQUEST FOR PROPOSALS (RFP) Third-Party Technical Review Services for Land Use Applications RFP No. 01-2026 Issue Date September 30, 2026 Proposals Due: October 29, 2026 at 1:00 p.m. EST/EDT Submit to: Freedom Planning Board, 33 Old Portland Road, PO Box 227, Freedom, NH 03836 Complete Proposal Application: […]",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
-  },
-  {
    "key": "meeting-docs:0655accab729",
    "source": "meeting-docs",
    "kind": "meeting-doc",
@@ -284,7 +240,7 @@
    "date": "2026-09-21",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/0655accab729.txt"
   },
   {
@@ -296,7 +252,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/freedom/docs/030a3bf44a6f.txt"
   },
   {
@@ -319,7 +275,7 @@
    "date": "2026-08-31",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "meeting-docs:79e862cf0c9f",

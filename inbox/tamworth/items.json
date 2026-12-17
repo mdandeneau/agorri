@@ -1,14 +1,14 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "tamworth",
- "updated": "2026-12-16T17:58:05.762Z",
+ "updated": "2026-12-17T14:23:00.359Z",
  "sources": {
   "agenda-center": {
    "ok": true,
    "found": 150,
    "new": 0,
-   "checked": "2026-12-16T17:58:05.762Z",
-   "ms": 7569
+   "checked": "2026-12-17T14:23:00.359Z",
+   "ms": 8000
   }
  },
  "notes": [
@@ -28,7 +28,7 @@
    "date": "2026-11-17",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/66d6dae08100.txt"
   },
   {
@@ -40,7 +40,7 @@
    "date": "2026-11-17",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:d01dd3ae21c6",
@@ -52,7 +52,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:66792143409a",
@@ -63,7 +63,7 @@
    "date": "2026-11-10",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/66792143409a.txt"
   },
   {
@@ -75,7 +75,7 @@
    "date": "2026-11-10",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:b9680afa9481",
@@ -87,7 +87,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:2f97e08a6bbe",
@@ -98,7 +98,7 @@
    "date": "2026-11-09",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/2f97e08a6bbe.txt"
   },
   {
@@ -110,7 +110,7 @@
    "date": "2026-11-09",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:5872093c69a1",
@@ -122,7 +122,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:b8041d15908c",
@@ -133,7 +133,7 @@
    "date": "2026-11-09",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/b8041d15908c.txt"
   },
   {
@@ -145,7 +145,7 @@
    "date": "2026-11-09",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:216b82f64bca",
@@ -157,7 +157,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:cd101fd66bd9",
@@ -168,7 +168,7 @@
    "date": "2026-10-01",
    "doc": "minutes",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/cd101fd66bd9.txt"
   },
   {
@@ -180,7 +180,7 @@
    "date": "2026-10-01",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:dd719d4905f8",
@@ -192,19 +192,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:aaaf0a3d6a4c",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Conservation Commission Meeting - Minutes Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-315?html=true",
-   "date": "2026-10-19",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/aaaf0a3d6a4c.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:40e9ee238e80",
@@ -215,7 +203,7 @@
    "date": "2026-10-19",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/40e9ee238e80.txt"
   },
   {
@@ -227,7 +215,7 @@
    "date": "2026-10-19",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:1584a0a400eb",
@@ -239,19 +227,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:2f049f4e4c1c",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Conservation Land Review Committee Meeting - Minutes Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-312?html=true",
-   "date": "2026-10-13",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/2f049f4e4c1c.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:06514fb39f22",
@@ -262,7 +238,7 @@
    "date": "2026-10-13",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/06514fb39f22.txt"
   },
   {
@@ -274,7 +250,7 @@
    "date": "2026-10-13",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:629efc82cf8d",
@@ -286,7 +262,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:37bbfd4cb771",
@@ -297,7 +273,7 @@
    "date": "2026-10-05",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/37bbfd4cb771.txt"
   },
   {
@@ -309,7 +285,7 @@
    "date": "2026-10-05",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:a0bedc95b5ad",
@@ -321,18 +297,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:4aee77940205",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Cemetery Trustees Meeting - Minutes Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-304?html=true",
-   "date": "2026-09-28",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:05a0f381c4d8",
@@ -343,7 +308,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/05a0f381c4d8.txt"
   },
   {
@@ -355,7 +320,7 @@
    "date": "2026-09-28",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:738c5d8470bb",
@@ -367,19 +332,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:76b009443641",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "CIP Committee Meeting Minutes - Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_09162026-301?html=true",
-   "date": "2026-09-16",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/76b009443641.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:0d62e663d684",
@@ -390,7 +343,7 @@
    "date": "2026-09-16",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/0d62e663d684.txt"
   },
   {
@@ -402,7 +355,7 @@
    "date": "2026-09-16",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:0bc91d023173",
@@ -414,19 +367,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:8459395b4e7a",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Conservation Commission Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_09142026-300?html=true",
-   "date": "2026-09-14",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/8459395b4e7a.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:d401799b0896",
@@ -437,7 +378,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/d401799b0896.txt"
   },
   {
@@ -449,7 +390,7 @@
    "date": "2026-09-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:866709d37c40",
@@ -461,7 +402,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:2df055a7a41a",
@@ -472,7 +413,7 @@
    "date": "2026-09-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/2df055a7a41a.txt"
   },
   {
@@ -484,7 +425,7 @@
    "date": "2026-09-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:a5c6cc5c4f37",
@@ -496,19 +437,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:1b63a510d975",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Energy Committee Meeting - Minutes Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_09082026-313?html=true",
-   "date": "2026-09-08",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/1b63a510d975.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:b86f7c8ecf00",
@@ -519,7 +448,7 @@
    "date": "2026-09-08",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/b86f7c8ecf00.txt"
   },
   {
@@ -531,7 +460,7 @@
    "date": "2026-09-08",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:22ca27b78856",
@@ -543,19 +472,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:8ace4629fd88",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Firewards Meeting - Minutes Draft",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_09032026-311?html=true",
-   "date": "2026-09-03",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "text": "inbox/tamworth/docs/8ace4629fd88.txt"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:aa6bc3279cf9",
@@ -566,7 +483,7 @@
    "date": "2026-09-03",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "text": "inbox/tamworth/docs/aa6bc3279cf9.txt"
   },
   {
@@ -578,7 +495,7 @@
    "date": "2026-09-03",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:84ffd8be16a7",
@@ -590,18 +507,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:fb3f720182c9",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "CIP Committee Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_08252026-290?html=true",
-   "date": "2026-08-25",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:917531b2aa26",
@@ -612,7 +518,7 @@
    "date": "2026-08-25",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:6e43fe6f35f5",
@@ -623,7 +529,7 @@
    "date": "2026-08-25",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:e8aba6712587",
@@ -635,18 +541,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:f63e1615af76",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Energy Committee Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_08252026-292?html=true",
-   "date": "2026-08-25",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:0fad41ddbcba",
@@ -657,7 +552,7 @@
    "date": "2026-08-25",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:389f8a701504",
@@ -668,7 +563,7 @@
    "date": "2026-08-25",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:3e33fb22654c",
@@ -680,18 +575,7 @@
    "doc": "agenda",
    "packet": true,
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "key": "agenda-center:65b8a0dce78e",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Cemetery Trustees Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_08172026-286?html=true",
-   "date": "2026-08-17",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
+   "lastSeen": "2026-12-17"
   },
   {
    "key": "agenda-center:2c9e25cecedd",
@@ -726,17 +610,6 @@
    "packet": true,
    "firstSeen": "2026-11-01",
    "lastSeen": "2026-12-15"
-  },
-  {
-   "key": "agenda-center:47b561550a4e",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Conservation Commission Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_08102026-283?html=true",
-   "date": "2026-08-10",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
   },
   {
    "key": "agenda-center:4c1cc98444b6",
@@ -807,17 +680,6 @@
    "lastSeen": "2026-12-08"
   },
   {
-   "key": "agenda-center:c40ec2ff16af",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Firewards Meeting Minutes",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_08062026-295?html=true",
-   "date": "2026-08-06",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
-  },
-  {
    "key": "agenda-center:8dbf6473bd6c",
    "source": "agenda-center",
    "kind": "meeting-doc",
@@ -850,17 +712,6 @@
    "packet": true,
    "firstSeen": "2026-11-01",
    "lastSeen": "2026-12-03"
-  },
-  {
-   "key": "agenda-center:d470731cc75a",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "CIP Committee Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_07282026-274?html=true",
-   "date": "2026-07-28",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
   },
   {
    "key": "agenda-center:fc57d22d0084",
@@ -917,17 +768,6 @@
    "doc": "minutes",
    "firstSeen": "2026-11-01",
    "lastSeen": "2026-11-18"
-  },
-  {
-   "key": "agenda-center:4a9027efb04d",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Energy Committee Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_07212026-291?html=true",
-   "date": "2026-07-21",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
   },
   {
    "key": "agenda-center:c2a9f3fad71b",
@@ -1018,17 +858,6 @@
    "packet": true,
    "firstSeen": "2026-11-01",
    "lastSeen": "2026-11-10"
-  },
-  {
-   "key": "agenda-center:b97c2d8e4411",
-   "source": "agenda-center",
-   "kind": "meeting-doc",
-   "title": "Cemetery Trustees Meeting - Minutes Approved",
-   "url": "https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_07072026-275?html=true",
-   "date": "2026-07-07",
-   "doc": "minutes",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01"
   },
   {
    "key": "agenda-center:87b145753710",
