@@ -1649,7 +1649,7 @@ a.wc-t:hover{text-decoration:underline}
 .side .nav .n2-dig b{font-size:14px;color:var(--ink)}
 .n2-df{display:flex;flex-direction:column;gap:6px;margin:2px 0 0}.n2-df input{height:36px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:inherit;font-size:13.5px;background:var(--surface);color:var(--ink)}.n2-df button{height:36px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
 @media (min-width:1000px){
- body.lay2{--sidew:288px;--frame:940px;--l2off:max(0px,calc((100vw - var(--sidew) - var(--frame)) / 2));padding-left:calc(var(--l2off) + var(--sidew))}
+ body.lay2{--sidew:288px;--frame:clamp(940px,calc(100vw - var(--sidew) - 112px),1120px);--l2off:max(0px,calc((100vw - var(--sidew) - var(--frame)) / 2));padding-left:calc(var(--l2off) + var(--sidew))}
  body.lay2 .side{left:var(--l2off);border-right:0;padding:18px 14px 18px 12px;scrollbar-width:thin}
  body.lay2 .wrap,body.lay2 .tb-row{margin-left:0;margin-right:auto}
  body.lay2 .tbar{max-width:var(--frame)}
