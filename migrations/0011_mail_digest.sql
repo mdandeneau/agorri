@@ -1,0 +1,2 @@
+-- The weekly email (lib/digest.js, /api/digest). Also created on first use by ensureSchema.
+CREATE TABLE IF NOT EXISTS mail_digest (id INTEGER PRIMARY KEY AUTOINCREMENT, sub_id INTEGER NOT NULL, town TEXT NOT NULL, street TEXT, school TEXT, confirmed INTEGER NOT NULL DEFAULT 0, confirm_token TEXT UNIQUE, key_hash TEXT, created TEXT NOT NULL, confirmed_at TEXT, last_sent TEXT, UNIQUE (sub_id, town));

@@ -1,11 +1,13 @@
-// /api/notify : sends the email updates on starred items. Called twice a day by .github/workflows/notify.yml
+// /api/notify : sends the email updates on starred items, and on Sunday mornings the weekly email (lib/digest.js).
+// Called twice a day by .github/workflows/notify.yml
 // (POST with header x-agorri-notify = the NOTIFY_TOKEN secret). ?dry=1 reports what would be sent without sending.
 // For every star of every confirmed address it looks the item up in the live site data and adds a line when:
 //   - a watched field changed since the last run (date, time, place, status, next step, result, service times...)
 //   - a dated item is tomorrow (evening run) or today (morning run), once
 //   - residents posted comments on it since the last run (not the subscriber's own)
 // The first run after a star only records the item as it is. Each address gets at most one email per run.
-import { ensureSchema, findItem, loadTownData, snapOf, diffSnap, etDate, fmtDate, updateEmail, sendMail } from '../../lib/follow.js';
+import { ensureSchema, findItem, loadTownData, snapOf, diffSnap, etDate, fmtDate, updateEmail, sendMail, subIds } from '../../lib/follow.js';
+import { runDigest, isDigestRun, markRun } from '../../lib/digest.js';
 
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 function same(a, b) { if (!a || !b || a.length !== b.length) return false; let x = 0; for (let i = 0; i < a.length; i++) x |= a.charCodeAt(i) ^ b.charCodeAt(i); return x === 0; }
@@ -19,13 +21,13 @@ export async function runNotify(env, opts) {
   const today = etDate(now), tomorrow = etDate(now, 1);
   const etHour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(now));
   const towns = (await opts.load('/towns.json')) || { towns: [] };
-  const subOf = id => ((towns.towns || []).find(t => t.id === id) || {}).subtowns || [];
+  const subOf = id => subIds((towns.towns || []).find(t => t.id === id));
   const nameOf = id => ((towns.towns || []).find(t => t.id === id) || {}).name || id;
   const rows = (await DB.prepare(`SELECT f.*, s.email, s.token, (SELECT GROUP_CONCAT(author, ',') FROM mail_devices d WHERE d.sub_id = s.id) AS authors
     FROM mail_follows f JOIN mail_subscribers s ON s.id = f.sub_id
     WHERE s.status = 'active' AND EXISTS (SELECT 1 FROM mail_devices d WHERE d.sub_id = s.id AND d.confirmed = 1) ORDER BY f.sub_id, f.id`).all()).results || [];
   const cache = {};
-  const dataFor = async t => (cache[t] = cache[t] || loadTownData(opts.load, t, subOf(t).filter(s => s !== 'north-conway')));
+  const dataFor = async t => (cache[t] = cache[t] || loadTownData(opts.load, t, subOf(t)));
   const bySub = new Map(); const stamp = now.toISOString();
   const report = { follows: rows.length, changed: 0, reminders: 0, comments: 0, gone: 0, emails: 0, errors: [] };
 
@@ -91,6 +93,11 @@ export async function onRequest(context) {
   const load = async p => { try { const r = await env.ASSETS.fetch(new Request(url.origin + p)); if (!r.ok) return null; return await r.json(); } catch (e) { return null; } };
   const dry = url.searchParams.get('dry') === '1';
   if (!dry && !env.RESEND_API_KEY) return json({ error: 'RESEND_API_KEY missing' }, 503);
-  const report = await runNotify(env, { load, site: env.SITE_URL || url.origin, dry, send: (to, m, h) => sendMail(env, to, m, h) });
+  const opts = { load, site: env.SITE_URL || url.origin, dry, send: (to, m, h) => sendMail(env, to, m, h) };
+  const report = await runNotify(env, opts);
+  // proof that the scheduled run reaches the site and can send: /api/digest offers the weekly email only while this is fresh
+  if (env.RESEND_API_KEY) { try { await markRun(env.DB); } catch (e) {} }
+  // The weekly email goes out with the first run on Sunday (Monday morning if Sunday had none). ?digest=1 sends it on any run (with dry=1: a preview only).
+  if (isDigestRun(new Date()) || url.searchParams.get('digest') === '1') { try { report.digest = await runDigest(env, opts); } catch (e) { report.digest = { error: String((e && e.message) || e).slice(0, 200) }; } }
   return json(report);
 }

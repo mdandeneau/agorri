@@ -48,6 +48,23 @@ Setup (Marc does this, once):
 
 The tables (`mail_subscribers`, `mail_devices`, `mail_follows`, `mail_log`) are created automatically; `migrations/0005_mail.sql` has them too. Test: `node scripts/test-follow.mjs`.
 
+## The weekly email, Have your say, and parked rooms (Dec 17, 2026)
+**The weekly email is real.** The sign-up at the top of Home (and in the footer, on Schools and on each school's page) goes to `/api/digest`. One confirmation email; nothing is sent to an address until its owner taps the link. Confirming sends the week so far at once. After that, one email every Sunday (`lib/digest.js`): what is being decided this week, what was decided last week, what is still open, anything on the reader's street, their school and the School Board, service notices, and events. Every line links to its source page on the site. A week with nothing in it sends nothing. Street and school are optional and set from the footer line or the manage link in each email; the stop link stops only the weekly email.
+
+It rides on the twice-daily notify workflow (see "Email updates on starred items"; same Resend setup, same secrets). GitHub starts scheduled runs late, sometimes by hours, so the first run on Sunday (New Hampshire time) sends it, and Monday before noon catches a Sunday with no run. `mail_digest.last_sent` keeps it to one a week. `POST /api/notify?digest=1&dry=1` (with the notify token) previews it on any day. Paused towns and state pages have no weekly email. Table: `mail_digest` (`migrations/0011_mail_digest.sql`, also created automatically). Test: `node scripts/test-digest.mjs`.
+
+**The sign-up only shows while the email can really be sent.** Each authorized call to `/api/notify` leaves a `run` row in `mail_log`. `/api/digest` reports `ready: true` only when `RESEND_API_KEY` is set and a run arrived in the last three days, and the page shows the sign-up (Home, footer, Schools) only then. So until the four setup steps under "Email updates on starred items" are done (the `NOTIFY_TOKEN` secret in GitHub and Cloudflare, the Resend key and domain), nothing on the site offers the weekly email, and it appears by itself within a page load of the first successful run. As of Dec 17, 2026 the GitHub secret `NOTIFY_TOKEN` was not set: every scheduled run logged "NOTIFY_TOKEN is not set; skipping."
+
+**Have your say** replaces the old "Where do you stand?" card on a decision's page. It shows how to reach the body that decides: the official write-in form, the rules for speaking, where to watch, each with its source. The facts live in the data, not the page: `town.participate` in `record.json` for the council, and `board.participate` on a district in `schools.json` for the School Board. A town without them shows only "Email me what they decide". `scripts/check.mjs` requires an `as_of`, https links, a source on each part, and steps for speaking.
+
+**Support and Oppose are private notes.** They are saved on the device and sent to nobody, and the page says so. No tally is shown. The scan fails if the old promises ("goes to the Council as written comment", "Your first digest arrives") come back.
+
+**Question of the day** shows results only once `Q_MIN` (5) people have answered.
+
+**Parked:** the borrow board and school ride help are hidden behind `PARKED` in `index.html` (`{borrow:true, rides:true}`). The code and the data stay; set a flag to `false` to bring one back.
+
+**Schools** opens with the School Board's budget season (dates from `upcoming`, the open budget decision, how to write and speak) while a budget decision is open.
+
 ## The default Home is Layout 2 (Dec 17, 2026)
 
 A visitor who has not picked a layout gets Layout 2 (section blocks, the card sidebar, a centered frame). It is one constant, `LAYOUT_DEF` in `index.html`. A layout someone already picked is kept in their browser, and `?layout=1` still opens any layout by number. `scripts/scan.mjs` scans every page under the default and renders Layout 1's Home separately.

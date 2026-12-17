@@ -16471,7 +16471,45 @@
   "demoAddress": "1 Junkins Avenue",
   "nextCityElection": "November 2027",
   "financeNote": "no campaign finance yet (Portsmouth filings are paper-only at the City Clerk)",
-  "contactNote": "Council members are reached through the City Clerk. Phone numbers and emails are not in this dataset yet."
+  "contactNote": "The whole Council is reached through the city's Contact All City Councilors form. Individual phone numbers and emails are not in this dataset.",
+  "participate": {
+   "as_of": "2026-12-17",
+   "write": {
+    "label": "Write to all nine councilors",
+    "url": "https://www.portsmouthnh.gov/citycouncil/contact-all-city-councilors",
+    "note": "The city's own form. Emails to the full Council go into the public record. To have yours added to the meeting packet, include your name and address and send it before noon on the meeting day.",
+    "source": {
+     "label": "Rule 42, City Council Rules and Orders",
+     "url": "https://www.portsmouthnh.gov/citycouncil/revised-rules-orders-portsmouth-city-council-adopted-city-council-01162024"
+    }
+   },
+   "speak": {
+    "label": "How to speak at a Council meeting",
+    "steps": [
+     "Sign in with the City Clerk in person before the meeting starts and name your topic. The rules do not allow signing up by phone or online.",
+     "You get three minutes in the Public Comment Session, once per meeting. The session runs up to 45 minutes, and residents, business owners and taxpayers are called first.",
+     "If the item has its own public hearing on that night's agenda, speak during the hearing instead. The Mayor sets the time for each speaker there."
+    ],
+    "where": "Eileen Dondero Foley Council Chambers, City Hall, 1 Junkins Avenue",
+    "remote": "The city's meeting listings say participation may be in person or by Zoom; check that meeting's agenda for the Zoom registration link.",
+    "source": {
+     "label": "Rules 43 and 45, City Council Rules and Orders",
+     "url": "https://www.portsmouthnh.gov/citycouncil/revised-rules-orders-portsmouth-city-council-adopted-city-council-01162024"
+    }
+   },
+   "watch": {
+    "label": "Watch live on the city's YouTube channel",
+    "url": "https://www.youtube.com/CityofPortsmouth"
+   },
+   "agendas": {
+    "label": "City Council agendas",
+    "url": "https://www.portsmouthnh.gov/citycouncil/city-council-agendas"
+   },
+   "page": {
+    "label": "City of Portsmouth, City Council",
+    "url": "https://www.portsmouthnh.gov/citycouncil"
+   }
+  }
  },
  "attendance": {
   "McEachern": {

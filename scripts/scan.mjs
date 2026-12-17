@@ -59,6 +59,8 @@ for (const t of towns) {
         const all = txt + ' ' + tips; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (all.includes(w)) bad.push(w);
         if (/—/.test(all)) bad.push('em dash');
+        // promises the site does not keep (Dec 17): a vote is a private note, and nothing is "subscribed" without an address on file
+        if (/goes to the Council as written comment|No resident input yet|No verified residents have weighed in|Your first digest arrives/i.test(all)) bad.push('a promise the site does not keep');
         if (isTown) { const m = all.match(/[^.\n]*\b(the city|City Hall|city's)\b[^.\n]*/i); if (m) bad.push('says city for a town: "' + m[0].trim().slice(0, 80) + '"'); }
         const links = [...new Set([...app.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))];
         // one frame: the page column lines up with the top bar on every page, and nothing runs off the side
@@ -74,7 +76,7 @@ for (const t of towns) {
       if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
       if (info.frame > 2) problems.push(`${label}/${r}: the page column is ${info.frame}px out of line with the top bar`);
       if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
-      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas', 'tenders'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
+      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas', 'tenders', 'borrow'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
     }
     // pages one level down: a school, a home sale, a School Board decision, and a map link to one park or project
     { const pick = pre => [...deep].filter(h => h.startsWith(pre)).slice(0, pre === 'issue-sb-' ? 6 : 3);

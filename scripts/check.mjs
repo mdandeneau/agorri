@@ -144,6 +144,15 @@ for (const t of units) {
         (s.events || []).forEach((e, i) => { if (!isDay(e.date) || !e.title) errs.push(`${id}: ${s.name} events[${i}] needs date and title`); if (e.url && !/^https?:\/\//.test(e.url)) errs.push(`${id}: ${s.name} events[${i}] url must be a full link`); });
         if (s.events && s.events.length && !hasUrl(s.eventsSource)) errs.push(`${id}: ${s.name} has events but no eventsSource.url`);
         if (s.budget) { if (!(s.budget.items || []).length || !hasUrl(s.budget.source)) errs.push(`${id}: ${s.name} budget needs items and source.url`); (s.budget.items || []).forEach((it, i) => { if (!it.name || typeof it.amount !== 'number') errs.push(`${id}: ${s.name} budget.items[${i}] needs name and a number amount`); }); } }); }); }
+  // ---- how to reach the body that decides (town.participate; a School Board's is board.participate) ----
+  { const ok = z => !!(z && /^https:\/\//.test(z.url || '')); const SC = opt('schools');
+    const one = (P, where) => { if (!P) return; if (!/^\d{4}-\d{2}-\d{2}$/.test(P.as_of || '')) errs.push(`${id}: ${where} needs as_of`);
+      if (P.write && (!ok(P.write) || !P.write.label || !ok(P.write.source))) errs.push(`${id}: ${where}.write needs label, an https url and source.url`);
+      if (P.speak && (!Array.isArray(P.speak.steps) || !P.speak.steps.length || !ok(P.speak.source))) errs.push(`${id}: ${where}.speak needs steps and source.url`);
+      for (const k of ['watch', 'agendas', 'page']) if (P[k] && !ok(P[k])) errs.push(`${id}: ${where}.${k} needs an https url`);
+      if (/—/.test(JSON.stringify(P))) errs.push(`${id}: ${where} has an em dash`); };
+    one(P && P.town && P.town.participate, 'town.participate');
+    ((SC && SC.districts) || []).forEach(d => one(d.board && d.board.participate, `schools "${d.name}" board.participate`)); }
   // ---- public tenders and government buildings ----
   { const TD = opt('tenders'), GV = opt('gov'); const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(d || ''), hasUrl = z => !!(z && /^https?:\/\//.test(z.url || ''));
     if (TD) { if (!isDay(TD.as_of) || !hasUrl(TD.source)) errs.push(`${id}: tenders needs as_of and source.url`); const ids = new Set();
