@@ -14,8 +14,8 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
-const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction', 'jobs', 'borrow', 'carpool', 'map', 'notifications'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|jobs|borrow|carpool|map|carpool-vouch-\d+|school-.+|sale-.+|project-.+|park-.+|notifications|records|about|home|home-classic|home-v39|home-v40)$/;
+const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction', 'jobs', 'borrow', 'carpool', 'map', 'notifications', 'tenders'];
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|jobs|borrow|carpool|map|carpool-vouch-\d+|school-.+|sale-.+|project-.+|park-.+|tender-.+|tenders|notifications|records|about|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -74,7 +74,7 @@ for (const t of towns) {
       if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
       if (info.frame > 2) problems.push(`${label}/${r}: the page column is ${info.frame}px out of line with the top bar`);
       if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
-      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
+      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas', 'tenders'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
     }
     // pages one level down: a school, a home sale, a School Board decision, and a map link to one park or project
     { const pick = pre => [...deep].filter(h => h.startsWith(pre)).slice(0, pre === 'issue-sb-' ? 6 : 3);

@@ -144,6 +144,19 @@ for (const t of units) {
         (s.events || []).forEach((e, i) => { if (!isDay(e.date) || !e.title) errs.push(`${id}: ${s.name} events[${i}] needs date and title`); if (e.url && !/^https?:\/\//.test(e.url)) errs.push(`${id}: ${s.name} events[${i}] url must be a full link`); });
         if (s.events && s.events.length && !hasUrl(s.eventsSource)) errs.push(`${id}: ${s.name} has events but no eventsSource.url`);
         if (s.budget) { if (!(s.budget.items || []).length || !hasUrl(s.budget.source)) errs.push(`${id}: ${s.name} budget needs items and source.url`); (s.budget.items || []).forEach((it, i) => { if (!it.name || typeof it.amount !== 'number') errs.push(`${id}: ${s.name} budget.items[${i}] needs name and a number amount`); }); } }); }); }
+  // ---- public tenders and government buildings ----
+  { const TD = opt('tenders'), GV = opt('gov'); const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(d || ''), hasUrl = z => !!(z && /^https?:\/\//.test(z.url || ''));
+    if (TD) { if (!isDay(TD.as_of) || !hasUrl(TD.source)) errs.push(`${id}: tenders needs as_of and source.url`); const ids = new Set();
+      const ST = ['open', 'soon', 'evaluation', 'awarded', 'no-responses', 'cancelled', 'closed'], KD = ['bid', 'rfp', 'rfq', 'auction', 'quote'];
+      (TD.items || []).forEach((x, i) => { if (!x.id || !x.title || !ST.includes(x.status) || !KD.includes(x.kind)) errs.push(`${id}: tenders.items[${i}] needs id, title, a known status and a known kind`);
+        if (ids.has(String(x.id))) errs.push(`${id}: tender id ${x.id} is used twice`); ids.add(String(x.id));
+        if (x.due && !isDay(x.due)) errs.push(`${id}: tender "${x.title}" due must be YYYY-MM-DD`); if (x.released && !isDay(x.released)) errs.push(`${id}: tender "${x.title}" released must be YYYY-MM-DD`);
+        if (x.url && !/^https?:\/\//.test(x.url)) errs.push(`${id}: tender "${x.title}" url must be a full link`);
+        if (x.award && (!x.award.to || !hasUrl(x.award.source))) errs.push(`${id}: tender "${x.title}" award needs "to" and source.url`);
+        if (!t.paused && /^(open|soon)$/.test(x.status) && x.due && x.due < today) warns.push(`${id}: tender "${x.title}" is marked ${x.status} but its deadline (${x.due}) has passed; update its status`); });
+      if (!t.paused) { const n = daysAgo(TD.as_of); if (n > 7) stale(`${id}: tenders is ${n} days old (limit 7)`); } }
+    if (GV) { (GV.buildings || []).forEach((b, i) => { if (!b.id || !b.name || !b.level || (!b.address && typeof b.lat !== 'number') || !hasUrl(b.source)) errs.push(`${id}: gov.buildings[${i}] needs id, name, level, an address (or lat and lon) and source.url`); });
+      if (GV.land && (!/^https:\/\//.test(GV.land.service || '') || !hasUrl(GV.land))) errs.push(`${id}: gov.land needs a service address and a url`); } }
   // ---- a budget line opened up: its parts cannot add to more than the line, and each part and change needs a source ----
   const BG = P && P.budget;
   if (BG && !STATE) (BG.areas || []).forEach(a => { const d = (BG.departments || []).find(x => x.name === a.dept); const hasUrl = z => !!(z && /^https?:\/\//.test(z.url || ''));

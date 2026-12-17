@@ -6,7 +6,7 @@
 //   POST /api/likes {town, place?, t, id, on}  -> { on, n }
 import { getSalt } from '../../lib/salt.js';
 
-const TYPES = new Set(['town', 'issue', 'meeting', 'bmeeting', 'decision', 'post', 'news', 'event', 'idea', 'candidate', 'race', 'park', 'project', 'program', 'parknote', 'business', 'notice', 'case', 'official', 'person', 'game', 'school', 'budget', 'housing', 'question', 'election', 'feature', 'market', 'congregation', 'help', 'alert']);
+const TYPES = new Set(['town', 'issue', 'meeting', 'bmeeting', 'decision', 'post', 'news', 'event', 'idea', 'candidate', 'race', 'park', 'project', 'program', 'parknote', 'business', 'notice', 'case', 'official', 'person', 'game', 'school', 'budget', 'housing', 'question', 'election', 'feature', 'market', 'congregation', 'help', 'alert', 'tender']);
 const PER_TOWN_CAP = 3000; // likes one browser can hold in one place
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|monitor|curl|wget|python|scrapy/i;
 const json = (o, status = 200, cache = 'no-store') => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': cache } });
