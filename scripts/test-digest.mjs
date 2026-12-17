@@ -68,6 +68,7 @@ t('a region reads every town\'s record and says whose it is', subIds(VT).join() 
 // ---- signing up ----
 let r0 = await call({ action: 'start', key: KEY, town: 'testtown', email: 'early@example.com' });
 t('no sign-up while the mail run has not been heard from', r0.status === 503 && (await J(await call({ action: 'status', key: KEY, town: 'testtown' }))).ready === false && sent.length === 0);
+t('nor an email sign-up from a star', (await fol.onRequest({ request: new Request('https://agorri.com/api/follow', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'start', key: KEY, town: 'testtown', email: 'early@example.com', refs: [] }) }), env: ENV })).status === 503 && sent.length === 0);
 await markRun(D1, new Date(Date.now() - 80 * 3600e3));
 t('a run from four days ago does not count', (await digestReady(ENV)) === false);
 await markRun(D1);

@@ -12,6 +12,7 @@
 // example "Agorri <updates@agorri.com>"); without a verified domain Resend only delivers to the Resend account's owner.
 import { getSalt } from '../../lib/salt.js';
 import { ensureSchema, clean, esc, hash, randomToken, validEmail, maskEmail, cleanRef, confirmEmail, sendMail, page, PURPOSES } from '../../lib/follow.js';
+import { digestReady } from '../../lib/digest.js';
 
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const MAX_FOLLOWS = 300;
@@ -112,7 +113,8 @@ export async function onRequest(context) {
     const email = clean(b.email, 254).toLowerCase();
     if (!validEmail(email)) return json({ error: 'That doesn’t look like an email address.' }, 400);
     if (!town) return json({ error: 'Bad request.' }, 400);
-    if (!env.RESEND_API_KEY) return json({ error: 'Email updates aren’t switched on yet. Your stars are saved on this device.' }, 503);
+    // the same test as the weekly email: the scheduled run that sends updates was heard from in the last three days
+    if (!(await digestReady(env))) return json({ error: 'Email updates aren’t switched on yet. Your stars are saved on this device.', ready: false }, 503);
     const ip = await hash(request.headers.get('cf-connecting-ip') || 'unknown', salt);
     const dayAgo = new Date(Date.now() - 864e5).toISOString();
     const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM mail_log WHERE ip = ? AND kind = 'start' AND at > ?").bind(ip, dayAgo).first();

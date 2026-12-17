@@ -126,7 +126,8 @@ for (const t of towns) {
       if (l3.bad.length) problems.push(`${label}/home layout 3: ${l3.bad.join(', ')}`);
     }
     // Home layouts 4 (at a glance), 5 (two weeks), 6 (take action), 7 (records first), 8, 9, 12 and 13 (broadsheet)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 3, 'sections'], ['9', '.d9-sec', 3, 'sections'], ['12', '.f12-sec', 3, 'sections'], ['13', '.b13-lead,.b13-rail,.b13-sq', 3, 'sections']]) {
+    // Layouts 8 and 9 show one section fewer while email is off (the email panel is only offered when it can be sent)
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 2, 'sections'], ['9', '.d9-sec', 2, 'sections'], ['12', '.f12-sec', 3, 'sections'], ['13', '.b13-lead,.b13-rail,.b13-sq', 3, 'sections']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);

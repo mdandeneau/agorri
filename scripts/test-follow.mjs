@@ -10,6 +10,7 @@ const D1 = { prepare(sql) { let a = []; const st = { bind(...x) { a = x; return 
 let ok = 0, bad = 0; const t = (n, c) => { c ? ok++ : bad++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
 const sent = []; globalThis.fetch = async (u, init) => { sent.push({ u: String(u), body: JSON.parse(init.body) }); return new Response('{"id":"x"}', { status: 200 }); };
 const ENV = { DB: D1, TALK_SALT: 's', RESEND_API_KEY: 're_test' };
+const { markRun } = await import('../lib/digest.js'); const { ensureSchema } = await import('../lib/follow.js'); await ensureSchema(D1); await markRun(D1);   // the mail run is alive
 const KEY = 'k'.repeat(30), KEY2 = 'z'.repeat(30);
 const call = (body, env = ENV, headers = {}) => fol.onRequest({ request: new Request('https://agorri.com/api/follow', { method: 'POST', headers: { 'content-type': 'application/json', 'x-agorri-client': 'c1', ...headers }, body: JSON.stringify(body) }), env });
 const get = (q, method = 'GET') => fol.onRequest({ request: new Request('https://agorri.com/api/follow?' + q, { method }), env: ENV });
