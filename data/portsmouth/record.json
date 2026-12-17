@@ -16307,7 +16307,140 @@
      "municipal",
      "stormwater",
      "housing"
-    ]
+    ],
+    "breakdown": {
+     "title": "Where the money goes",
+     "items": [
+      {
+       "name": "Public Works, highway side",
+       "amount": 8253953,
+       "change": 72027,
+       "includes": "Engineering, building administration, solid waste, highway and street maintenance, snow removal, sidewalks, bridge repairs, equipment maintenance, the tree program, mosquito control, parks and cemeteries"
+      },
+      {
+       "name": "General administration",
+       "amount": 8135337,
+       "change": 472828,
+       "includes": "City Council, City Manager, human resources, general government benefits, City Clerk and elections, legal, information technology, economic and community development"
+      },
+      {
+       "name": "Community services",
+       "amount": 4724599,
+       "change": 92510,
+       "includes": "Library, recreation, senior services, welfare, outside social services"
+      },
+      {
+       "name": "Financial administration",
+       "amount": 3147379,
+       "change": 111134,
+       "includes": "Accounting, procurement, water and sewer billing, payroll, treasury, assessing, tax and revenue collection"
+      },
+      {
+       "name": "Regulatory services",
+       "amount": 2607953,
+       "change": 129394,
+       "includes": "Planning and sustainability, inspection, health"
+      },
+      {
+       "name": "Other general government",
+       "amount": 1121721,
+       "change": 0,
+       "includes": "Telephone, printing, internships, leave paid at termination, the government access channel, electricity, street lights, school athletic field lights, parades"
+      }
+     ],
+     "restName": "Not itemized in the city's slides",
+     "restNote": "The six groups in the presentation add up to $27,990,942; the department total is $28,011,838.",
+     "source": {
+      "label": "City of Portsmouth, FY27 General Fund budget presentation, May 11, 2026",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/FY27%20General%20Fund%20Budget%20Presentation%20-%20FINAL.pdf"
+     }
+    }
+   },
+   {
+    "dept": "Schools",
+    "breakdown": {
+     "title": "Where the money goes",
+     "note": "The city's budget slides name two lines inside the school budget. Everything else, mostly salaries and benefits, is one figure there.",
+     "items": [
+      {
+       "name": "Special education tuition and services",
+       "amount": 4503419,
+       "prior": 4464648
+      },
+      {
+       "name": "Pupil transportation",
+       "amount": 2657515,
+       "prior": 2216324,
+       "note": "Out-of-district routes up $213,371, daily in-district routes up $182,625, field trips and athletics up $45,195."
+      }
+     ],
+     "restName": "Salaries, benefits, buildings, supplies and everything else",
+     "restNote": "Not split in the slides. The full line-item budget is a spreadsheet and a long PDF that Agorri has not been able to read.",
+     "source": {
+      "label": "City Council budget work session slides, May 28, 2026",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/FY27%20Budget%20Work%20Session%20May%2028%20Q%26A%20Slides%20.pdf"
+     }
+    },
+    "change": {
+     "items": [
+      {
+       "name": "Health insurance",
+       "amount": 2751313,
+       "note": "Up 26.2%"
+      },
+      {
+       "name": "Everything else",
+       "amount": 1629038,
+       "note": "Includes raises of 3.03% under settled contracts. The General Fund pays for 7.56 fewer full-time school positions than last year"
+      }
+     ],
+     "source": {
+      "label": "City of Portsmouth, FY27 General Fund budget presentation, May 11, 2026",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/FY27%20General%20Fund%20Budget%20Presentation%20-%20FINAL.pdf"
+     }
+    }
+   },
+   {
+    "dept": "Police",
+    "change": {
+     "items": [
+      {
+       "name": "Health insurance",
+       "amount": 203231,
+       "note": "Up 11.4%"
+      },
+      {
+       "name": "Everything else",
+       "amount": 913068,
+       "note": "Salaries under settled contracts, with raises of 3.03%"
+      }
+     ],
+     "source": {
+      "label": "City of Portsmouth, FY27 General Fund budget presentation, May 11, 2026",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/FY27%20General%20Fund%20Budget%20Presentation%20-%20FINAL.pdf"
+     }
+    }
+   },
+   {
+    "dept": "Fire",
+    "change": {
+     "items": [
+      {
+       "name": "Health insurance",
+       "amount": 106026,
+       "note": "Up 11.4%"
+      },
+      {
+       "name": "Everything else",
+       "amount": -76096,
+       "note": "Includes savings in workers' compensation and a new Deputy Fire Chief for training"
+      }
+     ],
+     "source": {
+      "label": "City of Portsmouth, FY27 General Fund budget presentation, May 11, 2026",
+      "url": "https://files.portsmouthnh.gov/finance/fy27/FY27%20General%20Fund%20Budget%20Presentation%20-%20FINAL.pdf"
+     }
+    }
    }
   ]
  },

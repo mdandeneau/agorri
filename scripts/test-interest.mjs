@@ -1,0 +1,36 @@
+// Offline tests for the interest counter (/api/interest). Run: node scripts/test-interest.mjs
+import fs from 'node:fs'; import path from 'node:path';
+import * as it from '../functions/api/interest.js';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const { DatabaseSync } = await import('node:sqlite'); const sdb = new DatabaseSync(':memory:');
+sdb.exec(fs.readFileSync(path.join(ROOT, 'migrations/setup-all.sql'), 'utf8'));
+const D1 = { prepare(sql) { let a = []; const st = { bind(...x) { a = x; return st; }, async all() { return { results: sdb.prepare(sql).all(...a) }; }, async first() { return sdb.prepare(sql).get(...a) ?? null; }, async run() { const r = sdb.prepare(sql).run(...a); return { meta: { changes: r.changes } }; } }; return st; } };
+let ok = 0, bad = 0; const t = (n, c) => { c ? ok++ : bad++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
+const MOD = 'm'.repeat(20), ENV = { DB: D1, TALK_SALT: 's', MOD_TOKEN: MOD };
+const SITE = 'https://agorri.com';
+const post = (body, cid, ip = '1.1.1.1', headers = {}) => it.onRequest({ request: new Request(SITE + '/api/interest', { method: 'POST', headers: { 'content-type': 'application/json', 'x-agorri-client': cid, 'cf-connecting-ip': ip, ...headers }, body: JSON.stringify(body) }), env: ENV });
+const get = (q, headers = {}) => it.onRequest({ request: new Request(SITE + '/api/interest?' + q, { headers }), env: ENV });
+
+let r = await post({ town: 'testtown', feature: 'school-rides', key: 'dondero-elementary-school', step: 'open' }, 'c1');
+t('a tap is counted', r.status === 200 && (await r.json()).ok === true);
+await post({ town: 'testtown', feature: 'school-rides', key: 'dondero-elementary-school', step: 'open' }, 'c1');
+t('the same browser tapping the same thing again in a day is one tap', sdb.prepare('SELECT COUNT(*) AS n FROM interest_taps').get().n === 1);
+await post({ town: 'testtown', feature: 'school-rides', key: 'dondero-elementary-school', step: 'apply' }, 'c1');
+await post({ town: 'testtown', feature: 'school-rides', key: 'dondero-elementary-school', step: 'open' }, 'c2', '2.2.2.2');
+await post({ town: 'testtown', feature: 'school-rides', key: 'Portsmouth High School!', step: 'apply' }, 'c3', '3.3.3.3');
+r = await post({ town: 'testtown', feature: 'something-else', key: 'x' }, 'c1');
+t('only known features are counted', r.status === 400);
+r = await post({ town: 'testtown', feature: 'school-rides', key: 'x' }, 'c9', '9.9.9.9', { origin: 'https://evil.example' });
+t('cross-site posts refused', r.status === 403);
+r = await post({ town: 'testtown', feature: 'school-rides', key: 'x' }, 'c8', '8.8.8.8', { 'user-agent': 'Googlebot/2.1' });
+t('crawlers are not counted', r.status === 200 && sdb.prepare("SELECT COUNT(*) AS n FROM interest_taps WHERE key = 'x'").get().n === 0);
+r = await get('town=testtown&feature=school-rides');
+t('the counts need the moderator key', r.status === 403);
+r = await get('town=testtown&feature=school-rides', { 'x-agorri-mod': MOD }); const j = await r.json();
+const d = j.keys.find(k => k.key === 'dondero-elementary-school');
+t('an admin sees taps and distinct people', r.status === 200 && j.taps === 4 && j.people === 3 && j.applied === 2);
+t('per school, with who opened it and who went on to apply', d && d.open === 2 && d.apply === 1 && d.people === 2 && j.keys.some(k => k.key === 'portsmouthhighschool' && k.apply === 1));
+t('nothing personal is stored', sdb.prepare('SELECT author, ip FROM interest_taps').all().every(x => /^[0-9a-f]{24}$/.test(x.author) && /^[0-9a-f]{24}$/.test(x.ip)));
+for (let i = 0; i < it.TAPS_A_DAY + 5; i++) await post({ town: 'testtown', feature: 'school-rides', key: 'k' + i }, 'flood' + i, '4.4.4.4');
+t('one network address adds a capped number of taps a day', sdb.prepare("SELECT COUNT(*) AS n FROM interest_taps WHERE key LIKE 'k%'").get().n === it.TAPS_A_DAY);
+console.log(`\n${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);

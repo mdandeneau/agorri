@@ -39,6 +39,7 @@ export function collect(townId) {
     const SF = L.safety || {}; ['police', 'fire'].forEach(k => { const d = SF[k]; if (!d) return; add(d.address, t.name, k); (d.stations || []).forEach(s => add(s.address, t.name, k)); });
   }
   const P = opt('parks'); if (P) (P.facilities || []).forEach(x => add(x.address, x.town || t.name, 'park'));
+  const GV = opt('gov'); if (GV) (GV.buildings || []).forEach(x => { if (typeof x.lat !== 'number') add(x.address, x.town || t.name, 'gov'); });
   const S = opt('schools'); if (S) (S.districts || []).forEach(d => (d.schools || []).forEach(x => add(x.address, x.town || t.name, 'school')));
   return { town: t, list: out };
 }

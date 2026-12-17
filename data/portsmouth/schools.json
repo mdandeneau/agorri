@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-12-16",
  "note": "Portsmouth runs its own school district (SAU 52) with three elementary schools, one middle school, one high school with a career and technical center, a preschool program and a small alternative high school. The elected nine-member School Board builds the school budget, and the City Council approves it as part of the city budget.",
  "districts": [
   {
@@ -93,7 +93,32 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Katherine Callahan",
-     "url": "https://www.portsmouthnh.gov/school/dondero"
+     "url": "https://www.portsmouthnh.gov/school/dondero",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "The only lines the city's budget papers list for this building are for repairs and upkeep.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 57000,
+        "prior": 57463
+       },
+       {
+        "name": "Capital repairs to the building",
+        "amount": 45000,
+        "prior": 0,
+        "note": "New this year"
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "calendarUrl": "https://www.portsmouthnh.gov/school/dondero/calendar",
+     "short": "Dondero",
+     "phone": "(603) 436-2231"
     },
     {
      "name": "Little Harbour Elementary School",
@@ -103,7 +128,25 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Erin Lawson",
-     "url": "https://www.portsmouthnh.gov/school/littleharbour"
+     "url": "https://www.portsmouthnh.gov/school/littleharbour",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "The only lines the city's budget papers list for this building are for repairs and upkeep.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 67595,
+        "prior": 64583
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "calendarUrl": "https://www.portsmouthnh.gov/school/littleharbour/calendar",
+     "short": "Little Harbour"
     },
     {
      "name": "New Franklin Elementary School",
@@ -113,7 +156,25 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Joanne Simons",
-     "url": "https://www.portsmouthnh.gov/school/newfrank"
+     "url": "https://www.portsmouthnh.gov/school/newfrank",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "The only lines the city's budget papers list for this building are for repairs and upkeep.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 62647,
+        "prior": 59647
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "calendarUrl": "https://www.portsmouthnh.gov/school/newfrank/calendar",
+     "short": "New Franklin"
     },
     {
      "name": "Portsmouth Middle School",
@@ -123,7 +184,99 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Phillip Davis",
-     "url": "https://www.portsmouthnh.gov/school/pms"
+     "url": "https://www.portsmouthnh.gov/school/pms",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "Lines the city's budget papers list for this building: upkeep, water and sewer, and athletics.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 118041,
+        "prior": 112041
+       },
+       {
+        "name": "Water and sewer",
+        "amount": 19400,
+        "prior": 23500
+       },
+       {
+        "name": "Athletics supplies",
+        "amount": 15000,
+        "prior": 15000
+       },
+       {
+        "name": "New athletics equipment",
+        "amount": 11500,
+        "prior": 11500
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "events": [
+      {
+       "date": "2026-12-16",
+       "time": "6:00 pm",
+       "title": "Winter Band Concert, grades 5 to 12",
+       "venue": "Portsmouth High School",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/winter-band-concert-grades-5th-12th"
+      },
+      {
+       "date": "2027-01-13",
+       "time": "8:40 am",
+       "title": "Coffee with the Principal",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-coffee-principal-12"
+      },
+      {
+       "date": "2027-01-27",
+       "time": "6:30 pm",
+       "title": "PMS PTA meeting",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-pta-meeting-11"
+      },
+      {
+       "date": "2027-02-05",
+       "time": "7:00 pm",
+       "title": "PMS musical performance",
+       "venue": "Portsmouth High School",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-musical-performance-0"
+      },
+      {
+       "date": "2027-02-06",
+       "time": "7:00 pm",
+       "title": "PMS musical performance",
+       "venue": "Portsmouth High School",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-musical-performance-1"
+      },
+      {
+       "date": "2027-02-07",
+       "time": "2:00 pm",
+       "title": "PMS musical performance",
+       "venue": "Portsmouth High School",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-musical-performance"
+      },
+      {
+       "date": "2027-02-10",
+       "time": "8:40 am",
+       "title": "Coffee with the Principal",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-coffee-principal-9"
+      },
+      {
+       "date": "2027-02-16",
+       "time": "",
+       "title": "PMS PTA restaurant night at Loco Coco's",
+       "venue": "Loco Coco's Tacos, Kittery",
+       "url": "https://www.portsmouthnh.gov/school/pms/events/pms-pta-loco-cocos-restaurant-night"
+      }
+     ],
+     "eventsSource": {
+      "label": "Middle School Events Calendar, read Dec 16, 2026",
+      "url": "https://www.portsmouthnh.gov/school/pms/middle-school-events-calendar"
+     },
+     "calendarUrl": "https://www.portsmouthnh.gov/school/pms/middle-school-events-calendar",
+     "short": "PMS"
     },
     {
      "name": "Portsmouth High School",
@@ -133,7 +286,100 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Christopher Tebo",
-     "url": "https://www.portsmouthnh.gov/school/phs"
+     "url": "https://www.portsmouthnh.gov/school/phs",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "Lines the city's budget papers list for this building: upkeep, water and sewer, and athletics.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 279462,
+        "prior": 273862
+       },
+       {
+        "name": "Athletics supplies",
+        "amount": 74000,
+        "prior": 74000
+       },
+       {
+        "name": "Water and sewer",
+        "amount": 39156,
+        "prior": 44256
+       },
+       {
+        "name": "Athletics rentals",
+        "amount": 29000,
+        "prior": 29000
+       },
+       {
+        "name": "Athletics equipment repairs",
+        "amount": 14000,
+        "prior": 14000
+       },
+       {
+        "name": "Athletic buildings repairs",
+        "amount": 11000,
+        "prior": 7300
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "events": [
+      {
+       "date": "2026-12-20",
+       "time": "3:00 pm and 6:00 pm",
+       "title": "PSO Holiday Pops",
+       "venue": "Portsmouth High School",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/pso-holiday-pops-0"
+      },
+      {
+       "date": "2026-12-23",
+       "time": "",
+       "title": "Early release day, students released at 12:55",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/early-release-day-1255-10"
+      },
+      {
+       "date": "2026-12-24",
+       "time": "",
+       "title": "Holiday break begins, school closed",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/holiday-break"
+      },
+      {
+       "date": "2027-01-06",
+       "time": "9:00 am",
+       "title": "8th Grade Step Up Day for Greenland, Rye and private schools (snow date Jan. 8)",
+       "venue": "PHS Auditorium",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/8th-grade-step-day"
+      },
+      {
+       "date": "2027-01-18",
+       "time": "",
+       "title": "Martin Luther King Jr. Day, school closed",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/mlk-day"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "",
+       "title": "Quarter 2 exam day (1A/1B), regular school day hours",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/phs-q2-exam-day-1a1b"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "",
+       "title": "Quarter 2 exam day (3 and 4), early release at 11:45",
+       "url": "https://www.portsmouthnh.gov/school/phs/events/phs-q2-exam-day-3-4"
+      }
+     ],
+     "eventsSource": {
+      "label": "High School Events Calendar, read Dec 16, 2026",
+      "url": "https://www.portsmouthnh.gov/school/phs/high-school-events-calendar"
+     },
+     "calendarUrl": "https://www.portsmouthnh.gov/school/phs/high-school-events-calendar",
+     "short": "PHS"
     },
     {
      "name": "Career Technical Education Center",
@@ -143,7 +389,8 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": "Nicole Bellabona (CTE Director)",
-     "url": "https://www.portsmouthnh.gov/school/phs/career-technical-education-center"
+     "url": "https://www.portsmouthnh.gov/school/phs/career-technical-education-center",
+     "short": "the CTE Center"
     },
     {
      "name": "Robert J. Lister Academy",
@@ -153,7 +400,25 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": null,
-     "url": "https://www.portsmouthnh.gov/school/rjla"
+     "url": "https://www.portsmouthnh.gov/school/rjla",
+     "budget": {
+      "year": "FY2027 (proposed lines)",
+      "note": "The only lines the city's budget papers list for this building are for repairs and upkeep.",
+      "items": [
+       {
+        "name": "Building repairs and maintenance",
+        "short": "Building upkeep",
+        "amount": 13500,
+        "prior": 0,
+        "note": "New this year"
+       }
+      ],
+      "source": {
+       "label": "City of Portsmouth, budget response to City Council questions, June 8, 2026 (School non-salary lines)",
+       "url": "https://files.portsmouthnh.gov/finance/fy27/Budget%20Response%20to%20June%208%20CC.pdf"
+      }
+     },
+     "short": "Lister Academy"
     },
     {
      "name": "Portsmouth Early Education Program (PEEP)",
@@ -163,7 +428,8 @@
      "enrollment": null,
      "enrollmentYear": null,
      "principal": null,
-     "url": "https://www.portsmouthnh.gov/school/peep"
+     "url": "https://www.portsmouthnh.gov/school/peep",
+     "short": "PEEP"
     }
    ],
    "enrollment": null,
@@ -192,13 +458,14 @@
    "issues": [
     {
      "title": "Free school meals pilot from January 2027",
-     "status": "School Board supports it; depends on City funding",
+     "status": "Approved by the City Council Dec 7 (8-0); starts Jan 1, 2027",
      "summary": "On November 10 the School Board voted unanimously to support a pilot, starting in January 2027, that would make free school meals available to students from families earning up to 260% of the federal poverty level, if the City funds it and helps run it. The idea came from the City Council's Fuel to Learn task force; Councilor Flynn reported it to the Council on November 16 and plans a fuller report with estimated costs in December. Refrigerators are also being placed and stocked weekly at all the schools.",
      "date": "2026-11-10",
      "source": {
       "label": "City Council draft minutes, Nov 16, 2026",
       "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAFT%20City%20Council%20Minutes%20and%20Actions%20of%20November%2016%202026.pdf"
-     }
+     },
+     "issue": "school-meals"
     },
     {
      "title": "School tax cap question on the November 3 ballot",
@@ -212,13 +479,21 @@
     },
     {
      "title": "Next year's school budget (FY2028) is starting",
-     "status": "Early committee work",
-     "summary": "The School Board's Finance Committee reviewed a continuing services budget (what it would cost to keep current programs next year) on October 2. The board has scheduled budget work sessions on January 5, January 19, February 2 and February 16, 2027, at 6:30 pm in the School Department Conference Room at City Hall. The Finance Committee meets again November 6 and December 4.",
+     "status": "School Board work begins Jan 5",
+     "summary": "The School Board's Finance Committee reviewed a continuing services budget (what it would cost to keep current programs next year) on October 2. The board gets the first FY2028 budget presentation on January 5, 2027, and has budget work sessions on January 19, February 2 and February 16, all at 6:30 pm in the School Department Conference Room at City Hall. The board builds the school budget; the City Council approves it as part of the city budget.",
      "date": "2026-10-02",
      "source": {
-      "label": "School Board meetings and materials (district site)",
-      "url": "https://www.portsmouthnh.gov/school/school-board/school-board-archived-meetings-and-material"
-     }
+      "label": "School Board approved meeting dates and upcoming meetings (district site)",
+      "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
+     },
+     "open": true,
+     "id": "fy28-school-budget",
+     "next": "Jan 5: the School Board gets the first FY28 budget presentation, 6:30 pm at City Hall. Budget work sessions follow on Jan 19, Feb 2 and Feb 16.",
+     "keywords": [
+      "fy28",
+      "fy2028",
+      "school budget"
+     ]
     },
     {
      "title": "What is driving school costs and staffing this year",
@@ -238,7 +513,8 @@
      "source": {
       "label": "City Council minutes, Aug. 3, 2026",
       "url": "https://files.portsmouthnh.gov/minutes/2026/citycouncil/FINAL. August 3, 2026 Minutes and Actions.pdf"
-     }
+     },
+     "issue": "schools"
     },
     {
      "title": "Long-term building plan, including the CTE Center renovation",
@@ -248,7 +524,8 @@
      "source": {
       "label": "School Infrastructure presentation to City Council (2026)",
       "url": "https://files.portsmouthnh.gov/agendas/2026/City Council/School Infrastructure Presentation to Council.pdf"
-     }
+     },
+     "issue": "schools"
     },
     {
      "title": "SchoolCare health insurance assessment",
@@ -265,18 +542,68 @@
    ],
    "upcoming": [
     {
-     "date": "2026-12-04",
-     "time": "9:00 am",
-     "title": "School Board Finance Committee",
-     "venue": "City Hall (room not yet posted)",
-     "url": "https://www.portsmouthnh.gov/school/events/school-board-finance-committee-4"
+     "date": "2027-01-05",
+     "time": "6:30 pm",
+     "title": "School Board meeting: initial FY28 budget presentation",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/events/school-board-meeting-initial-fy28-budget-presentation"
     },
     {
-     "date": "2026-12-08",
+     "date": "2027-01-08",
+     "time": "9:00 am",
+     "title": "School Board Facilities Committee",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/events/school-board-facilities-committee-5"
+    },
+    {
+     "date": "2027-01-11",
+     "time": "11:00 am",
+     "title": "School Board Community Engagement Committee",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/events/school-board-community-engagement-committee-meeting-4"
+    },
+    {
+     "date": "2027-01-12",
      "time": "7:00 pm",
      "title": "School Board meeting",
-     "venue": "Council Chambers, City Hall",
-     "url": "https://www.portsmouthnh.gov/node/14016"
+     "venue": "Location not yet posted",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations",
+     "note": "Regular meeting. The board's schedule says meetings typically begin at 7:00 pm."
+    },
+    {
+     "date": "2027-01-19",
+     "time": "6:30 pm",
+     "title": "School Board budget work session",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "7:00 pm",
+     "title": "School Board meeting",
+     "venue": "Location not yet posted",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "6:30 pm",
+     "title": "School Board budget work session",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "7:00 pm",
+     "title": "School Board meeting",
+     "venue": "Location not yet posted",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "6:30 pm",
+     "title": "School Board budget work session",
+     "venue": "School Department Conference Room, City Hall",
+     "url": "https://www.portsmouthnh.gov/school/approved-meeting-dateslocations"
     }
    ],
    "news": [
@@ -308,5 +635,5 @@
    ]
   }
  ],
- "methodology": "Built on October 31, 2026 from pages opened on the district site (portsmouthnh.gov/school: school pages, board page, meeting archive, events calendar, approved meeting dates, calendar and closings pages), the City Clerk's elected officials list (board terms), the city's FY2027 adopted budget and May 28 budget work session slides, the August 3, 2026 City Council minutes, the School Infrastructure presentation to the City Council, a March 13, 2026 city press release and Union Leader report on SchoolCare, NHPR and Patch. Grades: elementary K-5 comes from a district-wide K-5 assistant principal listed on the Little Harbour page; middle 6-8 from the Portsmouth Middle School directory page; high 9-12 from the high school page. Gaps: no official enrollment figures could be opened (the NH DOE iPlatform and profile pages, the district's 2026 Annual Report and the Google Drive budget books were unreachable), so enrollment is blank; Robert J. Lister Academy's page says it serves 27 to 30 students. No graduation rate or test results are listed because no state or district page with Portsmouth figures could be opened. The per-pupil cost is the NH DOE 2023-24 report read from a copy posted by the Rye Civic League; a 2024-25 state report was not found. School Board agendas and minutes are posted as Google Drive files that could not be read, so recent board votes (including October 6 and October 27) are not summarized. The superintendent's start year, board wards, and the principals of the Lister Academy and PEEP are not listed on the pages opened. The CTE Center page lists Nicole Bellabona as Interim CTE Director; a later appointment could not be confirmed from an official page. The School Infrastructure presentation is undated; its date is set to February 5, 2026, the City Council and School Board joint work session whose agenda lists a school facilities needs presentation by the superintendent, which it most likely belongs to. The SchoolCare issue date is the March 16, 2026 council meeting named in the city's press release."
+ "methodology": "Built on October 31, 2026 from pages opened on the district site (portsmouthnh.gov/school: school pages, board page, meeting archive, events calendar, approved meeting dates, calendar and closings pages), the City Clerk's elected officials list (board terms), the city's FY2027 adopted budget and May 28 budget work session slides, the August 3, 2026 City Council minutes, the School Infrastructure presentation to the City Council, a March 13, 2026 city press release and Union Leader report on SchoolCare, NHPR and Patch. Grades: elementary K-5 comes from a district-wide K-5 assistant principal listed on the Little Harbour page; middle 6-8 from the Portsmouth Middle School directory page; high 9-12 from the high school page. Gaps: no official enrollment figures could be opened (the NH DOE iPlatform and profile pages, the district's 2026 Annual Report and the Google Drive budget books were unreachable), so enrollment is blank; Robert J. Lister Academy's page says it serves 27 to 30 students. No graduation rate or test results are listed because no state or district page with Portsmouth figures could be opened. The per-pupil cost is the NH DOE 2023-24 report read from a copy posted by the Rye Civic League; a 2024-25 state report was not found. School Board agendas and minutes are posted as Google Drive files that could not be read, so recent board votes (including October 6 and October 27) are not summarized. The superintendent's start year, board wards, and the principals of the Lister Academy and PEEP are not listed on the pages opened. The CTE Center page lists Nicole Bellabona as Interim CTE Director; a later appointment could not be confirmed from an official page. The School Infrastructure presentation is undated; its date is set to February 5, 2026, the City Council and School Board joint work session whose agenda lists a school facilities needs presentation by the superintendent, which it most likely belongs to. The SchoolCare issue date is the March 16, 2026 council meeting named in the city's press release. Updated December 16, 2026: School Board dates through February come from the board's Upcoming Meetings list and its Approved Meeting Dates page (regular meetings on that page have no location posted yet). Events at the middle and high schools come from each school's events calendar on the district site; the elementary schools keep their events in Google calendars that could not be read, so none are listed for them. The budget lines listed under individual schools are the building-level rows (account 0430, Repairs and Maintenance, plus water and sewer and athletics rows) in the School non-salary sheet of the city's June 8, 2026 budget response, read from the building codes DO, LH, NF, PMS, PHS and RJLA; the district budgets staff and benefits district-wide, and the full line-item budget (a spreadsheet and a 400-page PDF) could not be opened."
 }

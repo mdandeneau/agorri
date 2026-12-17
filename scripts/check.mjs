@@ -131,6 +131,40 @@ for (const t of units) {
   if (QS) { const ids = new Set(); (QS.questions || []).forEach((q, i) => { if (!q.id || !q.date || !q.text || !q.status) errs.push(`${id}: questions[${i}] needs id, date, text and status`); if (ids.has(q.id)) errs.push(`${id}: question id ${q.id} is used twice`); ids.add(q.id); if (!['draft', 'approved', 'retired'].includes(q.status)) errs.push(`${id}: question ${q.id} status must be draft, approved or retired`); if (q.issue && P && !(q.town && id.includes(':') && !id.endsWith(':' + q.town)) && !(P.issues || []).some(x => x.id === q.issue)) errs.push(`${id}: question ${q.id} links to unknown issue ${q.issue}`); if (q.text && q.text.length > 220) warns.push(`${id}: question ${q.id} is long; keep it to one sentence`); });
     if (!(QS.questions || []).some(q => q.status === 'approved' && q.date <= today)) warns.push(`${id}: no approved question for today`); }
   const SP = opt('sports'), MK = opt('market'), SC = opt('schools'), FA = opt('faith'), FT = opt('featured'), CS = opt('costs'), CN = opt('construction');
+  // ---- schools: what the school pages, the decision lists and the budget pages lean on ----
+  if (SC) { const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(d || ''), hasUrl = z => !!(z && /^https?:\/\//.test(z.url || '')); const ids = new Set(((P && P.issues) || []).map(i => String(i.id)));
+    (SC.districts || []).forEach(d => {
+      (d.issues || []).forEach(x => {
+        if (x.issue && !t.subtowns && !ids.has(String(x.issue))) errs.push(`${id}: schools issue "${x.title}" points at issue "${x.issue}", which is not in the record`);
+        if (x.open && x.issue) errs.push(`${id}: schools issue "${x.title}" is both open and linked to "${x.issue}"; use one (open makes its own page, issue points at one in the record)`);
+        if (x.open && (!x.status || !x.summary || !hasUrl(x.source))) errs.push(`${id}: open schools issue "${x.title}" needs status, summary and source.url`);
+        if (x.open && x.next && !t.paused) { const ds = (String(x.next).match(/\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}\b/g) || []); if (ds.length && !/20\d\d/.test(x.next) && x.date && daysAgo(x.date) > 200) warns.push(`${id}: open schools issue "${x.title}" has an old date (${x.date}); check that "next" is still ahead`); } });
+      (d.upcoming || []).forEach((u, i) => { if (!isDay(u.date) || !u.title) errs.push(`${id}: ${d.name} upcoming[${i}] needs date and title`); });
+      (d.schools || []).forEach(s => {
+        (s.events || []).forEach((e, i) => { if (!isDay(e.date) || !e.title) errs.push(`${id}: ${s.name} events[${i}] needs date and title`); if (e.url && !/^https?:\/\//.test(e.url)) errs.push(`${id}: ${s.name} events[${i}] url must be a full link`); });
+        if (s.events && s.events.length && !hasUrl(s.eventsSource)) errs.push(`${id}: ${s.name} has events but no eventsSource.url`);
+        if (s.budget) { if (!(s.budget.items || []).length || !hasUrl(s.budget.source)) errs.push(`${id}: ${s.name} budget needs items and source.url`); (s.budget.items || []).forEach((it, i) => { if (!it.name || typeof it.amount !== 'number') errs.push(`${id}: ${s.name} budget.items[${i}] needs name and a number amount`); }); } }); }); }
+  // ---- public tenders and government buildings ----
+  { const TD = opt('tenders'), GV = opt('gov'); const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(d || ''), hasUrl = z => !!(z && /^https?:\/\//.test(z.url || ''));
+    if (TD) { if (!isDay(TD.as_of) || !hasUrl(TD.source)) errs.push(`${id}: tenders needs as_of and source.url`); const ids = new Set();
+      const ST = ['open', 'soon', 'evaluation', 'awarded', 'no-responses', 'cancelled', 'closed'], KD = ['bid', 'rfp', 'rfq', 'auction', 'quote'];
+      (TD.items || []).forEach((x, i) => { if (!x.id || !x.title || !ST.includes(x.status) || !KD.includes(x.kind)) errs.push(`${id}: tenders.items[${i}] needs id, title, a known status and a known kind`);
+        if (ids.has(String(x.id))) errs.push(`${id}: tender id ${x.id} is used twice`); ids.add(String(x.id));
+        if (x.due && !isDay(x.due)) errs.push(`${id}: tender "${x.title}" due must be YYYY-MM-DD`); if (x.released && !isDay(x.released)) errs.push(`${id}: tender "${x.title}" released must be YYYY-MM-DD`);
+        if (x.url && !/^https?:\/\//.test(x.url)) errs.push(`${id}: tender "${x.title}" url must be a full link`);
+        if (x.award && (!x.award.to || !hasUrl(x.award.source))) errs.push(`${id}: tender "${x.title}" award needs "to" and source.url`);
+        if (!t.paused && /^(open|soon)$/.test(x.status) && x.due && x.due < today) warns.push(`${id}: tender "${x.title}" is marked ${x.status} but its deadline (${x.due}) has passed; update its status`); });
+      if (!t.paused) { const n = daysAgo(TD.as_of); if (n > 7) stale(`${id}: tenders is ${n} days old (limit 7)`); } }
+    if (GV) { (GV.buildings || []).forEach((b, i) => { if (!b.id || !b.name || !b.level || (!b.address && typeof b.lat !== 'number') || !hasUrl(b.source)) errs.push(`${id}: gov.buildings[${i}] needs id, name, level, an address (or lat and lon) and source.url`); });
+      if (GV.land && (!/^https:\/\//.test(GV.land.service || '') || !hasUrl(GV.land))) errs.push(`${id}: gov.land needs a service address and a url`); } }
+  // ---- a budget line opened up: its parts cannot add to more than the line, and each part and change needs a source ----
+  const BG = P && P.budget;
+  if (BG && !STATE) (BG.areas || []).forEach(a => { const d = (BG.departments || []).find(x => x.name === a.dept); const hasUrl = z => !!(z && /^https?:\/\//.test(z.url || ''));
+    if (a.breakdown) { const its = a.breakdown.items || []; if (!its.length || !hasUrl(a.breakdown.source)) errs.push(`${id}: budget area ${a.dept} breakdown needs items and source.url`);
+      its.forEach((it, i) => { if (!it.name || typeof it.amount !== 'number') errs.push(`${id}: budget area ${a.dept} breakdown.items[${i}] needs name and a number amount`); });
+      const sum = its.reduce((n, it) => n + (it.amount || 0), 0); if (d && d.fy27 && sum > d.fy27 * 1.0005) errs.push(`${id}: budget area ${a.dept} breakdown adds to ${sum}, more than the line's ${d.fy27}`); }
+    if (a.change) { const its = a.change.items || []; if (!its.length || !hasUrl(a.change.source)) errs.push(`${id}: budget area ${a.dept} change needs items and source.url`);
+      const sum = its.reduce((n, it) => n + (it.amount || 0), 0); if (d && d.fy26 && d.fy27 && Math.abs(sum - (d.fy27 - d.fy26)) > 1) errs.push(`${id}: budget area ${a.dept} change adds to ${sum}, but the line moved by ${d.fy27 - d.fy26}`); } });
   // ---- consistency: every section of a live town refreshed together, and shapes the page relies on ----
   if (!t.paused) {
     const fresh = (what, d, max) => { if (!d) { stale(`${id}: ${what} has no as_of`); return; } const n = daysAgo(d); if (n > max) stale(`${id}: ${what} is ${n} days old (limit ${max})`); };

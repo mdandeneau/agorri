@@ -14,8 +14,8 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PORT = 8800 + Math.floor(Math.random() * 100);
 const QUIET = process.argv.includes('--quiet');
-const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction', 'jobs', 'borrow', 'carpool', 'map'];
-const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|jobs|borrow|carpool|map|carpool-vouch-\d+|records|about|home|home-classic|home-v39|home-v40)$/;
+const ROUTES = ['home', 'local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'ideas', 'safety', 'election', 'housing', 'costs', 'embed', 'budget', 'officials', 'beyond', 'record', 'around', 'town', 'events', 'faith', 'lookup', 'unsure', 'social', 'staff', 'mod', 'explore', 'construction', 'jobs', 'borrow', 'carpool', 'map', 'notifications', 'tenders'];
+const HANDLED = /^(issue-.+|official-.+|meeting-.+|decision-.+|bmeeting-.+|budget-.+|person-.+|talk-.+|candidate-.+|issues|ideas|around|lookup|budget|officials|record|beyond|town|safety|safety-log|safety-latest|local|events|social|business|market|parks|schools|sports|faith|unsure|housing|costs|embed|election|vote|candidates|where|neighbors|talk|mod|friends|staff|explore|construction|jobs|borrow|carpool|map|carpool-vouch-\d+|school-.+|sale-.+|project-.+|park-.+|tender-.+|tenders|notifications|records|about|home|home-classic|home-v39|home-v40)$/;
 
 const srv = http.createServer((req, res) => {
   let u = req.url.split('?')[0];
@@ -49,7 +49,7 @@ for (const t of towns) {
     await page.waitForTimeout(900);
     const label = t.id + (sub ? ':' + sub : '');
     const isTown = t.kind === 'Town' || !!t.subtowns;
-    const blinks = new Set();
+    const blinks = new Set(); const deep = new Set();
     for (const r of ROUTES) {
       pageErrors.length = 0;
       await page.evaluate(h => { location.hash = '#' + h; route(); }, r);
@@ -67,14 +67,29 @@ for (const t of towns) {
         return { bad, links, len: txt.length, h1: (app.querySelector('h1') || {}).innerText || '', frame: Math.round(frame), wide: document.documentElement.scrollWidth - innerWidth };
       }, { isTown });
       info.links.filter(h => h.startsWith('budget-')).forEach(h => blinks.add(h));
+      info.links.filter(h => /^(school|sale|project|park)-/.test(h) || /^issue-sb-/.test(h)).forEach(h => deep.add(h));
       const dead = info.links.filter(h => !HANDLED.test(h));
       if (pageErrors.length) problems.push(`${label}/${r}: JS error: ${pageErrors.join(' | ')}`);
       if (info.bad.length) problems.push(`${label}/${r}: ${info.bad.join(', ')}`);
       if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
       if (info.frame > 2) problems.push(`${label}/${r}: the page column is ${info.frame}px out of line with the top bar`);
       if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
-      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
+      if (info.len < 300 && !['mod', 'staff', 'unsure', 'social', 'ideas', 'tenders'].includes(r)) problems.push(`${label}/${r}: page is nearly empty (${info.len} chars)`);
     }
+    // pages one level down: a school, a home sale, a School Board decision, and a map link to one park or project
+    { const pick = pre => [...deep].filter(h => h.startsWith(pre)).slice(0, pre === 'issue-sb-' ? 6 : 3);
+      for (const r of [...pick('school-'), ...pick('sale-'), ...pick('issue-sb-'), ...pick('project-').slice(0, 1), ...pick('park-').slice(0, 1)]) {
+        pageErrors.length = 0;
+        await page.evaluate(h => { location.hash = '#' + h; route(); }, r); await page.waitForTimeout(120);
+        const info = await page.evaluate(() => { const app = document.getElementById('app'); const all = app.innerText + ' ' + [...app.querySelectorAll('[data-tip]')].map(e => e.getAttribute('data-tip')).join(' '); const bad = [];
+          for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (all.includes(w)) bad.push(w); if (/—/.test(all)) bad.push('em dash');
+          return { bad, h1: (app.querySelector('h1') || {}).innerText || '', hero: !!app.querySelector('.sx-hero, .nband, .is-facts'), links: [...new Set([...app.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(Boolean))], wide: document.documentElement.scrollWidth - innerWidth }; });
+        if (pageErrors.length) problems.push(`${label}/${r}: JS error: ${pageErrors.join(' | ')}`);
+        if (info.bad.length) problems.push(`${label}/${r}: ${info.bad.join(', ')}`);
+        if (/^(school|sale)-/.test(r) && !info.hero) problems.push(`${label}/${r}: fell back to its section instead of opening its own page`);
+        const dead = info.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
+        if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
+      } }
     // Home layout 2 (section blocks) renders clean too
     { pageErrors.length = 0;
       const li = await page.evaluate(({ isTown }) => { const keep = S.layout; S.layout = '2'; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
@@ -238,11 +253,11 @@ for (const t of towns) {
       const need = ['local', 'business', 'market', 'parks', 'schools', 'sports', 'issues', 'talk', 'safety', 'election', 'construction'];
       for (const h of need) {
         if (h === 'construction' && !(LX && LX.construction)) continue; if (h === 'market' && !(LX && LX.market)) continue; if (h === 'schools' && !(LX && LX.schools)) continue; if (h === 'sports' && !(LX && LX.sports)) continue;
-        const app = go(h); const band = app.querySelector('.nband') || (h === 'business' ? app.querySelector('.bnx, .bn') : null);
+        const app = go(h); const band = app.querySelector('.nband') || (h === 'business' ? app.querySelector('.bnx, .bn') : h === 'schools' ? app.querySelector('.sx-hero') : null);
         if (!band) { out.push(`${h}: no By the numbers strip`); continue; }
-        const tiles = band.querySelectorAll('.bn-t, .bnx-t'); if (tiles.length < 2) out.push(`${h}: By the numbers has ${tiles.length} tile`);
+        const tiles = band.querySelectorAll('.bn-t, .bnx-t, .sx-t'); if (tiles.length < 2) out.push(`${h}: By the numbers has ${tiles.length} tile`);
         const y = band.getBoundingClientRect().top + scrollY; if (y > 700) out.push(`${h}: By the numbers sits ${Math.round(y)}px down; it belongs at the top`);
-        [...tiles].forEach(t => { const v = (t.querySelector('.big, .bnx-v') || {}).innerText || ''; if (v.length > 16) out.push(`${h}: tile value "${v}" is too long`); });
+        [...tiles].forEach(t => { const v = (t.querySelector('.big, .bnx-v, b.num') || {}).innerText || ''; if (v.length > 16) out.push(`${h}: tile value "${v}" is too long`); });
       }
       const iss = go('issues'); const t0 = iss.querySelector('.nband .bn-t .big'); if (t0 && +t0.innerText !== D.issues.length) out.push(`issues: strip says ${t0.innerText} being decided, record has ${D.issues.length}`);
       const loc = go('local'); const l0 = loc.querySelector('.nband .bn-t .big'); const wk = upcomingEvents().filter(e => e.date <= addDays(TODAY, 6)).length; if (l0 && +l0.innerText !== wk) out.push(`local: strip says ${l0.innerText} events this week, calendar has ${wk}`);

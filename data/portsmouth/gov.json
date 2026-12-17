@@ -1,0 +1,57 @@
+{
+ "as_of": "2026-12-17",
+ "note": "State, county and other federal buildings are not listed yet.",
+ "land": {
+  "label": "NH GRANIT, Conservation and Public Lands (state data, updated twice a year)",
+  "url": "https://nhgeodata.unh.edu/hosting/rest/services/Hosted/EC_Conservation/FeatureServer",
+  "service": "https://nhgeodata.unh.edu/hosting/rest/services/Hosted/EC_Conservation/FeatureServer/1/query",
+  "note": "Land of two acres or more that is public or protected, owned outright by a city or town, the state, a federal agency or another public body. City-owned lots that are not in the state's layer, such as parking lots, are not shown."
+ },
+ "buildings": [
+  {
+   "id": "city-hall",
+   "name": "City Hall",
+   "level": "City",
+   "use": "City Council chambers and most city offices",
+   "address": "1 Junkins Avenue, Portsmouth, NH 03801",
+   "source": {
+    "label": "City of Portsmouth",
+    "url": "https://www.portsmouthnh.gov/"
+   }
+  },
+  {
+   "id": "public-works",
+   "name": "Department of Public Works",
+   "level": "City",
+   "use": "Public Works home office",
+   "address": "680 Peverly Hill Road, Portsmouth, NH 03801",
+   "source": {
+    "label": "City of Portsmouth, Department of Public Works",
+    "url": "https://www.portsmouthnh.gov/node/956"
+   }
+  },
+  {
+   "id": "public-library",
+   "name": "Portsmouth Public Library",
+   "level": "City",
+   "use": "Public library",
+   "address": "175 Parrott Avenue, Portsmouth, NH 03801",
+   "source": {
+    "label": "Wikipedia, Portsmouth Public Library (New Hampshire)",
+    "url": "https://en.wikipedia.org/wiki/Portsmouth_Public_Library_(New_Hampshire)"
+   }
+  },
+  {
+   "id": "mcintyre",
+   "name": "McIntyre Federal Building",
+   "level": "Federal",
+   "use": "Federal building; its future is an open decision",
+   "address": "62 Daniel Street, Portsmouth, NH 03801",
+   "issue": "mcintyre",
+   "source": {
+    "label": "Oct 14 work session materials",
+    "url": "https://files.portsmouthnh.gov/agendas/2026/HDC/OCtober+14%2C+2026/DanielSt_62_HDC_WS_101426.pdf"
+   }
+  }
+ ]
+}
