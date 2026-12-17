@@ -48,6 +48,10 @@ Setup (Marc does this, once):
 
 The tables (`mail_subscribers`, `mail_devices`, `mail_follows`, `mail_log`) are created automatically; `migrations/0005_mail.sql` has them too. Test: `node scripts/test-follow.mjs`.
 
+## The default Home is Layout 2 (Dec 17, 2026)
+
+A visitor who has not picked a layout gets Layout 2 (section blocks, the card sidebar, a centered frame). It is one constant, `LAYOUT_DEF` in `index.html`. A layout someone already picked is kept in their browser, and `?layout=1` still opens any layout by number. `scripts/scan.mjs` scans every page under the default and renders Layout 1's Home separately.
+
 ## Home: the daily layout
 
 **Nov 2026 Home (v40):** Home now leads with **Up for a vote: weigh in** (the three issues most worth weighing in on: anything on an agenda in the next 30 days first, then recently updated and most-discussed, each with Support / Oppose, where it stands and a Context link), **What <town> is talking about** (the most-discussed Talk threads from the last two weeks, then the most-debated issues, then the next meeting's agenda items), and **<town> by the numbers** (budget, police and fire, median home sale as large cards). Then the day's question and idea box, Today and coming up (moved to the top when an election is within two days), Your stuff, local news. The previous Home is at `#home-v39`.

@@ -90,6 +90,17 @@ for (const t of towns) {
         const dead = info.links.filter(h => !HANDLED.test(h)); if (dead.length) problems.push(`${label}/${r}: links to pages that do not exist: ${dead.join(', ')}`);
         if (info.wide > 0) problems.push(`${label}/${r}: the page is ${info.wide}px wider than the screen`);
       } }
+    // Home layout 1 (the earlier Home; Layout 2 is the default since Dec 17, 2026) still renders clean
+    { pageErrors.length = 0;
+      const l1 = await page.evaluate(() => { const keep = S.layout; S.layout = '1'; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
+        for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null']) if (txt.includes(w)) bad.push(w); if (/—/.test(txt)) bad.push('em dash');
+        const out = { bad, len: txt.length, lay2: document.body.classList.contains('lay2'), wide: document.documentElement.scrollWidth - innerWidth }; S.layout = keep; route(); return out; });
+      if (pageErrors.length) problems.push(`${label}/home layout 1: JS error: ${pageErrors.join(' | ')}`);
+      if (l1.bad.length) problems.push(`${label}/home layout 1: ${l1.bad.join(', ')}`);
+      if (l1.len < 300) problems.push(`${label}/home layout 1: page is nearly empty (${l1.len} chars)`);
+      if (l1.lay2) problems.push(`${label}/home layout 1: still wearing Layout 2's frame`);
+      if (l1.wide > 0) problems.push(`${label}/home layout 1: the page is ${l1.wide}px wider than the screen`);
+    }
     // Home layout 2 (section blocks) renders clean too
     { pageErrors.length = 0;
       const li = await page.evaluate(({ isTown }) => { const keep = S.layout; S.layout = '2'; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
