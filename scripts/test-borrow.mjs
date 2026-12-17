@@ -14,6 +14,9 @@ let ipN = 1;
 const post = (body, cid, ip = '1.1.1.1', headers = {}) => bor.onRequest({ request: new Request(SITE + '/api/borrow', { method: 'POST', headers: { 'content-type': 'application/json', 'x-agorri-client': cid, 'cf-connecting-ip': ip, ...headers }, body: JSON.stringify({ town: 'testtown', ...body }) }), env: ENV });
 const get = (q, cid = 'c-none') => bor.onRequest({ request: new Request(SITE + '/api/borrow?' + q, { headers: { 'x-agorri-client': cid } }), env: ENV });
 const now = new Date().toISOString();
+const JPG = 'data:image/jpeg;base64,' + Buffer.concat([Buffer.from([0xFF, 0xD8, 0xFF, 0xE0]), Buffer.alloc(400, 7)]).toString('base64');
+const AV = { days: [6, 0], from: '09:00', to: '17:00' };
+const OFFER = { photo: JPG, note: 'A 7-inch wet tile saw with a stand.', avail: AV };
 
 // two residents: A posts, B answers. Each has an address check (talk_residents) and a confirmed email (mail_devices).
 async function resident(cid, name, email, key, confirmed = 1) {
@@ -69,7 +72,7 @@ t('one message per listing per neighbor: replies continue by email', r.status ==
 const block = m.text.match(/block=(\w+)/)[1];
 r = await get('block=' + block);
 t('the stop link works', r.status === 200 && /Stopped/.test(await r.text()));
-r = await post({ action: 'post', key: KA, kind: 'offer', item: 'tile saw' }, 'cA'); const idA2 = (await r.json()).item.id;
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'tile saw', ...OFFER }, 'cA'); const idA2 = (await r.json()).item.id;
 r = await post({ action: 'message', key: KB, id: idA2, text: 'Could I borrow the tile saw next week?' }, 'cB');
 t('a stopped sender can no longer message that poster', r.status === 403);
 
@@ -85,13 +88,13 @@ r = await get('town=testtown'); j = await r.json();
 t('closed listings leave the board', j.items.length === 0);
 
 // reports: three people hide a listing
-r = await post({ action: 'post', key: KA, kind: 'offer', item: 'kayak' }, 'cA'); const idK = (await r.json()).item.id;
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'kayak', ...OFFER }, 'cA'); const idK = (await r.json()).item.id;
 for (const ip of ['2.2.2.2', '2.2.2.2', '3.3.3.3', '4.4.4.4']) await post({ action: 'report', id: idK, reason: 'Selling or advertising' }, 'c' + ip, ip);
 r = await get('town=testtown'); j = await r.json();
 t('three reports (one per person) hide a listing', !j.items.some(x => x.id === idK) && sdb.prepare('SELECT reports FROM borrow_items WHERE id = ?').get(idK).reports === 3);
 
 // limits
-r = await post({ action: 'post', key: KA, kind: 'offer', item: 'snowshoes' }, 'cA');
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'snowshoes', ...OFFER }, 'cA');
 t('three listings a day at most', r.status === 429);
 r = await post({ action: 'post', key: KA, kind: 'ask', item: 'ladder' }, 'cA', '9.9.9.9', { origin: 'https://evil.example' });
 t('cross-site posts refused', r.status === 403);
@@ -101,5 +104,87 @@ sdb.prepare("INSERT INTO borrow_items (town, author, sub_id, kind, item, token, 
 r = await get('town=testtown'); t('a listing shows while its poster takes email', (await r.json()).items.some(x => x.item === 'canoe'));
 sdb.prepare("UPDATE mail_subscribers SET status = 'stopped' WHERE id = ?").run(subA);
 r = await get('town=testtown'); t('and leaves the board once they stop all email', !(await r.json()).items.some(x => x.item === 'canoe'));
+
+// ---- lending: a picture, a description and pickup times; then the loan and whether it came back ----
+sdb.prepare("UPDATE mail_subscribers SET status = 'active' WHERE id = ?").run(subA);
+sdb.prepare('DELETE FROM borrow_log').run(); sdb.prepare('DELETE FROM borrow_blocks').run();
+const KD = 'd'.repeat(30), KE = 'e'.repeat(30);
+await resident('cD', 'dennett_dana', 'dana@example.com', KD); await resident('cE', 'elwyn_eli', 'eli@example.com', KE);
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', note: 'An 18V drill with two batteries.', avail: AV }, 'cA');
+t('something to lend needs a photo', r.status === 400 && /photo/i.test((await r.json()).error));
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', photo: JPG, avail: AV }, 'cA');
+t('and a short description', r.status === 400 && /description/i.test((await r.json()).error));
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', photo: JPG, note: 'An 18V drill with two batteries.', avail: { days: [], from: '09:00', to: '17:00' } }, 'cA');
+t('and the days and hours it can be borrowed', r.status === 400 && /when it can be borrowed/i.test((await r.json()).error));
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', photo: 'data:image/jpeg;base64,' + Buffer.alloc(400, 65).toString('base64'), note: 'An 18V drill with two batteries.', avail: AV }, 'cA');
+t('a file that is not a picture is refused', r.status === 400 && /not a photo/.test((await r.json()).error));
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', photo: 'data:image/jpeg;base64,' + Buffer.concat([Buffer.from([0xFF, 0xD8, 0xFF]), Buffer.alloc(bor.PHOTO_MAX + 10, 1)]).toString('base64'), note: 'An 18V drill with two batteries.', avail: AV }, 'cA');
+t('and so is one that is too large', r.status === 400 && /too large/.test((await r.json()).error));
+r = await post({ action: 'post', key: KA, kind: 'offer', item: 'cordless drill', photo: JPG, note: 'An 18V drill with two batteries.', avail: { ...AV, start: '2026-12-20', end: '2027-01-31' }, area: 'South End' }, 'cA'); j = await r.json();
+t('with all three it posts, and says when it can be picked up', r.status === 200 && /^\/api\/borrow\?photo=\d+$/.test(j.item.photo) && /^Weekends, 9 am to 5 pm \(from 2026-12-20 until 2027-01-31\)$/.test(j.item.availText));
+const idD = j.item.id, photoUrl = j.item.photo;
+t('pickup times read plainly', bor.availText({ days: [1, 2, 3, 4, 5], from: '17:30', to: '20:00' }) === 'Weekdays, 5:30 pm to 8 pm' && bor.availText({ days: [0, 4, 5, 6], from: '10:00', to: '14:00' }) === 'Thu to Sun, 10 am to 2 pm' && bor.availText({ days: [2, 6], from: '10:00', to: '14:00' }) === 'Tue, Sat, 10 am to 2 pm' && bor.availText({ days: [0, 1, 2, 3, 4, 5, 6], from: '08:00', to: '12:00' }) === 'Every day, 8 am to 12 pm');
+r = await get(photoUrl.split('?')[1]); const img = new Uint8Array(await r.arrayBuffer());
+t('the picture is served as an image', r.status === 200 && r.headers.get('content-type') === 'image/jpeg' && img[0] === 0xFF && img[1] === 0xD8 && img.length === 404);
+r = await post({ action: 'post', key: KB, kind: 'ask', item: 'wheelbarrow' }, 'cB');
+t('a request to borrow still needs no photo', r.status === 200);
+sent.length = 0;
+r = await post({ action: 'message', key: KD, id: idD, text: 'Could I borrow the drill to hang some shelves?', want: 'Sat Dec 19, morning' }, 'cD');
+t('asking to borrow emails the lender, with when it is wanted', r.status === 200 && /dennett_dana would like to borrow your cordless drill/.test(sent[0].body.subject) && /When they would like it: Sat Dec 19, morning/.test(sent[0].body.text));
+t('who asked is kept, the message is not', sdb.prepare('SELECT name, want FROM borrow_reqs WHERE item_id = ?').get(idD).name === 'dennett_dana' && !JSON.stringify(sdb.prepare('SELECT * FROM borrow_reqs').all()).includes('shelves'));
+r = await get('town=testtown', 'cA'); j = await r.json();
+const rq = j.me && j.me.reqs.find(x => x.item_id === idD);
+t('the lender sees who asked for which item', !!rq && rq.name === 'dennett_dana' && rq.want === 'Sat Dec 19, morning' && rq.flags === 0 && !JSON.stringify(j).includes('@'));
+r = await get('town=testtown', 'cE'); j = await r.json();
+t('nobody else sees the requests', !j.me);
+r = await post({ action: 'lend', key: KE, id: idD, req: rq.id }, 'cE');
+t('only the lender can record a loan', r.status === 404);
+r = await post({ action: 'lend', key: KA, id: idD, req: 99999 }, 'cA');
+t('and only to someone who asked', r.status === 400);
+r = await post({ action: 'lend', key: KA, id: idD, req: rq.id }, 'cA'); j = await r.json(); const loan1 = j.loan;
+t('the lender marks it lent', r.status === 200 && loan1 > 0);
+r = await get('town=testtown', 'cE'); j = await r.json();
+t('the board shows it is out on loan', j.items.find(x => x.id === idD).out === true);
+r = await post({ action: 'flag', key: KA, loan: loan1 }, 'cA');
+t('a loan cannot be reported as not returned straight away', r.status === 409);
+sdb.prepare('UPDATE borrow_loans SET at = ? WHERE id = ?').run(new Date(Date.now() - 3 * 864e5).toISOString(), loan1);
+r = await post({ action: 'flag', key: KE, loan: loan1 }, 'cE');
+t('only the lender can report it', r.status === 404);
+sent.length = 0;
+r = await post({ action: 'flag', key: KA, loan: loan1, note: 'Lent for the weekend, two weeks ago.' }, 'cA');
+t('after a few days the lender can report it, and the borrower is told by email', r.status === 200 && sent.length === 1 && sent[0].body.to[0] === 'dana@example.com' && sent[0].body.reply_to === 'sam@example.com' && /has not come back/.test(sent[0].body.subject));
+r = await get('town=testtown', 'cD'); j = await r.json();
+t('the borrower sees it on their own side, and is not paused by one report', j.me.borrowed[0].status === 'flagged' && j.me.paused === false);
+r = await get('town=testtown', 'cE'); j = await r.json();
+t('the report is not public', !JSON.stringify(j).includes('flag') && !JSON.stringify(j).includes('dennett_dana'));
+// a second lender
+r = await post({ action: 'post', key: KE, kind: 'offer', item: 'hand truck', photo: JPG, note: 'A folding hand truck, holds 300 pounds.', avail: AV }, 'cE', '6.6.6.6'); const idE = (await r.json()).item.id;
+sent.length = 0;
+r = await post({ action: 'message', key: KD, id: idE, text: 'Could I borrow the hand truck on Sunday?' }, 'cD');
+t('with one report they can still ask, and the lender gets a neutral note', r.status === 200 && /one neighbor has reported/.test(sent[0].body.text));
+r = await get('town=testtown', 'cE'); j = await r.json(); const rq2 = j.me.reqs[0];
+t('the lender sees that note beside the request', rq2.flags === 1);
+r = await post({ action: 'lend', key: KE, id: idE, req: rq2.id, due: '2026-01-02' }, 'cE'); const loan2 = (await r.json()).loan;
+r = await post({ action: 'flag', key: KE, loan: loan2 }, 'cE');
+t('a loan past its due date can be reported', r.status === 200);
+r = await post({ action: 'post', key: KB, kind: 'offer', item: 'tent', photo: JPG, note: 'A four-person dome tent with a fly.', avail: AV }, 'cB', '5.5.5.5'); const idT = (await r.json()).item.id;
+r = await post({ action: 'message', key: KD, id: idT, text: 'Could I borrow the tent next weekend?' }, 'cD'); j = await r.json();
+t('two reports from different lenders pause their borrow requests', r.status === 403 && j.paused === true);
+r = await get('town=testtown&admin=1', 'cX');
+t('the admin list needs the moderator key', r.status === 403);
+ENV.MOD_TOKEN = 'm'.repeat(20);
+r = await bor.onRequest({ request: new Request(SITE + '/api/borrow?town=testtown&admin=1', { headers: { 'x-agorri-mod': ENV.MOD_TOKEN } }), env: ENV }); j = await r.json();
+t('an admin sees open reports and who is paused', r.status === 200 && j.flags.length === 2 && j.flags.every(f => f.borrower === 'dennett_dana' && f.paused) && j.stats.flagged === 2 && j.stats.paused === 1);
+r = await post({ action: 'returned', key: KA, loan: loan1 }, 'cA');
+t('the lender marks it returned, which clears the report', r.status === 200 && sdb.prepare('SELECT status FROM borrow_loans WHERE id = ?').get(loan1).status === 'returned' && sdb.prepare('SELECT lent FROM borrow_items WHERE id = ?').get(idD).lent === 0);
+r = await post({ action: 'message', key: KD, id: idT, text: 'Could I borrow the tent next weekend?' }, 'cD');
+t('and their requests work again', r.status === 200);
+r = await post({ action: 'adminclear', loan: loan2, town: 'testtown' }, 'cX');
+t('clearing a report as admin needs the key', r.status === 403);
+r = await post({ action: 'adminclear', loan: loan2, town: 'testtown' }, 'cX', '7.7.7.7', { 'x-agorri-mod': ENV.MOD_TOKEN });
+t('an admin clears a report', r.status === 200 && (await r.json()).ok === true && sdb.prepare('SELECT status FROM borrow_loans WHERE id = ?').get(loan2).status === 'cleared');
+r = await post({ action: 'close', key: KA, id: idD }, 'cA');
+r = await get(photoUrl.split('?')[1]);
+t('closing a listing removes its picture', r.status === 404 && sdb.prepare('SELECT COUNT(*) AS n FROM borrow_photos WHERE item_id = ?').get(idD).n === 0);
 
 console.log(`\n${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);
