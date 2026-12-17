@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-01",
- "note": "Nashua high school results come mostly from MaxPreps (an aggregator, often days or weeks behind), Yahoo Sports and paywalled Nashua Telegraph headlines, so scores are flagged for review. Coaches are left blank because no school coaches page could be opened. NHIAA dates are from the NHIAA Fall 2026 tournament calendar: cross country divisional meets were Oct 31 at Derryfield Park and the Meet of Champions is Sat Nov 7 at Hopkinton Fairgrounds; Division I football final Sat Nov 28 at Stellos Stadium. Winter season start dates, field hockey and cross country team results, adult leagues and Nashua Community College athletics were not found. No students are named.",
+ "as_of": "2026-12-17",
+ "note": "Nashua high school results come mostly from MaxPreps (an aggregator, often days or weeks behind), Yahoo Sports and paywalled Nashua Telegraph headlines, so scores are flagged for review. Coaches are left blank because no school coaches page could be opened. NHIAA dates are from the NHIAA Fall 2026 tournament calendar: cross country divisional meets were Oct 31 at Derryfield Park and the Meet of Champions is Sat Nov 7 at Hopkinton Fairgrounds; Division I football final Sat Nov 28 at Stellos Stadium. Winter season start dates, field hockey and cross country team results, adult leagues and Nashua Community College athletics were not found. No students are named. Updated Dec 17, 2026: fall champions added (Bishop Guertin football, Nashua South boys soccer) and the first winter boys basketball listings from MaxPreps. Other winter teams, Nashua South basketball and hockey results were not found on pages that could be opened; the other fall teams show their last known records.",
  "schools": [
   {
    "name": "Nashua High School North",
@@ -19,6 +19,54 @@
     "url": "https://www.nhiaa.org/about-nhiaa/schools/nashua-north"
    },
    "teams": [
+    {
+     "sport": "Boys Basketball",
+     "season": "Winter 2026-27",
+     "level": "Varsity",
+     "record": "1-0",
+     "recordAsOf": "2026-12-15",
+     "recordNote": "From MaxPreps on Dec 17.",
+     "coach": null,
+     "postseason": null,
+     "recent": [
+      {
+       "date": "2026-12-15",
+       "opponent": "Keene",
+       "home": true,
+       "result": "W 51-40",
+       "source": {
+        "label": "MaxPreps, Nashua North basketball",
+        "url": "https://www.maxpreps.com/nh/nashua/nashua-north-panthers/basketball/"
+       }
+      }
+     ],
+     "next": [
+      {
+       "date": "2026-12-18",
+       "time": "6:30 pm",
+       "opponent": "Timberlane",
+       "home": false,
+       "venue": null,
+       "source": {
+        "label": "MaxPreps, Nashua North basketball",
+        "url": "https://www.maxpreps.com/nh/nashua/nashua-north-panthers/basketball/"
+       }
+      },
+      {
+       "date": "2026-12-22",
+       "time": "6:30 pm",
+       "opponent": "Dover",
+       "home": true,
+       "venue": null,
+       "source": {
+        "label": "MaxPreps, Nashua North basketball",
+        "url": "https://www.maxpreps.com/nh/nashua/nashua-north-panthers/basketball/"
+       }
+      }
+     ],
+     "needs_review": true,
+     "review_note": "Score and schedule from MaxPreps, an aggregator; confirm with the school."
+    },
     {
      "sport": "Football",
      "season": "Fall 2026",
@@ -190,11 +238,11 @@
      "sport": "Boys Soccer",
      "season": "Fall 2026",
      "level": "Varsity",
-     "record": "9-0",
-     "recordAsOf": "2026-09-30",
-     "recordNote": "Last record MaxPreps posted; the team entered the tournament as the Division I top seed.",
+     "record": null,
+     "recordAsOf": null,
+     "recordNote": "The final record was not in the report read; the team finished undefeated.",
      "coach": null,
-     "postseason": "No. 1 seed in Division I; semifinal Wed Nov 4, 6:15 pm, vs No. 4 Exeter at Manchester Memorial.",
+     "postseason": "Won the NHIAA Division I championship as the No. 1 seed, 3-1 over No. 2 Bedford, to finish an undefeated season (Nashua Ink Link).",
      "recent": [
       {
        "date": "2026-10-31",
@@ -260,26 +308,9 @@
        }
       }
      ],
-     "next": [
-      {
-       "date": "2026-11-04",
-       "time": "6:15 pm",
-       "opponent": "Exeter",
-       "home": false,
-       "venue": "Manchester Memorial High School",
-       "note": "Division I semifinal",
-       "source": {
-        "label": "NHIAA 2026 Division I Boys Soccer tournament",
-        "url": "https://www.nhiaa.org/nhiaa-2026-27-division-i-boys-soccer-tournament/"
-       },
-       "alsoSource": {
-        "label": "NHIAA Fall 2026 tournament calendar (PDF)",
-        "url": "https://www.nhiaa.org/ckfinder/userfiles/files/Fall%202026-27(1).pdf"
-       }
-      }
-     ],
+     "next": [],
      "needs_review": true,
-     "review_note": "Regular-season scores from MaxPreps (not updated after Sep 30); semifinal start time not found."
+     "review_note": "Championship result from Nashua Ink Link; earlier scores are from MaxPreps and Yahoo Sports."
     },
     {
      "sport": "Football",
@@ -457,15 +488,74 @@
    },
    "teams": [
     {
+     "sport": "Boys Basketball",
+     "season": "Winter 2026-27",
+     "level": "Varsity",
+     "record": null,
+     "recordAsOf": null,
+     "recordNote": "MaxPreps listed no scores as of Dec 17; a Dec 15 home game with Manchester Central has no result posted.",
+     "coach": null,
+     "postseason": null,
+     "recent": [],
+     "next": [
+      {
+       "date": "2026-12-18",
+       "time": "6:30 pm",
+       "opponent": "Alvirne",
+       "home": false,
+       "venue": null,
+       "source": {
+        "label": "MaxPreps, Bishop Guertin basketball schedule",
+        "url": "https://www.maxpreps.com/nh/nashua/bishop-guertin-cardinals/basketball/schedule/"
+       }
+      },
+      {
+       "date": "2026-12-22",
+       "time": "6:30 pm",
+       "opponent": "Manchester Memorial",
+       "home": true,
+       "venue": null,
+       "source": {
+        "label": "MaxPreps, Bishop Guertin basketball schedule",
+        "url": "https://www.maxpreps.com/nh/nashua/bishop-guertin-cardinals/basketball/schedule/"
+       }
+      },
+      {
+       "date": "2027-01-05",
+       "time": "6:30 pm",
+       "opponent": "Concord",
+       "home": true,
+       "venue": null,
+       "source": {
+        "label": "MaxPreps, Bishop Guertin basketball schedule",
+        "url": "https://www.maxpreps.com/nh/nashua/bishop-guertin-cardinals/basketball/schedule/"
+       }
+      }
+     ],
+     "needs_review": true,
+     "review_note": "Schedule from MaxPreps, an aggregator; confirm with the school."
+    },
+    {
      "sport": "Football",
      "season": "Fall 2026",
      "level": "Varsity",
-     "record": "7-0",
-     "recordAsOf": "2026-10-31",
-     "recordNote": "Division I record from NH-HighSchoolSports.com before the Oct 31 home game with Keene; MaxPreps showed 6-0 overall on Oct 10 and also lists a game with Westerly (R.I.).",
+     "record": "12-0",
+     "recordAsOf": "2026-11-28",
+     "recordNote": "Final record, from Bishop Guertin's report of the championship game.",
      "coach": null,
-     "postseason": "Clinched a Division I playoff spot; projected No. 1 or No. 2 seed with a first-round bye (seeds not official as of Oct 31).",
+     "postseason": "Won the NHIAA Division I championship, 26-24 over Londonderry on Nov 28 at Stellos Stadium. The school says it is the program's first Division I title and its first state championship since 2011.",
      "recent": [
+      {
+       "date": "2026-11-28",
+       "opponent": "Londonderry",
+       "home": null,
+       "result": "W 26-24",
+       "source": {
+        "label": "Bishop Guertin High School, Nov 30",
+        "url": "https://www.bghs.org/bg-football-wins-2026-di-state-championship/"
+       },
+       "note": "Division I final, Stellos Stadium"
+      },
       {
        "date": "2026-10-31",
        "opponent": "Keene",
@@ -539,26 +629,9 @@
        "note": "MaxPreps and SI pages disagree on home team; played at Stellos Stadium per one MaxPreps page."
       }
      ],
-     "next": [
-      {
-       "date": "2026-11-13",
-       "time": "7:00 pm",
-       "opponent": "TBD (first-round winner)",
-       "home": null,
-       "venue": null,
-       "note": "NHIAA Division I quarterfinal, played at the higher seed. Top-three seeds get byes through the Nov 6 first round. Semifinal Nov 20; final Sat Nov 28 at Stellos Stadium, 1 pm.",
-       "source": {
-        "label": "NHIAA Fall 2026 tournament calendar (PDF)",
-        "url": "https://www.nhiaa.org/ckfinder/userfiles/files/Fall%202026-27(1).pdf"
-       },
-       "alsoSource": {
-        "label": "NH-HighSchoolSports.com, Playoff Picture: Football (Oct. 31)",
-        "url": "https://www.nh-highschoolsports.com/playoff-picture-football-oct-31-3/"
-       }
-      }
-     ],
-     "needs_review": true,
-     "review_note": "Seeds, the Keene result and Oct 16 (Goffstown) and Oct 24 (Westerly) results not found; check NHIAA bracket."
+     "next": [],
+     "needs_review": false,
+     "review_note": null
     },
     {
      "sport": "Girls Volleyball",
@@ -632,20 +705,7 @@
        }
       }
      ],
-     "next": [
-      {
-       "date": "2026-11-05",
-       "time": "6:00 pm",
-       "opponent": "Salem",
-       "home": false,
-       "venue": "Pinkerton Academy",
-       "note": "Division I semifinal",
-       "source": {
-        "label": "NHIAA 2026 Division I Girls Volleyball tournament",
-        "url": "https://www.nhiaa.org/nhiaa-2026-27-division-i-girls-volleyball-tournament/"
-       }
-      }
-     ],
+     "next": [],
      "needs_review": true,
      "review_note": "Semifinal opponent and site not found; scores from MaxPreps (an aggregator) and Yahoo."
     },
@@ -900,6 +960,24 @@
  ],
  "news": [
   {
+   "date": "2026-11-30",
+   "title": "BG Football Wins 2026 DI State Championship",
+   "url": "https://www.bghs.org/bg-football-wins-2026-di-state-championship/",
+   "source": "Bishop Guertin High School"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "'We're state champions!': Bishop Guertin football knockoff Londonderry to complete perfect season",
+   "url": "https://nashua.inklink.news/were-state-champions-bishop-guertin-football-knockoff-londonderry-to-complete-perfect-season/",
+   "source": "Nashua Ink Link"
+  },
+  {
+   "date": "2026-11-08",
+   "title": "Nashua South boys soccer best Bedford to win state championship, complete undefeated season",
+   "url": "https://nashua.inklink.news/nashua-south-boys-soccer-best-bedford-to-win-state-championship-complete-undefeated-season/",
+   "source": "Nashua Ink Link"
+  },
+  {
    "date": "2026-11-01",
    "title": "N.H. boys soccer: Top-seed Nashua South ousts Winnacunnet in quarterfinals",
    "url": "https://sports.yahoo.com/articles/n-h-boys-soccer-top-042638080.html",
@@ -916,30 +994,6 @@
    "title": "NO PURPLE POSTSEASON: South hopes doused by Winnacunnet",
    "url": "https://www.nashuatelegraph.com/sports/high-schools/2026/10/31/no-purple-postseason-south-hopes-doused-by-winnacunnet/",
    "source": "Nashua Telegraph"
-  },
-  {
-   "date": "2026-10-31",
-   "title": "HS Football Roundup: North wins; Milford, Alvirne bow",
-   "url": "https://www.nashuatelegraph.com/sports/high-schools/2026/10/31/hs-football-roundup-north-wins-milford-alvirne-bow/",
-   "source": "Nashua Telegraph"
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Friday Tourney Roundup: Winnacunnet, Somersworth volleyball, Newmarket boys soccer advance",
-   "url": "https://sports.yahoo.com/articles/friday-tourney-roundup-winnacunnet-somersworth-061411533.html",
-   "source": "Yahoo Sports"
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Playoff Picture: Football (Oct. 31)",
-   "url": "https://www.nh-highschoolsports.com/playoff-picture-football-oct-31-3/",
-   "source": "NH-HighSchoolSports.com"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Palmer Named New Manager",
-   "url": "https://nashuasilverknights.com/palmer-named-new-manager/",
-   "source": "Nashua Silver Knights"
   }
  ]
 }

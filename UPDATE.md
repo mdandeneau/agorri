@@ -1,6 +1,6 @@
 # Daily refresh runbook
 
-This is what the scheduled Agorri refresh does every morning, for every town with `"status": "live"` in `towns.json` except towns marked `"paused"` (Nashua since Nov 1, 2026: its page stays up with a banner and is not refreshed). Today that means Portsmouth, the Mount Washington Valley and San Francisco. A person can follow it too. A place with `"kind": "State"` (New Hampshire) is not a town: skip the daily town steps for it and follow "State pages" below.
+This is what the scheduled Agorri refresh does every morning, for every town with `"status": "live"` in `towns.json` except towns marked `"paused"` (Nashua since Nov 1, 2026: its page stays up with a banner and is not refreshed daily; it was brought up to date by hand on Dec 17, 2026, and `paused.updated` in `towns.json` is the date the banner shows). Today that means Portsmouth, the Mount Washington Valley and San Francisco. A person can follow it too. A place with `"kind": "State"` (New Hampshire) is not a town: skip the daily town steps for it and follow "State pages" below.
 
 All towns share one page (`index.html`). Only edit data in `data/<town>/`. Never edit `index.html` or `functions/` during a refresh.
 

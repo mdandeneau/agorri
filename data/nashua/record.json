@@ -1,46 +1,117 @@
 {
  "about": {
   "town": "Nashua, NH",
-  "as_of": "2026-10-28",
+  "as_of": "2026-12-17",
   "records_from": "2026-01-04",
-  "documents_used": 53,
+  "documents_used": 67,
   "note": "Plain-English summaries written by AI from official city records; every meeting carries its source URL. Items with needs_review=true are where the official record is ambiguous."
  },
  "next_council_meeting": {
-  "date": "2026-11-10",
+  "date": "2026-12-22",
+  "summary": "Health grants hearing, bridge agreement, police grant",
   "items": [
    {
-    "item": "R-26-077: $146,617.94 into the Opioid Abatement Expendable Trust Fund (public hearing Nov 23)",
-    "from": "2026-10-27"
+    "item": "Special public hearing at 7 pm on R-26-082: $5,000 and $15,000 in grants from the Endowment for Health and the New Hampshire Charitable Foundation",
+    "from": "2026-12-08"
    },
    {
-    "item": "R-26-078 and R-26-079: High Street Garage lease amendment and new School Street Parking Garage lease with Nashua Apartment Ventures (Finance Committee)",
-    "from": "2026-10-27"
+    "item": "R-26-083: Up to $350,000 from the state Homeland Security Grant Program for police (Human Affairs Committee)",
+    "from": "2026-12-08"
    },
    {
-    "item": "O-26-027 and O-26-028: Parking permit changes for the High Street and School Street garages (Personnel/Administrative Affairs Committee)",
-    "from": "2026-10-27"
+    "item": "R-26-081: Federal bridge aid agreement with the State and Hudson to rehabilitate the Taylor Falls and Veterans Bridges (Budget Review Committee)",
+    "from": "2026-11-24"
+   },
+   {
+    "item": "Contract award to Allegiance Fire & Rescue, sent back to the Finance Committee",
+    "from": "2026-11-24"
+   },
+   {
+    "item": "Nominations to the Board of Health, Arts Commission, Planning Board and three other commissions (Personnel/Administrative Affairs Committee)",
+    "from": "2026-12-08"
    },
    {
     "item": "John Flatley Company request to buy city-owned parcels (Committee on Infrastructure)",
     "from": "2026-10-27"
    },
    {
-    "item": "O-26-025: Higher income limits for the elderly and disabled property tax exemption",
-    "from": "2026-10-13"
-   },
-   {
-    "item": "O-26-026: Approval rules for gasoline, electricity and natural gas contracts",
-    "from": "2026-10-13"
-   },
-   {
-    "item": "Still tabled: R-26-015 (Merrimack ICE detention center) and R-26-020 ($900,000 resource center bond)",
-    "from": "2026-02-24"
+    "item": "O-26-027 and O-26-028: Parking permit changes for the High Street and School Street garages (Personnel/Administrative Affairs Committee)",
+    "from": "2026-10-27"
    }
-  ],
-  "summary": "Garage leases, parking permits, opioid fund"
+  ]
  },
  "issues": [
+  {
+   "id": "fy2028-budget",
+   "title": "FY2028 budget, the tax rate and school funding",
+   "topic": "Budget & taxes",
+   "status": "Budget workshops under way; no FY2028 budget has been proposed",
+   "next": "Budget talks continue over the next few months; no hearing dates are posted yet",
+   "summary": "Nashua's 2026 tax rate rose 9.5% to $18.43 per $1,000. At a Dec 8 workshop, city finance slides showed state school aid falling again in FY2028 and said the budget is on track for a double-digit tax rate increase unless spending changes. A ballot question to cap school property tax growth fell short of the 60% it needed in November, and on Dec 14 the Board of Education voted 6-3 to close Mount Pleasant Elementary at the end of the school year.",
+   "points": [
+    "Nov 3: A statewide question (HB 1300) asked whether to cap growth in the local school property tax. In Nashua a Nov 14 recount found 18,895 yes and 13,244 no, or 58.79% yes, below the 60% needed.",
+    "Nov 12: The Mayor said the city will get $4.4 million less in state school aid than the year before, $2.4 million less than it had budgeted for (Nashua Ink Link).",
+    "Nov 19: 2026 tax rate set at $18.43 per $1,000, up $1.60 or 9.5%.",
+    "Nov 24: Special Board meeting on school district finances. The minutes record no figures.",
+    "Dec 8: Workshop slides show state adequacy aid at $67.0 million in FY26, $62.6 million in FY27 and an estimated $53.6 million in FY28, and list options including a hiring freeze, delayed equipment purchases and a pause on new bonds. No votes.",
+    "Dec 14: The Board of Education voted 6-3 to close Mount Pleasant Elementary at the end of the school year (Nashua Ink Link)."
+   ],
+   "keywords": [
+    "FY2028",
+    "budget",
+    "tax rate",
+    "adequacy aid",
+    "school funding",
+    "tax cap",
+    "HB 1300",
+    "Mount Pleasant",
+    "layoffs",
+    "hiring freeze"
+   ],
+   "sources": [
+    {
+     "label": "Dec 8, 2026 budget workshop minutes and slides",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252,plainText=false)"
+    },
+    {
+     "label": "Nov 24, 2026 special meeting minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15145,plainText=false)"
+    },
+    {
+     "label": "Nov 14, 2026 recount minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15061,plainText=false)"
+    },
+    {
+     "label": "City of Nashua, 2026 Property Tax Rate (Nov 19, 2026)",
+     "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=2693"
+    },
+    {
+     "label": "Nashua Ink Link, Nov 12, 2026",
+     "url": "https://nashua.inklink.news/nashuas-property-tax-rate-rises-9-5-as-state-school-aid-falls-short/"
+    },
+    {
+     "label": "Nashua Ink Link, recount result",
+     "url": "https://nashua.inklink.news/recount-confirms-tax-cap-ballot-question-did-not-pass-in-nashua/"
+    },
+    {
+     "label": "Nashua Ink Link, Dec 14, 2026",
+     "url": "https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/"
+    }
+   ],
+   "scope": "council",
+   "related": [
+    {
+     "date": "2026-11-14",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15061,plainText=false)",
+     "d": {
+      "title": "Certified the recount of the school tax cap question",
+      "detail": "The statutory question required by HB 1300 was recounted at Nashua High School South: 18,895 yes, 13,244 no and 1,584 undervotes. The Board declared the recount the official vote. The minutes do not say whether the question passed.",
+      "outcome": "passed (no roll call recorded)"
+     }
+    }
+   ]
+  },
   {
    "id": "capital-borrowing",
    "title": "Fall 2026 capital borrowing package",
@@ -53,7 +124,9 @@
     "Sep 22: Sixteen resolutions (R-26-059 to R-26-074) introduced, with hearings set for Oct 6 and Oct 26.",
     "Oct 13: Approved about $61 million, including $43.5 million for a Public Works garage, $5 million for two pools and about $9.8 million for wastewater and sewer work. Landfill bond R-26-062 tabled 10-3.",
     "Oct 27: Approved $9 million for an ERP system (10-4), $3 million for library design (10-4), $3.5 million for fire facilities (13-1 each) and $5.17 million for equipment (13-1).",
-    "Oct 27: Landfill bond R-26-062 ($2 million) taken off the table and passed 11-3. No: Thibeault, Sullivan, Johnson."
+    "Oct 27: Landfill bond R-26-062 ($2 million) taken off the table and passed 11-3. No: Thibeault, Sullivan, Johnson.",
+    "Nov 24: About $1.36 million in truck purchases from equipment bond funds approved 12-2 each. No: Johnson, Morgan.",
+    "Dec 8: $2,595,469 contract to rebuild Rotary Pool, from Parks bond funds, approved 13-1. No: Johnson."
    ],
    "keywords": [
     "bonds",
@@ -67,6 +140,14 @@
     "landfill"
    ],
    "sources": [
+    {
+     "label": "Dec 8, 2026 minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+    },
+    {
+     "label": "Nov 24, 2026 minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
+    },
     {
      "label": "Oct 27, 2026 minutes",
      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14908,plainText=false)"
@@ -86,6 +167,36 @@
    ],
    "scope": "council",
    "related": [
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Awarded a $2.6 million contract to rebuild Rotary Pool",
+      "detail": "Contract with JH Spain Commercial Services, LLC to reconstruct Rotary Pool, not to exceed $2,595,469, paid from Parks bond funds.",
+      "outcome": "passed 13-1 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)",
+     "d": {
+      "title": "Bought three trash collection trucks",
+      "detail": "Three Load Master rear-load waste collection vehicles through Sanitary Equipment, not to exceed $1,099,888.11, from capital equipment bond funds.",
+      "outcome": "passed 12-2 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)",
+     "d": {
+      "title": "Bought a service truck for the Streets Department",
+      "detail": "One 2026 Kenworth T280 service truck from New England Kenworth, not to exceed $261,373, from capital equipment bond funds.",
+      "outcome": "passed 12-2 on a roll call vote"
+     }
+    },
     {
      "date": "2026-10-27",
      "body": "Board of Aldermen",
@@ -295,16 +406,20 @@
    "id": "homelessness",
    "title": "Homeless resource center and services",
    "topic": "Health & human services",
-   "status": "Mulberry Street purchase postponed; gap analysis committee formed; HUD grant application approved",
-   "next": "Homeless Services Gap Analysis Committee meets Oct 29, 2026 (city calendar)",
-   "summary": "Residents pressed the Board all spring to keep the Elm Street warming station open and open a resource center. A plan to buy 14 Mulberry Street was postponed 7-6 in April. In September the Board created a Homeless Services Gap Analysis Committee and approved a pilot resource center license with Harbor Care.",
+   "status": "The $900,000 bond for 14 Mulberry Street was ended Dec 8; the gap analysis committee keeps meeting",
+   "next": null,
+   "summary": "Residents pressed the Board all spring to keep the Elm Street warming station open and open a resource center. A plan to buy 14 Mulberry Street was postponed 7-6 in April, and on Dec 8 the Board indefinitely postponed the $900,000 bond that went with it, 13-1. In September the Board created a Homeless Services Gap Analysis Committee and approved a pilot resource center license with Harbor Care.",
    "points": [
     "Mar 24: Thirteen public speakers urged keeping the Elm Street warming station open past April 15.",
     "Apr 22: Purchase (R-26-019) and $900,000 bond (R-26-020) for 14 Mulberry Street tabled 12-1 each.",
     "Apr 28: Purchase indefinitely postponed 7-6. Yes: O'Brien, Gregg, Dowd, Sullivan, Sennott, Johnson, Morgan. No: Clemons, Klee, Smith, Thibeault, Lopez, Wilshire.",
     "Aug 25: Approved a $1.2 million HUD grant application for resource center funding, 15-0.",
     "Sep 10: Created the Gap Analysis Committee 12-1 (No: Thibeault) and approved a Harbor Care pilot license 13-0.",
-    "Sep 22: Motion to revive the $900,000 bond failed 4-8."
+    "Sep 22: Motion to revive the $900,000 bond failed 4-8.",
+    "Nov 10: The Board allowed one-time public comment on the tabled bond, 10-4.",
+    "Nov 24: A 2006 agreement with Harbor Homes was changed to allow transitional and permanent housing for non-veterans, 13-0 (Kelly abstained).",
+    "Dec 8: $146,617.94 added to the opioid abatement fund, which the Public Health director said helps pay for the winter warming station, 14-0.",
+    "Dec 8: The $900,000 bond for 14 Mulberry Street (R-26-020) was indefinitely postponed 13-1. No: Kelly."
    ],
    "keywords": [
     "homeless",
@@ -316,6 +431,14 @@
     "camping"
    ],
    "sources": [
+    {
+     "label": "Dec 8, 2026 minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+    },
+    {
+     "label": "Nov 23, 2026 hearing minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15132,plainText=false)"
+    },
     {
      "label": "Apr 28, 2026 minutes",
      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12554,plainText=false)"
@@ -335,6 +458,56 @@
    ],
    "scope": "council",
    "related": [
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Ended the $900,000 bond for a resource center at 14 Mulberry Street",
+      "detail": "R-26-020: Bonds of up to $900,000 to buy, design and renovate 14 Mulberry Street as a resource center were indefinitely postponed, which ends the resolution.",
+      "outcome": "indefinitely postponed 13-1 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Took the 14 Mulberry Street resource center bond off the table",
+      "detail": "R-26-020 had been tabled since April 22.",
+      "outcome": "passed 13-1 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Put $146,617.94 into the opioid abatement fund",
+      "detail": "R-26-077: Adds $146,617.94 in unanticipated FY2027 revenue to the Opioid Abatement Expendable Trust Fund. A public hearing was held Nov 23.",
+      "outcome": "passed unanimously, 14-0 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)",
+     "d": {
+      "title": "Let Harbor Homes housing serve non-veterans",
+      "detail": "R-26-080: Amends Section 7 of a January 3, 2006 grant agreement with Harbor Homes, Inc. to allow transitional and permanent housing for non-veterans and their families.",
+      "outcome": "passed unanimously, 13-0 on a roll call vote; Kelly abstained"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+     "d": {
+      "title": "Allowed public comment on the tabled resource center bond, one time",
+      "detail": "An amended motion by Sullivan let the public speak on tabled R-26-020 at this meeting only.",
+      "outcome": "passed 10-4 on a roll call vote"
+     }
+    },
     {
      "date": "2026-09-22",
      "body": "Board of Aldermen",
@@ -461,15 +634,16 @@
    "id": "fy2027-budget",
    "title": "FY2027 city budget",
    "topic": "Budget & taxes",
-   "status": "Adopted June 23 by a 9-4 vote",
+   "status": "Adopted June 23 by a 9-4 vote; 2026 tax rate set at $18.43, up 9.5%",
    "next": null,
-   "summary": "The Mayor proposed $384.3 million for the General and Enterprise funds, up 6.4%, citing health insurance, special education and county tax costs. The first final vote failed 6-7; after a small cut the budget passed 9-4. In September the Board set the fund balance to apply to the tax rate.",
+   "summary": "The Mayor proposed $384.3 million for the General and Enterprise funds, up 6.4%, citing health insurance, special education and county tax costs. The first final vote failed 6-7; after a small cut the budget passed 9-4. In September the Board set the fund balance to apply to the tax rate. In November the state set the 2026 tax rate at $18.43 per $1,000 of assessed value, up 9.5% from $16.83.",
    "points": [
     "Apr 14: Budget (R-26-028) introduced.",
     "Jun 8: Public hearing: schools are 53.6% of General Fund spending; $4.7 million in cuts include 56 school positions.",
     "Jun 23: Cuts of $1 million to Administrative Services (2-11) and $900,000 for police body cameras (1-12) failed.",
     "Jun 23: First final vote failed 6-7; budget then passed 9-4. No: Thibeault, Sullivan, Sennott, Johnson.",
-    "Sep 22: R-26-058 on using fund balance for the tax rate passed 12-0."
+    "Sep 22: R-26-058 on using fund balance for the tax rate passed 12-0.",
+    "Nov 19: The city said the NH Department of Revenue Administration set the 2026 tax rate at $18.43 per $1,000, up $1.60 or 9.5%. Bills were mailed Nov 20 and are due Dec 21."
    ],
    "keywords": [
     "budget",
@@ -480,6 +654,10 @@
     "property tax"
    ],
    "sources": [
+    {
+     "label": "City of Nashua, 2026 Property Tax Rate (Nov 19, 2026)",
+     "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=2693"
+    },
     {
      "label": "Jun 23, 2026 minutes",
      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14386,plainText=false)"
@@ -573,7 +751,8 @@
     "May 12: O-26-006 passed 10-2, so speakers give city or town of residence or business instead of a street address.",
     "Aug 11: O-26-021 set 3.5 minutes per speaker in the first comment period, 11-3 (No: Thibeault, O'Brien, Kelly); O-26-018 removed the committee total time cap.",
     "Oct 13: O-26-002 passed 10-3 (No: Ravan, Smith, Thibeault); the Mayor vetoed it so it could be amended.",
-    "Oct 27: Reconsidered 14-0 and passed in revised form 11-3 (No: Ravan, Thibeault, Kelly)."
+    "Oct 27: Reconsidered 14-0 and passed in revised form 11-3 (No: Ravan, Thibeault, Kelly).",
+    "Nov 10: The Board allowed public comment on a tabled item (R-26-020) at one meeting, 10-4. No: Smith, Thibeault, O'Brien, Dowd."
    ],
    "keywords": [
     "public comment",
@@ -604,6 +783,16 @@
    ],
    "scope": "council",
    "related": [
+    {
+     "date": "2026-11-10",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+     "d": {
+      "title": "Allowed public comment on the tabled resource center bond, one time",
+      "detail": "An amended motion by Sullivan let the public speak on tabled R-26-020 at this meeting only.",
+      "outcome": "passed 10-4 on a roll call vote"
+     }
+    },
     {
      "date": "2026-10-27",
      "body": "Board of Aldermen",
@@ -890,15 +1079,18 @@
    "id": "downtown",
    "title": "Downtown, Millyard and TIF redevelopment",
    "topic": "Downtown & business",
-   "status": "TIF district expanded; Nimco agreement revised; garage repairs under way",
+   "status": "High Street Garage lease revised Dec 8; School Street Garage lease dropped; Richard LaRose Way redesign funded",
    "next": null,
-   "summary": "The Board expanded a tax increment financing (TIF) district, added West Pearl Street streetscaping to the School Street TIF, and revised the development agreement for the Nimco site in the Millyard. Staff report the Elm and High Street garage repairs are nearly done, and new garage leases were introduced in October.",
+   "summary": "The Board expanded a tax increment financing (TIF) district, added West Pearl Street streetscaping to the School Street TIF, and revised the development agreement for the Nimco site in the Millyard. On Dec 8 it approved a revised High Street Garage lease with Nashua Apartment Ventures, ended a proposed School Street Garage lease, and hired a designer for Richard LaRose Way.",
    "points": [
     "Mar 24: $55,000 for Main Street, Riverfront and Library Walk cleanup passed 13-2.",
     "Apr 14: School Street TIF amendment passed 13-1; TIF district expansion (O-26-003) passed 10-4. No: Chess, Sullivan, Sennott, Johnson.",
     "Jul 14: Revised Nimco site agreement with Lansing Melbourne Group approved; $2.3 million for a Parking Department office in the Elm Street Garage.",
     "Sep 22: Staff said garage Phase 1 repairs are about 90% complete at $11.1 million.",
-    "Oct 27: Leases for the High Street and School Street garages with Nashua Apartment Ventures introduced and sent to committee."
+    "Oct 27: Leases for the High Street and School Street garages with Nashua Apartment Ventures introduced and sent to committee.",
+    "Dec 8: Revised High Street Garage lease (R-26-078) approved 12-2. No: Sennott, Lopez.",
+    "Dec 8: School Street Garage lease (R-26-079) indefinitely postponed 14-0.",
+    "Dec 8: $57,893 design contract for Richard LaRose Way, paid from the School Street TIF, approved 13-1. No: Johnson."
    ],
    "keywords": [
     "downtown",
@@ -910,6 +1102,10 @@
     "riverfront"
    ],
    "sources": [
+    {
+     "label": "Dec 8, 2026 minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+    },
     {
      "label": "Apr 14, 2026 minutes",
      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12442,plainText=false)"
@@ -929,6 +1125,36 @@
    ],
    "scope": "council",
    "related": [
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Approved a revised High Street Garage lease",
+      "detail": "R-26-078 (amended): Authorizes the Mayor to sign a first amendment to the High Street Garage lease with Nashua Apartment Ventures, LLC. The minutes do not describe the lease terms.",
+      "outcome": "passed 12-2 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Dropped the School Street Garage lease",
+      "detail": "R-26-079: A proposed School Street Parking Garage lease with Nashua Apartment Ventures, LLC was indefinitely postponed, which ends it.",
+      "outcome": "indefinitely postponed 14-0 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+     "d": {
+      "title": "Hired a designer for Richard LaRose Way",
+      "detail": "Contract with Dubois & King for design services to redesign Richard LaRose Way, which connects West Pearl Street and School Street, not to exceed $57,893, paid from the School Street TIF.",
+      "outcome": "passed 13-1 on a roll call vote"
+     }
+    },
     {
      "date": "2026-07-14",
      "body": "Board of Aldermen",
@@ -985,14 +1211,17 @@
    "id": "ice-detention",
    "title": "Immigration enforcement and the Merrimack ICE detention proposal",
    "topic": "Government & elections",
-   "status": "R-26-015 remains tabled; R-26-016 adopted Apr 14",
+   "status": "R-26-015 adopted Nov 10 by a 9-5 vote",
    "next": null,
-   "summary": "A resolution backing the Town of Merrimack's opposition to an ICE detention center was tabled in February after the Mayor said the plans were reportedly canceled. In April the Board passed a separate resolution on federal immigration enforcement and community safety. A September attempt to revive the Merrimack resolution failed.",
+   "summary": "A resolution backing the Town of Merrimack's opposition to an ICE detention center was tabled in February after the Mayor said the plans were reportedly canceled. In April the Board passed a separate resolution on federal immigration enforcement and community safety. A September attempt to revive the Merrimack resolution failed; on Nov 10 the Board took it off the table and adopted it.",
    "points": [
     "Feb 24: R-26-015 tabled 11-1. No: Clemons.",
     "Mar 10: A public speaker on the issue was ruled out of order because the item was not taken up.",
     "Apr 14: R-26-016 on immigration enforcement and community safety passed 12-2. No: Sullivan, Johnson.",
-    "Sep 22: Motion to take R-26-015 off the table failed 4-8. Yes: Dowd, Sullivan, Morgan, Clemons."
+    "Sep 22: Motion to take R-26-015 off the table failed 4-8. Yes: Dowd, Sullivan, Morgan, Clemons.",
+    "Nov 10: R-26-015 taken off the table 11-3. No: Klee, Thibeault, Kelly.",
+    "Nov 10: A motion to indefinitely postpone it failed 4-10. Yes: Sullivan, Johnson, Morgan, Wilshire.",
+    "Nov 10: R-26-015 adopted 9-5. The minutes print four names under Nay: O'Brien, Sullivan, Sennott, Johnson."
    ],
    "keywords": [
     "ICE",
@@ -1001,6 +1230,10 @@
     "Merrimack"
    ],
    "sources": [
+    {
+     "label": "Nov 10, 2026 minutes",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+    },
     {
      "label": "Feb 24, 2026 minutes",
      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12133,plainText=false)"
@@ -1016,6 +1249,36 @@
    ],
    "scope": "council",
    "related": [
+    {
+     "date": "2026-11-10",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+     "d": {
+      "title": "Adopted a resolution supporting Merrimack's opposition to an ICE detention center",
+      "detail": "R-26-015: Supports the Town of Merrimack in its opposition to an ICE detention center. No amendment is recorded.",
+      "outcome": "passed 9-5 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+     "d": {
+      "title": "Rejected shelving the Merrimack ICE detention resolution",
+      "detail": "R-26-015: A motion to indefinitely postpone the resolution failed.",
+      "outcome": "failed 4-10 on a roll call vote"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "body": "Board of Aldermen",
+     "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+     "d": {
+      "title": "Took the Merrimack ICE detention resolution off the table",
+      "detail": "R-26-015 had been tabled since Feb 24.",
+      "outcome": "passed 11-3 on a roll call vote"
+     }
+    },
     {
      "date": "2026-09-22",
      "body": "Board of Aldermen",
@@ -1050,6 +1313,1215 @@
   }
  ],
  "council_meetings": [
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-12-08",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+   "minutes_status": "draft",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": [
+     "Klee"
+    ]
+   },
+   "headline": "The Board ended the plan to borrow $900,000 for a resource center at 14 Mulberry Street, approved a revised High Street Garage lease, dropped the School Street Garage lease, and awarded a $2.6 million contract to rebuild Rotary Pool.",
+   "decisions": [
+    {
+     "title": "Awarded a $2.6 million contract to rebuild Rotary Pool",
+     "detail": "Contract with JH Spain Commercial Services, LLC to reconstruct Rotary Pool, not to exceed $2,595,469, paid from Parks bond funds.",
+     "outcome": "passed 13-1 on a roll call vote",
+     "moved_by": "Kelly",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Johnson"
+      ]
+     },
+     "dissent": [
+      "Johnson"
+     ],
+     "topic": "Parks & recreation",
+     "dollars": 2595469,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Hired a designer for Richard LaRose Way",
+     "detail": "Contract with Dubois & King for design services to redesign Richard LaRose Way, which connects West Pearl Street and School Street, not to exceed $57,893, paid from the School Street TIF.",
+     "outcome": "passed 13-1 on a roll call vote",
+     "moved_by": "Sullivan",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Johnson"
+      ]
+     },
+     "dissent": [
+      "Johnson"
+     ],
+     "topic": "Downtown & business",
+     "dollars": 57893,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Put $146,617.94 into the opioid abatement fund",
+     "detail": "R-26-077: Adds $146,617.94 in unanticipated FY2027 revenue to the Opioid Abatement Expendable Trust Fund. A public hearing was held Nov 23.",
+     "outcome": "passed unanimously, 14-0 on a roll call vote",
+     "moved_by": "Dowd",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Health & human services",
+     "dollars": 146617.94,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Replaced the High Street Garage lease text with the Finance Committee's version",
+     "detail": "R-26-078: Amended by substituting the version changed at the Finance Committee.",
+     "outcome": "passed unanimously, 14-0 on a roll call vote",
+     "moved_by": "Smith",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Approved a revised High Street Garage lease",
+     "detail": "R-26-078 (amended): Authorizes the Mayor to sign a first amendment to the High Street Garage lease with Nashua Apartment Ventures, LLC. The minutes do not describe the lease terms.",
+     "outcome": "passed 12-2 on a roll call vote",
+     "moved_by": "Smith",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Wilshire"
+      ],
+      "no": [
+       "Sennott",
+       "Lopez"
+      ]
+     },
+     "dissent": [
+      "Sennott",
+      "Lopez"
+     ],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": true,
+     "review_note": "The minutes print 13 names under Yea, including Klee, who was recorded absent at roll call, against a printed tally of 12. Klee is left out here."
+    },
+    {
+     "title": "Dropped the School Street Garage lease",
+     "detail": "R-26-079: A proposed School Street Parking Garage lease with Nashua Apartment Ventures, LLC was indefinitely postponed, which ends it.",
+     "outcome": "indefinitely postponed 14-0 on a roll call vote",
+     "moved_by": "Clemons",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Parking & transportation",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Took the 14 Mulberry Street resource center bond off the table",
+     "detail": "R-26-020 had been tabled since April 22.",
+     "outcome": "passed 13-1 on a roll call vote",
+     "moved_by": "Thibeault",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Kelly"
+      ]
+     },
+     "dissent": [
+      "Kelly"
+     ],
+     "topic": "Health & human services",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Ended the $900,000 bond for a resource center at 14 Mulberry Street",
+     "detail": "R-26-020: Bonds of up to $900,000 to buy, design and renovate 14 Mulberry Street as a resource center were indefinitely postponed, which ends the resolution.",
+     "outcome": "indefinitely postponed 13-1 on a roll call vote",
+     "moved_by": "Thibeault",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Kelly"
+      ]
+     },
+     "dissent": [
+      "Kelly"
+     ],
+     "topic": "Health & human services",
+     "dollars": 900000,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Accepted a $48,200 state highway safety grant for police",
+     "detail": "R-26-084: Accepts up to $48,200 from the NH Department of Safety FY2027 Highway Safety Grant Program for the Police Department. The stated purpose is reducing fatal, serious injury and total crashes. The Board suspended its rules 14-0 to give it both readings the same night.",
+     "outcome": "passed unanimously, 14-0 on a roll call vote",
+     "moved_by": "Dowd",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": 48200,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Health grants introduced",
+     "detail": "R-26-082: Would accept $5,000 and accept and appropriate $15,000 in grants from the Endowment for Health and the New Hampshire Charitable Foundation. Sent to Budget Review, with a special public hearing on Dec 22.",
+     "topic": "Health & human services"
+    },
+    {
+     "title": "Homeland Security grant for police introduced",
+     "detail": "R-26-083: Would accept up to $350,000 from the NH Department of Safety Homeland Security Grant Program. Sent to the Human Affairs Committee.",
+     "topic": "Public safety"
+    },
+    {
+     "title": "Board and commission nominations",
+     "detail": "Nominations to the Board of Health, the Arts Commission and the Planning Board were sent to the Personnel/Administrative Affairs Committee.",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "Annual opioid abatement reports received",
+     "detail": "The Public Health director's annual opioid abatement reports were accepted and placed on file.",
+     "topic": "Health & human services"
+    }
+   ],
+   "public_comment": [
+    {
+     "topic": "Items on tonight's agenda",
+     "speakers": 1,
+     "gist": "The minutes list 1 speaker but do not record what was said."
+    },
+    {
+     "topic": "General public comment",
+     "speakers": 4,
+     "gist": "The minutes list 4 speakers but do not record what was said."
+    }
+   ],
+   "coming_up": [
+    {
+     "date": "2026-12-22",
+     "item": "Special public hearing on R-26-082 (health grants) at 7 pm, then the regular Board meeting at 7:30 pm"
+    },
+    {
+     "date": "2026-12-18",
+     "item": "Pennichuck Corporation board candidate public interview, 8 am"
+    },
+    {
+     "date": null,
+     "item": "R-26-083 Homeland Security grant in the Human Affairs Committee; R-26-081 bridge agreement in Budget Review"
+    }
+   ]
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-12-08",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": []
+   },
+   "headline": "Budget workshop (no votes): presentation slides say the FY2028 budget is on track for a double-digit tax rate increase as state school aid falls.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "FY2028 budget outlook",
+     "detail": "Slides from Administrative Services and the CFO, attached to the minutes, show state adequacy aid to Nashua schools at $67,017,028 in FY26, $62,598,037 in FY27 and an estimated $53,625,380 in FY28. The slides say a 5% division budget scenario still leaves FY28 on track for a double-digit tax rate increase and would mean service reductions and layoffs. The minutes record no discussion.",
+     "topic": "Budget & taxes"
+    },
+    {
+     "title": "Cost pressures and options listed",
+     "detail": "The slides list cost drivers including health benefits up 15%, property and casualty insurance up 10%, fuel up 100% and energy up 50%. Options named include a FY27 hiring freeze, delaying equipment purchases, a pause on new bond authorizations and a higher motor vehicle fee. No decisions were made, and the slides say the discussion continues over the next few months.",
+     "topic": "Budget & taxes"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-24",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)",
+   "minutes_status": "draft",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Wilshire"
+    ],
+    "absent": [
+     "Lopez"
+    ]
+   },
+   "headline": "The Board approved about $1.36 million in truck purchases, changed a 2006 agreement so Harbor Homes housing can serve non-veterans, and sent a fire equipment contract back to committee.",
+   "decisions": [
+    {
+     "title": "Agreed to convene a joint Infrastructure and Fire Commission committee",
+     "detail": "Approved the Fire Commission chair's request to convene a Joint Committee on Infrastructure and Fire Commission.",
+     "outcome": "passed unanimously, 14-0 on a roll call vote",
+     "moved_by": "O'Brien",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Sent a fire equipment contract back to the Finance Committee",
+     "detail": "A contract award to Allegiance Fire & Rescue, listed as a million-dollar contract award, was re-referred to the Finance Committee. The minutes do not state the amount.",
+     "outcome": "re-referred to the Finance Committee 14-0 on a roll call vote",
+     "moved_by": "Klee",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Public safety",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Bought a service truck for the Streets Department",
+     "detail": "One 2026 Kenworth T280 service truck from New England Kenworth, not to exceed $261,373, from capital equipment bond funds.",
+     "outcome": "passed 12-2 on a roll call vote",
+     "moved_by": "Sullivan",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Kelly",
+       "Wilshire"
+      ],
+      "no": [
+       "Johnson",
+       "Morgan"
+      ]
+     },
+     "dissent": [
+      "Johnson",
+      "Morgan"
+     ],
+     "topic": "Infrastructure & utilities",
+     "dollars": 261373,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Bought three trash collection trucks",
+     "detail": "Three Load Master rear-load waste collection vehicles through Sanitary Equipment, not to exceed $1,099,888.11, from capital equipment bond funds.",
+     "outcome": "passed 12-2 on a roll call vote",
+     "moved_by": "Clemons",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Kelly",
+       "Wilshire"
+      ],
+      "no": [
+       "Johnson",
+       "Morgan"
+      ]
+     },
+     "dissent": [
+      "Johnson",
+      "Morgan"
+     ],
+     "topic": "Infrastructure & utilities",
+     "dollars": 1099888.11,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Let Harbor Homes housing serve non-veterans",
+     "detail": "R-26-080: Amends Section 7 of a January 3, 2006 grant agreement with Harbor Homes, Inc. to allow transitional and permanent housing for non-veterans and their families.",
+     "outcome": "passed unanimously, 13-0 on a roll call vote; Kelly abstained",
+     "moved_by": "Clemons",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Gregg",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Morgan",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Housing & zoning",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Taylor Falls and Veterans Bridges agreement introduced",
+     "detail": "R-26-081: Would authorize a Federal Bridge Aid project agreement with the State and the Town of Hudson to rehabilitate the Taylor Falls and Veterans Bridges, plus a reimbursement agreement with Hudson. Sent to Budget Review. No dollar amount is stated.",
+     "topic": "Infrastructure & utilities"
+    },
+    {
+     "title": "Prepayment for a Fire Rescue air supply unit",
+     "detail": "A communication from the CFO on the decision to prepay for a Fire Rescue air supply unit was accepted and placed on file.",
+     "topic": "Public safety"
+    },
+    {
+     "title": "Commission nominations",
+     "detail": "Nominations to the Citizen's Advisory Commission, the Conservation Commission and the Cultural Connections Committee were sent to the Personnel/Administrative Affairs Committee.",
+     "topic": "Government & elections"
+    },
+    {
+     "title": "Resource center bond stayed tabled",
+     "detail": "R-26-020, the $900,000 bond for 14 Mulberry Street, was listed under unfinished business and not acted on.",
+     "topic": "Health & human services"
+    }
+   ],
+   "public_comment": [
+    {
+     "topic": "Items on tonight's agenda",
+     "speakers": 2,
+     "gist": "The minutes list 2 speakers but do not record what was said."
+    },
+    {
+     "topic": "General public comment",
+     "speakers": 3,
+     "gist": "The minutes list 3 speakers but do not record what was said."
+    }
+   ],
+   "coming_up": [
+    {
+     "date": "2026-12-08",
+     "item": "Next regular Board meeting (city calendar)"
+    }
+   ]
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-24",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15145,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Wilshire"
+    ],
+    "absent": [
+     "Lopez"
+    ]
+   },
+   "headline": "Special meeting on Nashua School District finances (no votes). The minutes do not record the presentation.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "School district finances",
+     "detail": "The Administrative Services Director presented on Nashua School District finances. The minutes record no figures and no discussion.",
+     "topic": "Schools"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-23",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15132,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Klee",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Wilshire"
+    ],
+    "absent": [
+     "Clemons",
+     "Ravan",
+     "Lopez"
+    ]
+   },
+   "headline": "Public hearing (no vote) on putting $146,617.94 into the opioid abatement fund.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "Hearing on opioid abatement money",
+     "detail": "R-26-077. The Public Health director said the fund's closing balance was about $291,506.30, that it pays for housing and sober-living help, partner grants and the winter warming station, and that settlement payments are expected for about 14 more years.",
+     "topic": "Health & human services"
+    }
+   ],
+   "public_comment": [
+    {
+     "topic": "Opioid abatement fund (R-26-077)",
+     "speakers": 1,
+     "gist": "One resident spoke in opposition, saying the warming station and community health worker salaries should be paid from the general fund instead of this trust. No one spoke in favor."
+    }
+   ],
+   "coming_up": []
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-14",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15061,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": []
+   },
+   "headline": "Recount of the school tax cap question on the Nov 3 ballot: 18,895 yes and 13,244 no. The Board certified the count.",
+   "decisions": [
+    {
+     "title": "Certified the recount of the school tax cap question",
+     "detail": "The statutory question required by HB 1300 was recounted at Nashua High School South: 18,895 yes, 13,244 no and 1,584 undervotes. The Board declared the recount the official vote. The minutes do not say whether the question passed.",
+     "outcome": "passed (no roll call recorded)",
+     "moved_by": "Clemons",
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "discussed": [],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-10",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": [
+     "Gregg"
+    ]
+   },
+   "headline": "The Board took a resolution backing Merrimack's opposition to an ICE detention center off the table and adopted it 9-5, and raised the income limits for the elderly and disabled property tax exemption.",
+   "decisions": [
+    {
+     "title": "Bought a pickup truck for the School Department",
+     "detail": "One 2027 Ford Super Duty F-250 through Grappone Ford, not to exceed $77,127, from the capital equipment reserve fund.",
+     "outcome": "passed 13-1 on a roll call vote",
+     "moved_by": "Klee",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "O'Brien",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Thibeault"
+      ]
+     },
+     "dissent": [
+      "Thibeault"
+     ],
+     "topic": "Schools",
+     "dollars": 77127,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Raised income limits for the elderly and disabled tax exemption",
+     "detail": "O-26-025: Increases the maximum individual and combined net income allowed to qualify for the elderly and disabled property tax exemptions.",
+     "outcome": "passed 13-1 on a roll call vote",
+     "moved_by": "Clemons",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "O'Brien",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Thibeault"
+      ]
+     },
+     "dissent": [
+      "Thibeault"
+     ],
+     "topic": "Budget & taxes",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Set approval rules for fuel and energy contracts",
+     "detail": "O-26-026: Covers approvals for gasoline, electricity and natural gas contracts and for purchasing extensions or renewals.",
+     "outcome": "passed unanimously, 14-0 on a roll call vote",
+     "moved_by": "Kelly",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": []
+     },
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Allowed public comment on the tabled resource center bond, one time",
+     "detail": "An amended motion by Sullivan let the public speak on tabled R-26-020 at this meeting only.",
+     "outcome": "passed 10-4 on a roll call vote",
+     "moved_by": "Sullivan",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Kelly",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Dowd"
+      ]
+     },
+     "dissent": [
+      "Smith",
+      "Thibeault",
+      "O'Brien",
+      "Dowd"
+     ],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Took the Merrimack ICE detention resolution off the table",
+     "detail": "R-26-015 had been tabled since Feb 24.",
+     "outcome": "passed 11-3 on a roll call vote",
+     "moved_by": "Sullivan",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Ravan",
+       "Smith",
+       "O'Brien",
+       "Dowd",
+       "Sullivan",
+       "Sennott",
+       "Johnson",
+       "Morgan",
+       "Lopez",
+       "Wilshire"
+      ],
+      "no": [
+       "Klee",
+       "Thibeault",
+       "Kelly"
+      ]
+     },
+     "dissent": [
+      "Klee",
+      "Thibeault",
+      "Kelly"
+     ],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Rejected shelving the Merrimack ICE detention resolution",
+     "detail": "R-26-015: A motion to indefinitely postpone the resolution failed.",
+     "outcome": "failed 4-10 on a roll call vote",
+     "moved_by": "Sullivan",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Sullivan",
+       "Johnson",
+       "Morgan",
+       "Wilshire"
+      ],
+      "no": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "O'Brien",
+       "Dowd",
+       "Sennott",
+       "Kelly",
+       "Lopez"
+      ]
+     },
+     "dissent": [
+      "Sullivan",
+      "Johnson",
+      "Morgan",
+      "Wilshire"
+     ],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "title": "Adopted a resolution supporting Merrimack's opposition to an ICE detention center",
+     "detail": "R-26-015: Supports the Town of Merrimack in its opposition to an ICE detention center. No amendment is recorded.",
+     "outcome": "passed 9-5 on a roll call vote",
+     "moved_by": "Kelly",
+     "seconded_by": null,
+     "roll_call": {
+      "yes": [
+       "Clemons",
+       "Klee",
+       "Ravan",
+       "Smith",
+       "Thibeault",
+       "Dowd",
+       "Kelly",
+       "Morgan",
+       "Lopez"
+      ],
+      "no": [
+       "O'Brien",
+       "Sullivan",
+       "Sennott",
+       "Johnson"
+      ]
+     },
+     "dissent": [
+      "O'Brien",
+      "Sullivan",
+      "Sennott",
+      "Johnson"
+     ],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": true,
+     "review_note": "The minutes give the tally as 9-5 but print only four names under Nay (O'Brien, Sullivan, Sennott, Johnson). Wilshire, who presided, appears in neither list."
+    },
+    {
+     "title": "Confirmed a Deputy Treasurer/Tax Collector and two Citizen's Advisory Commission members",
+     "detail": "Dalia Ragas was confirmed as Deputy Treasurer/Tax Collector. Lisa Tourangeau and Jennifer Bishop were re-appointed to the Citizen's Advisory Commission, with terms to 2029.",
+     "outcome": "passed (no roll call recorded)",
+     "moved_by": null,
+     "seconded_by": null,
+     "roll_call": null,
+     "dissent": [],
+     "topic": "Government & elections",
+     "dollars": null,
+     "ordinance_reading": null,
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "discussed": [
+    {
+     "title": "Harbor Homes agreement change introduced",
+     "detail": "R-26-080: Would amend a 2006 grant agreement with Harbor Homes, Inc. to allow transitional and permanent housing for non-veterans and their families. Sent to the Human Affairs Committee.",
+     "topic": "Housing & zoning"
+    },
+    {
+     "title": "Resource center bond stayed tabled",
+     "detail": "No motion on R-26-020 itself is recorded.",
+     "topic": "Health & human services"
+    },
+    {
+     "title": "Special meetings called",
+     "detail": "The President's communication called special meetings on the paving program (Nov 10) and school finances (Nov 24).",
+     "topic": "Government & elections"
+    }
+   ],
+   "public_comment": [
+    {
+     "topic": "Items on tonight's agenda",
+     "speakers": 2,
+     "gist": "Speakers addressed allowing comment on tabled items, the Mulberry Street property and R-26-015."
+    },
+    {
+     "topic": "General public comment",
+     "speakers": 2,
+     "gist": "Topics included school closures, a finance report on employee spending and the library union contract."
+    }
+   ],
+   "coming_up": [
+    {
+     "date": "2026-11-14",
+     "item": "Recount of the school tax cap ballot question, 9 am, Nashua High School South"
+    },
+    {
+     "date": "2026-11-24",
+     "item": "Special Board meeting on school finances"
+    }
+   ]
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-10",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15016,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Clemons",
+     "Klee",
+     "Ravan",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": [
+     "Gregg"
+    ]
+   },
+   "headline": "Paving program briefing (no votes): slides recommend keeping paving funding at $4 million a year as the 10-year bond plan ends in 2028.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "Paving program status",
+     "detail": "Slides from the CFO and the City Engineer, attached to the minutes, say the city has resurfaced over 181 miles and crack sealed over 213 miles under a $75 million, 10-year plan begun in 2017, and that the average pavement condition score rose from 67.5 to 84. They recommend continuing at $4.0 million a year and say the bond plan ends in 2028, with existing revenue not covering debt service from FY29. A motor vehicle fee of up to $5 per registration is shown as an option, not an adopted fee. The minutes record no discussion.",
+     "topic": "Infrastructure & utilities"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
+  {
+   "body": "Board of Aldermen",
+   "date": "2026-11-09",
+   "minutes_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15007,plainText=false)",
+   "minutes_status": "final",
+   "ocr": false,
+   "attendance": {
+    "present": [
+     "Klee",
+     "Smith",
+     "Thibeault",
+     "O'Brien",
+     "Gregg",
+     "Dowd",
+     "Sullivan",
+     "Sennott",
+     "Johnson",
+     "Kelly",
+     "Morgan",
+     "Lopez",
+     "Wilshire"
+    ],
+    "absent": [
+     "Clemons",
+     "Ravan"
+    ]
+   },
+   "headline": "Training session (no votes) on conflicts of interest and ethics for local officials, led by the New Hampshire Municipal Association.",
+   "decisions": [],
+   "discussed": [
+    {
+     "title": "Ethics and conflicts of interest training",
+     "detail": "An attorney from the New Hampshire Municipal Association presented on conflicts of interest and ethics for local officials. The minutes do not summarize the discussion.",
+     "topic": "Government & elections"
+    }
+   ],
+   "public_comment": [],
+   "coming_up": []
+  },
   {
    "body": "Board of Aldermen",
    "date": "2026-10-27",
@@ -8072,6 +9544,278 @@
  "board_meetings": [
   {
    "body": "Zoning Board of Adjustment",
+   "date": "2026-12-08",
+   "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15272,plainText=false)",
+   "record_type": "minutes",
+   "headline": "The board denied a four-dwelling plan on Buckmeadow Road 3-2 and a four-unit building on Main Street 4-1, and approved wetland-buffer work for a dog park on Pine Street.",
+   "items": [
+    {
+     "address": "79 Gilson Road",
+     "applicant": "Justin and Dustin Gerstenfeld (owners)",
+     "request": "Special exception (a use the code allows if set conditions are met) for a building addition that reaches 1.6 ft into a 20-ft side setback. R30 zone, Ward 5.",
+     "decision": "approved",
+     "vote": "4-0",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": "One member recused."
+    },
+    {
+     "address": "L Pine Street (Sheet 77, Lot 5)",
+     "applicant": "NAS MXU NIMCO LLC (applicant); City of Nashua (owner)",
+     "request": "Special exception for site improvements for a dog park inside a 75-ft wetland buffer. RB and GI zones, Ward 4.",
+     "decision": "approved with conditions",
+     "vote": "5-0",
+     "conditions": [
+      "11 stipulations from the Conservation Commission's Dec 2, 2026 letter"
+     ],
+     "topic": "Parks & recreation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "5 Roby Street",
+     "applicant": "Eric Newman (owner)",
+     "request": "Special exception for filling, grading and replanting inside a 75-ft wetland buffer. RA zone, Ward 6.",
+     "decision": "approved with conditions",
+     "vote": "5-0",
+     "conditions": [
+      "Three stipulations from the Conservation Commission's Oct 8, 2026 letter"
+     ],
+     "topic": "Environment & resilience",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "5 Stockton Drive",
+     "applicant": "Richard C. Berman, Trustee (owner)",
+     "request": "Special exception for structural repairs to an existing porch and deck inside a 40-ft wetland buffer. R18 zone, Ward 1.",
+     "decision": "approved with conditions",
+     "vote": "5-0",
+     "conditions": [
+      "Applicant signs the city's standard wetland affidavit"
+     ],
+     "topic": "Environment & resilience",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "48 Buckmeadow Road",
+     "applicant": "Miguel Bisono (owner)",
+     "request": "Variances (permission to depart from a zoning rule) to put four dwellings on one lot: 67,949 sq ft of land where 160,000 is required, 66% open space where 75% is required, four main buildings where one is allowed, and 41 ft of driveway width where 24 ft is allowed. R40 zone, Ward 5.",
+     "decision": "denied",
+     "vote": "3-2",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": "Postponed from Oct 27. All four variances denied."
+    },
+    {
+     "address": "4 Fireside Circle",
+     "applicant": "Brian and Katye Strandberg, Trustees (owners)",
+     "request": "Variance for a building addition and farmer's porch 14.5 ft from the side lot line where 25 ft is required. R40 zone, Ward 2.",
+     "decision": "approved",
+     "vote": "5-0",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": true,
+     "review_note": "The minutes spell the owners' surname two ways (Standberg and Strandberg)."
+    },
+    {
+     "address": "352-354 Main Street",
+     "applicant": "ZR Development, LLC (applicant); JMS Realty Corp. (owner)",
+     "request": "Variances for a two-story, four-unit building (reduced from five units): 7,405 sq ft of land where 31,115 is required, 29% open space where 35% is required, and a floor area ratio of 0.6 where 0.5 is allowed. RB zone, Ward 7.",
+     "decision": "denied",
+     "vote": "4-1",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": "All three variances denied."
+    },
+    {
+     "address": "15 and 19 Atherton Avenue",
+     "applicant": "Vernon C. Shelby, Estate of Samuela Shelby and Philip Simard (owners)",
+     "request": "Variance for a floor area ratio of 70% where 50% is allowed, reaffirming a variance approved in March 2026. RA and RC zones, Ward 3.",
+     "decision": "approved",
+     "vote": "5-0",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    {
+     "title": "Bylaw changes on postponements adopted",
+     "detail": "On second reading the board adopted, 5-0, bylaw amendments that drop the newspaper notice requirement and set a two-tier process for postponements and continuances.",
+     "topic": "Government & elections"
+    }
+   ]
+  },
+  {
+   "body": "Planning Board",
+   "date": "2026-12-03",
+   "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15218,plainText=false)",
+   "record_type": "minutes",
+   "headline": "The board approved a two-lot split at 9 Lamb Road 7-0 and a one-year extension for a 15-unit building at 106 Pine Street 6-0.",
+   "items": [
+    {
+     "address": "9 Lamb Road",
+     "applicant": "Suzanne P. Raisanen Rev. Trust of 1995 (owner)",
+     "request": "Two-lot subdivision: the existing house stays on a 0.91-acre lot and a new 1.018-acre lot is created for a single-family home. One waiver of a plan-drawing requirement. The Zoning Board granted frontage and width variances on Oct 13. R-40 zone, Ward 9.",
+     "decision": "approved with conditions",
+     "vote": "7-0",
+     "conditions": [
+      "Address staff, Engineering and Fire Marshal comments",
+      "School impact fees paid before a Certificate of Occupancy",
+      "Plan note amended to show a 30-ft buffer"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "106 Pine Street",
+     "applicant": "Marguerite's Place, Inc. (owner)",
+     "request": "One-year extension of the site plan for a four-story building with offices and 15 apartments, first approved Oct 17, 2024 and extended Dec 4, 2025. R-C zone, Ward 4.",
+     "decision": "approved with conditions",
+     "vote": "6-0",
+     "conditions": [
+      "All conditions from the Oct 17, 2024 and Dec 4, 2025 approvals carry forward"
+     ],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": "One member recused."
+    }
+   ],
+   "policy_items": [
+    {
+     "title": "Regional planning seat filled",
+     "detail": "The board appointed a member to the Nashua Regional Planning Commission Executive Committee, 7-0. An appointment of a liaison to the Historic District Commission was put off.",
+     "topic": "Government & elections"
+    }
+   ]
+  },
+  {
+   "body": "Historic District Commission",
+   "date": "2026-11-23",
+   "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15282,plainText=false)",
+   "record_type": "minutes",
+   "headline": "The commission approved an accessory apartment in a replica carriage house at 66 Concord Street and a shed at 85 Concord Street, both 6-0.",
+   "items": [
+    {
+     "address": "66 Concord Street",
+     "applicant": "Crimson Properties, LLC (owner)",
+     "request": "Add an accessory dwelling unit (a small second home on a lot) on the second floor of a replica carriage house, with the layout reversed from the version approved earlier. Historic District overlay and RB zone, Ward 3.",
+     "decision": "approved with conditions",
+     "vote": "6-0",
+     "conditions": [
+      "Applicant works with the Chair on an acceptable gutter material; vinyl and low-grade aluminum ruled out"
+     ],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "85 Concord Street",
+     "applicant": "Kristine and David Mitchell (owners)",
+     "request": "An 8 ft by 12 ft custom shed designed to match the house. Historic District overlay and RA zone, Ward 3.",
+     "decision": "approved",
+     "vote": "6-0",
+     "conditions": [],
+     "topic": "Historic preservation",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    {
+     "title": "12-14 Amherst Street decision appealed",
+     "detail": "Staff said the commission's decision on 12-14 Amherst Street is being appealed to the Zoning Board of Adjustment. The Dec 7 meeting was canceled for lack of cases.",
+     "topic": "Historic preservation"
+    }
+   ]
+  },
+  {
+   "body": "Planning Board",
+   "date": "2026-11-19",
+   "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15152,plainText=false)",
+   "record_type": "minutes",
+   "headline": "The board approved a personal fitness studio at 381 Main Street 7-0 and set its 2027 meeting dates.",
+   "items": [
+    {
+     "address": "381 Main Street, Unit 2",
+     "applicant": "FMP Realty, LLC (owner); Nick Braley (applicant)",
+     "request": "Conditional use permit (a use the zoning code allows only if the board finds set criteria are met) for an appointment-only personal fitness studio, with a waiver from preparing a full site plan. R-A zone, Ward 6.",
+     "decision": "approved with conditions",
+     "vote": "7-0",
+     "conditions": [
+      "Address outstanding Engineering comments to Public Works' satisfaction"
+     ],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": null
+    }
+   ],
+   "policy_items": [
+    {
+     "title": "2027 meeting calendar accepted",
+     "detail": "The board accepted its 2027 meeting and deadline dates 7-0, moving the July 1 meeting to July 15, and discussed approval criteria in the Land Use Code. No vote on the code.",
+     "topic": "Government & elections"
+    }
+   ]
+  },
+  {
+   "body": "Zoning Board of Adjustment",
+   "date": "2026-11-10",
+   "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15023,plainText=false)",
+   "record_type": "minutes",
+   "headline": "The board approved a third dwelling at 5 Morgan Street 4-1 and a drive-through lane closer to homes on Amherst Street 5-0. A five-duplex request on Ayer Road was withdrawn.",
+   "items": [
+    {
+     "address": "5 Morgan Street",
+     "applicant": "Daniel J. and Karen C. Maffee, Trustees (owners)",
+     "request": "Variances for three dwellings on a 9,395 sq ft lot where 10,455 sq ft is required, and for two main buildings on one lot. RC zone, Ward 3.",
+     "decision": "approved",
+     "vote": "4-1",
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": null
+    },
+    {
+     "address": "427-429 and 431 Amherst Street",
+     "applicant": "Stonefield Engineering and Design (applicant); Shiv Shrestha (owner)",
+     "request": "Variance to put a drive-through lane 10.6 ft from a residential zone where 30 ft is required. GB and RC zones, Ward 2.",
+     "decision": "approved",
+     "vote": "5-0",
+     "conditions": [],
+     "topic": "Downtown & business",
+     "needs_review": false,
+     "review_note": "The board noted the Planning Board will review circulation and parking at site plan review."
+    },
+    {
+     "address": "3 Ayer Road",
+     "applicant": "Ayer Rd, LLC (owner)",
+     "request": "Variances to build five duplex buildings on a 65,925 sq ft lot where 174,240 sq ft is required and one main building is allowed. R18 zone, Ward 2.",
+     "decision": "withdrawn",
+     "vote": null,
+     "conditions": [],
+     "topic": "Housing & zoning",
+     "needs_review": false,
+     "review_note": "Withdrawn by the applicant."
+    }
+   ],
+   "policy_items": [
+    {
+     "title": "Bylaw changes on postponements, first reading",
+     "detail": "First reading of bylaw amendments that drop the newspaper notice requirement and create a two-tier postponement process. The Nov 24 meeting was canceled.",
+     "topic": "Government & elections"
+    }
+   ]
+  },
+  {
+   "body": "Zoning Board of Adjustment",
    "date": "2026-10-27",
    "record_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14893,plainText=false)",
    "record_type": "agenda only",
@@ -9010,64 +10754,64 @@
  },
  "attendance": {
   "Clemons": {
-   "present": 25,
-   "total": 31
+   "present": 32,
+   "total": 40
   },
   "Klee": {
-   "present": 29,
-   "total": 31
+   "present": 37,
+   "total": 40
   },
   "Ravan": {
-   "present": 15,
-   "total": 16
+   "present": 22,
+   "total": 25
   },
   "Thibeault": {
-   "present": 31,
-   "total": 31
+   "present": 40,
+   "total": 40
   },
   "O'Brien": {
-   "present": 28,
-   "total": 31
+   "present": 37,
+   "total": 40
   },
   "Gregg": {
-   "present": 24,
-   "total": 31
+   "present": 31,
+   "total": 40
   },
   "Dowd": {
-   "present": 30,
-   "total": 31
+   "present": 39,
+   "total": 40
   },
   "Sullivan": {
-   "present": 24,
-   "total": 31
+   "present": 33,
+   "total": 40
   },
   "Sennott": {
-   "present": 26,
-   "total": 31
+   "present": 35,
+   "total": 40
   },
   "Johnson": {
-   "present": 31,
-   "total": 31
+   "present": 40,
+   "total": 40
   },
   "Kelly": {
-   "present": 26,
-   "total": 31
+   "present": 35,
+   "total": 40
   },
   "Morgan": {
-   "present": 29,
-   "total": 31
+   "present": 38,
+   "total": 40
   },
   "Lopez": {
-   "present": 26,
-   "total": 31
+   "present": 32,
+   "total": 40
   },
   "Wilshire": {
-   "present": 29,
-   "total": 31
+   "present": 38,
+   "total": 40
   },
   "Smith": {
-   "present": 26,
-   "total": 31
+   "present": 35,
+   "total": 40
   },
   "Chess": {
    "present": 8,
@@ -9080,6 +10824,313 @@
  },
  "attendance_from": "2026-01-04",
  "roll_call_votes": [
+  {
+   "date": "2026-12-08",
+   "title": "Awarded a $2.6 million contract to rebuild Rotary Pool",
+   "outcome": "passed 13-1 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Kelly",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [
+    "Johnson"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Put $146,617.94 into the opioid abatement fund",
+   "outcome": "passed unanimously, 14-0 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Kelly",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Approved a revised High Street Garage lease",
+   "outcome": "passed 12-2 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Johnson",
+    "Kelly",
+    "Morgan",
+    "Wilshire"
+   ],
+   "no": [
+    "Sennott",
+    "Lopez"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Dropped the School Street Garage lease",
+   "outcome": "indefinitely postponed 14-0 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Kelly",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Ended the $900,000 bond for a resource center at 14 Mulberry Street",
+   "outcome": "indefinitely postponed 13-1 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [
+    "Kelly"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Bought a service truck for the Streets Department",
+   "outcome": "passed 12-2 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Kelly",
+    "Wilshire"
+   ],
+   "no": [
+    "Johnson",
+    "Morgan"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Bought three trash collection trucks",
+   "outcome": "passed 12-2 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Kelly",
+    "Wilshire"
+   ],
+   "no": [
+    "Johnson",
+    "Morgan"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Let Harbor Homes housing serve non-veterans",
+   "outcome": "passed unanimously, 13-0 on a roll call vote; Kelly abstained",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Gregg",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Morgan",
+    "Wilshire"
+   ],
+   "no": [],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Raised income limits for the elderly and disabled tax exemption",
+   "outcome": "passed 13-1 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "O'Brien",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Kelly",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [
+    "Thibeault"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Allowed public comment on the tabled resource center bond, one time",
+   "outcome": "passed 10-4 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Kelly",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Dowd"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Took the Merrimack ICE detention resolution off the table",
+   "outcome": "passed 11-3 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Ravan",
+    "Smith",
+    "O'Brien",
+    "Dowd",
+    "Sullivan",
+    "Sennott",
+    "Johnson",
+    "Morgan",
+    "Lopez",
+    "Wilshire"
+   ],
+   "no": [
+    "Klee",
+    "Thibeault",
+    "Kelly"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Rejected shelving the Merrimack ICE detention resolution",
+   "outcome": "failed 4-10 on a roll call vote",
+   "yes": [
+    "Sullivan",
+    "Johnson",
+    "Morgan",
+    "Wilshire"
+   ],
+   "no": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "O'Brien",
+    "Dowd",
+    "Sennott",
+    "Kelly",
+    "Lopez"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Adopted a resolution supporting Merrimack's opposition to an ICE detention center",
+   "outcome": "passed 9-5 on a roll call vote",
+   "yes": [
+    "Clemons",
+    "Klee",
+    "Ravan",
+    "Smith",
+    "Thibeault",
+    "Dowd",
+    "Kelly",
+    "Morgan",
+    "Lopez"
+   ],
+   "no": [
+    "O'Brien",
+    "Sullivan",
+    "Sennott",
+    "Johnson"
+   ],
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15260,plainText=false)"
+  },
   {
    "date": "2026-10-27",
    "title": "Approved up to $5.17 million in bonds for city equipment",
@@ -10010,35 +12061,35 @@
  "topics": [
   {
    "topic": "Government & elections",
-   "count": 51
+   "count": 66
   },
   {
    "topic": "Housing & zoning",
-   "count": 42
+   "count": 53
   },
   {
    "topic": "Budget & taxes",
-   "count": 35
+   "count": 38
   },
   {
    "topic": "Infrastructure & utilities",
-   "count": 34
+   "count": 38
   },
   {
    "topic": "Health & human services",
-   "count": 30
+   "count": 38
   },
   {
    "topic": "Public safety",
-   "count": 20
+   "count": 25
   },
   {
    "topic": "Parking & transportation",
-   "count": 20
+   "count": 23
   },
   {
    "topic": "Downtown & business",
-   "count": 14
+   "count": 17
   },
   {
    "topic": "City buildings & facilities",
@@ -10046,15 +12097,19 @@
   },
   {
    "topic": "Parks & recreation",
-   "count": 8
+   "count": 10
   },
   {
    "topic": "Environment & resilience",
-   "count": 8
+   "count": 10
   },
   {
    "topic": "Schools",
-   "count": 7
+   "count": 9
+  },
+  {
+   "topic": "Historic preservation",
+   "count": 6
   },
   {
    "topic": "Arts & culture",
@@ -10063,10 +12118,6 @@
   {
    "topic": "Other",
    "count": 4
-  },
-  {
-   "topic": "Historic preservation",
-   "count": 3
   }
  ],
  "budget": {
@@ -10147,27 +12198,27 @@
   },
   "taxRate": {
    "fy27Estimate": null,
-   "fy26": 16.83,
-   "note": "Dollars per $1,000 of assessed value. The NH Department of Revenue Administration set the 2025 rate of $16.83 in November 2025. The 2026 rate, which funds FY2027, has not been set; the Mayor's FY27 budget memo set a goal of keeping the increase under 6%.",
+   "fy26": 18.43,
+   "note": "Dollars per $1,000 of assessed value. The NH Department of Revenue Administration set the 2026 rate, which funds FY2027, at $18.43 in November 2026, up $1.60 or 9.5% from $16.83. The city said total property value rose about $62 million, less than half a percent. Bills were mailed Nov 20 and are due Dec 21, 2026. The four parts are from a published table of the state's 2026 rates and add to $18.43; the city's own breakdown was not found.",
    "components": [
     {
      "name": "City",
-     "fy26": 7.19,
+     "fy26": 7.63,
      "fy27": null
     },
     {
      "name": "Schools (local)",
-     "fy26": 7.48,
+     "fy26": 8.59,
      "fy27": null
     },
     {
      "name": "State education tax",
-     "fy26": 1.01,
+     "fy26": 1.11,
      "fy27": null
     },
     {
      "name": "Hillsborough County",
-     "fy26": 1.15,
+     "fy26": 1.1,
      "fy27": null
     }
    ],
@@ -10198,6 +12249,11 @@
      "fy": "2025 tax year",
      "rate": 16.83,
      "note": "Up 5.83%; county share rose from $0.85 to $1.15"
+    },
+    {
+     "fy": "2026 tax year",
+     "rate": 18.43,
+     "note": "Up 9.5%; local school share rose from $7.48 to $8.59 as state school aid fell"
     }
    ],
    "medianHome": {
@@ -10205,25 +12261,33 @@
     "fy27Increase": null,
     "note": "No city-published median or average home assessment was found in the documents opened. The 2024 revaluation raised residential values by roughly 19% to 20% on average, per the Mayor (September 2024), but no dollar median was given."
    },
-   "rateLabel": "2025 tax year"
+   "rateLabel": "2026 tax year",
+   "source": {
+    "label": "City of Nashua, 2026 Property Tax Rate (Nov 19, 2026)",
+    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=2693"
+   },
+   "componentsSource": {
+    "label": "NH property tax rates by town, 2026 (NH DRA figures as listed by Owl's Nest Real Estate)",
+    "url": "https://owlsnestrealestate.com/guides/nh-property-tax-rates-by-town"
+   }
   },
   "taxDollar": {
-   "label": "Where a tax dollar goes (2025 tax rate)",
+   "label": "Where a tax dollar goes (2026 tax rate)",
    "items": [
     {
      "name": "Schools (local)",
-     "pct": 44.4
+     "pct": 46.6
     },
     {
      "name": "City",
-     "pct": 42.7
-    },
-    {
-     "name": "Hillsborough County",
-     "pct": 6.8
+     "pct": 41.4
     },
     {
      "name": "State education tax",
+     "pct": 6.0
+    },
+    {
+     "name": "Hillsborough County",
      "pct": 6.0
     }
    ]

@@ -1,38 +1,38 @@
 {
- "as_of": "2026-10-28",
- "note": "From the City of Nashua, its departments and local news, checked Oct 28, 2026. Every item links to its source.",
+ "as_of": "2026-12-17",
+ "note": "From the City of Nashua, its departments and local news, checked Dec 17, 2026. Every item links to its source.",
  "housing": {
   "nashua": {
    "source": "Redfin, Nashua NH housing market",
    "url": "https://www.redfin.com/city/12918/NH/Nashua/housing-market",
-   "period": "Three months ending September 2026",
-   "median": 539743,
-   "yoy": 5.8,
-   "sold": 284,
-   "soldLastYear": 307,
-   "dom": 17,
-   "domLastYear": 14,
-   "overList": 57.2,
-   "note": "All home types; Redfin calls the market very competitive. For single-family homes only, the NH Association of Realtors put Nashua's August median at $615,000, up 11.8% from $549,950 and tied with June's record (Nashua Ink Link, Sep 13).",
+   "period": "Three months ending November 2026",
+   "median": 499588,
+   "yoy": -0.3,
+   "sold": 243,
+   "soldLastYear": null,
+   "dom": 34,
+   "domLastYear": 23,
+   "overList": 49.4,
+   "note": "All home types; Redfin calls the market very competitive. Homes sold were up 2.4% from a year earlier. For single-family homes only, the NH Association of Realtors put Nashua's November median at $539,950, up from $500,000, with 30 closed sales, down from 41 (Nashua Ink Link, Dec 16).",
    "soldLabel": "Homes sold"
   },
   "region": {
    "source": "New Hampshire Association of Realtors, reported by Nashua Ink Link",
-   "url": "https://nashua.inklink.news/new-hampshire-august-home-prices-cool-down-nashuas-heat-back-up/",
-   "reported": "2026-09-13",
-   "period": "August 2026",
-   "towns": "New Hampshire statewide. Hillsborough County single-family median: $566,500, down 3.2% from $585,000.",
+   "url": "https://nashua.inklink.news/higher-mortgage-rates-mean-fewer-november-closings-in-new-hampshire-nashua/",
+   "reported": "2026-12-16",
+   "period": "November 2026",
+   "towns": "New Hampshire statewide. Hillsborough County single-family median: $541,500, up from $535,000.",
    "singleFamily": {
-    "median": 569900,
-    "yoy": 3.6,
-    "note": "Down from a record $580,000 in July. 1,381 closed sales, up 1.6%; 2.8 months of inventory; 27 days on market."
+    "median": 530000,
+    "yoy": 1.0,
+    "note": "Down from $542,000 in October and the lowest since March. Closed sales were down 5.6% and pending sales down 2.2% from a year earlier."
    },
    "condo": {
-    "median": 434900,
-    "yoy": 4.3,
-    "note": "Statewide condos and townhouses. 420 closed sales, down 3.2%; 38 days on market, up from 28."
+    "median": 435000,
+    "yoy": 2.8,
+    "note": "Statewide condos and townhouses, up from $423,000. 275 closed sales, down 17.7%; 38 days on market, up from 36."
    },
-   "summary": "New Hampshire, August 2026 (New Hampshire Association of Realtors, reported by Nashua Ink Link): single-family median $569,900 (+3.6%), condos $434,900 (+4.3%). Hillsborough County single-family median: $566,500, down 3.2% from $585,000."
+   "summary": "New Hampshire, November 2026 (New Hampshire Association of Realtors, reported by Nashua Ink Link): single-family median $530,000 (+1.0%), condos $435,000 (+2.8%). Hillsborough County single-family median: $541,500, up from $535,000."
   },
   "records": []
  },
@@ -95,162 +95,94 @@
  },
  "notices": [
   {
-   "date": "2026-10-31",
-   "kind": "Event",
-   "title": "Trick-or-treat is Saturday, October 31, 6 to 8 pm",
-   "detail": "The city keeps its usual schedule. Anyone driving during those hours should take extra care and watch for children.",
+   "date": "2026-12-21",
+   "kind": "Taxes",
+   "title": "Property tax bills are due Monday, December 21",
+   "detail": "Bills were mailed Nov 20 at the 2026 rate of $18.43 per $1,000 of assessed value, up $1.60 or 9.5% from $16.83. The state Department of Revenue Administration set the rate; the city says total property value rose less than half a percent.",
    "source": {
-    "label": "City of Nashua, Oct 26",
-    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=2681"
+    "label": "City of Nashua, Nov 19",
+    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=2693"
    },
-   "strip": "Trick-or-treat",
-   "stripLine": "Saturday, 6 to 8 pm"
+   "strip": "Tax bills due",
+   "stripLine": "Monday, December 21",
+   "oneLiner": "Property tax bills are due Dec 21; the rate rose 9.5% to $18.43."
   },
   {
-   "date": "2026-11-03",
-   "kind": "Election",
-   "title": "Election Day: polls open 6 am to 8 pm in all nine wards",
-   "detail": "You can register at your polling place on Election Day if you are 18 or older, a U.S. citizen and live in the ward. Look up your ward's polling place on the city's Where Do I Vote page. City Clerk: 603-589-3010.",
-   "source": {
-    "label": "City of Nashua, City Clerk",
-    "url": "https://www.nashuanh.gov/205/Where-Do-I-Vote"
-   },
-   "strip": "Election Day",
-   "stripLine": "Tuesday, 6 am to 8 pm"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "Schools",
-   "title": "No school Nov 3, Nov 11 and Nov 25 to 27",
-   "detail": "Election Day is a teacher in-service day with no classes. Schools and district offices close for Veterans Day and the Thanksgiving recess.",
-   "source": {
-    "label": "Nashua School District 2026-27 calendar",
-    "url": "https://resources.finalsite.net/images/v1770838354/nashuaedu/mcac7yauydwliusi5gmv/Approved2026-2027Calendar.pdf"
-   }
-  },
-  {
-   "date": "2026-11-07",
-   "kind": "Trash",
-   "title": "Last household hazardous waste day of 2026 is Saturday, Nov 7",
-   "detail": "8 am to noon at 25 Crown St. Limit 10 gallons or 20 pounds per household; a $20 fee per vehicle is requested. Latex paint, used oil, asbestos and smoke detectors are not accepted.",
-   "source": {
-    "label": "City of Nashua",
-    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=1098"
-   },
-   "strip": "Hazardous waste",
-   "stripLine": "Saturday, 8 am to noon"
-  },
-  {
-   "date": "2026-11-07",
-   "kind": "Trash",
-   "title": "Extra Saturday hours for soft yard waste at Four Hills Landfill",
-   "detail": "Residents only, on Saturdays Nov 7, 14, 21 and 28. The scale closes at 12:45 pm, but soft yard waste is accepted until 4 pm.",
-   "source": {
-    "label": "City of Nashua, Oct 12",
-    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=2673"
-   },
-   "strip": "Yard waste",
-   "stripLine": "Saturdays in Nov, until 4 pm"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "Closure",
-   "title": "City Hall closed for Veterans Day, Wednesday, Nov 11",
-   "detail": "City offices close for the holiday. The closure schedule does not apply to the Nashua Transit System or the Division of Public Works.",
-   "source": {
-    "label": "City of Nashua holiday schedule",
-    "url": "https://www.nashuanh.gov/712/Holiday-Schedule"
-   }
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "Event",
-   "title": "Veterans Day Parade steps off from Holman Stadium at 11:11 am",
-   "detail": "Monument ceremonies begin at 8 am. A luncheon for parade participants follows at the Adult Learning Center, 4 Lake St.",
-   "source": {
-    "label": "VFW Post 483",
-    "url": "https://vfw483.org/"
-   }
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "Trash",
-   "title": "Trash and recycling run one day late in Veterans Day and Thanksgiving weeks",
-   "detail": "The Nov 11 and Nov 26 holidays make collection one day late in those weeks. Look up your street's day on the city's schedule map.",
-   "source": {
-    "label": "City of Nashua Solid Waste",
-    "url": "https://www.nashuanh.gov/436/Trash-Recycling-Schedule"
-   }
-  },
-  {
-   "date": "2026-11-23",
+   "date": "2026-12-22",
    "kind": "Hearing",
-   "title": "Aldermen hold a public hearing on R-26-077, Monday, Nov 23, 7 pm",
-   "detail": "Special Board of Aldermen meeting in the Aldermanic Chamber, City Hall, 229 Main St. The agenda is on the city's CivicClerk portal; the calendar listing does not say what the resolution covers.",
+   "title": "Aldermen hold a public hearing on health grants, Tuesday, Dec 22, 7 pm",
+   "detail": "Special Board of Aldermen hearing in the Aldermanic Chamber, City Hall, 229 Main St, on R-26-082: $5,000 and $15,000 in grants from the Endowment for Health and the New Hampshire Charitable Foundation. The regular Board meeting follows at 7:30 pm.",
    "source": {
     "label": "City of Nashua calendar",
-    "url": "https://www.nashuanh.gov/Calendar.aspx?EID=14546"
+    "url": "https://www.nashuanh.gov/Calendar.aspx?EID=15343"
    }
   },
   {
-   "date": "2026-11-26",
+   "date": "2026-12-24",
    "kind": "Closure",
-   "title": "City Hall closed Thanksgiving Day and the day after, Nov 26 and 27",
-   "detail": "City offices close both days for the holiday.",
+   "title": "City Hall closed Dec 24 and 25, and New Year's Day",
+   "detail": "City Hall offices are closed Thursday and Friday, Dec 24 and 25, and Friday, Jan 1, 2027. The schedule does not apply to the Nashua Transit System or the Division of Public Works. The next closure after that is Martin Luther King, Jr. Day, Monday, Jan 18.",
    "source": {
     "label": "City of Nashua holiday schedule",
     "url": "https://www.nashuanh.gov/712/Holiday-Schedule"
+   },
+   "strip": "City Hall closed",
+   "stripLine": "Dec 24 and 25, and Jan 1",
+   "until": "2027-01-01"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "Trash",
+   "title": "No trash or recycling pickup on Christmas Day or New Year's Day",
+   "detail": "Friday routes move to Saturday in both weeks (Dec 26 and Jan 2). The Four Hills Landfill and Nashua Recycling Center are closed both Fridays. Extra holiday trash in bags is picked up on your trash day from Dec 26 to Dec 31 only, set at least three feet from the cart.",
+   "source": {
+    "label": "City of Nashua Solid Waste, Dec 16",
+    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=663"
+   },
+   "strip": "Trash a day late",
+   "stripLine": "Friday routes move to Saturday",
+   "until": "2027-01-02",
+   "oneLiner": "Friday trash routes move to Saturday in Christmas and New Year weeks."
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Schools",
+   "title": "Board of Education votes 6-3 to close Mount Pleasant Elementary",
+   "detail": "The school closes at the end of this school year. Under the plan approved Dec 14, 124 students move to Charlotte Avenue, 73 to Amherst Street and 43 to Dr. Crisp elementary schools.",
+   "source": {
+    "label": "Nashua Ink Link, Dec 14",
+    "url": "https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/"
+   },
+   "oneLiner": "Mount Pleasant Elementary will close at the end of the school year after a 6-3 Board of Education vote."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "City",
+   "title": "Deputy Chief Brian Kenney named the next police chief",
+   "detail": "The Police Commission announced the choice Dec 15. Kenney, a 24-year member of the department, is to be sworn in March 1, 2027, the day Chief Kevin Rourke retires.",
+   "source": {
+    "label": "Nashua Ink Link, Dec 15",
+    "url": "https://nashua.inklink.news/24-year-veteran-brian-kenney-named-nashuas-next-police-chief/"
    }
   },
   {
-   "date": "2026-11-28",
-   "kind": "Roads",
-   "title": "Main Street closes 2 to 11 pm for the Winter Stroll, Saturday, Nov 28",
-   "detail": "Downtown parking will be limited. Free shuttles run every 15 minutes from 4 to 9:30 pm from Holman Stadium, the Crown Street Park and Ride and Rivier University's Memorial Hall. The organizer's page still carries some details from last year, so check before you go.",
+   "date": "2026-12-08",
+   "kind": "Budget",
+   "title": "City budget slides warn of a double-digit tax rate increase next year",
+   "detail": "At a Dec 8 workshop with no votes, finance staff slides showed state school aid falling from $62.6 million this fiscal year to an estimated $53.6 million in FY2028 and listed options including a hiring freeze and a pause on new bonds. Talks continue over the next few months.",
    "source": {
-    "label": "Downtown Nashua Association",
-    "url": "https://downtownnashua.org/winter-stroll/"
+    "label": "Board of Aldermen, Dec 8 special meeting minutes",
+    "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252,plainText=false)"
    }
   },
   {
-   "date": "2026-10-27",
-   "kind": "Parking",
-   "title": "Rolling stairwell closures at both downtown garages for about two weeks",
-   "detail": "Stairwell levels at the Elm Street and High Street garages close in turns; follow posted signs and exit maps. The High Street elevator is out of service and the Elm Street north stairs are closed. Gates are not active yet, so prepay at the kiosks.",
+   "date": "2026-12-08",
+   "kind": "Community",
+   "title": "Free winter coats at the Gloria Timmons Community Center",
+   "detail": "The center has a limited number of coats in adult and children's sizes, donated by United Way of Greater Nashua. Stop by Tuesdays 6 to 8 pm or Wednesdays noon to 2 pm.",
    "source": {
-    "label": "City of Nashua Parking, Oct 27",
-    "url": "https://www.nashuanh.gov/310/Parking-Department"
-   }
-  },
-  {
-   "date": "2026-10-29",
-   "kind": "Parking",
-   "title": "No overnight parking permit pickup at the City Clerk's Office on Oct 29; back Nov 5",
-   "detail": "Overnight street parking from midnight to 6 am needs a permit in designated areas; other streets have a two-hour limit. Parking Department: 603-589-3205.",
-   "source": {
-    "label": "City of Nashua Parking",
-    "url": "https://www.nashuanh.gov/310/Parking-Department"
-   }
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "Election",
-   "title": "Free CityBus and ADA Paratransit rides to and from the polls on Election Day",
-   "detail": "Tell the driver which polling place you are going to or coming from. Buses do not stop at polling places, so board at a regular bus stop. Demand Response riders pay the usual fare.",
-   "source": {
-    "label": "City of Nashua, Oct 27",
-    "url": "https://www.nashuanh.gov/m/newsflash/Home/Detail/2680"
-   }
-  },
-  {
-   "date": "2026-10-29",
-   "until": "2026-11-05",
-   "kind": "Road work",
-   "title": "Water and sewer work on Mulberry Street, with occasional closures, through Nov 5",
-   "detail": "Mulberry Street between Main Street and Elm Street may close at times from Thursday, Oct 29 through Thursday, Nov 5, 7 am to 3:30 pm, for water and sewer work.",
-   "source": {
-    "label": "City of Nashua, Oct 29",
-    "url": "https://www.nashuanh.gov/m/newsflash/Home/Detail/2683"
+    "label": "City of Nashua, December at the GTCC",
+    "url": "https://www.nashuanh.gov/CivicAlerts.aspx?aid=2689"
    }
   }
  ],
@@ -405,539 +337,193 @@
  ],
  "events": [
   {
-   "date": "2026-11-01",
-   "time": "12:00 pm",
-   "title": "June Caron Senior Outing: lunch, raffles and entertainment (free for Nashua residents 60+, reserve in person at the DPW office)",
-   "venue": "Courtyard Marriott, 2200 Southwood Drive",
+   "date": "2026-12-17",
+   "time": "6:30 pm",
+   "title": "Puzzle Race",
+   "venue": "Nashua Public Library, 2 Court Street (Chandler Performance Area)",
    "town": "Nashua",
    "kind": "Community",
-   "url": "https://www.nashuanh.gov/529/Special-Events",
-   "source": "City of Nashua Parks and Recreation",
-   "note": "The city reported on Oct 13 that all spots are filled."
+   "url": "https://nashualibrary.libcal.com/event/17914389",
+   "source": "Nashua Public Library",
+   "about": "Teams each get the same 500-piece jigsaw puzzle and two hours to finish it."
   },
   {
-   "date": "2026-11-01",
-   "time": "1:00 pm",
-   "title": "Sunday Cinema Classics: \"The Candidate\"",
-   "venue": "Nashua Public Library, Theater",
-   "town": "Nashua",
-   "kind": "Art",
-   "url": "https://nashualibrary.libcal.com/event/14994905",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-02",
-   "time": "4:30 pm",
-   "title": "Día de los Muertos Celebración (grades K to 5)",
-   "venue": "Nashua Public Library, Theater",
-   "town": "Nashua",
-   "kind": "Family",
-   "url": "https://nashualibrary.libcal.com/event/17358586",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-03",
-   "time": "6:00 am",
-   "title": "State general election: polls open 6 am to 8 pm",
-   "venue": "Ward polling places",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://www.nashuanh.gov/205/Where-Do-I-Vote",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-03",
-   "time": "6:00 pm",
-   "title": "Genealogy Club",
-   "venue": "Nashua Public Library, Large Meeting Room",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://nashualibrary.libcal.com/event/16706655",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-03",
+   "date": "2026-12-18",
    "time": "7:30 pm",
-   "title": "Andy Grammer: Greater Than Pt. II, A One Man Show",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "title": "Eileen Ivers: Joyful Christmas",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
    "town": "Nashua",
    "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/andy-grammer-greater-than-pt-ii-a-one-man-show/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
+   "url": "https://nashuacenterforthearts.com/event/eileen-ivers-joyful-christmas/nashua-center-for-the-arts/",
+   "source": "Nashua Center for the Arts",
+   "price": "$44 to $79"
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-12-19",
+   "time": "9:00 am",
+   "title": "Holly Jolly Craft Fair",
+   "venue": "DoubleTree by Hilton Nashua, 2 Somerset Parkway",
+   "town": "Nashua",
+   "kind": "Holiday",
+   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261219/f2dced23-54c9-44c3-91d1-825fb55bfb20/holly-jolly-craft-fair",
+   "source": "Patch community calendar"
+  },
+  {
+   "date": "2026-12-19",
    "time": "10:00 am",
-   "title": "Nashua Community Health Van",
-   "venue": "Nashua Public Library, Library Plaza",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://nashualibrary.libcal.com/event/15862800",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-04",
-   "time": "6:30 pm",
-   "title": "A Masterclass in Podcasting with Jeff Belanger",
-   "venue": "Nashua Public Library, Large Meeting Room",
-   "town": "Nashua",
-   "kind": "Talk",
-   "url": "https://nashualibrary.libcal.com/event/15841237",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-04",
-   "time": "7:00 pm",
-   "title": "Library Board of Trustees meeting",
-   "venue": "Nashua Public Library, Activity Room",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://nashualibrary.libcal.com/event/14998571",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-04",
-   "time": "7:00 pm",
-   "title": "Nashua Garden Club program: \"Begonias\" (free, open to the public)",
-   "venue": "First Baptist Church, 121 Manchester St",
-   "town": "Nashua",
-   "kind": "Talk",
-   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261104/38876d4b-dfec-412d-80ff-fdbfc81661f9/invitation-to-nashua-garden-club-november-program-begonias",
-   "source": "Patch community calendar"
-  },
-  {
-   "date": "2026-11-04",
-   "time": "7:30 pm",
-   "title": "AJ McLean presents Alexander James: The Better Man Tour",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/aj-mclean-presents-alexander-james-the-better-man-tour/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-05",
-   "time": "2:00 pm",
-   "title": "The Cloud for Beginners",
-   "venue": "Nashua Public Library, Training Room",
-   "town": "Nashua",
-   "kind": "Talk",
-   "url": "https://nashualibrary.libcal.com/event/17691551",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-05",
-   "time": "3:45 pm",
-   "title": "Free Ballet for Kids (also Nov 12, 19 and 26)",
-   "venue": "Gloria Timmons Community Center, 36 Arlington St",
+   "title": "Family Story Time",
+   "venue": "Nashua Public Library, 2 Court Street (Children's Room)",
    "town": "Nashua",
    "kind": "Family",
-   "url": "https://www.nashuanh.gov/Calendar.aspx?EID=14536",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-06",
-   "time": "4:00 pm",
-   "title": "First Church Holiday Fair and silent auction (Fri 4 to 7 pm, Sat 9 am to 2 pm)",
-   "venue": "First Church Nashua, 1 Concord St",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261107/9c4a0499-c0ad-489a-9519-283473f9510f/holiday-fair",
-   "source": "Patch community calendar"
-  },
-  {
-   "date": "2026-11-06",
-   "time": "7:00 pm",
-   "title": "Rivier men's basketball vs. Wheaton (Mass.)",
-   "venue": "Muldoon Center, Rivier University",
-   "town": "Nashua",
-   "kind": "Sports",
-   "url": "https://rivierathletics.com/sports/mens-basketball/schedule/2026-27",
-   "source": "Rivier Athletics"
-  },
-  {
-   "date": "2026-11-07",
-   "time": "12:30 pm",
-   "title": "Nashua Historical Society open house and new outdoor story walk",
-   "venue": "Nashua Historical Society, 5 Abbott St",
-   "town": "Nashua",
-   "kind": "Family",
-   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261107/ad1919cf-e882-4a00-87cc-ec8860927657/nashua-historical-society-open-house-and-story-walk",
-   "source": "Patch community calendar"
-  },
-  {
-   "date": "2026-11-07",
-   "time": "8:00 am",
-   "title": "Household Hazardous Waste collection day (8 am to noon)",
-   "venue": "25 Crown St",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=1098",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-07",
-   "time": "8:00 pm",
-   "title": "Marty Stuart and His Fabulous Superlatives",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/marty-stuart-and-his-fabulous-superlatives-2/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-08",
-   "time": "1:30 pm",
-   "title": "Author Talk: \"The Chosen City\" with Bill Ranauro",
-   "venue": "Nashua Public Library, Theater",
-   "town": "Nashua",
-   "kind": "Talk",
-   "url": "https://nashualibrary.libcal.com/event/14994906",
+   "url": "https://nashualibrary.libcal.com/event/16998273",
    "source": "Nashua Public Library"
   },
   {
-   "date": "2026-11-08",
-   "time": "7:00 pm",
-   "title": "Close Enemies featuring Tom Hamilton of Aerosmith, with Jeff Hilliard",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/close-enemies-featuring-tom-hamilton-of-aerosmith-with-support-from-jeff-hilliard/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-10",
+   "date": "2026-12-19",
    "time": "7:30 pm",
-   "title": "Board of Aldermen meeting",
-   "venue": "Aldermanic Chamber, City Hall, 229 Main St",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://www.nashuanh.gov/Calendar.aspx?EID=13712",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-11",
-   "time": "11:11 am",
-   "title": "Veterans Day Parade from Holman Stadium (monument ceremonies from 8 am)",
-   "venue": "Holman Stadium",
-   "town": "Nashua",
-   "kind": "Holiday",
-   "url": "https://vfw483.org/",
-   "source": "VFW Post 483"
-  },
-  {
-   "date": "2026-11-12",
-   "time": "6:30 pm",
-   "title": "Frank Santos Jr. family hypnotist show (Main Dunstable School PTO fundraiser)",
-   "venue": "Nashua High School South auditorium, 36 Riverside St",
-   "town": "Nashua",
-   "kind": "Family",
-   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261112/e5fc733b-9d40-4834-a77a-057067052d0c/frank-santos-jr-hypnotist-family-friendly-show",
-   "source": "Patch community calendar"
-  },
-  {
-   "date": "2026-11-13",
-   "time": "7:30 pm",
-   "title": "Tusk: The Classic Fleetwood Mac Tribute",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "title": "Canadian Brass: Wonderful Time of the Year",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
    "town": "Nashua",
    "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/tusk-the-classic-fleetwood-mac-tribute/nashua-center-for-the-arts/",
+   "url": "https://nashuacenterforthearts.com/event/canadian-brass-wonderful-time-of-the-year/nashua-center-for-the-arts/",
    "source": "Nashua Center for the Arts"
   },
   {
-   "date": "2026-11-14",
-   "time": "11:00 am",
-   "title": "Main Street Unwrapped: holiday window unveiling, treats and Santa",
-   "venue": "Main Street, downtown",
-   "town": "Nashua",
-   "kind": "Holiday",
-   "url": "https://downtownnashua.org/main-street-unwrapped/",
-   "source": "Downtown Nashua Association"
-  },
-  {
-   "date": "2026-11-14",
-   "time": "7:30 pm",
-   "title": "Sarah Jarosz: 10 Years of Undercurrent, with Jefferson Hamer",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/sarah-jarosz-10-years-of-undercurrent/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-14",
-   "time": "9:00 am",
-   "title": "Arts and Crafts Supply Swap",
-   "venue": "Nashua Public Library, Chandler Performance Area",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://nashualibrary.libcal.com/event/17661177",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-14",
-   "time": "9:00 am",
-   "title": "Fall Fair: crafts, baked goods, cookie walk",
-   "venue": "Main Street United Methodist Church, 154 Main St",
-   "town": "Nashua",
-   "kind": "Community",
-   "url": "https://patch.com/new-hampshire/nashua/calendar/event/20261114/a3aa4af2-2eb5-4e35-943a-b90889e7a348/fall-fair",
-   "source": "Patch community calendar"
-  },
-  {
-   "date": "2026-11-15",
-   "time": "1:30 pm",
-   "title": "A More Perfect Union: The Legacy of African American Speechmaking",
-   "venue": "Nashua Public Library, Chandler Performance Area",
-   "town": "Nashua",
-   "kind": "Talk",
-   "url": "https://nashualibrary.libcal.com/event/16816816",
-   "source": "Nashua Public Library"
-  },
-  {
-   "date": "2026-11-15",
-   "time": "4:00 pm",
-   "title": "Taylorville",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/taylorville/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "7:30 pm",
-   "title": "Cowboy Junkies: Celebrating 40 Years and Beyond",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/cowboy-junkies-celebrating-40-years-and-beyond/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "12:00 pm",
-   "title": "\"Tell the Story\": multimedia art project honoring Gloria Timmons (U+I Arts; open to artists of all disciplines)",
-   "venue": "Gloria Timmons Community Center",
+   "date": "2026-12-20",
+   "time": "1:00 pm",
+   "title": "Sunday Cinema Classics: \"The Harvey Girls\"",
+   "venue": "Nashua Public Library, 2 Court Street (Theater)",
    "town": "Nashua",
    "kind": "Arts",
-   "url": "https://www.nashuanh.gov/m/newsflash/Home/Detail/2682",
-   "source": "City of Nashua"
+   "url": "https://nashualibrary.libcal.com/event/14994912",
+   "source": "Nashua Public Library",
+   "about": "A 1946 film, 1 hour 42 minutes, shown in the library theater."
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-20",
    "time": "7:00 pm",
-   "title": "Rivier men's basketball vs. Salve Regina",
-   "venue": "Muldoon Center, Rivier University",
-   "town": "Nashua",
-   "kind": "Sports",
-   "url": "https://rivierathletics.com/sports/mens-basketball/schedule/2026-27",
-   "source": "Rivier Athletics"
-  },
-  {
-   "date": "2026-11-19",
-   "time": "7:00 pm",
-   "title": "Joint Special School Building Committee",
-   "venue": "Nashua High School North",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://www.nashuanh.gov/Calendar.aspx?EID=13847",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "8:00 pm",
-   "title": "Face 2 Face: Tribute to Elton John and Billy Joel",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "title": "Big Bad Voodoo Daddy",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
    "town": "Nashua",
    "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/face-2-face-tribute-to-elton-john-billy-joel/nashua-center-for-the-arts/",
+   "url": "https://nashuacenterforthearts.com/event/big-bad-voodoo-daddy-2/nashua-center-for-the-arts/",
    "source": "Nashua Center for the Arts"
   },
   {
-   "date": "2026-11-21",
-   "time": "12:00 pm",
-   "title": "Rivier men's basketball vs. MIT (YMCA Day)",
-   "venue": "Muldoon Center, Rivier University",
-   "town": "Nashua",
-   "kind": "Sports",
-   "url": "https://rivierathletics.com/sports/mens-basketball/schedule/2026-27",
-   "source": "Rivier Athletics"
-  },
-  {
-   "date": "2026-11-21",
-   "time": "8:00 pm",
-   "title": "The Beautiful Losers: A Tribute to Bob Seger, with Fleetwood Heart",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/the-beautiful-losers-a-tribute-to-bob-seger-the-silver-bullet-band-with-support-from-fleetwood-heart/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "7:00 pm",
-   "title": "Board of Aldermen special meeting: public hearing on R-26-077",
-   "venue": "Aldermanic Chamber, City Hall, 229 Main St",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://www.nashuanh.gov/Calendar.aspx?EID=14546",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "5:00 pm",
-   "title": "Rivier men's basketball vs. Nichols",
-   "venue": "Muldoon Center, Rivier University",
-   "town": "Nashua",
-   "kind": "Sports",
-   "url": "https://rivierathletics.com/sports/mens-basketball/schedule/2026-27",
-   "source": "Rivier Athletics"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:00 pm",
-   "title": "Jessica Lynn's A Very Merry Classic Christmas",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/jessica-lynns-a-very-merry-classic-christmas/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "7:30 pm",
-   "title": "Board of Aldermen meeting",
-   "venue": "Aldermanic Chamber, City Hall, 229 Main St",
-   "town": "Nashua",
-   "kind": "Civic",
-   "url": "https://www.nashuanh.gov/Calendar.aspx?EID=13713",
-   "source": "City of Nashua"
-  },
-  {
-   "date": "2026-11-27",
+   "date": "2026-12-21",
    "time": "10:00 am",
-   "title": "Plaid Friday: wear plaid for downtown shop deals; totes for the first 100 at Fortin Gage, 86 W. Pearl St",
-   "venue": "Main Street, downtown",
+   "title": "Toddler Story Time and Craft",
+   "venue": "Nashua Public Library, 2 Court Street (Children's Room)",
+   "town": "Nashua",
+   "kind": "Family",
+   "url": "https://nashualibrary.libcal.com/event/16998207",
+   "source": "Nashua Public Library"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:00 am",
+   "title": "Preschool Story Time",
+   "venue": "Nashua Public Library, 2 Court Street (Children's Room)",
+   "town": "Nashua",
+   "kind": "Family",
+   "url": "https://nashualibrary.libcal.com/event/16998245",
+   "source": "Nashua Public Library"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "1:00 pm",
+   "title": "Recent Releases: \"Minions & Monsters\"",
+   "venue": "Nashua Public Library, 2 Court Street (Theater)",
+   "town": "Nashua",
+   "kind": "Family",
+   "url": "https://nashualibrary.libcal.com/event/14994770",
+   "source": "Nashua Public Library"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "1:00 pm",
+   "title": "Fiber Friends",
+   "venue": "Nashua Public Library, 2 Court Street (Conference Room)",
    "town": "Nashua",
    "kind": "Community",
-   "url": "https://downtownnashua.org/plaid-friday/",
-   "source": "Downtown Nashua Association"
+   "url": "https://nashualibrary.libcal.com/event/14994723",
+   "source": "Nashua Public Library"
   },
   {
-   "date": "2026-11-27",
-   "time": "7:30 pm",
-   "title": "Beginnings: A Celebration of the Music of Chicago",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "date": "2026-12-31",
+   "time": "11:30 am",
+   "title": "Noon Year's Eve",
+   "venue": "Nashua Public Library, 2 Court Street",
    "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/beginnings-a-celebration-of-the-music-of-chicago/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
+   "kind": "Family",
+   "url": "https://patch.com/new-hampshire/nashua/calendar",
+   "source": "Patch community calendar",
+   "note": "Listed on the Patch calendar; confirm details with the library."
   },
   {
-   "date": "2026-11-28",
-   "time": "5:30 pm",
-   "title": "31st Winter Stroll: tree lighting in Renaissance Park, then performers downtown until 9 pm",
-   "venue": "Main Street and Renaissance Park",
-   "town": "Nashua",
-   "kind": "Holiday",
-   "url": "https://downtownnashua.org/winter-stroll/",
-   "source": "Downtown Nashua Association"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "7:30 pm",
-   "title": "An Evening with Chris Isaak",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/an-evening-with-chris-isaak/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "7:30 pm",
-   "title": "Shaun Cassidy: UNWRAPPED, Songs and Stories for the Holidays",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/shaun-cassidy-unwrapped-songs-stories-for-the-holidays/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "7:30 pm",
-   "title": "Vienna Boys Choir: Christmas in Vienna",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/vienna-boys-choir-christmas-in-vienna/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "7:30 pm",
-   "title": "The Irish Tenors: A Family Christmas",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/the-irish-tenors-a-family-christmas/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "4:30 pm",
-   "title": "Safe Haven Ballet presents The Nutcracker",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Dance",
-   "url": "https://nashuacenterforthearts.com/event/safe-haven-ballet-presents-the-nutcracker-3/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "7:30 pm",
-   "title": "The Temptations",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/the-temptations-2/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "7:30 pm",
-   "title": "Judy Collins: Sweet Judy Blue Eyes, Farewell",
-   "venue": "Nashua Center for the Arts, 201 Main St",
-   "town": "Nashua",
-   "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/judy-collins-sweet-judy-blue-eyes-farewell/nashua-center-for-the-arts/",
-   "source": "Nashua Center for the Arts"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "7:30 pm",
-   "title": "Eric D'Alessandro",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "date": "2026-12-31",
+   "time": "5:00 pm",
+   "title": "Juston McKinney: 2026 Comedy Year in Review",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
    "town": "Nashua",
    "kind": "Comedy",
-   "url": "https://nashuacenterforthearts.com/event/eric-dalessandro/nashua-center-for-the-arts/",
+   "url": "https://nashuacenterforthearts.com/tickets-events/category/series/juston-mckinney-2026-comedy-year-in-review/nashua-center-for-the-arts/",
+   "source": "Nashua Center for the Arts",
+   "note": "A second show is at 8 pm."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "7:30 pm",
+   "title": "Juston McKinney: 2026 Comedy Year in Review",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
+   "town": "Nashua",
+   "kind": "Comedy",
+   "url": "https://nashuacenterforthearts.com/tickets-events/category/series/juston-mckinney-2026-comedy-year-in-review/nashua-center-for-the-arts/",
    "source": "Nashua Center for the Arts"
   },
   {
-   "date": "2026-12-13",
-   "time": "7:00 pm",
-   "title": "Haley Heynderickx with John Roseboro",
-   "venue": "Nashua Center for the Arts, 201 Main St",
+   "date": "2027-01-02",
+   "time": "8:00 pm",
+   "title": "Juston McKinney: 2026 Comedy Year in Review",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
+   "town": "Nashua",
+   "kind": "Comedy",
+   "url": "https://nashuacenterforthearts.com/tickets-events/category/series/juston-mckinney-2026-comedy-year-in-review/nashua-center-for-the-arts/",
+   "source": "Nashua Center for the Arts"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "8:00 pm",
+   "title": "Pink Talking Fish: Animals 50",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
    "town": "Nashua",
    "kind": "Music",
-   "url": "https://nashuacenterforthearts.com/event/haley-heynderickx-w-john-roseboro/nashua-center-for-the-arts/",
+   "url": "https://nashuacenterforthearts.com/event/pink-talking-fish-animals-50/nashua-center-for-the-arts/",
+   "source": "Nashua Center for the Arts"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "7:30 pm",
+   "title": "The Super Pickle Live!",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
+   "town": "Nashua",
+   "kind": "Family",
+   "url": "https://nashuacenterforthearts.com/event/the-super-pickle-live/nashua-center-for-the-arts/",
+   "source": "Nashua Center for the Arts"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "7:30 pm",
+   "title": "Almost Queen with special guest Steve Leonard",
+   "venue": "Nashua Center for the Arts, 201 Main Street",
+   "town": "Nashua",
+   "kind": "Music",
+   "url": "https://nashuacenterforthearts.com/event/almost-queen-with-special-guest-steve-leonard/nashua-center-for-the-arts/",
    "source": "Nashua Center for the Arts"
   }
  ],
- "events_as_of": "2026-11-01",
- "eventsNote": "Events from the Nashua Center for the Arts, Nashua Public Library, City of Nashua calendar, Downtown Nashua Association, VFW Post 483, Rivier Athletics and the Patch community calendar, as of Oct 28. Confirm with the organizer.",
+ "events_as_of": "2026-12-17",
+ "eventsNote": "Events from the Nashua Center for the Arts, the Nashua Public Library, the City of Nashua calendar and the Patch community calendar, as of Dec 17. January listings are thin because few have been posted yet. Confirm with the organizer.",
  "election": {
   "date": "2026-11-03",
   "hours": "6:00 AM to 8:00 PM",
@@ -1471,7 +1057,7 @@
  "postsAsOf": "2026-10-28T12:00:00Z",
  "postsNote": "The live feed fills this in.",
  "safety": {
-  "as_of": "2026-10-31",
+  "as_of": "2026-12-17",
   "note": "Compiled from Nashua Police and Nashua Fire Rescue pages, the 2025 police annual report, Fire Commission minutes and local news. Incidents are described by type, street and date only; no names of people involved.",
   "alerts": {
    "name": "Nashua Emergency Alerts",
@@ -1538,6 +1124,28 @@
    ],
    "recent": [
     {
+     "date": "2026-12-15",
+     "kind": "Department",
+     "title": "Deputy Chief Brian Kenney named the next police chief",
+     "detail": "The Police Commission announced Dec 15 that Deputy Chief Brian Kenney, a 24-year member of the department who has led the Uniformed Operations Bureau since January 2024, will succeed Chief Kevin Rourke. Kenney is to be sworn in March 1, 2027, the day Rourke retires.",
+     "area": null,
+     "source": {
+      "label": "Nashua Ink Link, Dec 15",
+      "url": "https://nashua.inklink.news/24-year-veteran-brian-kenney-named-nashuas-next-police-chief/"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "Community",
+     "title": "Aldermen accept a $48,200 highway safety grant",
+     "detail": "The Board of Aldermen accepted up to $48,200 from the NH Department of Safety FY2027 Highway Safety Grant Program for the Police Department, 14-0. A separate Homeland Security grant of up to $350,000 was introduced and sent to committee.",
+     "area": null,
+     "source": {
+      "label": "Board of Aldermen minutes, Dec 8",
+      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+     }
+    },
+    {
      "date": "2026-10-19",
      "kind": "Arrest",
      "title": "Arrest in two burglaries",
@@ -1546,83 +1154,6 @@
      "source": {
       "label": "Nashua Telegraph, Oct 19",
       "url": "https://www.nashuatelegraph.com/news/2026/10/19/city-man-charged-with-two-burglaries/"
-     }
-    },
-    {
-     "date": "2026-10-13",
-     "kind": "Arrest",
-     "title": "Stalking and protective order arrest",
-     "detail": "Police arrested a man accused of domestic violence against a woman who had a protective order against him. He was held without bail.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Oct 13",
-      "url": "https://www.nashuatelegraph.com/news/2026/10/13/nashua-man-accused-of-domestic-violence/"
-     }
-    },
-    {
-     "date": "2026-10-12",
-     "kind": "Arrest",
-     "title": "Cocaine possession arrest",
-     "detail": "Police arrested a man on a cocaine possession charge; he was held pending arraignment in Superior Court.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Oct 12",
-      "url": "https://www.nashuatelegraph.com/news/2026/10/12/repeat-offender-arrested-again/"
-     }
-    },
-    {
-     "date": "2026-10-06",
-     "kind": "Investigation",
-     "title": "Federal charge after police find pistol converted to fire automatically",
-     "detail": "Nashua police found a loaded pistol fitted with a 'switch' on Sep 24. A Nashua teen was arrested Oct 4 and federally charged with possessing a machine gun.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Oct 6",
-      "url": "https://www.nashuatelegraph.com/news/2026/10/06/nashua-teen-federally-charged-with-having-machine-gun/"
-     }
-    },
-    {
-     "date": "2026-09-29",
-     "kind": "Arrest",
-     "title": "Arrest for protective order violations and stalking",
-     "detail": "Police arrested a man on Sep 28 on two counts of violating a protective order and two counts of stalking. He was held without bail.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Sep 29",
-      "url": "https://www.nashuatelegraph.com/news/2026/09/29/city-man-accused-of-violating-protective-order/"
-     }
-    },
-    {
-     "date": "2026-09-22",
-     "kind": "Arrest",
-     "title": "Arson suspect caught after manhunt",
-     "detail": "After a fire on Sep 21, Nashua police and Tyngsborough, Mass., police searched for a suspect whose vehicle was found in Tyngsborough. He was captured Sep 22 and charged with arson and related offenses.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Sep 22",
-      "url": "https://www.nashuatelegraph.com/news/2026/09/22/nashua-man-suspected-of-arson/"
-     }
-    },
-    {
-     "date": "2026-09-21",
-     "kind": "Press release",
-     "title": "Four drug arrests in August under substance abuse initiative",
-     "detail": "The Narcotics Intelligence Division and Problem Oriented Policing Unit made four arrests in August sweeps. Residents can report drug activity to the department's drug hotline.",
-     "area": null,
-     "source": {
-      "label": "Patch, Sep 21",
-      "url": "https://patch.com/new-hampshire/nashua/nashua-police-net-4-more-august-department-s-substance-abuse-reduction"
-     }
-    },
-    {
-     "date": "2026-09-20",
-     "kind": "Arrest",
-     "title": "Animal cruelty arrest",
-     "detail": "Police arrested a man on Sep 17 accused of entering an acquaintance's home without permission and injuring a dog. He was held on preventive detention.",
-     "area": null,
-     "source": {
-      "label": "Nashua Telegraph, Sep 20",
-      "url": "https://www.nashuatelegraph.com/news/2026/09/20/city-man-charged-with-animal-cruelty/"
      }
     }
    ],
@@ -1717,91 +1248,36 @@
    ],
    "recent": [
     {
-     "date": "2026-10-07",
-     "kind": "Community",
-     "title": "Commission approves dispatcher hiring list and supervisor promotion",
-     "detail": "The board approved a Fire Alarm Operator hiring list and a Fire Alarm Supervisor promotion, and recommended three bond resolutions ahead of an Oct 26 public hearing.",
-     "area": null,
-     "source": {
-      "label": "Fire Commission minutes, Oct 7",
-      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14798,plainText=false)"
-     }
-    },
-    {
-     "date": "2026-10-07",
-     "kind": "Community",
-     "title": "Chief looks at shifting an ambulance to daytime",
-     "detail": "The chief is exploring an agreement with AMR to move an ambulance from nighttime to daytime service, when call demand is higher. Some reserve apparatus is up for sale.",
-     "area": null,
-     "source": {
-      "label": "Fire Commission minutes, Oct 7",
-      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14798,plainText=false)"
-     }
-    },
-    {
-     "date": "2026-10-04",
-     "kind": "Community",
-     "title": "Firefighters Memorial Sunday",
-     "detail": "Annual memorial service at the Firemen's Memorial at 10 a.m.",
-     "area": null,
-     "source": {
-      "label": "Fire Commission minutes, Sep 2",
-      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14526,plainText=false)"
-     }
-    },
-    {
-     "date": "2026-09-21",
-     "kind": "Incident",
-     "title": "Basement fire damages home on Barnsdale Road",
-     "detail": "Crews responded around 2:15 p.m. to a fire that started in the basement of a single-story home. The house was heavily damaged; no one was home or hurt.",
-     "area": "Barnsdale Road",
-     "source": {
-      "label": "Nashua Independent, Sep 21",
-      "url": "https://www.nashuaindependent.com/16-barnsdale-road-residential-fire-report/"
-     }
-    },
-    {
-     "date": "2026-09-11",
-     "kind": "Community",
-     "title": "9/11 25th anniversary ceremony",
-     "detail": "Ceremony at 70 East Hollis Street marking 25 years since the Sept. 11 attacks.",
+     "date": "2026-12-13",
+     "kind": "Fire",
+     "title": "Three-alarm fire destroys an auto repair building on East Hollis Street",
+     "detail": "Calls came in about 2:30 am on Sunday, Dec 13. Nashua Fire Rescue said 44 of its personnel responded, with help from Hollis, Merrimack and Hudson. One firefighter was treated for minor injuries and released. The single-story building had no sprinkler system and was destroyed. The Fire Marshal's Office is investigating the cause.",
      "area": "East Hollis Street",
      "source": {
-      "label": "Fire Commission minutes, Sep 2",
-      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14526,plainText=false)"
+      "label": "Nashua Ink Link, Dec 13",
+      "url": "https://nashua.inklink.news/3-alarm-fire-destroys-nashua-auto-repair-facility-injures-firefighter/"
      }
     },
     {
-     "date": "2026-09-02",
+     "date": "2026-12-13",
+     "kind": "Fire",
+     "title": "About 30 people displaced by a fire on Murray Court",
+     "detail": "Firefighters were called about 3:30 pm on Sunday, Dec 13 to a 2.5-story multi-family building and found fire inside a third-floor wall. No injuries were reported. The American Red Cross is helping residents, about half of them children, find temporary housing. The building had smoke detectors but no sprinkler system; the cause is under investigation.",
+     "area": "Murray Court",
+     "source": {
+      "label": "Boston 25 News, Dec 14",
+      "url": "https://www.yahoo.com/news/articles/30-people-including-15-children-133848172.html"
+     }
+    },
+    {
+     "date": "2026-11-24",
      "kind": "Community",
-     "title": "New Engine 1 in service; about 65 apply to be firefighters",
-     "detail": "A new Engine 1 went into service and reserve Ladder 5 and Engine 1 are being sold. The firefighter application period closed Sep 7 with about 65 applicants.",
+     "title": "Aldermen agree to a joint committee with the Fire Commission",
+     "detail": "The Board of Aldermen approved the Fire Commission chair's request to convene a Joint Committee on Infrastructure and Fire Commission, 14-0, and sent a contract award to Allegiance Fire & Rescue back to the Finance Committee.",
      "area": null,
      "source": {
-      "label": "Fire Commission minutes, Sep 2",
-      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14526,plainText=false)"
-     }
-    },
-    {
-     "date": "2026-08-30",
-     "kind": "Incident",
-     "title": "Neighbor slows garage fire on Hughey Street",
-     "detail": "A neighbor used a garden hose on a garage fire on Aug 29 until firefighters arrived and put it out. The fire did not reach the house and no one was hurt.",
-     "area": "Hughey Street",
-     "source": {
-      "label": "Nashua Telegraph, Aug 30",
-      "url": "https://www.nashuatelegraph.com/news/2026/08/30/fire-breaks-out-at-hughey-street-home/"
-     }
-    },
-    {
-     "date": "2026-08-22",
-     "kind": "Incident",
-     "title": "Two-alarm fire on Lynde Street",
-     "detail": "A pre-dawn fire engulfed a single-family home; hoarding conditions slowed crews and one firefighter hurt an ankle. Residents got out safely and the Fire Marshal's Office is investigating.",
-     "area": "Lynde Street",
-     "source": {
-      "label": "Nashua Telegraph, Aug 22",
-      "url": "https://www.nashuatelegraph.com/news/2026/08/22/two-alarm-blaze-rips-through-lynde-street-home/"
+      "label": "Board of Aldermen minutes, Nov 24",
+      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
      }
     }
    ],
@@ -2146,48 +1622,33 @@
  "paper": {
   "name": "The Telegraph",
   "url": "https://www.nashuatelegraph.com/",
-  "asOf": "2026-11-01",
+  "asOf": "2026-12-17",
   "note": "Stories open on the paper’s site.",
   "headlines": [
    {
-    "title": "Nashua High drama students to present ‘Harry Potter and the Cursed Child’ High School Edition",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/nashua-high-drama-students-to-present-harry-potter-and-the-cursed-child-high-school-edition/",
-    "date": "2026-10-30"
+    "title": "United Way distributes 538 winter coats to local organizations",
+    "url": "https://www.nashuatelegraph.com/news/2026/12/17/united-way-distributes-538-winter-coats-to-local-organizations/",
+    "date": "2026-12-17"
    },
    {
-    "title": "Harbor Care to host 23rd annual Thanksgiving Community Dinner on Nov. 24",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/harbor-care-to-host-23rd-annual-thanksgiving-community-dinner-on-nov-24/",
-    "date": "2026-10-30"
+    "title": "School officials vote to close Mount Pleasant",
+    "url": "https://www.nashuatelegraph.com/news/2026/12/17/school-officials-vote-to-close-mount-pleasant/",
+    "date": "2026-12-17"
    },
    {
-    "title": "Creative Fashion Collective presents third annual New Hampshire Fashion Week",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/creative-fashion-collective-presents-third-annual-new-hampshire-fashion-week/",
-    "date": "2026-10-30"
+    "title": "Kenney chosen as next police chief",
+    "url": "https://www.nashuatelegraph.com/news/2026/12/15/kenney-chosen-as-next-police-chief/",
+    "date": "2026-12-15"
    },
    {
-    "title": "Master gardeners share secrets to harvesting",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/master-gardeners-share-secrets-to-harvesting/",
-    "date": "2026-10-30"
+    "title": "Car dealership Auto Luxe destroyed by fire",
+    "url": "https://www.nashuatelegraph.com/news/2026/12/14/car-dealership-auto-luxe-destroyed-by-fire/",
+    "date": "2026-12-14"
    },
    {
-    "title": "Performing Arts Center to host comedian Juston McKinney on New Year’s Eve",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/performing-arts-center-to-host-comedian-juston-mckinney-on-new-years-eve-2/",
-    "date": "2026-10-30"
-   },
-   {
-    "title": "Nashua Garden Club to host begonias presentation",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/30/nashua-garden-club-to-host-begonias-presentation/",
-    "date": "2026-10-30"
-   },
-   {
-    "title": "Parents defend Mt. Pleasant and New Searles",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/29/parents-defend-mt-pleasant-and-new-searles/",
-    "date": "2026-10-29"
-   },
-   {
-    "title": "Pappas and Shaheen warn against privatizing Social Security",
-    "url": "https://www.nashuatelegraph.com/news/2026/10/29/pappas-and-shaheen-warn-against-privatizing-social-security/",
-    "date": "2026-10-29"
+    "title": "Habitat for Humanity raises $75k at annual gala",
+    "url": "https://www.nashuatelegraph.com/news/2026/12/13/habitat-for-humanity-raises-75k-at-annual-gala/",
+    "date": "2026-12-13"
    }
   ]
  }

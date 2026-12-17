@@ -1,6 +1,6 @@
 {
- "as_of": "2026-10-31",
- "note": "Nashua's public schools are run by the Nashua School District (SAU 42) and a nine-member Board of Education elected citywide. The big decision this fall is whether to close one or more elementary schools; the board plans to vote Nov. 16.",
+ "as_of": "2026-12-17",
+ "note": "Nashua's public schools are run by the Nashua School District (SAU 42) and a nine-member Board of Education elected citywide. On Dec. 14, 2026 the board voted 6-3 to close Mount Pleasant Elementary at the end of this school year. State school aid is falling, and next year's budget is the next big decision.",
  "districts": [
   {
    "id": "nashua-school-district",
@@ -20,7 +20,7 @@
    },
    "board": {
     "name": "Board of Education",
-    "meets": "Regular meetings are generally the second and last Monday of each month at 6 pm in the Nashua High School North board room, 8 Titan Way. Dates can shift (fall 2026 meetings also fell on a Tuesday and on Wednesdays), so check the district schedule. Meetings air live on Nashua ETV, Comcast channel 22.",
+    "meets": "Regular meetings are generally the second and last Monday of each month at 6 pm in the Nashua High School North board room, 8 Titan Way. Dates can shift, so check the district schedule. As of Dec. 17, 2026 the district's calendar listed no meetings after Dec. 14. Meetings air live on Nashua ETV, Comcast channel 22.",
     "agendasUrl": "https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes",
     "videoUrl": "https://www.nashua.edu/families-community/nashua-etv",
     "members": [
@@ -300,18 +300,29 @@
    "closingsUrl": null,
    "issues": [
     {
-     "title": "Possible elementary school closures",
-     "status": "Board of Education vote set for Nov. 16, 2026",
-     "summary": "The Board of Education is deciding the future of the district's 19 school buildings, which average 57 years old, as part of a Facilities Master Plan begun in spring 2025. A presentation was held Oct. 21, a public hearing Oct. 28, and the full board is set to vote Nov. 16. Enrollment fell from 11,162 in 2018-19 to 9,699 in 2024-25 and is projected at 8,703 by 2034-35. Mount Pleasant Elementary, opened in 1925, is again a candidate for closure; in 2023 the board voted 6-2 to put off that decision for two years. The newest building, Brian S. McCarthy Middle School, opened in August 2024 at a cost of about $93 million.",
-     "date": "2026-10-14",
+     "title": "Mount Pleasant Elementary to close in June 2027",
+     "status": "Decided Dec. 14, 2026: the Board of Education voted 6-3 to close the school",
+     "summary": "The Board of Education voted 6-3 on Dec. 14, 2026 to close Mount Pleasant Elementary, which opened in 1925, at the end of the 2026-27 school year. Under the approved plan (Scenario 1), 124 students move to Charlotte Avenue, 73 to Amherst Street and 43 to Dr. Crisp. Voting yes: Prinn, Raymond, Lewis, Salvi, Lamphier and Bishop. Voting no: Giglio, Johnson and Lopez. The other scenarios would have closed New Searles, closed both schools, or closed neither and cut high school courses. The board cited falling enrollment and the cost of repairing the building. No dates for transition meetings were in the reports read for this update.",
+     "date": "2026-12-14",
      "source": {
-      "label": "Nashua Telegraph, Oct. 14, 2026",
-      "url": "https://www.nashuatelegraph.com/news/2026/10/14/boe-tightens-focus-on-possible-school-closures/"
+      "label": "Nashua Ink Link, Dec. 14, 2026",
+      "url": "https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/"
+     }
+    },
+    {
+     "title": "State aid is falling and next year's school budget is not written yet",
+     "status": "No FY2028 school budget has been proposed",
+     "issue": "fy2028-budget",
+     "summary": "City budget slides shown to the Board of Aldermen on Dec. 8, 2026 put state adequacy aid to Nashua schools at $67,017,028 in FY26, $62,598,037 in FY27 and an estimated $53,625,380 in FY28. In November the Mayor said the city would get $4.4 million less in adequacy aid than the year before, $2.4 million less than it had budgeted for. A Nov. 3 ballot question to cap growth in the local school tax got 58.79% yes in Nashua, short of the 60% needed. The district's budget page still shows only the FY2027 notebook.",
+     "date": "2026-12-08",
+     "source": {
+      "label": "Board of Aldermen, Dec. 8, 2026 budget workshop minutes and slides",
+      "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252,plainText=false)"
      }
     },
     {
      "title": "Facilities plan options: keep, close or build",
-     "status": "Options narrowed; updated plan shown to the board Oct. 21, 2026",
+     "status": "Decided Dec. 14, 2026: Mount Pleasant closes; the other buildings stay open for now",
      "summary": "Consultant Harriman offered five elementary options. Option A keeps all 12 elementary schools open (about $176 million to $257 million in total). Option B closes Mount Pleasant and New Searles (about $175 million to $218 million). Options C, D and E close two to five older schools and build one or two new ones (about $211 million to $324 million). Every option includes about $62 million for middle and high school repairs. Each school closed saves about $1.6 million to $1.8 million a year in operating costs. Any closure means redistricting and bus route changes. Elementary schools are about 78% full, middle schools about 80% and high schools about 99%.",
      "date": "2026-05-20",
      "source": {
@@ -340,43 +351,30 @@
      }
     }
    ],
-   "upcoming": [
-    {
-     "date": "2026-11-16",
-     "time": null,
-     "title": "Board of Education vote on the Facilities Master Plan (possible school closures)",
-     "venue": "Nashua High School North board room, 8 Titan Way (the board's usual meeting room)",
-     "url": "https://www.nashuatelegraph.com/news/2026/10/14/boe-tightens-focus-on-possible-school-closures/"
-    }
-   ],
+   "upcoming": [],
    "news": [
     {
-     "title": "Parents defend Mt. Pleasant and New Searles",
-     "url": "https://www.nashuatelegraph.com/news/2026/10/29/parents-defend-mt-pleasant-and-new-searles/",
-     "date": "2026-10-29"
+     "title": "School officials vote to close Mount Pleasant",
+     "url": "https://www.nashuatelegraph.com/news/2026/12/17/school-officials-vote-to-close-mount-pleasant/",
+     "date": "2026-12-17"
     },
     {
-     "title": "Goodlander restores federal TRIO funding",
-     "url": "https://www.nashuatelegraph.com/news/2026/10/22/goodlander-restores-federal-trio-funding/",
-     "date": "2026-10-22"
+     "title": "Mount Pleasant community mourning after Board of Education votes to close neighborhood school",
+     "url": "https://nashua.inklink.news/mount-pleasant-community-mourning-after-board-of-education-votes-to-close-neighborhood-school/",
+     "date": "2026-12-15"
     },
     {
-     "title": "BOE tightens focus on possible school closures",
-     "url": "https://www.nashuatelegraph.com/news/2026/10/14/boe-tightens-focus-on-possible-school-closures/",
-     "date": "2026-10-14"
+     "title": "Nashua school board votes to close elementary school after years of deliberation",
+     "url": "https://www.wmur.com/article/nashua-board-votes-to-close-mount-pleasant-elementary-school/74713195",
+     "date": "2026-12-15"
     },
     {
-     "title": "South junior wins Barron Prize with HALO-Vox",
-     "url": "https://www.nashuatelegraph.com/news/2026/09/16/south-junior-wins-barron-prize-with-halo-vox/",
-     "date": "2026-09-16"
-    },
-    {
-     "title": "New Searles in group of elementary schools at risk of closing",
-     "url": "https://www.nashuatelegraph.com/news/2026/04/16/new-searles-in-group-of-elementary-schools-at-risk-of-closing/",
-     "date": "2026-04-16"
+     "title": "Breaking News: The Board of Education vote to close Mount Pleasant Elementary School",
+     "url": "https://nashua.inklink.news/breaking-news-the-board-of-education-vote-to-close-mount-pleasant-elementary-school/",
+     "date": "2026-12-14"
     }
    ]
   }
  ],
- "methodology": "Built Oct. 31, 2026 from pages opened on nashua.edu and the district's Finalsite documents (Board of Education page and schedule, FY2027 Superintendent's Recommendation, Facilities Master Plan forum deck, 2026-27 calendar, 2024-25 schools and principals list for addresses), the NH Department of Education cost per pupil release, and Nashua Telegraph and Nashua Ink Link reporting. Board officers come from Ink Link's Jan. 5, 2026 report (Jennifer Bishop re-elected chair; Heather Raymond elected clerk, shown as Member because the schema has no clerk role; no vice chair was reported). Term end years follow from the four seats filled in November 2025 (four-year terms, through 2029) and the other five seats elected in 2023 (through 2027). School enrollment is the district count dated May 14, 2025; the 9,526 total is the district K-12 figure from the same date (the 17 school counts shown add to 9,498; Franklin Street has no published count). Grade spans are inferred from district planning slides that discuss moving grade 5 to middle schools and grade 8 to high schools. Principals are listed only for the two high schools, confirmed in an Oct. 22, 2026 Telegraph photo caption; the district's latest principal list is from 2024-25 and several posts have changed, so other principals are left blank. Gaps: no official graduation rate or test results could be read (NH DOE iReport blocks automated access and DOE PDFs failed to load), so results is empty; the FY2025 (2024-25) cost per pupil report exists but could not be opened, so the 2023-24 figure is shown; no closings or delays page was found on the district site; the board's posted schedule ends Oct. 31, so regular November and December meeting dates are not listed. The $206.0 million budget is the Superintendent's request including City-estimated benefits; the exact final school appropriation was not found."
+ "methodology": "Built Oct. 31, 2026 from pages opened on nashua.edu and the district's Finalsite documents (Board of Education page and schedule, FY2027 Superintendent's Recommendation, Facilities Master Plan forum deck, 2026-27 calendar, 2024-25 schools and principals list for addresses), the NH Department of Education cost per pupil release, and Nashua Telegraph and Nashua Ink Link reporting. Board officers come from Ink Link's Jan. 5, 2026 report (Jennifer Bishop re-elected chair; Heather Raymond elected clerk, shown as Member because the schema has no clerk role; no vice chair was reported). Term end years follow from the four seats filled in November 2025 (four-year terms, through 2029) and the other five seats elected in 2023 (through 2027). School enrollment is the district count dated May 14, 2025; the 9,526 total is the district K-12 figure from the same date (the 17 school counts shown add to 9,498; Franklin Street has no published count). Grade spans are inferred from district planning slides that discuss moving grade 5 to middle schools and grade 8 to high schools. Principals are listed only for the two high schools, confirmed in an Oct. 22, 2026 Telegraph photo caption; the district's latest principal list is from 2024-25 and several posts have changed, so other principals are left blank. Gaps: no official graduation rate or test results could be read (NH DOE iReport blocks automated access and DOE PDFs failed to load), so results is empty; the FY2025 (2024-25) cost per pupil report exists but could not be opened, so the 2023-24 figure is shown; no closings or delays page was found on the district site; the board's posted schedule ends Oct. 31, so regular November and December meeting dates are not listed. The $206.0 million budget is the Superintendent's request including City-estimated benefits; the exact final school appropriation was not found. Updated Dec. 17, 2026 from Nashua Ink Link and WMUR reports on the Dec. 14 Board of Education vote, the Board of Aldermen's Dec. 8 budget workshop slides and the district's Board of Education pages; the board's own minutes of Dec. 14 were not posted yet."
 }

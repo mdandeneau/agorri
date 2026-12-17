@@ -1,5 +1,5 @@
 {
- "as_of": "2026-10-29",
+ "as_of": "2026-12-17",
  "note": "From the city's own parks and recreation pages, with a source on every item. Fees shown only as images on the city site are left out.",
  "department": {
   "name": "City of Nashua Parks and Recreation Department (Division of Public Works)",
@@ -541,54 +541,6 @@
    }
   },
   {
-   "name": "Boston Celtics vs. Milwaukee Bucks trip",
-   "who": "All ages; under 18 with a ticketed adult",
-   "when": "Wednesday, November 4, 2026",
-   "where": "Coach bus from Nashua to TD Garden",
-   "cost": "$110 per person",
-   "url": "https://www.nashuanh.gov/520/Public-Trips",
-   "source": {
-    "label": "Public Trips",
-    "url": "https://www.nashuanh.gov/520/Public-Trips"
-   }
-  },
-  {
-   "name": "New York City day trip",
-   "who": "All ages; under 18 with a ticketed adult",
-   "when": "Saturday, December 12, 2026; bus leaves 5:45 a.m., returns about 11:30 p.m.",
-   "where": "Coach bus to Madison Avenue near St. Patrick's Cathedral",
-   "cost": "$95 per person",
-   "url": "https://www.nashuanh.gov/520/Public-Trips",
-   "source": {
-    "label": "Public Trips",
-    "url": "https://www.nashuanh.gov/520/Public-Trips"
-   }
-  },
-  {
-   "name": "June Caron Senior Outing",
-   "who": "Nashua residents age 60 and over; reservations in person from October 5",
-   "when": "Sunday, November 1, 2026, 12 to 2 p.m. (spots filled as of October 13)",
-   "where": "Courtyard Marriott, 2200 Southwood Drive",
-   "cost": "Free",
-   "url": "https://www.nashuanh.gov/529/Special-Events",
-   "source": {
-    "label": "Special Events",
-    "url": "https://www.nashuanh.gov/529/Special-Events"
-   }
-  },
-  {
-   "name": "Santa in the Park",
-   "who": "Families",
-   "when": "Saturday, December 5, 2026, 12 to 2 p.m.",
-   "where": "Greeley Park",
-   "cost": "Free",
-   "url": "https://www.nashuanh.gov/529/Special-Events",
-   "source": {
-    "label": "Special Events",
-    "url": "https://www.nashuanh.gov/529/Special-Events"
-   }
-  },
-  {
    "name": "Victory Garden plots at Greeley Park",
    "who": "Nashua residents only; two-year waitlist",
    "when": "May to October",
@@ -626,6 +578,23 @@
   }
  ],
  "projects": [
+  {
+   "title": "Rotary Pool reconstruction",
+   "status": "Funded",
+   "summary": "On Dec 8, 2026 the Board of Aldermen awarded a contract to JH Spain Commercial Services, LLC to reconstruct Rotary Pool, not to exceed $2,595,469, paid from Parks bond funds. The vote was 13-1. The minutes do not give a construction schedule.",
+   "cost": "$2,595,469 (contract limit)",
+   "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)",
+   "keywords": [
+    "rotary pool",
+    "pool",
+    "swimming",
+    "reconstruction"
+   ],
+   "source": {
+    "label": "Board of Aldermen minutes, Dec 8, 2026",
+    "url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+   }
+  },
   {
    "title": "Greeley Park wading pool replacement",
    "status": "Planned",
@@ -683,8 +652,8 @@
   },
   {
    "title": "Millyard dog park",
-   "status": "Proposed",
-   "summary": "A 2021 feasibility study found the Millyard parcel (Lot 77-5) near the Mine Falls Park entrance is a feasible site for a public dog park, with flood plain limits to be managed by design. The Animal and Dog Park Advisory Committee is forming a nonprofit to fund, build and run it.",
+   "status": "Under review",
+   "summary": "A 2021 feasibility study found the Millyard parcel (Lot 77-5) near the Mine Falls Park entrance is a feasible site for a public dog park, with flood plain limits to be managed by design. The Animal and Dog Park Advisory Committee is forming a nonprofit to fund, build and run it. On Dec 8, 2026 the Zoning Board of Adjustment approved, 5-0, a special exception for dog park site improvements inside a 75-ft wetland buffer on the city-owned Pine Street lot, with 11 conditions from the Conservation Commission.",
    "cost": null,
    "url": "https://www.nashuanh.gov/1505/Millyard-Dog-Park-Feasibility-Study",
    "keywords": [
@@ -721,7 +690,7 @@
  "seasonal": [
   {
    "title": "City pools closed for the season",
-   "detail": "Crown Hill, Rotary and Centennial pools are closed for the 2026 season. The Greeley Park wading pool is dawn to dusk in season and is slated for replacement.",
+   "detail": "Crown Hill, Rotary and Centennial pools are closed for the season. On Dec 8, 2026 the Board of Aldermen awarded a contract of up to $2,595,469 to rebuild Rotary Pool. The Greeley Park wading pool is slated for replacement.",
    "dates": "Closed until summer 2027",
    "url": "https://www.nashuanh.gov/549/Swimming-Pools",
    "source": {
@@ -737,36 +706,6 @@
    "source": {
     "label": "Ice Skating Rink (Seasonal)",
     "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal"
-   }
-  },
-  {
-   "title": "Walking Club ends October 30",
-   "detail": "The Friday Walking Club at the Nashua River Rail Trail ends for 2026 on October 30 and returns in April 2027.",
-   "dates": "October 30, 2026",
-   "url": "https://www.nashuanh.gov/552/Walking-Program",
-   "source": {
-    "label": "Walking Program",
-    "url": "https://www.nashuanh.gov/552/Walking-Program"
-   }
-  },
-  {
-   "title": "Nashua Trick-or-Treat",
-   "detail": "City trick-or-treat hours are Saturday, October 31, 6 to 8 p.m.",
-   "dates": "October 31, 2026",
-   "url": "https://www.nashuanh.gov/CivicAlerts.aspx",
-   "source": {
-    "label": "City of Nashua News Flash",
-    "url": "https://www.nashuanh.gov/CivicAlerts.aspx"
-   }
-  },
-  {
-   "title": "Santa in the Park",
-   "detail": "Meet Santa at Greeley Park, Saturday, December 5, 12 to 2 p.m. Free, with a small gift and candy cane for each child.",
-   "dates": "December 5, 2026",
-   "url": "https://www.nashuanh.gov/529/Special-Events",
-   "source": {
-    "label": "Special Events",
-    "url": "https://www.nashuanh.gov/529/Special-Events"
    }
   },
   {
