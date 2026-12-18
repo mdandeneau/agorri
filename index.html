@@ -1430,7 +1430,7 @@ button.sx-t{font:inherit;text-align:left;cursor:pointer}button.sx-t:hover{border
 .bz-hero{--sx:#0E7C66}
 .jb-h{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
 .bz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-details.more>.bz-grid,details.more>.db-grid{margin-top:12px}
+details.more>.bz-grid{margin-top:12px}
 .bz-c{display:flex;flex-direction:column;gap:6px;padding:14px 16px}
 .bz-tag{font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#E6F4EA;color:#1E6B3A}
 .bz-tag.cl{background:#FDECEA;color:#9A2B1E}.bz-tag.ch{background:#ECEBFB;color:#3F3FA0}.bz-tag.fs{background:#FFF3DB;color:#7A4B00}
@@ -1684,17 +1684,30 @@ a.wc-t:hover{text-decoration:underline}
  body.lay3 .toast{left:calc(var(--l2off) + var(--sidew) + min(var(--frame),100vw - var(--l2off) - var(--sidew)) / 2)}
 }
 .db{gap:10px}
-.db-f{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
-.db-f .chips+.chips{padding-left:18px;border-left:1px solid var(--line)}
-.db-f .chips button .num{margin-left:6px}
-.db-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
-.db-c{display:flex;flex-direction:column;gap:7px;padding:14px 16px 12px}
-.db-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}.db-top .ibar{margin:-4px -6px -4px auto;flex-shrink:0}
-.db-t{font-size:16px;font-weight:700;line-height:1.28;color:var(--ink);text-decoration:none}.db-t:hover{text-decoration:underline}
-.db-s{margin:0;font-size:13.5px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.db-ft{margin-top:auto;padding-top:8px;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--muted)}
-.db-who{font-weight:600;color:var(--ink2)}.db-nx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-@media (max-width:640px){.db-f .chips+.chips{padding-left:0;border-left:0}}
+.db-f{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.dl{padding:4px 0}
+.dl-r{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px 14px;padding:13px 10px 13px 18px}
+.dl-r+.dl-r{border-top:1px solid var(--line)}
+.dl-r:hover{background:color-mix(in srgb,var(--soft) 45%,transparent)}
+.dl-m{display:flex;flex-direction:column;gap:2px;min-width:0}
+.dl-t{font-size:15.5px;font-weight:700;line-height:1.3;color:var(--ink);text-decoration:none}
+.dl-t::after{content:'';position:absolute;inset:0}
+.dl-r:hover .dl-t{text-decoration:underline}
+.dl-s{font-size:13.5px;line-height:1.4;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl-s b{font-weight:700;color:var(--ink2)}
+.dl-st{font-size:12.5px;font-weight:600;line-height:1;padding:6px 10px;border-radius:999px;background:var(--soft);color:var(--ink2);white-space:nowrap;max-width:210px;overflow:hidden;text-overflow:ellipsis}
+.dl-st.go{background:var(--accent-soft);color:var(--accent-soft-ink)}
+.dl-r .intb{position:relative;z-index:1}
+.dl-more{display:block;width:100%;border:0;border-top:1px solid var(--line);background:transparent;padding:12px 18px;margin-bottom:-4px;border-radius:0 0 12px 12px;text-align:left;font:inherit;font-size:13.5px;font-weight:700;color:var(--accent);cursor:pointer}
+.dl-more:hover{background:color-mix(in srgb,var(--soft) 45%,transparent)}
+.dl-empty{margin:0;padding:16px 18px;font-size:14px;color:var(--muted)}
+@media (max-width:640px){
+ .dl-r{grid-template-columns:minmax(0,1fr) auto;padding:12px 6px 12px 14px}
+ .dl-m{grid-column:1;grid-row:1}.dl-r .intb{grid-column:2;grid-row:1;align-self:start}
+ .dl-st{grid-column:1;grid-row:2;justify-self:start;max-width:100%}
+ .dl-s{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+ .dl-more{padding:12px 14px}
+}
 .n2-fine{font-size:11.5px;color:var(--muted)}
 .l2c{flex:0 0 300px;scroll-snap-align:start;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;padding:14px 14px 8px;min-height:200px;color:var(--ink);--tn:#2a78d6}
 .l2-dec{--tn:#b3412f}.l2-civic{--tn:#2a78d6}.l2-alert{--tn:#b7791f}.l2-around{--tn:#0f8a7a}
@@ -5978,26 +5991,29 @@ function nav2(h,REC){let I=[],C=[];try{I=fpIssues().filter(x=>!/^(adopted|defeat
 /* ---- Layout 3 (key 14, Dec 17, 2026): Layout 2's Home with the standard section sidebar. The decisions that Layout 2
    keeps in its side panel sit on the page instead, on one board: every decision in the record, the city's and the
    School Board's, with two filters (who decides, and where it stands). ---- */
-var DBF={who:'all',st:'open'};
-const dbDone=x=>/^(adopted|defeated)$/.test(x.st.k),dbSoon=x=>x.st.k==='vote'||x.st.k==='hearing',dbSch=x=>x.i.topic==='Schools';
-const dbWho=(x,w)=>w==='all'||(w==='sch'?dbSch(x):!dbSch(x)),dbSt=(x,t)=>t==='all'||(t==='open'?!dbDone(x):t==='soon'?dbSoon(x):dbDone(x));
-function dbCard(x){const i=x.i,nx=fpNext(i);return `<article class="card db-c"><div class="db-top"><span class="n2-b b-${esc(x.st.k)}">${esc(x.st.label)}</span>${itemBar(x.ref||{t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</div><a class="db-t" href="${x.href?esc(x.href):'#issue-'+esc(i.id)}"${x.jump?` data-jumpto="${esc(x.jump)}"`:''}>${esc(i.title)}</a>${i.summary?`<p class="db-s">${esc(fpSent(i.summary,2))}</p>`:''}<div class="db-ft"><span class="db-who">${esc(dbSch(x)?(i.body||'Schools'):(i.topic||''))}</span>${nx?`<span class="db-nx">${esc(nx)}</span>`:''}</div></article>`;}
+var DBF={who:'all',st:'open',more:'0'};
+const dbDone=x=>/^(adopted|defeated)$/.test(x.st.k),dbSch=x=>x.i.topic==='Schools';
+const dbWho=(x,w)=>w==='all'||(w==='sch'?dbSch(x):!dbSch(x)),dbSt=(x,t)=>t==='done'?dbDone(x):!dbDone(x);
+/* one row: the title, one line under it (the next step when there is one, the topic when there is not), where it stands, and a star to follow it */
+function dbRow(x){const i=x.i,nx=fpNext(i),m=nx.match(/^([A-Z][a-z]{2,8}\.? \d{1,2}(?:, \d{4})?):\s*(.*)$/s);
+ const sub=nx?(m?`<b>${esc(m[1])}</b> · ${esc(m[2].charAt(0).toUpperCase()+m[2].slice(1))}`:esc(nx)):esc(dbSch(x)?(i.body||'Schools'):(i.topic||''));
+ return `<div class="dl-r"><div class="dl-m"><a class="dl-t" href="${x.href?esc(x.href):'#issue-'+esc(i.id)}"${x.jump?` data-jumpto="${esc(x.jump)}"`:''}>${esc(i.title)}</a>${sub?`<span class="dl-s">${sub}</span>`:''}</div><span class="dl-st${x.st.k==='vote'||x.st.k==='hearing'?' go':''}">${esc(x.st.label)}</span>${intBtn(x.ref||{t:'issue',id:i.id,label:i.title,href:'#issue-'+i.id},{sm:true})}</div>`;}
 /* School Board items that are decided and have no issue page of their own (open ones are already in the record, put there by sbInject).
    Background rows on the Schools page ("In this year's budget", "Planned") are not decisions and stay there. */
 const DB_DONE=/^(decided|approved|adopted|passed|voted|in effect|did not pass|defeated|rejected)\b/i;
 function dbSchoolDone(){const out=[];try{districtsHere().forEach(d=>(d.issues||[]).forEach(x=>{if(x._iid&&(D.issues||[]).some(i=>i.id===x._iid))return;const st=String(x.status||'');if(!DB_DONE.test(st))return;const key=x.id||sdSlug(x.title);
  out.push({i:{id:'',title:x.title,topic:'Schools',body:(d.board&&d.board.name)||'School Board',status:st,next:x.next||'',summary:x.summary||''},n:1e3+out.length,st:{k:/^(did not pass|defeated|rejected)/i.test(st)?'defeated':'adopted',label:st.split(/[;:(]/)[0].trim()},href:'#schools',jump:'sdiss-'+sdSlug(sdKey(d)),ref:sdRef(d,'issue',key,x.title)});}));}catch(e){}return out;}
+const DB_N=5;
 function decBoard(){if(!D||!TLIVE()||ISSTATE())return '';let all=[];try{all=fpIssues().concat(dbSchoolDone()).sort((a,b)=>FP_RANK[a.st.k]-FP_RANK[b.st.k]||a.n-b.n);}catch(e){}if(!all.length)return '';
- const city=CW1()==='town'?'Town':'City';const nW=w=>all.filter(x=>dbWho(x,w)&&dbSt(x,DBF.st)).length,nS=t=>all.filter(x=>dbWho(x,DBF.who)&&dbSt(x,t)).length;
- const hasSch=all.some(dbSch),hasCity=all.some(x=>!dbSch(x));if((DBF.who==='sch'&&!hasSch)||(DBF.who==='city'&&!hasCity))DBF.who='all';
- const it=all.filter(x=>dbWho(x,DBF.who)&&dbSt(x,DBF.st));
- const chip=(g,v,l,n)=>`<button type="button" data-dbf="${g}:${v}" class="${DBF[g]===v?'on':''}" aria-pressed="${DBF[g]===v}">${l}<span class="num">${n}</span></button>`;
- const W=hasCity&&hasSch?[['all',city+' and schools'],['city',city],['sch','Schools']]:[],T=[['open','Open now'],['soon','Hearing or vote set'],['done','Decided'],['all','Any status']];
- const what=DBF.st==='done'?'decided':DBF.st==='soon'?'with a hearing or vote set':DBF.st==='open'?'open':'';
+ const city=CW1()==='town'?'Town':'City',hasSch=all.some(dbSch),hasCity=all.some(x=>!dbSch(x));if((DBF.who==='sch'&&!hasSch)||(DBF.who==='city'&&!hasCity))DBF.who='all';
+ if(DBF.st!=='done')DBF.st='open';if(!all.some(dbDone))DBF.st='open';
+ const it=all.filter(x=>dbWho(x,DBF.who)&&dbSt(x,DBF.st)),open=DBF.more==='1',show=open?it:it.slice(0,DB_N);
+ const chip=(g,v,l)=>`<button type="button" data-dbf="${g}:${v}" class="${DBF[g]===v?'on':''}" aria-pressed="${DBF[g]===v}">${l}</button>`;
+ const W=hasCity&&hasSch?[['all','All'],['city',city],['sch','Schools']]:[],T=all.some(dbDone)?[['open','Open'],['done','Decided']]:[];
  return `<section class="blk db" id="decboard" aria-label="Decisions"><div class="sec"><h2>What ${esc(TN())} is deciding</h2><a href="#issues">Decisions page ›</a></div>
- <div class="db-f">${W.length?`<div class="chips" role="group" aria-label="Who decides">${W.map(([v,l])=>chip('who',v,l,nW(v))).join('')}</div>`:''}<div class="chips" role="group" aria-label="Where it stands">${T.filter(([v])=>v==='all'||v===DBF.st||nS(v)).map(([v,l])=>chip('st',v,l,nS(v))).join('')}</div></div>
- ${it.length?moreList(it.map(dbCard),6,'<div class="db-grid">','</div>','decisions'):`<div class="notconn"><b>No ${DBF.who==='sch'?'school ':DBF.who==='city'?lc1(city)+' ':''}decisions ${what||'in the record'} right now.</b> Pick another filter to see the rest.</div>`}</section>`;}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-dbf]');if(!b)return;const k=b.dataset.dbf,p=k.split(':');DBF[p[0]]=p[1];const el=document.getElementById('decboard');if(!el){rerender();return;}el.outerHTML=decBoard();const n=document.querySelector('[data-dbf="'+k+'"]');if(n)n.focus({preventScroll:true});});
+ ${W.length||T.length?`<div class="db-f">${W.length?`<div class="chips" role="group" aria-label="Who decides">${W.map(([v,l])=>chip('who',v,l)).join('')}</div>`:'<span></span>'}${T.length?`<div class="chips" role="group" aria-label="Open or decided">${T.map(([v,l])=>chip('st',v,l)).join('')}</div>`:''}</div>`:''}
+ <div class="card dl">${it.length?show.map(dbRow).join('')+(it.length>DB_N?`<button type="button" class="dl-more" data-dbf="more:${open?'0':'1'}" aria-expanded="${open}">${open?'Show fewer':'Show all '+it.length}</button>`:''):`<p class="dl-empty">No ${DBF.who==='sch'?'school ':DBF.who==='city'?lc1(city)+' ':''}decisions are ${DBF.st==='done'?'marked decided':'open'} right now.</p>`}</div></section>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dbf]');if(!b)return;const k=b.dataset.dbf,p=k.split(':');if(p[0]!=='more')DBF.more='0';DBF[p[0]]=p[1];const el=document.getElementById('decboard');if(!el){rerender();return;}el.outerHTML=decBoard();const n=document.querySelector(p[0]==='more'?'[data-dbf^="more:"]':'[data-dbf="'+k+'"]');if(n)n.focus({preventScroll:true});});
 function pageHome14(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `

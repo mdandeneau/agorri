@@ -87,7 +87,9 @@ The number in the picker is the layout's place in the `LAYOUTS` list in `index.h
 
 A choice someone saved keeps the same layout under its new number. `?layout=N` takes the number shown in the picker.
 
-**Layout 3** (`pageHome14`, body class `lay3`) is Layout 2's Home with the standard section sidebar and the same centered frame. The decisions Layout 2 keeps in its side panel are on the page, in one board under the greeting (`decBoard`): every issue in `record.json` plus School Board decisions (those `sbInject` adds, and decided ones read straight from `schools.json` when their `status` starts with Decided, Approved, Adopted, In effect, Did not pass and the like). Two filters: who decides (city or town, schools) and where it stands (open now, hearing or vote set, decided, any status). Six cards show, the rest open under "Show all". A filter click redraws only the board.
+**Layout 3** (`pageHome14`, body class `lay3`) is Layout 2's Home with the standard section sidebar and the same centered frame. The decisions Layout 2 keeps in its side panel are on the page, in one list under the greeting (`decBoard`): every issue in `record.json` plus School Board decisions (those `sbInject` adds, and decided ones read straight from `schools.json` when their `status` starts with Decided, Approved, Adopted, In effect, Did not pass and the like).
+
+The list is one panel of rows (`dbRow`), reworked the same day from a grid of cards to cut the noise. A row is the title, one line under it (the next step when the record has one, with its date in bold, otherwise the topic), where it stands, and a star to follow it. The whole row opens the decision. Hearings and votes carry the one colored status; every other status is gray. Two small filters and nothing else: who decides (All, City or Town, Schools) and Open or Decided. No counts on the filters. Five rows show; "Show all N" opens the rest in place. A filter click redraws only the list.
 
 ## Business page (Dec 17, 2026)
 
