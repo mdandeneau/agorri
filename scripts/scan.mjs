@@ -128,7 +128,7 @@ for (const t of towns) {
     // Home layouts by key: 4 (at a glance), 5 (two weeks), 6 (take action), 7 (records first), 8, 9, 12, 13 (broadsheet), 14 (decisions board) and 15 (your page).
     // The numbers in this file are layout KEYS (what S.layout holds), not the numbers the picker shows; index.html lists which key shows as which number.
     // Layouts 8 and 9 show one section fewer while email is off (the email panel is only offered when it can be sent)
-    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 2, 'sections'], ['9', '.d9-sec', 2, 'sections'], ['12', '.f12-sec', 3, 'sections'], ['13', '.b13-lead,.b13-rail,.b13-sq', 3, 'sections'], ['14', '#decboard .dl-r,.hx', 7, 'decision rows and section blocks'], ['15', '#fyq,.fy-bar,.dl-r,.hx', 8, 'the questions, rows and section blocks']]) {
+    for (const [lid, sel, min, what] of [['4', '.gl-t', 6, 'tiles'], ['5', '.wk-day', 1, 'days'], ['6', '.ac-s', 4, 'action steps'], ['7', '.r7-sec', 4, 'sections'], ['8', '.l8-sec', 2, 'sections'], ['9', '.d9-sec', 2, 'sections'], ['12', '.f12-sec', 3, 'sections'], ['13', '.b13-lead,.b13-rail,.b13-sq', 3, 'sections'], ['14', '#decboard .dl-r,.hx', 7, 'decision rows and section blocks'], ['15', '.fy-bar,.dl-r,.hx', 8, 'the Your page bar, rows and section blocks']]) {
       pageErrors.length = 0;
       const lx = await page.evaluate(({ isTown, lid, sel }) => { const keep = S.layout; S.layout = lid; location.hash = '#home'; route(); const app = document.getElementById('app'); const txt = app.innerText; const bad = [];
         for (const w of ['undefined', 'NaN', '[object Object]', 'Invalid Date', '${', 'null ·', '· null', 'Infinity']) if (txt.includes(w)) bad.push(w);
@@ -139,6 +139,12 @@ for (const t of towns) {
       if (lx.n < min) problems.push(`${label}/home layout ${lid}: only ${lx.n} ${what}`);
       if (lx.bad.length) problems.push(`${label}/home layout ${lid}: ${lx.bad.join(', ')}`);
     }
+    // Your page (key 15): the questionnaire is a popup. Open it on a clean slate, step through the four questions, close it.
+    const fq = await page.evaluate(() => { const keep = S.layout, kf = S.fy; const bad = []; try { S.layout = '15'; S.fy = {}; location.hash = '#home'; route(); fyOpen();
+      for (let i = 0; i < 4; i++) { const sh = document.getElementById('sheet'); const tx = sh.innerText; for (const w of ['undefined', 'NaN', '[object Object]', '${']) if (tx.includes(w)) bad.push('question ' + (i + 1) + ': ' + w); if (!sh.querySelector('#fyq h2')) bad.push('question ' + (i + 1) + ' is missing'); const nx = sh.querySelector('[data-fystep="1"]'); if (nx) nx.click(); }
+      if (document.getElementById('scrim').hidden) bad.push('the popup closed early'); closeSheet(); if (!document.getElementById('scrim').hidden) bad.push('the popup did not close'); if (!(S.fy && S.fy.skip)) bad.push('closing it was not remembered');
+      } catch (e) { bad.push(String(e).slice(0, 90)); } S.fy = kf; S.layout = keep; save(); route(); return bad; });
+    if (fq.length) problems.push(`${label}/home layout 15 questionnaire: ${fq.join(', ')}`);
     // Layouts 8 and 9: four places in the tab bar and sidebar, topics in the sidebar, chip rows on topic pages; those pages render clean
     for (const [lay, r] of [...['home', 'explore', 'construction', 'issues', 'record', 'local', 'housing', 'budget', 'officials', 'talk'].map(r => ['8', r]), ['9', 'home'], ['9', 'talk']]) {
       pageErrors.length = 0;

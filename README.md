@@ -96,7 +96,7 @@ The list is one panel of rows (`dbRow`), reworked the same day from a grid of ca
 
 A trial layout (key 15, `pageHome15`): a front page built from four short questions and then shaped, lightly, by what the visitor does. All of it lives in the browser (`S.fy`); nothing in this feature is sent to Agorri.
 
-**The questions** (`fyQuiz`) sit in a card at the top of Home, one at a time. Nothing is asked before the page shows, and every question can be skipped.
+**The questions** (`fyQuiz`) are a popup over the page (`fyOpen`, the site's standard sheet: centered on a laptop, rising from the bottom on a phone), one question at a time. It opens by itself once, a beat after Home loads, the first time someone lands on this layout, and from Start or Edit on the Your page bar after that. Closing it any way (the x, Not now, Escape, a click outside) counts as "not now": it does not open by itself again and whatever was answered is kept (`fyClosed`). Every question can be skipped. It was first built as a card in the page and changed to a popup the same day at Marc's request.
 1. What do you care about most? Eight topics (`FY_TOPICS`).
 2. Which of these fit you? Owns, rents, kids in school, runs a business, commutes (`FY_WHO`). Each one adds weight to a few topics.
 3. Where do you live? Ward (where the town has wards) and street.

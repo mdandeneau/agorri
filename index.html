@@ -1716,14 +1716,15 @@ a.wc-t:hover{text-decoration:underline}
 .fy-fine{margin:0;font-size:12.5px;color:var(--muted)}
 .fy-lk{border:0;background:transparent;padding:6px 4px;font:inherit;font-size:13px;font-weight:700;color:var(--accent);cursor:pointer;white-space:nowrap}
 .fy-lk:hover{text-decoration:underline}
-.fy-q{display:flex;flex-direction:column;gap:14px;padding:20px 22px;border-top:3px solid var(--accent)}
+.fy-q{display:flex;flex-direction:column;gap:14px}
+.sheet.fys{width:min(600px,100%);border-top:4px solid var(--accent)}
 .fy-qh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 .fy-k{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
 .fy-q h2{font-size:20px;line-height:1.25;margin:4px 0 2px;outline:0}.fy-qh p{margin:0;font-size:14px}
 .fy-q .chips button{min-height:38px;padding:0 16px;font-size:14px}
 .fy-where{display:flex;flex-wrap:wrap;gap:12px 18px}.fy-where label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
 .fy-where select,.fy-where input{min-height:38px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px}.fy-where input{width:220px;max-width:60vw}
-.fy-qf{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.fy-qb{display:flex;align-items:center;gap:10px;margin-left:auto}
+.fy-qf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:2px}
 .fy-qf .btn{background:var(--accent);color:var(--accent-ink);min-width:88px}
 .fy-qx{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .fy-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:12px 18px}
@@ -1734,7 +1735,7 @@ a.wc-t:hover{text-decoration:underline}
 .fy-ls button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer}.fy-ls button:hover{background:var(--soft)}
 a.dl-r.fy-m{text-decoration:none;color:inherit;grid-template-columns:minmax(0,1fr) auto;padding-right:18px}
 .fy-v{font-size:17px;font-weight:700;color:var(--ink);white-space:nowrap}
-@media (max-width:640px){.fy-q{padding:16px}.fy-q h2{font-size:18px}.fy-x0{display:none}.dl-r .fy-x{grid-column:2;grid-row:1;align-self:start}.fy-where input{width:100%;max-width:none}.fy-where label{flex:1 1 100%}a.dl-r.fy-m{padding-right:14px}.fy-m .fy-v{grid-column:2;grid-row:1}}
+@media (max-width:640px){.fy-q h2{font-size:18px}.fy-x0{display:none}.dl-r .fy-x{grid-column:2;grid-row:1;align-self:start}.fy-where input{width:100%;max-width:none}.fy-where label{flex:1 1 100%}a.dl-r.fy-m{padding-right:14px}.fy-m .fy-v{grid-column:2;grid-row:1}}
 .n2-fine{font-size:11.5px;color:var(--muted)}
 .l2c{flex:0 0 300px;scroll-snap-align:start;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;padding:14px 14px 8px;min-height:200px;color:var(--ink);--tn:#2a78d6}
 .l2-dec{--tn:#b3412f}.l2-civic{--tn:#2a78d6}.l2-alert{--tn:#b7791f}.l2-around{--tn:#0f8a7a}
@@ -3780,8 +3781,8 @@ window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0);});
 
 /* ================= Sheet ================= */
 let lastFocus=null;
-function openSheet(html){$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s');if(panel!=='ideas'||!html.includes('Community Feedback'))panel=null;lastFocus=document.activeElement;delete $('sheet').dataset.thread;$('sheet').innerHTML=html;$('scrim').hidden=false;const f=$('sheet').querySelector('input,textarea,button:not(.x)');if(f)f.focus();}
-function closeSheet(){$('scrim').hidden=true;$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s');$('sheet').innerHTML='';delete $('sheet').dataset.thread;$('sheet').classList.remove('wide');panel=null;pending=null;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openSheet(html){if(typeof FYQ!=='undefined'&&FYQ.open){FYQ.open=false;}$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s','fys');if(panel!=='ideas'||!html.includes('Community Feedback'))panel=null;lastFocus=document.activeElement;delete $('sheet').dataset.thread;$('sheet').innerHTML=html;$('scrim').hidden=false;const f=$('sheet').querySelector('input,textarea,button:not(.x)');if(f)f.focus();}
+function closeSheet(){const fyWas=typeof FYQ!=='undefined'&&FYQ.open;$('scrim').hidden=true;$('scrim').classList.remove('drawer');$('sheet').classList.remove('drawer','b13s');$('sheet').innerHTML='';delete $('sheet').dataset.thread;$('sheet').classList.remove('wide');panel=null;pending=null;if(lastFocus&&lastFocus.focus)lastFocus.focus();if(fyWas)fyClosed();}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('scrim').hidden)closeSheet();if(e.key==='Enter'&&e.target.id==='townq'){e.preventDefault();const b=document.querySelector('#townlist [data-town]');if(b)b.click();}});
 $('scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet();});
 $('sheet').addEventListener('click',e=>{const a=e.target.closest('a[data-closelink]');if(a)closeSheet();});
@@ -6137,10 +6138,16 @@ function fyQuiz(){const p=fy(),st=Math.max(0,Math.min(3,FYQ.step||0)),W=+(TOWN&&
   ['Where in '+TN()+' do you live?','So notices, meetings and board cases that name your street come first.',`<div class="fy-where">${W?`<label>Ward <select data-fyward aria-label="Your ward"><option value="">Not sure</option>${mine?`<option value="mine"${wv==='mine'?' selected':''}>Mine (Ward ${mine})</option>`:''}${Array.from({length:W},(_,n)=>`<option value="${n+1}"${String(wv)===String(n+1)?' selected':''}>Ward ${n+1}</option>`).join('')}</select></label>`:''}<label>Street <input type="text" data-fystreet value="${esc(fyStreet())}" placeholder="e.g. Fleet Street" autocomplete="off" aria-label="Your street"></label></div>`],
   ['What do you want to see first?','Pick one.',`<div class="chips">${FY_FIRST.map(f=>chip('first',f[0],f[1],p.first===f[0])).join('')}</div>`]][st];
  const lr=p.done?fyLearned():[];
- return `<section class="card fy-q" id="fyq" aria-label="Make this page yours"><div class="fy-qh"><div><span class="fy-k">${p.done?'Your page':'Make this page yours'} · ${st+1} of 4</span><h2>${esc(Q[0])}</h2><p class="muted">${esc(Q[1])}</p></div><button type="button" class="fy-lk" data-fyskip>${p.done?'Close':'Not now'}</button></div>
+ return `<div class="fy-q" id="fyq"><div class="fy-qh"><div><span class="fy-k">${p.done?'Your page':'Make this page yours'} · ${st+1} of 4</span><h2>${esc(Q[0])}</h2><p class="muted">${esc(Q[1])}</p></div><button type="button" class="x" data-close aria-label="Close">×</button></div>
  ${Q[2]}
- <div class="fy-qf"><span class="fy-fine">Your answers stay in this browser. Nothing here is sent to Agorri.</span><span class="fy-qb">${st>0?'<button type="button" class="fy-lk" data-fystep="-1">Back</button>':''}<button type="button" class="btn" data-fystep="${st<3?'1':'done'}">${st<3?'Next':'Done'}</button></span></div>
- ${p.done?`<div class="fy-qx">${lr.length?`<span>This page also leans on what you open: ${esc(lr.map(e=>fyLab(e[0])).join(', '))}.</span><button type="button" class="fy-lk" data-fyforget>Forget it</button>`:''}<button type="button" class="fy-lk" data-fylearn>${fyLearnOn()?'Stop learning from what I open':'Learn from what I open'}</button><button type="button" class="fy-lk" data-fyreset>Start over</button></div>`:''}</section>`;}
+ <p class="fy-fine">Your answers stay in this browser. Nothing here is sent to Agorri.</p>
+ <div class="fy-qf">${st>0?'<button type="button" class="fy-lk" data-fystep="-1">Back</button>':p.done?'<span></span>':'<button type="button" class="fy-lk" data-close>Not now</button>'}<button type="button" class="btn" data-fystep="${st<3?'1':'done'}">${st<3?'Next':'Done'}</button></div>
+ ${p.done?`<div class="fy-qx">${lr.length?`<span>This page also leans on what you open: ${esc(lr.map(e=>fyLab(e[0])).join(', '))}.</span><button type="button" class="fy-lk" data-fyforget>Forget it</button>`:''}<button type="button" class="fy-lk" data-fylearn>${fyLearnOn()?'Stop learning from what I open':'Learn from what I open'}</button><button type="button" class="fy-lk" data-fyreset>Start over</button></div>`:''}</div>`;}
+/* The questions are a popup over the page (Dec 18, at Marc's request). It opens by itself once, the first time someone
+   lands on this layout's Home, and from Start or Edit after that. Closing it any way (the x, Not now, Escape, a click
+   outside) counts as "not now": it does not open by itself again, and whatever was answered so far is kept. */
+function fyOpen(){FYQ.step=0;openSheet(fyQuiz());FYQ.open=true;$('sheet').classList.add('fys');const h=document.querySelector('#fyq h2');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+function fyClosed(){if(!FYQ.open)return;FYQ.open=false;$('sheet').classList.remove('fys');const p=fy();if(!p.done){p.skip=true;save();}if(LAYOUT()==='15'&&TLIVE()&&!ISSTATE()&&D){rerender();const b=document.querySelector('[data-fyedit]');if(b)b.focus({preventScroll:true});}}
 /* after the questions: one slim bar with the picks, the switch back to everyone's page, and whatever was turned down */
 function fyBar(){const p=fy(),has=fyHas(),on=fyOn();
  if(!has)return `<div class="card fy-bar"><div class="fy-bl"><b>Make this page yours</b><span class="fy-sum">Four quick questions put what matters to you first.</span></div><button type="button" class="btn" data-fyedit>Start</button></div>`;
@@ -6164,12 +6171,13 @@ function pageHome15(){const hr=new Date().getHours();const hi=hr<12?'Good mornin
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  const p=fy(),on=fyOn();Object.keys(p.hide).forEach(k=>{if(p.hide[k]<addDays(TODAY,-30))delete p.hide[k];});
  DB_RANK=on&&fyHas()?fyIssueRank:null;
+ if(!p.done&&!p.skip&&!FYQ.auto){FYQ.auto=true;setTimeout(()=>{try{const q=fy();if(LAYOUT()==='15'&&TLIVE()&&!ISSTATE()&&(location.hash||'#home')==='#home'&&$('scrim').hidden&&!q.done&&!q.skip)fyOpen();}catch(e){}},700);}
  const B={decisions:()=>decBoard(),week:()=>comingStrip(),news:()=>newsBlock(),money:()=>fyMoney()};
  const order=fyOrder(),shown=order.filter(k=>!(on&&p.less.b[k])),folded=order.filter(k=>on&&p.less.b[k]);
  return `
  ${todayBand(hi)}
  ${subPicker()}
- ${FYQ.open||(!p.done&&!p.skip)?fyQuiz():fyBar()}
+ ${fyBar()}
  ${fyForYou()}
  ${dgHome()}
  ${askCard()}
@@ -6187,12 +6195,12 @@ window.addEventListener('hashchange',()=>{try{if(!TOWN||!D||ISSTATE()||LAYOUT()!
  if(h.indexOf('issue-')===0){const i=(D.issues||[]).find(x=>x.id===h.slice(6));if(i){keys=fyKeys(i.title+' '+(i.keywords||[]).join(' '),i.topic);blk='decisions';}}
  else{const M={schools:['schools'],school:['schools'],budget:['taxes'],tenders:['taxes'],costs:['taxes'],housing:['housing'],parks:['parks'],safety:['safety'],business:['business'],events:['events'],sports:['events']},Bk={budget:'money',costs:'money',housing:'money',business:'money',events:'week',issues:'decisions',local:'news'};const base=h.split('-')[0];keys=M[base]||[];blk=Bk[base]||'';}
  if(keys.length||blk)fyLearn(keys,1,blk);}catch(e){}});
-function fyRedrawQuiz(){const el=document.getElementById('fyq');if(el)el.outerHTML=fyQuiz();else rerender();}
+function fyRedrawQuiz(){const el=document.getElementById('fyq');if(el)el.outerHTML=fyQuiz();}
+function fyKeepStreet(){const si=document.querySelector('#fyq [data-fystreet]');if(!si||!TOWN)return;const p=fy(),v=String(si.value||'').trim().slice(0,60);if(v)p.street[TOWN.id]=v;else delete p.street[TOWN.id];save();}
 document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;let b;
  if((b=t.closest('[data-fyq]'))){const p=fy(),a=b.dataset.fyq.split(':'),g=a[0],k=a[1];if(g==='first')p.first=p.first===k?'':k;else{const L=g==='topic'?p.topics:p.who;const i=L.indexOf(k);if(i<0)L.push(k);else L.splice(i,1);if(g==='topic')delete p.less.t[k];}save();fyRedrawQuiz();const n=document.querySelector('[data-fyq="'+b.dataset.fyq+'"]');if(n)n.focus({preventScroll:true});return;}
- if((b=t.closest('[data-fystep]'))){const p=fy();if(b.dataset.fystep==='done'){p.done=true;p.on=true;FYQ.open=false;FYQ.step=0;save();rerender();toast(fyHas()?'Your page is set. Change it any time with Edit.':'Nothing picked yet. Start any time from the top of the page.');}else{FYQ.step=Math.max(0,Math.min(3,(FYQ.step||0)+(+b.dataset.fystep)));fyRedrawQuiz();const n=document.querySelector('#fyq h2');if(n){n.setAttribute('tabindex','-1');n.focus({preventScroll:true});}}return;}
- if((b=t.closest('[data-fyskip]'))){const p=fy();if(!p.done)p.skip=true;FYQ.open=false;FYQ.step=0;save();rerender();return;}
- if((b=t.closest('[data-fyedit]'))){FYQ.open=true;FYQ.step=0;rerender();const n=document.getElementById('fyq');if(n&&n.scrollIntoView)n.scrollIntoView({block:'center'});return;}
+ if((b=t.closest('[data-fystep]'))){const p=fy();fyKeepStreet();if(b.dataset.fystep==='done'){p.done=true;p.on=true;FYQ.step=0;save();closeSheet();toast(fyHas()?'Your page is set. Change it any time with Edit.':'Nothing picked yet. Start any time from the top of the page.');}else{FYQ.step=Math.max(0,Math.min(3,(FYQ.step||0)+(+b.dataset.fystep)));fyRedrawQuiz();const n=document.querySelector('#fyq h2');if(n){n.setAttribute('tabindex','-1');n.focus({preventScroll:true});}}return;}
+ if((b=t.closest('[data-fyedit]'))){fyOpen();return;}
  if((b=t.closest('[data-fyview]'))){fy().on=b.dataset.fyview==='me';save();rerender();return;}
  if((b=t.closest('[data-fyall]'))){FYQ.all=b.dataset.fyall==='1';const el=document.getElementById('fyfor');if(el)el.outerHTML=fyForYou();else rerender();return;}
  if((b=t.closest('[data-fyless]'))){const p=fy(),a=b.dataset.fyless.split(':');p.less[a[0]==='b'?'b':'t'][a[1]]=1;save();rerender();toast('Folded away. Bring it back from the foot of the page or from Your page.');return;}
@@ -6203,7 +6211,7 @@ document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;let 
   else if(d.id){p.hide[d.id]=TODAY;save();rerender();toast('Taken off your list.');}return;}
  if(t.closest('[data-fyforget]')){const p=fy();p.seen={};p.bs={};save();fyRedrawQuiz();toast('Forgotten.');return;}
  if(t.closest('[data-fylearn]')){const p=fy();p.learn=!fyLearnOn();save();fyRedrawQuiz();return;}
- if(t.closest('[data-fyreset]')){S.fy={};FYQ={open:false,step:0,all:false};save();rerender();toast('Cleared. This is everyone\'s page again.');return;}
+ if(t.closest('[data-fyreset]')){S.fy={};FYQ.step=0;FYQ.all=false;FYQ.auto=true;save();rerender();fyRedrawQuiz();toast('Cleared. This is everyone\'s page again.');return;}
 });
 document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset||!TOWN)return;if('fyward' in t.dataset){const p=fy();if(t.value)p.ward[TOWN.id]=t.value;else delete p.ward[TOWN.id];save();}else if('fystreet' in t.dataset){const p=fy(),v=String(t.value||'').trim().slice(0,60);if(v)p.street[TOWN.id]=v;else delete p.street[TOWN.id];save();}});
 function pageHomeBlocks(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
