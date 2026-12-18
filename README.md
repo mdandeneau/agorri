@@ -84,12 +84,34 @@ The number in the picker is the layout's place in the `LAYOUTS` list in `index.h
 | Layout 11 | 9 | Talk first (was Layout 9) |
 | Layout 12 | 12 | Headlines |
 | Layout 13 | 13 | Broadsheet |
+| Layout 14 | 15 | Your page: four questions build the front page (added Dec 18) |
 
 A choice someone saved keeps the same layout under its new number. `?layout=N` takes the number shown in the picker.
 
 **Layout 3** (`pageHome14`, body class `lay3`) is Layout 2's Home with the standard section sidebar and the same centered frame. The decisions Layout 2 keeps in its side panel are on the page, in one list under the greeting (`decBoard`): every issue in `record.json` plus School Board decisions (those `sbInject` adds, and decided ones read straight from `schools.json` when their `status` starts with Decided, Approved, Adopted, In effect, Did not pass and the like).
 
 The list is one panel of rows (`dbRow`), reworked the same day from a grid of cards to cut the noise. A row is the title, one line under it (the next step when the record has one, with its date in bold, otherwise the topic), where it stands, and a star to follow it. The whole row opens the decision. Hearings and votes carry the one colored status; every other status is gray. Two small filters and nothing else: who decides (All, City or Town, Schools) and Open or Decided. No counts on the filters. Five rows show; "Show all N" opens the rest in place. A filter click redraws only the list.
+
+## Layout 14: Your page (Dec 18, 2026)
+
+A trial layout (key 15, `pageHome15`): a front page built from four short questions and then shaped, lightly, by what the visitor does. All of it lives in the browser (`S.fy`); nothing in this feature is sent to Agorri.
+
+**The questions** (`fyQuiz`) sit in a card at the top of Home, one at a time. Nothing is asked before the page shows, and every question can be skipped.
+1. What do you care about most? Eight topics (`FY_TOPICS`).
+2. Which of these fit you? Owns, rents, kids in school, runs a business, commutes (`FY_WHO`). Each one adds weight to a few topics.
+3. Where do you live? Ward (where the town has wards) and street.
+4. What do you want to see first? Decisions, this week, news, or money.
+
+**The page.**
+- **Your page bar** (`fyBar`): the picks, a Mine / Everyone's switch, Edit, and anything turned down, each with a way back.
+- **For you** (`fyForYou`): one list of rows drawn from open decisions and from what is on today and this week. Every row says why it is there: "You picked Schools", "You own a home", "On your street", "In Ward 2", "You follow this", "You keep opening Parks".
+- **Always shown:** weather alerts, Election Day, and anything with a hearing or vote in the next 7 days lead the list whatever was picked or turned down. With no answers yet the list holds only these, under "Don't miss this week".
+- **Four sections** in the visitor's order (`fyOrder`): the one they asked for first, then the rest. The decisions list puts matching decisions first (`DB_RANK`); the money rows lead with what fits an owner, renter or business.
+- **Less of this:** the x in a section's header folds it to one line at the foot of the page ("Show again"). The x on a For you row takes that row off the list; when the row was a guess (from a situation or from what was opened) it turns that topic down instead.
+
+**Weights.** A picked topic counts 10. A situation counts 2 to 5. What someone opens, stars or likes counts half a point per open, 4 at most, and only after three opens; it can also move one of the other three sections up. The street counts 30 (6 for a show at a venue on it) and the ward 12. Learning runs only on this layout. Edit shows what has been learned, with "Forget it", "Stop learning from what I open" and "Start over".
+
+**Limits.** It is one browser: answers do not follow someone to another device. Topics are matched by words in titles and summaries, so a row can be filed under the wrong topic. Local news is not sorted by topic. Nothing is counted on the server, so Agorri does not yet know what residents pick.
 
 ## Business page (Dec 17, 2026)
 

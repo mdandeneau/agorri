@@ -1708,6 +1708,33 @@ a.wc-t:hover{text-decoration:underline}
  .dl-s{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
  .dl-more{padding:12px 14px}
 }
+.dl-r button{position:relative;z-index:1}
+.fy-x{flex:0 0 auto;width:28px;height:28px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:18px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.fy-x:hover{background:var(--soft);color:var(--ink)}
+.fy-x0{width:28px}
+.fy-sec{justify-content:flex-start}.fy-sec h2{margin-right:auto}.fy-sec .fy-x{order:3;margin:-4px -4px -4px -6px}
+.fy-fine{margin:0;font-size:12.5px;color:var(--muted)}
+.fy-lk{border:0;background:transparent;padding:6px 4px;font:inherit;font-size:13px;font-weight:700;color:var(--accent);cursor:pointer;white-space:nowrap}
+.fy-lk:hover{text-decoration:underline}
+.fy-q{display:flex;flex-direction:column;gap:14px;padding:20px 22px;border-top:3px solid var(--accent)}
+.fy-qh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.fy-k{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.fy-q h2{font-size:20px;line-height:1.25;margin:4px 0 2px;outline:0}.fy-qh p{margin:0;font-size:14px}
+.fy-q .chips button{min-height:38px;padding:0 16px;font-size:14px}
+.fy-where{display:flex;flex-wrap:wrap;gap:12px 18px}.fy-where label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.fy-where select,.fy-where input{min-height:38px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px}.fy-where input{width:220px;max-width:60vw}
+.fy-qf{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.fy-qb{display:flex;align-items:center;gap:10px;margin-left:auto}
+.fy-qf .btn{background:var(--accent);color:var(--accent-ink);min-width:88px}
+.fy-qx{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.fy-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:12px 18px}
+.fy-bl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0}.fy-bl b{font-size:15px}.fy-sum{font-size:13.5px;color:var(--muted)}
+.fy-br{display:flex;align-items:center;gap:12px}
+.fy-bar .btn{background:var(--accent);color:var(--accent-ink)}
+.fy-ls{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.fy-ls button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer}.fy-ls button:hover{background:var(--soft)}
+a.dl-r.fy-m{text-decoration:none;color:inherit;grid-template-columns:minmax(0,1fr) auto;padding-right:18px}
+.fy-v{font-size:17px;font-weight:700;color:var(--ink);white-space:nowrap}
+@media (max-width:640px){.fy-q{padding:16px}.fy-q h2{font-size:18px}.fy-x0{display:none}.dl-r .fy-x{grid-column:2;grid-row:1;align-self:start}.fy-where input{width:100%;max-width:none}.fy-where label{flex:1 1 100%}a.dl-r.fy-m{padding-right:14px}.fy-m .fy-v{grid-column:2;grid-row:1}}
 .n2-fine{font-size:11.5px;color:var(--muted)}
 .l2c{flex:0 0 300px;scroll-snap-align:start;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;padding:14px 14px 8px;min-height:200px;color:var(--ink);--tn:#2a78d6}
 .l2-dec{--tn:#b3412f}.l2-civic{--tn:#2a78d6}.l2-alert{--tn:#b7791f}.l2-around{--tn:#0f8a7a}
@@ -3728,7 +3755,7 @@ function route(){if(!TOWN)return;if(TSW)return;if(TLIVE()&&!D)return;FPHOME=fals
  else html=pageHomeL();
  currentArea={home:'Home',explore:'Explore',ideas:'Ideas',local:'Local',social:'Lookup',safety:'Lookup',friends:'Neighbors',issues:'Issues',lookup:'Lookup',neighbors:'Neighbors',talk:'Talk',housing:'Housing',costs:'Cost of living',business:'Business',market:'Buy & sell',parks:'Parks & public works',schools:'Schools',sports:'Sports',election:'Vote',budget:'State budget',officials:'State officials'}[active]||'Home';
  const STP=TLIVE()&&ISSTATE();const L8=['8','9'].includes(LAYOUT())&&!STP;document.body.classList.toggle('l8',L8);if(L8&&TLIVE()){html=sub8(h)+html;if(h.startsWith('issue-'))html=html.replace('>‹ Issues</a>','>‹ Decisions</a>');}
- const L11=L11ON();document.body.classList.toggle('l11',L11);document.body.classList.toggle('lay2',LAYOUT()==='2'&&TLIVE()&&!ISSTATE()&&!!D);document.body.classList.toggle('lay3',LAYOUT()==='14'&&TLIVE()&&!ISSTATE()&&!!D);document.body.classList.toggle('l13home',L13ON()&&TLIVE()&&html.startsWith('<div class="b13">'));if(L11&&TLIVE())html=sub11(h)+html;
+ const L11=L11ON();document.body.classList.toggle('l11',L11);document.body.classList.toggle('lay2',LAYOUT()==='2'&&TLIVE()&&!ISSTATE()&&!!D);document.body.classList.toggle('lay3',(LAYOUT()==='14'||LAYOUT()==='15')&&TLIVE()&&!ISSTATE()&&!!D);document.body.classList.toggle('l13home',L13ON()&&TLIVE()&&html.startsWith('<div class="b13">'));if(L11&&TLIVE())html=sub11(h)+html;
  if(TLIVE()&&TOWN.paused)html=pausedBanner(TOWN)+html;
  $('app').innerHTML=html;$('app').classList.toggle('l2',!!$('app').querySelector('.hx-grid,.hr-list,.gl-sec,.wk-sec,.ac-sec'));
  const L=STP?[['home','State'],['issues','Deciding'],['budget','Budget'],['officials','Officials'],['costs','Costs']]:L8?[['home','Today'],['issues','Decisions'],['talk','Talk'],['explore','Explore']]:[['home','Home'],['local','Local'],['issues','Issues'],['talk','Talk'],['lookup','More']];
@@ -4698,7 +4725,7 @@ var PARKF={kind:'All'};
 function refKey(r){return r&&r.t?(r.t==='town'?'town':r.t+':'+r.id):'';}
 function intMap(){if(!S.interests||typeof S.interests!=='object')S.interests={};return S.interests;}
 function isInt(ref){return !!intMap()[refKey(ref)];}
-function toggleInt(ref){const m=intMap(),k=refKey(ref);if(!k)return;if(m[k]){delete m[k];if(ref.t==='issue')delete S.follows[ref.id];}else{m[k]={t:ref.t,id:ref.id,label:ref.label||'',href:ref.href||'',url:ref.url||'',town:(typeof TOWN!=='undefined'&&TOWN.id)||'',at:new Date().toISOString()};try{const sn=intSnap(m[k]);if(sn)m[k].snap=sn;}catch(e){}if(ref.t==='issue')S.follows[ref.id]=true;}save();rerender();
+function toggleInt(ref){const m=intMap(),k=refKey(ref);if(!k)return;if(m[k]){delete m[k];if(ref.t==='issue')delete S.follows[ref.id];}else{m[k]={t:ref.t,id:ref.id,label:ref.label||'',href:ref.href||'',url:ref.url||'',town:(typeof TOWN!=='undefined'&&TOWN.id)||'',at:new Date().toISOString()};try{const sn=intSnap(m[k]);if(sn)m[k].snap=sn;}catch(e){}if(ref.t==='issue')S.follows[ref.id]=true;}if(m[k])fyTouch(ref,2);save();rerender();
  const on=!!m[k];if(on&&ref.t!=='town'){if(mailOn())mailApi({action:'follow',ref:mailRef(ref)});else if(!S.mailAsked&&MAILRDY()){S.mailAsked=true;save();openMailSheet(ref);return;}}else if(!on&&mailOn())mailApi({action:'unfollow',ref:mailRef(ref)});
  toast(on?(S.mail&&S.mail.status==='on'?'Starred. You’ll get an email when it changes.':'Added to your interests. Find it under Comments on Home.'):'Removed from your interests.');}
 /* ---- Email updates on stars: /api/follow keeps the stars of people who turn this on; /api/notify emails changes ---- */
@@ -4745,7 +4772,7 @@ function lkOn(ref){const k=lkK(ref);return LK.ok?!!LK.mine[k]:!!lkLocal()[k];}
 function lkN(ref){const k=lkK(ref);const n=LK.counts[k]||0;return LK.ok?n:(lkLocal()[k]?1:0);}
 function likeBtn(ref){const on=lkOn(ref),n=lkN(ref);return `<button type="button" class="likeb${on?' on':''}" data-like="${esc(JSON.stringify({t:ref.t,id:ref.id}))}" aria-pressed="${on?'true':'false'}" aria-label="${on?'Liked, tap to undo':'Like this'}${n?', '+n+' like'+(n===1?'':'s'):''}" data-tip="${on?'You like this. Tap to undo.':'Like this'}${n?' ('+n+')':''}">${HEART}<span>${n||''}</span></button>`;}
 function lkPaint(){document.querySelectorAll('[data-like]').forEach(b=>{let r;try{r=JSON.parse(b.dataset.like);}catch(e){return;}const on=lkOn(r),n=lkN(r);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',(on?'Liked, tap to undo':'Like this')+(n?', '+n+' like'+(n===1?'':'s'):''));const sp=b.querySelector('span');if(sp)sp.textContent=n||'';});}
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-like]');if(!b)return;e.preventDefault();e.stopPropagation();let ref;try{ref=JSON.parse(b.dataset.like);}catch(x){return;}const k=lkK(ref);const on=!lkOn(ref);
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-like]');if(!b)return;e.preventDefault();e.stopPropagation();let ref;try{ref=JSON.parse(b.dataset.like);}catch(x){return;}const k=lkK(ref);const on=!lkOn(ref);if(on)fyTouch(ref,1);
  const L=lkLocal();if(on)L[k]=1;else delete L[k];try{save();}catch(x){}
  if(LK.ok){if(on)LK.mine[k]=1;else delete LK.mine[k];LK.counts[k]=Math.max(0,(LK.counts[k]||0)+(on?1:-1));}lkPaint();
  try{const pl=(typeof mvPlace==='function'?mvPlace():'')||'';const r=await fetch('/api/likes',{method:'POST',headers:{'content-type':'application/json','x-agorri-client':(window.TALK&&TALK.uid)||tkCid()},body:JSON.stringify({town:TOWN.id,place:pl,t:ref.t,id:ref.id,on})});if(r.ok){const j=await r.json();if(LK.ok&&typeof j.n==='number'){LK.counts[k]=j.n;lkPaint();}}}catch(x){}},true);
@@ -5844,7 +5871,8 @@ function pr13Has(){const p=pr13();return !!(p.topics.length||p.kinds.length||(TO
 function pr13On(){return pr13Has()&&pr13().on!==false;}
 function pr13Ward(){const p=pr13();const v=TOWN&&p.ward[TOWN.id];return v==='mine'?b13Ward():(+v||null);}
 /* the core of a street name, so "12 Fleet St" and "Fleet Street" both match "Fleet" */
-function pr13StreetRe(){const p=pr13();const raw=TOWN&&p.street[TOWN.id];if(!raw)return null;const core=String(raw).toLowerCase().replace(/[#,.]/g,' ').replace(/^\s*\d+[a-z]?\s+/,'').replace(/\b(street|st|avenue|ave|road|rd|lane|ln|drive|dr|way|court|ct|place|pl|terrace|ter|circle|cir|boulevard|blvd|highway|hwy|unit\s*\S+)\b/g,' ').replace(/\s+/g,' ').trim();if(core.length<3)return null;return new RegExp('\\b'+core.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,'\\s+')+'\\b','i');}
+function streetCoreRe(raw){if(!raw)return null;const core=String(raw).toLowerCase().replace(/[#,.]/g,' ').replace(/^\s*\d+[a-z]?\s+/,'').replace(/\b(street|st|avenue|ave|road|rd|lane|ln|drive|dr|way|court|ct|place|pl|terrace|ter|circle|cir|boulevard|blvd|highway|hwy|unit\s*\S+)\b/g,' ').replace(/\s+/g,' ').trim();if(core.length<3)return null;return new RegExp('\\b'+core.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,'\\s+')+'\\b','i');}
+function pr13StreetRe(){return streetCoreRe(TOWN&&pr13().street[TOWN.id]);}
 /* how strongly a piece of text matches the picks: a street hit outranks a topic hit */
 function pr13Score(text){if(!pr13On())return 0;const p=pr13();let s=0;const t=String(text||'');p.topics.forEach(k=>{const d=PR13_TOPICS.find(x=>x[0]===k);if(d&&d[1].test(t))s+=1;});const re=pr13StreetRe();if(re&&re.test(t))s+=3;return s;}
 function pr13Street(text){const re=pr13On()?pr13StreetRe():null;return !!(re&&re.test(String(text||'')));}
@@ -5951,15 +5979,16 @@ function b13Drawer(){if(L13ON()){$('scrim').classList.add('drawer');$('sheet').c
 /* id is a permanent key: it is what a browser saves and what the code tests, so it never changes and never gets reused.
    The number a person sees ("Layout 4") is the place in this list, set just below. Dec 17, 2026: the decisions board
    came in as Layout 3 (key 14), the front page (key 11) moved up to Layout 4, and the rest moved down.
-   Shown number -> key: 1->1, 2->2, 3->14, 4->11, 5->3, 6->4, 7->5, 8->6, 9->7, 10->8, 11->9, 12->12, 13->13. */
-const LAYOUTS=[{id:'1',note:'The earlier Home'},{id:'2',note:'Section blocks: the standard Home'},{id:'14',note:'Decisions board: every city and school decision, with filters'},{id:'11',note:'Front page: decisions first, alerts and dates on the side'},{id:'3',note:'One section per row'},{id:'4',note:'At a glance: the numbers first'},{id:'5',note:'The next two weeks, day by day'},{id:'6',note:'Take action: ways to have a say'},{id:'7',note:'Records first: see it, save it, share it'},{id:'8',note:'First visit: three things to know, four places to go'},{id:'9',note:'Talk first: the newest topics, ready for your comment'},{id:'12',note:'Headlines: the news and what people are talking about'},{id:'13',note:'Broadsheet: the lead decision, a resident poll, alerts and hearings'}];
+   Shown number -> key: 1->1, 2->2, 3->14, 4->11, 5->3, 6->4, 7->5, 8->6, 9->7, 10->8, 11->9, 12->12, 13->13, 14->15
+   (Your page, added Dec 18, 2026). */
+const LAYOUTS=[{id:'1',note:'The earlier Home'},{id:'2',note:'Section blocks: the standard Home'},{id:'14',note:'Decisions board: every city and school decision, with filters'},{id:'11',note:'Front page: decisions first, alerts and dates on the side'},{id:'3',note:'One section per row'},{id:'4',note:'At a glance: the numbers first'},{id:'5',note:'The next two weeks, day by day'},{id:'6',note:'Take action: ways to have a say'},{id:'7',note:'Records first: see it, save it, share it'},{id:'8',note:'First visit: three things to know, four places to go'},{id:'9',note:'Talk first: the newest topics, ready for your comment'},{id:'12',note:'Headlines: the news and what people are talking about'},{id:'13',note:'Broadsheet: the lead decision, a resident poll, alerts and hearings'},{id:'15',note:'Your page: four questions build the front page, and it adjusts to what you open'}];
 LAYOUTS.forEach((l,i)=>{l.n=i+1;l.name='Layout '+(i+1);});
 /* Layout 2 is the Home a visitor gets until they pick another (Dec 17, 2026). A choice already saved in the browser is kept. */
 const LAYOUT_DEF='2';
 const LAYOUT=()=>LAYOUTS.some(l=>l.id===S.layout)?S.layout:LAYOUT_DEF;
 function layoutPicker(){const el=document.getElementById('lytsel');if(!el)return;const v=LAYOUT();el.innerHTML=LAYOUTS.map(l=>`<option value="${l.id}"${l.id===v?' selected':''}>${esc(l.name)}</option>`).join('');el.value=v;el.title=(LAYOUTS.find(l=>l.id===v)||{}).name||'';}
 document.addEventListener('change',e=>{if(e.target.id!=='lytsel')return;S.layout=e.target.value;save();if((location.hash||'#home')!=='#home')location.hash='#home';else rerender();const l=LAYOUTS.find(x=>x.id===S.layout);if(l)toast(`${l.name}: ${l.note}`);});
-function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='14'?pageHome14():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():l==='12'?pageHome12():l==='13'?pageHome13():pageHome3();}
+function pageHomeL(){const l=LAYOUT();return l==='2'?pageHomeBlocks():l==='14'?pageHome14():l==='15'?pageHome15():l==='3'?pageHomeRows():l==='4'?pageHomeGlance():l==='5'?pageHomeWeek():l==='6'?pageHomeAct():l==='7'?pageHomeRecords():l==='8'?pageHome8():l==='9'?pageHome9():l==='11'?pageHome11():l==='12'?pageHome12():l==='13'?pageHome13():pageHome3();}
 /* Layout 3: same top as Layout 2, then one section per row, each with its own labeled header */
 function pageHomeRows(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `${todayBand(hi)}${subPicker()}${comingStrip()}${mapCard()}${featuredBlock()}${askCard()}${sectionRows()}${yourStuff()}${foot()}`;}
@@ -5992,6 +6021,7 @@ function nav2(h,REC){let I=[],C=[];try{I=fpIssues().filter(x=>!/^(adopted|defeat
    keeps in its side panel sit on the page instead, on one board: every decision in the record, the city's and the
    School Board's, with two filters (who decides, and where it stands). ---- */
 var DBF={who:'all',st:'open',more:'0'};
+var DB_RANK=null; /* set by Your page (key 15): decisions that match the visitor's picks sort first */
 const dbDone=x=>/^(adopted|defeated)$/.test(x.st.k),dbSch=x=>x.i.topic==='Schools';
 const dbWho=(x,w)=>w==='all'||(w==='sch'?dbSch(x):!dbSch(x)),dbSt=(x,t)=>t==='done'?dbDone(x):!dbDone(x);
 /* one row: the title, one line under it (the next step when there is one, the topic when there is not), where it stands, and a star to follow it */
@@ -6004,7 +6034,7 @@ const DB_DONE=/^(decided|approved|adopted|passed|voted|in effect|did not pass|de
 function dbSchoolDone(){const out=[];try{districtsHere().forEach(d=>(d.issues||[]).forEach(x=>{if(x._iid&&(D.issues||[]).some(i=>i.id===x._iid))return;const st=String(x.status||'');if(!DB_DONE.test(st))return;const key=x.id||sdSlug(x.title);
  out.push({i:{id:'',title:x.title,topic:'Schools',body:(d.board&&d.board.name)||'School Board',status:st,next:x.next||'',summary:x.summary||''},n:1e3+out.length,st:{k:/^(did not pass|defeated|rejected)/i.test(st)?'defeated':'adopted',label:st.split(/[;:(]/)[0].trim()},href:'#schools',jump:'sdiss-'+sdSlug(sdKey(d)),ref:sdRef(d,'issue',key,x.title)});}));}catch(e){}return out;}
 const DB_N=5;
-function decBoard(){if(!D||!TLIVE()||ISSTATE())return '';let all=[];try{all=fpIssues().concat(dbSchoolDone()).sort((a,b)=>FP_RANK[a.st.k]-FP_RANK[b.st.k]||a.n-b.n);}catch(e){}if(!all.length)return '';
+function decBoard(){if(!D||!TLIVE()||ISSTATE())return '';let all=[];try{all=fpIssues().concat(dbSchoolDone());const rk=new Map();if(DB_RANK)all.forEach(x=>{let r=0;try{r=DB_RANK(x);}catch(e){}rk.set(x,r);});all.sort((a,b)=>(DB_RANK?rk.get(b)-rk.get(a):0)||FP_RANK[a.st.k]-FP_RANK[b.st.k]||a.n-b.n);}catch(e){}if(!all.length)return '';
  const city=CW1()==='town'?'Town':'City',hasSch=all.some(dbSch),hasCity=all.some(x=>!dbSch(x));if((DBF.who==='sch'&&!hasSch)||(DBF.who==='city'&&!hasCity))DBF.who='all';
  if(DBF.st!=='done')DBF.st='open';if(!all.some(dbDone))DBF.st='open';
  const it=all.filter(x=>dbWho(x,DBF.who)&&dbSt(x,DBF.st)),open=DBF.more==='1',show=open?it:it.slice(0,DB_N);
@@ -6013,8 +6043,8 @@ function decBoard(){if(!D||!TLIVE()||ISSTATE())return '';let all=[];try{all=fpIs
  return `<section class="blk db" id="decboard" aria-label="Decisions"><div class="sec"><h2>What ${esc(TN())} is deciding</h2><a href="#issues">Decisions page ›</a></div>
  ${W.length||T.length?`<div class="db-f">${W.length?`<div class="chips" role="group" aria-label="Who decides">${W.map(([v,l])=>chip('who',v,l)).join('')}</div>`:'<span></span>'}${T.length?`<div class="chips" role="group" aria-label="Open or decided">${T.map(([v,l])=>chip('st',v,l)).join('')}</div>`:''}</div>`:''}
  <div class="card dl">${it.length?show.map(dbRow).join('')+(it.length>DB_N?`<button type="button" class="dl-more" data-dbf="more:${open?'0':'1'}" aria-expanded="${open}">${open?'Show fewer':'Show all '+it.length}</button>`:''):`<p class="dl-empty">No ${DBF.who==='sch'?'school ':DBF.who==='city'?lc1(city)+' ':''}decisions are ${DBF.st==='done'?'marked decided':'open'} right now.</p>`}</div></section>`;}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-dbf]');if(!b)return;const k=b.dataset.dbf,p=k.split(':');if(p[0]!=='more')DBF.more='0';DBF[p[0]]=p[1];const el=document.getElementById('decboard');if(!el){rerender();return;}el.outerHTML=decBoard();const n=document.querySelector(p[0]==='more'?'[data-dbf^="more:"]':'[data-dbf="'+k+'"]');if(n)n.focus({preventScroll:true});});
-function pageHome14(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dbf]');if(!b)return;const k=b.dataset.dbf,p=k.split(':');if(p[0]!=='more')DBF.more='0';DBF[p[0]]=p[1];const el=document.getElementById('decboard');if(!el){rerender();return;}el.outerHTML=LAYOUT()==='15'?fyDeco('decisions',decBoard()):decBoard();const n=document.querySelector(p[0]==='more'?'[data-dbf^="more:"]':'[data-dbf="'+k+'"]');if(n)n.focus({preventScroll:true});});
+function pageHome14(){DB_RANK=null;const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `
  ${todayBand(hi)}
@@ -6028,6 +6058,154 @@ function pageHome14(){const hr=new Date().getHours();const hi=hr<12?'Good mornin
  ${sectionBlocks()}
  ${yourStuff()}
  ${foot()}`;}
+/* ---- Your page (layout key 15, Dec 18, 2026). A front page built from four short questions and then shaped, lightly,
+   by what the visitor does. The rules it keeps:
+   - Nothing is asked before the page shows. The questions sit in a card at the top and every one can be skipped.
+   - Answers and what the page has learned live in this browser only (S.fy). Nothing in this block is sent to Agorri.
+   - What someone says carries the weight (a picked topic counts 10). What they open, star or like only nudges
+     (4 at most, and only after three opens). Every row in "For you" says why it is there.
+   - Alerts, and any decision with a hearing or vote in the next 7 days, always show, whatever was picked or turned down.
+   - "Less of this" folds a section to one line at the foot of the page, or turns a topic down. Both can be brought back.
+   ---- */
+const FY_TOPICS=[
+ ['schools','Schools',/\bschools?\b|students?|school board|board of education|school committee|school meals/i],
+ ['taxes','Taxes and budget',/budget|\btax(es)?\b|capital (plan|improvement)|\bbond|appropriation|audit|\bfees?\b|borrowing/i],
+ ['housing','Housing',/\bhousing\b|zoning|\brent(s|als?|ers?)?\b|apartments?|accessory dwelling|homeless|shelter|homeowner|home (sales|prices)/i],
+ ['roads','Roads and parking',/parking|traffic|\broads?\b|paving|transit|shuttle|\bbus\b|\bbikes?\b|sidewalk|intersection|transportation|bridge|detour|lane closure|road work/i],
+ ['safety','Safety',/police|\bfire\b|public safety|emergency|crime/i],
+ ['parks','Parks',/\bparks?\b(?! (and|&) ride)|recreation|playground|\btrails?\b|\bpool\b|\brink\b/i],
+ ['business','Business and downtown',/business|downtown|restaurant|outdoor dining|\bshops?\b|\bjobs?\b|hiring|economic/i],
+ ['events','Things to do',/concert|festival|parade|farmers.? market|live music|comedy|theat(er|re)|workshop|story time|skating|exhibit/i]];
+const FY_ISSUE_TOPIC={'Schools':'schools','Budget & taxes':'taxes','Housing & zoning':'housing','Parking & transportation':'roads','Public safety':'safety','Parks & recreation':'parks','Downtown & business':'business'};
+const FY_WHO=[['own','I own my home',{taxes:4,housing:2},'You own a home'],['rent','I rent',{housing:4},'You rent'],['kids','Kids in school here',{schools:5,parks:2,events:2},'Kids in school'],['biz','I run a business here',{business:5,roads:2},'You run a business'],['commute','I drive or commute here',{roads:4},'You commute']];
+const FY_FIRST=[['decisions','What is being decided'],['week','What is on this week'],['news','Local news'],['money','Taxes, prices and jobs']];
+const FY_BLOCKS=['decisions','week','news','money'];
+const FY_BNAME={decisions:'What is being decided',week:'Today and coming up',news:'Local news',money:'Taxes, prices and jobs'};
+var FYQ={open:false,step:0,all:false};
+const fyLab=k=>(FY_TOPICS.find(t=>t[0]===k)||[k,k])[1];
+function fy(){const o=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};const p=S.fy=o(S.fy);p.topics=Array.isArray(p.topics)?p.topics:[];p.who=Array.isArray(p.who)?p.who:[];p.ward=o(p.ward);p.street=o(p.street);p.less=o(p.less);p.less.t=o(p.less.t);p.less.b=o(p.less.b);p.seen=o(p.seen);p.bs=o(p.bs);p.hide=o(p.hide);return p;}
+const fyStreet=()=>(TOWN&&fy().street[TOWN.id])||'';
+function fyWard(){const v=TOWN&&fy().ward[TOWN.id];return v==='mine'?b13Ward():(+v||null);}
+const fyHas=()=>{const p=fy();return !!(p.topics.length||p.who.length||p.first||fyStreet()||fyWard());};
+const fyOn=()=>fy().on!==false;
+const fyLearnOn=()=>fy().learn!==false;
+const fyLearned=()=>fyLearnOn()?Object.entries(fy().seen).filter(e=>e[1]>=3).sort((a,b)=>b[1]-a[1]):[];
+/* which topics a piece of text is about; an issue's own topic counts first */
+function fyKeys(text,issueTopic,extra){const out=(extra||[]).slice();const k0=FY_ISSUE_TOPIC[issueTopic];if(k0&&!out.includes(k0))out.push(k0);const t=String(text||'');FY_TOPICS.forEach(d=>{if(d[2].test(t)&&!out.includes(d[0]))out.push(d[0]);});return out;}
+/* the weight of each topic for this visitor, and the plain reason behind the biggest part of it */
+function fyW(){const p=fy(),W={};const add=(k,n,why,kind)=>{const w=W[k]=W[k]||{n:0,why:'',kind:'',top:0};w.n+=n;if(n>w.top){w.top=n;w.why=why;w.kind=kind;}};
+ p.topics.forEach(k=>add(k,10,'You picked '+fyLab(k),'pick'));
+ p.who.forEach(id=>{const d=FY_WHO.find(x=>x[0]===id);if(d)Object.entries(d[2]).forEach(e=>add(e[0],e[1],d[3],'who'));});
+ fyLearned().forEach(e=>add(e[0],Math.min(e[1],8)*0.5,'You keep opening '+fyLab(e[0]),'seen'));
+ Object.keys(p.less.t).forEach(k=>{W[k]={n:0,why:'',kind:'less',top:0};});
+ return W;}
+function fyScore(text,issueTopic,W,extra,place){const ks=fyKeys(text,issueTopic,extra);place=place||text;let n=0,why='',kind='',key='',top=0,less=false;
+ ks.forEach(k=>{const w=W[k];if(!w)return;if(w.kind==='less'){less=true;return;}n+=w.n;if(w.top>top){top=w.top;why=w.why;kind=w.kind;key=k;}});
+ const re=streetCoreRe(fyStreet());const wd=fyWard();
+ if(re&&re.test(place))return {n:n+30,why:'On your street',kind:'street',key:'',keys:ks};
+ if(wd&&new RegExp('\\bward\\s*'+wd+'\\b','i').test(place))return {n:n+12,why:'In Ward '+wd,kind:'ward',key:'',keys:ks};
+ return {n:less?-1:n,why,kind,key,keys:ks};}
+/* 1 when a decision matches what the visitor asked for, -1 when its topic was turned down: the decisions list sorts by this first */
+function fyIssueRank(x){const i=x.i;const sc=fyScore([i.title,(i.keywords||[]).join(' ')].join(' '),i.topic,fyW());return sc.n>0?1:sc.n<0?-1:0;}
+/* everything that could go in "For you": open decisions, and what is on today and this week */
+function fyItems(){const W=fyW(),p=fy(),on=fyOn(),out=[],wk=addDays(TODAY,7),ints=intMap();
+ try{fpIssues().forEach(x=>{const i=x.i;if(/^(adopted|defeated)$/.test(x.st.k))return;const sc=fyScore([i.title,i.summary,(i.keywords||[]).join(' '),i.next].join(' '),i.topic,W,fyKeys(i.title,i.topic));
+  const ds=fpTextDates(String(i.next||'')).filter(d=>d>=TODAY).sort();const soon=(x.st.k==='vote'||x.st.k==='hearing')&&ds[0]&&ds[0]<=wk;
+  out.push({id:'issue:'+i.id,src:'issue',t:i.title,sub:fpNext(i)||i.topic||'',href:'#issue-'+i.id,date:ds[0]||'',floor:!!soon,fw:soon?(x.st.k==='vote'?'Vote ':'Hearing ')+fmtD(ds[0]):'',star:!!ints['issue:'+i.id],sc});});}catch(e){}
+ try{const evT=new Set(upcomingEvents().map(e=>e.title));hcItems(30,3).forEach(x=>{if(x.past)return;const isEv=x.tone==='event'&&evT.has(x.t);const extra=isEv?['events']:x.tone==='road'?['roads']:x.tone==='biz'?['business']:[];const all=[x.t,x.line,x.pv,x.k].join(' ');const sc=fyScore(isEv||x.tone==='biz'?[x.t,x.k].join(' '):all,'',W,extra,all);
+  const floor=!!x.warn||x.tone==='vote'||!!(x.hk&&x.hk.vote);const rk=x.ref?refKey(x.ref):'';
+  if(isEv&&sc.kind==='street')sc.n-=24;
+  out.push({id:'hc:'+x.date+':'+String(x.t).slice(0,40),src:isEv?'event':x.tone==='event'?'notice':x.tone,t:x.hk&&x.k?x.k+': '+x.t:x.t,sub:[x.date===TODAY?'Today':fmtD(x.date),x.hk?'':x.k,x.line].filter(Boolean).join(' · '),href:x.href||'#events',ext:!!x.ext,date:x.date,floor,fw:floor?(x.warn?'Alert':x.tone==='vote'?'Election':'Vote '+fmtD(x.date)):'',star:!!(rk&&ints[rk]),sc});});}catch(e){}
+ return out.filter(o=>!p.hide[o.id]).map(o=>Object.assign(o,{score:(o.floor?1000:0)+(o.star?20:0)+Math.max(o.sc.n,0),
+   why:o.floor?o.fw:o.sc.kind==='street'||o.sc.kind==='ward'?o.sc.why:o.star?'You follow this':o.sc.why,
+   kind:o.floor?'floor':o.sc.kind==='street'||o.sc.kind==='ward'?o.sc.kind:o.star?'star':o.sc.kind,key:o.sc.key}))
+  .filter(o=>o.floor||(on&&(o.star||o.sc.n>0)))
+  .sort((a,b)=>(b.floor-a.floor)||(a.floor?0:b.score-a.score)||String(a.date||'9').localeCompare(String(b.date||'9')));}
+/* the first six, with no more than three of one kind so a busy calendar cannot fill the list */
+function fyPick(all,n){const top=[],rest=[],c={};all.forEach(o=>{if(top.length<n&&(o.floor||(c[o.src]||0)<3)){top.push(o);c[o.src]=(c[o.src]||0)+1;}else rest.push(o);});return {top,rest};}
+function fyRow(o){const guess=o.key&&(o.kind==='who'||o.kind==='seen');const x=o.kind==='floor'?'':`<button type="button" class="fy-x" data-fyx="${esc(JSON.stringify({k:o.kind,key:guess?o.key:'',id:o.id}))}" aria-label="${guess?'Show less about '+esc(fyLab(o.key)):'Take this off my list'}" data-tip="${guess?'Less about '+esc(fyLab(o.key).toLowerCase()):'Take this off my list'}">×</button>`;
+ return `<div class="dl-r"><div class="dl-m"><a class="dl-t" href="${esc(o.href)}"${o.ext?' target="_blank" rel="noopener"':''}>${esc(o.t)}</a>${o.sub?`<span class="dl-s">${esc(o.sub)}</span>`:''}</div><span class="dl-st${o.kind==='floor'?' go':''}">${esc(o.why)}</span>${x||'<span class="fy-x0"></span>'}</div>`;}
+function fyForYou(){const personal=fyOn()&&fyHas();const all=fyItems();if(!all.length&&!personal)return '';const pk=fyPick(all,Math.min(9,Math.max(6,all.filter(o=>o.floor).length+4)));const show=FYQ.all?all.slice(0,14):pk.top;
+ return `<section class="blk db" id="fyfor" aria-label="${personal?'For you':'This week'}"><div class="sec"><h2>${personal?'For you':"Don't miss this week"}</h2>${personal?'<span class="muted">From your answers and what you follow</span>':''}</div>
+ <div class="card dl">${show.length?show.map(fyRow).join('')+(all.length>pk.top.length?`<button type="button" class="dl-more" data-fyall="${FYQ.all?'0':'1'}" aria-expanded="${FYQ.all}">${FYQ.all?'Show fewer':'Show '+(Math.min(all.length,14)-pk.top.length)+' more'}</button>`:''):`<p class="dl-empty">Nothing on the calendar or before the ${esc(lc1(GB()))} matches your picks right now. The rest of the page is below.</p>`}</div>
+ ${personal?'<p class="fy-fine">Alerts and anything with a hearing or vote in the next 7 days always show here.</p>':''}</section>`;}
+/* the four questions */
+function fyQuiz(){const p=fy(),st=Math.max(0,Math.min(3,FYQ.step||0)),W=+(TOWN&&TOWN.wards)||0,mine=b13Ward(),wv=TOWN&&p.ward[TOWN.id];
+ const chip=(g,k,l,on)=>`<button type="button" data-fyq="${g}:${k}" class="${on?'on':''}" aria-pressed="${on?'true':'false'}">${esc(l)}</button>`;
+ const Q=[['What do you care about most?','Pick any.',`<div class="chips">${FY_TOPICS.map(t=>chip('topic',t[0],t[1],p.topics.includes(t[0]))).join('')}</div>`],
+  ['Which of these fit you?','Pick any, or none.',`<div class="chips">${FY_WHO.map(w=>chip('who',w[0],w[1],p.who.includes(w[0]))).join('')}</div>`],
+  ['Where in '+TN()+' do you live?','So notices, meetings and board cases that name your street come first.',`<div class="fy-where">${W?`<label>Ward <select data-fyward aria-label="Your ward"><option value="">Not sure</option>${mine?`<option value="mine"${wv==='mine'?' selected':''}>Mine (Ward ${mine})</option>`:''}${Array.from({length:W},(_,n)=>`<option value="${n+1}"${String(wv)===String(n+1)?' selected':''}>Ward ${n+1}</option>`).join('')}</select></label>`:''}<label>Street <input type="text" data-fystreet value="${esc(fyStreet())}" placeholder="e.g. Fleet Street" autocomplete="off" aria-label="Your street"></label></div>`],
+  ['What do you want to see first?','Pick one.',`<div class="chips">${FY_FIRST.map(f=>chip('first',f[0],f[1],p.first===f[0])).join('')}</div>`]][st];
+ const lr=p.done?fyLearned():[];
+ return `<section class="card fy-q" id="fyq" aria-label="Make this page yours"><div class="fy-qh"><div><span class="fy-k">${p.done?'Your page':'Make this page yours'} · ${st+1} of 4</span><h2>${esc(Q[0])}</h2><p class="muted">${esc(Q[1])}</p></div><button type="button" class="fy-lk" data-fyskip>${p.done?'Close':'Not now'}</button></div>
+ ${Q[2]}
+ <div class="fy-qf"><span class="fy-fine">Your answers stay in this browser. Nothing here is sent to Agorri.</span><span class="fy-qb">${st>0?'<button type="button" class="fy-lk" data-fystep="-1">Back</button>':''}<button type="button" class="btn" data-fystep="${st<3?'1':'done'}">${st<3?'Next':'Done'}</button></span></div>
+ ${p.done?`<div class="fy-qx">${lr.length?`<span>This page also leans on what you open: ${esc(lr.map(e=>fyLab(e[0])).join(', '))}.</span><button type="button" class="fy-lk" data-fyforget>Forget it</button>`:''}<button type="button" class="fy-lk" data-fylearn>${fyLearnOn()?'Stop learning from what I open':'Learn from what I open'}</button><button type="button" class="fy-lk" data-fyreset>Start over</button></div>`:''}</section>`;}
+/* after the questions: one slim bar with the picks, the switch back to everyone's page, and whatever was turned down */
+function fyBar(){const p=fy(),has=fyHas(),on=fyOn();
+ if(!has)return `<div class="card fy-bar"><div class="fy-bl"><b>Make this page yours</b><span class="fy-sum">Four quick questions put what matters to you first.</span></div><button type="button" class="btn" data-fyedit>Start</button></div>`;
+ const picks=[...p.topics.map(fyLab),...(fyWard()?['Ward '+fyWard()]:[]),...(fyStreet()?[fyStreet()]:[])];if(!picks.length)picks.push(...p.who.map(id=>(FY_WHO.find(w=>w[0]===id)||[])[3]).filter(Boolean));
+ const less=on?[...Object.keys(p.less.t).map(k=>['t:'+k,fyLab(k)]),...Object.keys(p.less.b).map(k=>['b:'+k,FY_BNAME[k]||k])]:[];
+ return `<div class="card fy-bar"><div class="fy-bl"><b>Your page</b><span class="fy-sum">${esc(picks.slice(0,4).join(' · '))}${picks.length>4?' +'+(picks.length-4):''}</span></div>
+ <div class="fy-br"><div class="chips" role="group" aria-label="Whose page"><button type="button" data-fyview="me" class="${on?'on':''}" aria-pressed="${on}">Mine</button><button type="button" data-fyview="all" class="${on?'':'on'}" aria-pressed="${!on}">Everyone's</button></div><button type="button" class="fy-lk" data-fyedit>Edit</button></div>
+ ${less.length?`<div class="fy-ls"><span>Seeing less of:</span>${less.map(l=>`<button type="button" data-fymore="${esc(l[0])}" aria-label="Bring back ${esc(l[1])}">${esc(l[1])} <span aria-hidden="true">×</span></button>`).join('')}</div>`:''}</div>`;}
+/* a "less of this" button in a section's own header */
+function fyDeco(k,html){if(!html||!fyOn())return html;const tag='<div class="sec">';const i=html.indexOf(tag);if(i<0)return html;return html.slice(0,i)+`<div class="sec fy-sec"><button type="button" class="fy-x" data-fyless="b:${k}" aria-label="Show less of this section" data-tip="Less of this">×</button>`+html.slice(i+tag.length);}
+function fyMoney(){let T=[];try{T=glanceTiles().filter(t=>['budget','housing','business'].includes(t.tone));}catch(e){}if(!T.length)return '';const p=fy();
+ const pri=t=>(p.who.includes('own')&&/tax|home price/i.test(t.k))||(p.who.includes('biz')&&t.tone==='business')||(p.who.includes('rent')&&t.tone==='housing')?0:1;
+ if(fyOn())T=T.map((t,n)=>({t,n})).sort((a,b)=>pri(a.t)-pri(b.t)||a.n-b.n).map(o=>o.t);
+ return `<section class="blk db" id="fymoney"><div class="sec"><h2>Taxes, prices and jobs</h2><a href="#budget">Budget and taxes ›</a></div><div class="card dl">${T.slice(0,5).map(t=>`<a class="dl-r fy-m" href="${esc(t.href)}"${t.ext?' target="_blank" rel="noopener"':''}><span class="dl-m"><span class="dl-t">${esc(t.k)}</span>${t.s?`<span class="dl-s">${esc(t.s)}</span>`:''}</span><b class="fy-v num">${esc(String(t.v))}</b></a>`).join('')}</div></section>`;}
+/* the order of the four sections: the one asked for first, then the rest, where three or more opens can move one up */
+function fyOrder(){const p=fy();if(!fyOn())return FY_BLOCKS.slice();const first=FY_BLOCKS.includes(p.first)?p.first:null;let rest=FY_BLOCKS.filter(k=>k!==first);
+ if(fyLearnOn())rest=rest.map((k,n)=>({k,n,c:(p.bs[k]||0)>=3?p.bs[k]:0})).sort((a,b)=>b.c-a.c||a.n-b.n).map(o=>o.k);
+ return (first?[first]:[]).concat(rest);}
+function fyFolded(ks){if(!ks.length)return '';return `<section class="blk db" aria-label="Sections you turned down"><div class="card dl">${ks.map(k=>`<div class="dl-r"><div class="dl-m"><span class="dl-t">${esc(k==='decisions'?'What '+TN()+' is deciding':FY_BNAME[k])}</span><span class="dl-s">You asked to see less of this.</span></div><button type="button" class="fy-lk" data-fymore="b:${k}">Show again</button></div>`).join('')}</div></section>`;}
+function pageHome15(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
+ if(!WX.ok||WX.town!==TOWN.id)loadWX();
+ const p=fy(),on=fyOn();Object.keys(p.hide).forEach(k=>{if(p.hide[k]<addDays(TODAY,-30))delete p.hide[k];});
+ DB_RANK=on&&fyHas()?fyIssueRank:null;
+ const B={decisions:()=>decBoard(),week:()=>comingStrip(),news:()=>newsBlock(),money:()=>fyMoney()};
+ const order=fyOrder(),shown=order.filter(k=>!(on&&p.less.b[k])),folded=order.filter(k=>on&&p.less.b[k]);
+ return `
+ ${todayBand(hi)}
+ ${subPicker()}
+ ${FYQ.open||(!p.done&&!p.skip)?fyQuiz():fyBar()}
+ ${fyForYou()}
+ ${dgHome()}
+ ${askCard()}
+ ${shown.map(k=>{let h='';try{h=B[k]();}catch(e){}return fyDeco(k,h);}).join('\n ')}
+ ${fyFolded(folded)}
+ ${mapCard()}
+ ${featuredBlock()}
+ ${sectionBlocks()}
+ ${yourStuff()}
+ ${foot()}`;}
+/* light learning: an opened decision or section, a star or a like adds to that topic. Only on this layout. */
+function fyLearn(keys,n,block){const p=fy();if(!fyLearnOn())return;keys.forEach(k=>{if(!p.less.t[k])p.seen[k]=Math.min((p.seen[k]||0)+n,12);});if(block)p.bs[block]=Math.min((p.bs[block]||0)+1,12);save();}
+function fyTouch(ref,n){try{if(LAYOUT()!=='15'||!ref||!D)return;let topic='';if(ref.t==='issue'){const i=(D.issues||[]).find(x=>x.id===ref.id);topic=i?i.topic:'';}const keys=fyKeys(ref.label||'',topic,ref.t==='event'?['events']:[]);if(keys.length)fyLearn(keys,n,'');}catch(e){}}
+window.addEventListener('hashchange',()=>{try{if(!TOWN||!D||ISSTATE()||LAYOUT()!=='15')return;const h=(location.hash||'').slice(1);let keys=[],blk='';
+ if(h.indexOf('issue-')===0){const i=(D.issues||[]).find(x=>x.id===h.slice(6));if(i){keys=fyKeys(i.title+' '+(i.keywords||[]).join(' '),i.topic);blk='decisions';}}
+ else{const M={schools:['schools'],school:['schools'],budget:['taxes'],tenders:['taxes'],costs:['taxes'],housing:['housing'],parks:['parks'],safety:['safety'],business:['business'],events:['events'],sports:['events']},Bk={budget:'money',costs:'money',housing:'money',business:'money',events:'week',issues:'decisions',local:'news'};const base=h.split('-')[0];keys=M[base]||[];blk=Bk[base]||'';}
+ if(keys.length||blk)fyLearn(keys,1,blk);}catch(e){}});
+function fyRedrawQuiz(){const el=document.getElementById('fyq');if(el)el.outerHTML=fyQuiz();else rerender();}
+document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;let b;
+ if((b=t.closest('[data-fyq]'))){const p=fy(),a=b.dataset.fyq.split(':'),g=a[0],k=a[1];if(g==='first')p.first=p.first===k?'':k;else{const L=g==='topic'?p.topics:p.who;const i=L.indexOf(k);if(i<0)L.push(k);else L.splice(i,1);if(g==='topic')delete p.less.t[k];}save();fyRedrawQuiz();const n=document.querySelector('[data-fyq="'+b.dataset.fyq+'"]');if(n)n.focus({preventScroll:true});return;}
+ if((b=t.closest('[data-fystep]'))){const p=fy();if(b.dataset.fystep==='done'){p.done=true;p.on=true;FYQ.open=false;FYQ.step=0;save();rerender();toast(fyHas()?'Your page is set. Change it any time with Edit.':'Nothing picked yet. Start any time from the top of the page.');}else{FYQ.step=Math.max(0,Math.min(3,(FYQ.step||0)+(+b.dataset.fystep)));fyRedrawQuiz();const n=document.querySelector('#fyq h2');if(n){n.setAttribute('tabindex','-1');n.focus({preventScroll:true});}}return;}
+ if((b=t.closest('[data-fyskip]'))){const p=fy();if(!p.done)p.skip=true;FYQ.open=false;FYQ.step=0;save();rerender();return;}
+ if((b=t.closest('[data-fyedit]'))){FYQ.open=true;FYQ.step=0;rerender();const n=document.getElementById('fyq');if(n&&n.scrollIntoView)n.scrollIntoView({block:'center'});return;}
+ if((b=t.closest('[data-fyview]'))){fy().on=b.dataset.fyview==='me';save();rerender();return;}
+ if((b=t.closest('[data-fyall]'))){FYQ.all=b.dataset.fyall==='1';const el=document.getElementById('fyfor');if(el)el.outerHTML=fyForYou();else rerender();return;}
+ if((b=t.closest('[data-fyless]'))){const p=fy(),a=b.dataset.fyless.split(':');p.less[a[0]==='b'?'b':'t'][a[1]]=1;save();rerender();toast('Folded away. Bring it back from the foot of the page or from Your page.');return;}
+ if((b=t.closest('[data-fymore]'))){const p=fy(),a=b.dataset.fymore.split(':');delete p.less[a[0]==='b'?'b':'t'][a[1]];save();rerender();return;}
+ if((b=t.closest('[data-fyx]'))){e.preventDefault();const p=fy();let d={};try{d=JSON.parse(b.dataset.fyx);}catch(x){}
+  if(d.key&&d.k==='seen'){p.seen[d.key]=0;save();rerender();toast('Done. This page no longer leans on what you opened about '+fyLab(d.key).toLowerCase()+'.');}
+  else if(d.key){p.less.t[d.key]=1;save();rerender();toast('Showing less about '+fyLab(d.key).toLowerCase()+'. Bring it back from Your page, above.');}
+  else if(d.id){p.hide[d.id]=TODAY;save();rerender();toast('Taken off your list.');}return;}
+ if(t.closest('[data-fyforget]')){const p=fy();p.seen={};p.bs={};save();fyRedrawQuiz();toast('Forgotten.');return;}
+ if(t.closest('[data-fylearn]')){const p=fy();p.learn=!fyLearnOn();save();fyRedrawQuiz();return;}
+ if(t.closest('[data-fyreset]')){S.fy={};FYQ={open:false,step:0,all:false};save();rerender();toast('Cleared. This is everyone\'s page again.');return;}
+});
+document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset||!TOWN)return;if('fyward' in t.dataset){const p=fy();if(t.value)p.ward[TOWN.id]=t.value;else delete p.ward[TOWN.id];save();}else if('fystreet' in t.dataset){const p=fy(),v=String(t.value||'').trim().slice(0,60);if(v)p.street[TOWN.id]=v;else delete p.street[TOWN.id];save();}});
 function pageHomeBlocks(){const hr=new Date().getHours();const hi=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
  if(!WX.ok||WX.town!==TOWN.id)loadWX();
  return `
