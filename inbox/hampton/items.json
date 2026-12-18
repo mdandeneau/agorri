@@ -1,21 +1,21 @@
 {
  "note": "Written by ingest/fetch.mjs. Each item: where it came from (source, url), the date in the document when known, firstSeen (the day the fetcher first saw it; new since the last refresh = firstSeen on or after that day) and text (the saved agenda or minutes text, when there is one). Facts for the site still come from reading the linked document.",
  "town": "hampton",
- "updated": "2026-12-17T14:23:00.359Z",
+ "updated": "2026-12-18T13:54:14.065Z",
  "sources": {
   "town-feeds": {
    "ok": true,
-   "found": 20,
-   "new": 2,
-   "checked": "2026-12-17T14:23:00.359Z",
-   "ms": 10804
+   "found": 19,
+   "new": 0,
+   "checked": "2026-12-18T13:54:14.065Z",
+   "ms": 10836
   },
   "agenda-center": {
    "ok": true,
    "found": 150,
-   "new": 2,
-   "checked": "2026-12-17T14:23:00.359Z",
-   "ms": 4283
+   "new": 0,
+   "checked": "2026-12-18T13:54:14.065Z",
+   "ms": 1634
   }
  },
  "notes": [],
@@ -29,7 +29,7 @@
    "date": "2026-12-22",
    "doc": "agenda",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/33f5cd010790.txt"
   },
   {
@@ -42,7 +42,7 @@
    "date": "2026-12-17",
    "detail": "HCC December 22, 2026 Meeting Agenda",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:5d67e2a31763",
@@ -54,7 +54,7 @@
    "date": "2026-12-16",
    "detail": "Event date: December 22, 2026 Event Time: 03:30 PM - 05:00 PM Location: Select Board Room 100 Winnacunnet Road Hampton, NH 03842",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:80529e32fac2",
@@ -65,7 +65,7 @@
    "date": "2026-12-10",
    "doc": "minutes",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/80529e32fac2.txt"
   },
   {
@@ -77,7 +77,7 @@
    "date": "2026-12-15",
    "doc": "agenda",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/04de22f04d43.txt"
   },
   {
@@ -90,7 +90,7 @@
    "date": "2026-12-14",
    "detail": "Budget Committee",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:423bc1702bf2",
@@ -101,8 +101,20 @@
    "date": "2026-12-08",
    "doc": "minutes",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/423bc1702bf2.txt"
+  },
+  {
+   "key": "town-feeds:af78f6849589",
+   "source": "town-feeds",
+   "kind": "notice",
+   "feed": "agenda",
+   "title": "Select Board",
+   "url": "https://www.hamptonnh.gov/AgendaCenter/PreviousVersions/2120",
+   "date": "2026-12-17",
+   "detail": "Select Board Update: Minutes added or updated",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:6d368d99ac32",
@@ -113,20 +125,8 @@
    "date": "2026-12-16",
    "doc": "agenda",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/6d368d99ac32.txt"
-  },
-  {
-   "key": "town-feeds:af78f6849589",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "agenda",
-   "title": "Select Board",
-   "url": "https://www.hamptonnh.gov/AgendaCenter/PreviousVersions/2120",
-   "date": "2026-12-11",
-   "detail": "Select Board",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-17"
   },
   {
    "key": "town-feeds:10b056d4eb77",
@@ -138,7 +138,7 @@
    "date": "2026-12-11",
    "detail": "Planning Board - December 16, 2026 Agenda",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:bd0ca6cad9c6",
@@ -149,7 +149,7 @@
    "url": "https://www.hamptonnh.gov/CivicAlerts.aspx?aid=1471",
    "date": "2026-12-10",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:ae0a0bc99e53",
@@ -160,7 +160,7 @@
    "url": "https://www.hamptonnh.gov/CivicAlerts.aspx?aid=1472",
    "date": "2026-12-10",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:92290f79e29f",
@@ -183,7 +183,7 @@
    "date": "2026-12-03",
    "doc": "minutes",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/090366d5274d.txt"
   },
   {
@@ -195,7 +195,7 @@
    "date": "2026-12-01",
    "doc": "minutes",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/dc5e191bce58.txt"
   },
   {
@@ -207,7 +207,7 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/82736651aeb2.txt"
   },
   {
@@ -220,7 +220,7 @@
    "date": "2026-12-09",
    "detail": "Cable Advisory",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:017ea439fd34",
@@ -232,7 +232,7 @@
    "date": "2026-09-23",
    "detail": "Event date: December 23, 2026 Event Time: 06:00 PM - 07:00 PM Location: Parks & Recreation Builidng 34 Park Avenue Hampton, NH 03842",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:1fef958c4360",
@@ -244,7 +244,7 @@
    "date": "2026-12-08",
    "detail": "HBVD Update: Minutes added or updated",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:a387e864b2c8",
@@ -255,7 +255,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/a387e864b2c8.txt"
   },
   {
@@ -267,7 +267,7 @@
    "date": "2026-12-02",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/67cecbdc88b1.txt"
   },
   {
@@ -279,7 +279,7 @@
    "date": "2026-12-01",
    "doc": "minutes",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/41787eef1019.txt"
   },
   {
@@ -303,7 +303,7 @@
    "date": "2026-12-02",
    "doc": "minutes",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/ef42782b2b6a.txt"
   },
   {
@@ -316,7 +316,7 @@
    "date": "2026-12-02",
    "detail": "Supervisors of the Voter Checklist will be in Public Session on Tuesday December 29, 2026 Office Lobby 10:00 am – 10:30 am or as necessary",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:62018911f454",
@@ -328,7 +328,7 @@
    "date": "2026-12-16",
    "detail": "Budget Committee Update: Minutes added or updated",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:28dfac54dbc9",
@@ -340,7 +340,7 @@
    "date": "2026-12-14",
    "detail": "Budget Committee Update: Minutes added or updated",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:26b303c67667",
@@ -351,7 +351,7 @@
    "date": "2026-12-10",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/26b303c67667.txt"
   },
   {
@@ -364,7 +364,7 @@
    "date": "2026-12-10",
    "detail": "Budget Committee Update: Minutes added or updated",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:538210b76879",
@@ -375,7 +375,7 @@
    "date": "2026-12-08",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/538210b76879.txt"
   },
   {
@@ -388,7 +388,7 @@
    "date": "2026-12-08",
    "detail": "Budget Committee Update: Minutes added or updated",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:155e49b88494",
@@ -399,7 +399,7 @@
    "date": "2026-12-03",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/155e49b88494.txt"
   },
   {
@@ -411,7 +411,7 @@
    "date": "2026-12-01",
    "doc": "agenda",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/51ee8adaee69.txt"
   },
   {
@@ -423,7 +423,7 @@
    "date": "2026-11-24",
    "doc": "minutes",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/02480ea7d36b.txt"
   },
   {
@@ -445,10 +445,10 @@
    "feed": "agenda",
    "title": "Planning Board - December 2, 2026 Agenda",
    "url": "https://www.hamptonnh.gov/AgendaCenter/PreviousVersions/2112",
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "detail": "Planning Board - December 2, 2026 Agenda Update: Minutes added or updated",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:c0f37773cdb1",
@@ -459,7 +459,7 @@
    "date": "2026-12-02",
    "doc": "agenda",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/c0f37773cdb1.txt"
   },
   {
@@ -520,7 +520,7 @@
    "date": "2026-12-10",
    "detail": "Economic Development Advisory Committee Update: Minutes added or updated",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:80e66cca8118",
@@ -531,7 +531,7 @@
    "date": "2026-12-01",
    "doc": "agenda",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/80e66cca8118.txt"
   },
   {
@@ -579,7 +579,7 @@
    "date": "2026-11-17",
    "doc": "minutes",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/f88935f9a79d.txt"
   },
   {
@@ -592,7 +592,7 @@
    "date": "2026-12-08",
    "detail": "Select Board Update: Minutes added or updated",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:a4b4e8bdb255",
@@ -615,7 +615,7 @@
    "date": "2026-11-18",
    "doc": "minutes",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/abe4d7c3a0d8.txt"
   },
   {
@@ -639,7 +639,7 @@
    "date": "2026-11-24",
    "doc": "agenda",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/aa27c237857a.txt"
   },
   {
@@ -711,7 +711,7 @@
    "date": "2026-11-11",
    "doc": "agenda",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/d4d4e224c400.txt"
   },
   {
@@ -723,7 +723,7 @@
    "date": "2026-11-11",
    "doc": "minutes",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/f11e340ed481.txt"
   },
   {
@@ -735,7 +735,7 @@
    "date": "2026-11-09",
    "doc": "minutes",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/4d8efff78d79.txt"
   },
   {
@@ -747,7 +747,7 @@
    "date": "2026-10-20",
    "doc": "minutes",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/32e70c35b6cc.txt"
   },
   {
@@ -771,7 +771,7 @@
    "date": "2026-11-17",
    "doc": "agenda",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/07871a6e375f.txt"
   },
   {
@@ -795,7 +795,7 @@
    "date": "2026-11-18",
    "doc": "agenda",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/f39770307cdc.txt"
   },
   {
@@ -855,7 +855,7 @@
    "date": "2026-10-20",
    "doc": "minutes",
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/5e7b3c84444d.txt"
   },
   {
@@ -927,7 +927,7 @@
    "date": "2026-10-28",
    "doc": "agenda",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/bc89db461499.txt"
   },
   {
@@ -939,7 +939,7 @@
    "date": "2026-09-23",
    "doc": "agenda",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/4c2853104075.txt"
   },
   {
@@ -1096,7 +1096,7 @@
    "date": "2026-11-09",
    "doc": "agenda",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/e8102c516ef8.txt"
   },
   {
@@ -1192,7 +1192,7 @@
    "date": "2026-10-27",
    "doc": "minutes",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/1c6d53ce374c.txt"
   },
   {
@@ -1204,7 +1204,7 @@
    "date": "2026-10-22",
    "doc": "minutes",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/6c91b9f15a56.txt"
   },
   {
@@ -1348,7 +1348,7 @@
    "date": "2026-10-27",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/7f556a07716e.txt"
   },
   {
@@ -1372,7 +1372,7 @@
    "date": "2026-10-23",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/087286955bcf.txt"
   },
   {
@@ -1384,7 +1384,7 @@
    "date": "2026-10-23",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/bd81dc292fc6.txt"
   },
   {
@@ -1420,7 +1420,7 @@
    "date": "2026-10-22",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/f195aacb94ad.txt"
   },
   {
@@ -1528,7 +1528,7 @@
    "date": "2026-10-20",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/1d18cdfb5c86.txt"
   },
   {
@@ -1540,7 +1540,7 @@
    "date": "2026-10-20",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/c8da8eb1c4de.txt"
   },
   {
@@ -1568,17 +1568,6 @@
    "lastSeen": "2026-11-06"
   },
   {
-   "key": "town-feeds:2211647d2c45",
-   "source": "town-feeds",
-   "kind": "notice",
-   "feed": "news",
-   "title": "November 3, State General Election",
-   "url": "https://www.hamptonnh.gov/CivicAlerts.aspx?aid=1441",
-   "date": "2026-10-19",
-   "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-02"
-  },
-  {
    "key": "agenda-center:870b63860c53",
    "source": "agenda-center",
    "kind": "meeting-doc",
@@ -1587,7 +1576,7 @@
    "date": "2026-10-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/870b63860c53.txt"
   },
   {
@@ -1599,7 +1588,7 @@
    "date": "2026-10-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/9138e77e93c3.txt"
   },
   {
@@ -1611,7 +1600,7 @@
    "date": "2026-10-14",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/0d6828163e43.txt"
   },
   {
@@ -1623,7 +1612,7 @@
    "date": "2026-10-14",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/596d22cf501c.txt"
   },
   {
@@ -1635,7 +1624,7 @@
    "date": "2026-10-08",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/7540f171cc7f.txt"
   },
   {
@@ -1647,7 +1636,7 @@
    "date": "2026-10-08",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/254f30638f3e.txt"
   },
   {
@@ -1683,7 +1672,7 @@
    "date": "2026-09-30",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/82ee19064406.txt"
   },
   {
@@ -1695,7 +1684,7 @@
    "date": "2026-09-30",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/9f9566fa37b0.txt"
   },
   {
@@ -1707,7 +1696,7 @@
    "date": "2026-09-28",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/451fd983aac5.txt"
   },
   {
@@ -1719,7 +1708,7 @@
    "date": "2026-09-28",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/f120380fe969.txt"
   },
   {
@@ -1731,7 +1720,7 @@
    "date": "2026-09-24",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/75c53cfd5fe0.txt"
   },
   {
@@ -1743,7 +1732,7 @@
    "date": "2026-09-24",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/b43bbacab65b.txt"
   },
   {
@@ -1779,7 +1768,7 @@
    "date": "2026-09-22",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/a8588fe7a5bd.txt"
   },
   {
@@ -1791,7 +1780,7 @@
    "date": "2026-09-22",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/c2d9e250014c.txt"
   },
   {
@@ -1827,7 +1816,7 @@
    "date": "2026-09-16",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/de5a01a64b39.txt"
   },
   {
@@ -1839,7 +1828,7 @@
    "date": "2026-09-16",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/cedf134724b4.txt"
   },
   {
@@ -1875,7 +1864,7 @@
    "date": "2026-09-15",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/7eb939037d26.txt"
   },
   {
@@ -1887,7 +1876,7 @@
    "date": "2026-09-15",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/84a2534ca717.txt"
   },
   {
@@ -1899,7 +1888,7 @@
    "date": "2026-09-10",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/bcfe5b15a460.txt"
   },
   {
@@ -1911,7 +1900,7 @@
    "date": "2026-09-10",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/a9e8d387517e.txt"
   },
   {
@@ -1923,7 +1912,7 @@
    "date": "2026-09-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/bdcd05ba55cf.txt"
   },
   {
@@ -1935,7 +1924,7 @@
    "date": "2026-09-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/07e5bd3e40c3.txt"
   },
   {
@@ -1947,7 +1936,7 @@
    "date": "2026-09-09",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/8a0684d9ff55.txt"
   },
   {
@@ -1959,7 +1948,7 @@
    "date": "2026-09-09",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/a856deddceaa.txt"
   },
   {
@@ -1971,7 +1960,7 @@
    "date": "2026-09-02",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/c2adbdb477fc.txt"
   },
   {
@@ -1983,7 +1972,7 @@
    "date": "2026-09-02",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "text": "inbox/hampton/docs/85192a4f3548.txt"
   },
   {
@@ -2018,7 +2007,7 @@
    "date": "2026-08-25",
    "doc": "agenda",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "agenda-center:7c78a921d9c3",
@@ -2029,7 +2018,7 @@
    "date": "2026-08-25",
    "doc": "minutes",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   {
    "key": "town-feeds:eaf01c8c9aa3",
