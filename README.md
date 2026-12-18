@@ -65,9 +65,37 @@ It rides on the twice-daily notify workflow (see "Email updates on starred items
 
 **Schools** opens with the School Board's budget season (dates from `upcoming`, the open budget decision, how to write and speak) while a budget decision is open.
 
+## Layout numbers, and Layout 3: the decisions board (Dec 17, 2026)
+
+The number in the picker is the layout's place in the `LAYOUTS` list in `index.html`. The `id` in that list is a permanent key: it is what a browser saves (`S.layout`) and what the code and `scripts/scan.mjs` test, so it never changes. On Dec 17 the decisions board came in as Layout 3, the front page moved up to Layout 4, and the rest moved down. Older sections of this README use the numbers of their day; read them through this table.
+
+| Shown as | Key | What it is |
+|---|---|---|
+| Layout 1 | 1 | The earlier Home |
+| Layout 2 | 2 | Section blocks, the card sidebar, a centered frame (the default) |
+| Layout 3 | 14 | Decisions board (new) |
+| Layout 4 | 11 | Front page (was Layout 11) |
+| Layout 5 | 3 | One section per row (was Layout 3) |
+| Layout 6 | 4 | At a glance (was Layout 4) |
+| Layout 7 | 5 | The next two weeks (was Layout 5) |
+| Layout 8 | 6 | Take action (was Layout 6) |
+| Layout 9 | 7 | Records first (was Layout 7) |
+| Layout 10 | 8 | First visit (was Layout 8) |
+| Layout 11 | 9 | Talk first (was Layout 9) |
+| Layout 12 | 12 | Headlines |
+| Layout 13 | 13 | Broadsheet |
+
+A choice someone saved keeps the same layout under its new number. `?layout=N` takes the number shown in the picker.
+
+**Layout 3** (`pageHome14`, body class `lay3`) is Layout 2's Home with the standard section sidebar and the same centered frame. The decisions Layout 2 keeps in its side panel are on the page, in one board under the greeting (`decBoard`): every issue in `record.json` plus School Board decisions (those `sbInject` adds, and decided ones read straight from `schools.json` when their `status` starts with Decided, Approved, Adopted, In effect, Did not pass and the like). Two filters: who decides (city or town, schools) and where it stands (open now, hearing or vote set, decided, any status). Six cards show, the rest open under "Show all". A filter click redraws only the board.
+
+## Business page (Dec 17, 2026)
+
+Business opens with a header of four counts (openings and closings reported, events at local businesses this week, jobs posted, cases before the boards), each a jump link. Below: opening, closing and changing hands as one grid of cards, newest first; **At local businesses**, the events in `local.json` that carry `"biz": true`, for the next three weeks; **Who is hiring**, postings by local employers first (`business.json` `jobs.postings`, each read from the employer's own page, with `seen`), then public employers; then news, the economy, businesses for sale, cases, notices and how-to. A section with nothing in it is left out.
+
 ## The default Home is Layout 2 (Dec 17, 2026)
 
-A visitor who has not picked a layout gets Layout 2 (section blocks, the card sidebar, a centered frame). It is one constant, `LAYOUT_DEF` in `index.html`. A layout someone already picked is kept in their browser, and `?layout=1` still opens any layout by number. `scripts/scan.mjs` scans every page under the default and renders Layout 1's Home separately.
+A visitor who has not picked a layout gets Layout 2 (section blocks, the card sidebar, a centered frame). It is one constant, `LAYOUT_DEF` in `index.html`. A layout someone already picked is kept in their browser, and `?layout=1` still opens any layout by the number the picker shows. `scripts/scan.mjs` scans every page under the default and renders Layout 1's Home separately.
 
 ## Home: the daily layout
 

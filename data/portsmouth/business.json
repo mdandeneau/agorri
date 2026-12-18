@@ -813,8 +813,8 @@
   ]
  },
  "jobs": {
-  "as_of": "2026-12-05",
-  "note": "Openings at public employers, read from each employer's own hiring page. Private employers are not listed yet.",
+  "as_of": "2026-12-17",
+  "note": "Public employers' openings are read from each employer's own hiring page. Postings by local employers cover the few whose own pages were checked; most private employers are not listed yet.",
   "employers": [
    {
     "id": "schools",
@@ -890,8 +890,90 @@
     }
    }
   ],
-  "postings": [],
+  "postings": [
+   {
+    "id": "tmh-controller",
+    "title": "Controller",
+    "employer": "The Music Hall",
+    "hours": "Full time",
+    "pay": "from $95,000 a year",
+    "url": "https://themusichall.org/about/work-with-us/careers",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "The Music Hall, careers page",
+     "url": "https://themusichall.org/about/work-with-us/careers"
+    }
+   },
+   {
+    "id": "tmh-bartender",
+    "title": "Bartender",
+    "employer": "The Music Hall",
+    "hours": "2 to 5 shifts a week, nights and weekends",
+    "pay": "$15 an hour plus tips",
+    "url": "https://themusichall.org/about/work-with-us/careers",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "The Music Hall, careers page",
+     "url": "https://themusichall.org/about/work-with-us/careers"
+    }
+   },
+   {
+    "id": "tmh-custodian",
+    "title": "Facilities custodian",
+    "employer": "The Music Hall",
+    "hours": "Part time, 15 to 20 hours a week",
+    "pay": "$18 to $20 an hour",
+    "url": "https://themusichall.org/about/work-with-us/careers",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "The Music Hall, careers page",
+     "url": "https://themusichall.org/about/work-with-us/careers"
+    }
+   },
+   {
+    "id": "tmh-house-manager",
+    "title": "House manager",
+    "employer": "The Music Hall",
+    "hours": "Part time",
+    "url": "https://themusichall.org/about/work-with-us/careers",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "The Music Hall, careers page",
+     "url": "https://themusichall.org/about/work-with-us/careers"
+    }
+   },
+   {
+    "id": "tmh-foh",
+    "title": "Front of house: servers, kitchen stewards and support staff",
+    "employer": "The Music Hall",
+    "hours": "Part time, applications taken year-round",
+    "url": "https://themusichall.org/about/work-with-us/careers",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "The Music Hall, careers page",
+     "url": "https://themusichall.org/about/work-with-us/careers"
+    }
+   },
+   {
+    "id": "chamber-membership",
+    "title": "Membership support specialist",
+    "employer": "Chamber Collaborative of Greater Portsmouth",
+    "hours": "Part-time contract",
+    "pay": "$1,000 a month",
+    "url": "https://business.goportsmouthnh.com/jobs/info/administration-membership-support-specialist-1670",
+    "seen": "2026-12-17",
+    "source": {
+     "label": "Chamber Collaborative job board",
+     "url": "https://business.goportsmouthnh.com/jobs/info/administration-membership-support-specialist-1670"
+    }
+   }
+  ],
   "links": [
+   {
+    "name": "Chamber Collaborative job board",
+    "url": "https://business.goportsmouthnh.com/jobs",
+    "what": "Jobs posted by member businesses in Greater Portsmouth"
+   },
    {
     "name": "NH Works job search",
     "url": "https://www.nhes.nh.gov/services/job-seekers/",
@@ -902,6 +984,7 @@
     "url": "https://www.nhmunicipal.org/classifieds",
     "what": "The New Hampshire Municipal Association's listings from cities and towns across the state"
    }
-  ]
+  ],
+  "postingsNote": "Read from each employer's own hiring page on Dec 17. Strawbery Banke Museum's careers page listed no openings that day. Restaurants and shops are not covered yet."
  }
 }
